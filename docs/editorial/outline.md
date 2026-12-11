@@ -263,4 +263,3 @@ Site Reliability Engineering; SOC-CMM.
 | F. Decision Catalog | Generated from the Decision & Trade-off callouts |
 | G. Standards, Frameworks and Regulations | Edition, issuer, use and chapter |
 | H. Glossary | About 150 terms |
-
