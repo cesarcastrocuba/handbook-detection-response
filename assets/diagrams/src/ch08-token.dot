@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ user [label="User signs in\n(MFA completed)"];
+ tok [class="focal", label="Session or\nrefresh token"];
+ theft [label="Theft\nAiTM proxy, infostealer,\ndeveloper files"];
+ replay [label="Replay from adversary\nnew network owner,\nnew device"];
+ det [shape=note, label="Detect: replay,\nmailbox rules,\nnew methods"];
+ user -> tok -> theft -> replay; det -> replay [style=dashed];
+}
