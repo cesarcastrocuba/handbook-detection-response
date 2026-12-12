@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ u [label="User input\ninjection attempts"];
+ r [label="Retrieved content\nuntrusted, screened"];
+ m [class="focal", label="Model and\napplication"];
+ t [label="Tool calls\nagent identity,\nbaselines, rate limits"];
+ o [label="Output\nlinks, data, policy"];
+ s [label="Security telemetry\npipeline and detections"];
+ u -> m; r -> m; m -> t; m -> o;
+ u -> s [style=dashed]; r -> s [style=dashed]; t -> s [style=dashed]; o -> s [style=dashed];
+}

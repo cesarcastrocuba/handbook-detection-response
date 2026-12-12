@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ sg [label="Signal\noutput alert, user report"];
+ c [class="focal", label="Contain\nkill switch, source\nor tool switch"];
+ i [label="Investigate\ntelemetry, affected\nconversations"];
+ n [label="Assess reporting\nGDPR, AI Act\nclassification"];
+ e [label="Learn\nevaluation test,\ndesign change"];
+ sg -> c -> i -> n -> e;
+}

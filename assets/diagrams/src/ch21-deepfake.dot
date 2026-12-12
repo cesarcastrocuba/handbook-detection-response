@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ a [label="External account\nwith CFO name\nand photo"];
+ v [label="Video call\ncloned voice and face\n1.4 M EUR request"];
+ t [label="Treasury analyst\nprepares payment"];
+ s [class="focal", label="Second approval:\ncall-back on\ndirectory number"];
+ r [label="Reported in 30 min\ntenant blocked,\nstaff warned"];
+ a -> v -> t -> s -> r;
+}

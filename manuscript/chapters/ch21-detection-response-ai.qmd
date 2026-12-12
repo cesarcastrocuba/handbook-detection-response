@@ -1,0 +1,725 @@
+---
+title: "21. Detection and Response in the Age of AI"
+profile: standard
+---
+
+# 21. Detection and Response in the Age of AI {#sec-detection-response-ai}
+
+Artificial intelligence changes detection and response in three ways at once. Adversaries use it to write convincing
+phishing in any language, to clone voices and faces, to find and exploit vulnerabilities faster and to automate their
+operations. Organizations deploy AI applications and agents that create new attack surfaces — prompt injection, data
+leakage through models, agents acting with excessive permissions — which need monitoring and incident response of their
+own. And security operations teams use AI to summarize, query, triage and investigate, gaining speed but taking on new
+risks of error and manipulation. Each of these has appeared in earlier chapters; this chapter brings them together. It
+describes attacks using AI, monitoring AI applications and agents, incidents involving AI systems, AI in the security
+operations centre and governing AI in response. It builds on the AI architecture in {EA:22.3} and the AI security
+guidance in {SA:19.5}, and on the AI security architecture described in the *Security Architecture Handbook* and the
+secure delivery of AI features described in the *Secure Software Delivery Handbook*.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- Phishing and social engineering have become more convincing, and staff ask how to tell real requests from fakes.
+- The organization runs AI assistants or agents in production with little security monitoring.
+- Nobody knows what an incident involving an AI system would look like or who would respond.
+- Security vendors offer AI features and agents, and the team needs a way to evaluate them.
+- The AI Act's obligations raise questions about incident reporting and staff literacy.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Assume adversaries use AI and design detection and verification around behaviour and trusted channels rather than the
+quality of content; monitor AI applications and agents as you would other privileged systems, treating everything they
+read as untrusted; prepare playbooks and kill switches for AI incidents; adopt AI in the SOC where evaluation on your
+own
+data shows benefit, with humans accountable; and govern its use with clear policy, records and literacy.
+:::
+
+## 21.1 Attacks Using AI {#sec-attacks-using-ai}
+
+Generative AI lowers the cost and raises the quality of many attack activities. It rarely creates entirely new attack
+techniques, but it makes existing ones faster, cheaper and more convincing, and it removes signals defenders relied on,
+such as poor grammar. This section describes AI-enhanced phishing and social engineering, deepfakes, faster
+vulnerability discovery and exploitation, automated attack operations, and what these mean for detection.
+
+![Figure 21.1 — How AI changes the attack and where detection still has a hold](../../assets/diagrams/rendered/ch21-attacks.png){#fig-21-1 width="100%"}
+
+### 21.1.1 AI-Enhanced Phishing and Social Engineering
+
+**Definition.** AI-enhanced phishing and social engineering use generative models to produce fluent, personalized and
+context-aware lures at scale.
+
+**Purpose.** Understanding it helps defenders adjust training, detection and verification.
+
+**What it includes.** Fluent messages in any language; personalization from public information and stolen data; replies
+that continue conversations convincingly; lures imitating internal processes; and rapid variation that defeats
+content-based filters.
+
+**Why it is needed.** Users were taught to look for spelling mistakes and generic greetings. Those signals have largely
+disappeared.
+
+Defences must shift from asking users to judge content to giving them reliable channels for verification and to
+technical controls that do not depend on content: phishing-resistant authentication, which makes credential phishing
+largely useless, as the retailer's 93 percent coverage of workforce sign-ins shows; call-back verification for payment
+requests, described in Chapter 16; and detection based on sender behaviour, infrastructure and what happens after a
+click, as Chapter 10 described. Reporting remains valuable: users who report suspicious messages give detection its
+earliest signal.
+
+### 21.1.2 Deepfakes
+
+**Definition.** Deepfakes are synthetic audio, images or video that imitate real people, produced with generative
+models.
+
+**Purpose.** Recognizing their use in attacks helps organizations protect processes that rely on recognizing a voice or
+face.
+
+**What it includes.** Cloned voices in phone calls to finance staff, service desks or store managers; real-time face
+and voice substitution in video calls; synthetic images for fake identities; and fabricated recordings used for
+extortion or disinformation.
+
+**Why it is needed.** Many business processes trust a familiar voice or face. Deepfakes make that trust exploitable.
+
+Technical deepfake detection is improving but unreliable and easily outpaced. The more robust defence is process:
+requests that move money, change access or disclose sensitive data must be verified through a separate channel already
+known to be genuine, regardless of how convincing the requester sounds or looks. Service desks that reset credentials
+after a video check are particularly exposed, as the failure scenario in this chapter's worked example shows.
+
+### 21.1.3 Faster Vulnerability Discovery and Exploitation
+
+**Definition.** Faster vulnerability discovery and exploitation is the use of AI to analyse code and systems for
+weaknesses and to develop exploits more quickly than before.
+
+**Purpose.** Understanding it informs how quickly defenders must patch, mitigate and detect.
+
+**What it includes.** AI-assisted analysis of public patches to develop exploits for newly disclosed vulnerabilities;
+scanning of exposed services; analysis of source code for flaws; and generation of exploit variants.
+
+**Why it is needed.** The time between disclosure and exploitation, already short, continues to shrink. Detection and
+mitigation must work in that window.
+
+The vulnerability management practices described in the *Secure Software Delivery Handbook*, with their 48-hour
+mitigation target for vulnerabilities that demand action, become more important. Detection teams can help by writing
+detections for exploitation of critical new vulnerabilities in internet-facing systems quickly, using intelligence and
+the vendor's indicators, while patching is under way. Defenders can use the same AI capabilities to find flaws first.
+
+### 21.1.4 Automated Attack Operations
+
+**Definition.** Automated attack operations are attacks in which AI agents carry out reconnaissance, exploitation,
+lateral movement or data analysis with limited human direction.
+
+**Purpose.** Understanding them prepares defenders for faster, broader attacks.
+
+**What it includes.** Agents that enumerate cloud environments and identities; automated analysis of stolen data to
+find valuable information or credentials; adaptive phishing campaigns; and faster progression from initial access to
+objectives.
+
+**Why it is needed.** Automation compresses the time between stages of an attack. Response that takes hours may be too
+slow.
+
+Reports by AI providers and security researchers have described adversaries using AI models to support intrusion
+operations, from writing scripts to analysing stolen data. The defensive implications are familiar: precursors must
+trigger fast response, as Chapter 16 described for ransomware; automated containment with appropriate safeguards, as
+Chapter 13 described, becomes more valuable; and detections should focus on behaviours that any operator, human or
+automated, must perform, such as enumeration, credential use and data staging.
+
+### 21.1.5 Implications for Detection
+
+**Definition.** The implications for detection are the changes in detection strategy that AI-enabled attacks require.
+
+**Purpose.** They keep detection effective as attacks change.
+
+**What it includes.** Less reliance on content signals and more on behaviour, identity and infrastructure; detection of
+post-compromise behaviour that does not change with the lure; faster detection and response for fast-moving attacks;
+and use of AI by defenders to keep pace.
+
+**Why it is needed.** A detection programme built on spotting crude attacks will see fewer of them.
+
+Most of the detection architecture described in this book — identity threat detection, behaviour-based endpoint
+detection, cloud control-plane monitoring, correlation of sign-ins with subsequent actions — is resilient to AI-enhanced
+attacks because it watches what attackers do, not how well they write. The changes are mainly in emphasis: invest less
+in
+content filtering, more in verification processes and post-click detection, and more in speed.
+
+**Example.** The reference retailer's threat profile, described in Chapter 3, was updated to record AI-enhanced
+phishing, voice cloning and faster exploitation as factors that raise the likelihood of existing threat classes rather
+than as new classes. As a result, the call-back rule for payment requests was extended to all requests from executives
+that involve money, access or confidential data, whatever the channel.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Training people to spot fakes. The organization responds to deepfakes by training staff to detect unnatural speech or
+video artefacts. The next generation of tools removes those artefacts, and staff become falsely confident. Train staff
+to verify through known channels whatever the request sounds or looks like, and build that verification into processes.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to defend against deepfake requests.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Mandatory out-of-band verification for high-risk requests | Payments, access changes and sensitive disclosures | Robust; adds minutes to legitimate requests |
+| Technical deepfake detection tools | Supplementary signal for high-exposure staff | Some detection; unreliable and easily outpaced |
+| Awareness training only | Never alone | Low cost; little protection |
+:::
+
+## 21.2 Monitoring AI Applications and Agents {#sec-monitoring-ai}
+
+AI applications and agents are new kinds of systems: they take natural language input, retrieve content, call tools
+and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The OWASP
+Top 10 for LLM Applications 2025 and MITRE ATLAS describe their threats. This section describes telemetry for AI
+applications, detecting prompt injection and jailbreaks, monitoring agents' actions and identities, model and AI supply
+chain monitoring, and shadow AI.
+
+![Figure 21.2 — Telemetry points in an AI application with retrieval and tools](../../assets/diagrams/rendered/ch21-monitoring.png){#fig-21-2 width="100%"}
+
+### 21.2.1 Telemetry for AI Applications
+
+**Definition.** Telemetry for AI applications is the logging of prompts, responses, retrieved content, tool calls,
+model versions and decisions needed to detect misuse and investigate incidents.
+
+**Purpose.** It gives detection and investigation visibility into how AI applications behave.
+
+**What it includes.** User inputs and system prompts, pseudonymized where they contain personal data; model and
+version; retrieved documents and their sources; tool calls with parameters and results; outputs; safety filter
+decisions;
+identities and permissions used; and retention aligned with privacy requirements.
+
+**Why it is needed.** Without telemetry, an organization cannot tell whether its assistant was manipulated, what it told
+users or what its agents did.
+
+AI telemetry raises privacy questions because prompts often contain personal data. The retailer's shopping assistant,
+described in Chapter 10, pseudonymizes prompts and keeps them for 30 days, which was assessed in its data protection
+impact assessment. Telemetry should flow into the security telemetry pipeline described in Chapter 5, with the AI
+application declared as a log source with an owner, so that detections can use it.
+
+### 21.2.2 Detecting Prompt Injection and Jailbreaks
+
+**Definition.** Detecting prompt injection and jailbreaks means identifying attempts to override an AI application's
+instructions, whether in direct user input or indirectly through content the application reads.
+
+**Purpose.** It reveals manipulation attempts and successful compromises of AI behaviour.
+
+**What it includes.** Classifiers and patterns for injection in inputs; screening of retrieved content for instructions;
+detection of outputs that violate policy, such as links to unknown domains or disclosure of system prompts; detection of
+unusual tool calls; and correlation of attempts by user or source.
+
+**Why it is needed.** Prompt injection is the leading risk in the OWASP list. Successful injection can make an
+application leak data, show malicious content or take harmful actions.
+
+Direct injection by users is frequent but usually harmless when the application has narrow permissions; the roughly
+4,000 attempts in the shopping assistant's first month, none successful, are typical. Indirect injection through
+retrieved content is more dangerous, because the attacker can affect other users, as the incident in Chapter 19 showed.
+Output monitoring is often more reliable than input detection: whatever the injection technique, a response containing
+an external link, another customer's data or an unexpected tool call is a strong signal.
+
+### 21.2.3 Monitoring Agents' Actions and Identities
+
+**Definition.** Monitoring agents' actions and identities is the observation of what AI agents do with the permissions
+they hold, using the same detection approaches as for other non-human identities.
+
+**Purpose.** It detects agents that misbehave, whether through manipulation, error or compromise.
+
+**What it includes.** A dedicated identity for each agent, included in the non-human identity inventory described in
+Chapter 8; baselines of normal actions; detections for actions outside the baseline, bulk operations and access to
+sensitive data; rate limits and approvals for high-impact actions; and logging of the reasoning or plan behind actions
+where the platform provides it.
+
+**Why it is needed.** Agents act with real permissions. A manipulated or faulty agent with broad access can cause harm
+as quickly as a compromised administrator.
+
+Agents should be treated as privileged non-human identities: least privilege, short-lived credentials, monitoring of
+their actions and a clear owner. The orchestration safeguards described in Chapter 13 — autonomy levels, rate limits,
+kill switches — apply to agents in business applications too. An agent that suddenly queries many customer records or
+calls tools it has never used should alert, whatever caused it.
+
+### 21.2.4 Model and AI Supply Chain Monitoring
+
+**Definition.** Model and AI supply chain monitoring is the detection of threats to the models, datasets, libraries and
+services on which AI applications depend.
+
+**Purpose.** It protects AI applications from compromised components and services.
+
+**What it includes.** Inventory of models, versions and sources; verification of model files from public repositories,
+which can contain malicious code in some serialization formats; monitoring of AI libraries as software dependencies;
+monitoring of changes to training and retrieval data; and awareness of incidents at AI service providers.
+
+**Why it is needed.** AI applications have supply chains like other software, with some new elements. MITRE ATLAS
+describes techniques such as poisoning training data and publishing malicious models.
+
+The software supply chain practices described in the *Secure Software Delivery Handbook* — inventories, provenance,
+verification — extend to models and datasets. Retrieval data deserves particular attention because it changes
+constantly and, as Chapter 19 showed, may include content from untrusted sources. Breaches or outages at AI service
+providers are supplier incidents, handled with the playbook described in Chapter 16.
+
+### 21.2.5 Shadow AI
+
+**Definition.** Shadow AI is the use of AI services by employees without approval or oversight, such as pasting company
+data into public chat assistants or connecting AI tools to corporate accounts.
+
+**Purpose.** Detecting it helps the organization manage data leakage and unvetted access.
+
+**What it includes.** Discovery of AI service use through web proxy, DNS and SaaS logs; detection of application
+consents granting AI tools access to mail, files or calendars; data loss prevention for sensitive data sent to AI
+services; and approved alternatives that meet staff needs.
+
+**Why it is needed.** Staff use AI because it helps them. Without approved options and visibility, sensitive data flows
+to services the organization has not assessed.
+
+Blocking all AI services rarely works and drives use to personal devices. A better approach offers approved tools with
+appropriate data protection, monitors for use of unapproved services and for risky consents, and educates staff on what
+data must not be shared. The application consent monitoring described in Chapter 8 catches AI tools that request broad
+access to corporate accounts.
+
+**Example.** The reference retailer added its shopping assistant and two internal AI tools as log sources in the
+telemetry pipeline, with detections for responses containing links outside an allow list, retrieved content containing
+instruction patterns and agent actions outside baselines. Discovery through web and SaaS logs found 23 AI services in
+use
+across the company; four were approved with enterprise terms, and consent to the others' access to corporate mail and
+files was blocked.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Watching only the prompt box. AI monitoring focuses on what users type. Instructions hidden in retrieved documents,
+emails or web pages that the application reads go unexamined, and an indirect injection affects many users before anyone
+notices. Monitor retrieved content and outputs, not only inputs, and treat everything the application reads as
+untrusted.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how much AI application content to log.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Full prompts, retrieval and outputs, pseudonymized, short retention | Customer-facing or agentic applications | Good detection and investigation; privacy assessment needed |
+| Metadata and policy decisions only | Low-risk internal tools | Lower privacy impact; investigations limited |
+| No AI-specific logging | Never for production applications | No cost; incidents cannot be investigated |
+:::
+
+## 21.3 Incidents Involving AI Systems {#sec-ai-incidents}
+
+When an AI system misbehaves, is manipulated or causes harm, the organization needs to respond as it would to any
+incident, with some differences: behaviour may be hard to reproduce, harm may come from what the system said rather than
+from data stolen, and regulation may require specific reporting. This section describes categories of AI incident,
+investigation, containment, regulatory reporting and learning from AI incidents.
+
+![Figure 21.3 — Responding to an AI incident: from signal to evaluation suite](../../assets/diagrams/rendered/ch21-incident.png){#fig-21-3 width="100%"}
+
+### 21.3.1 Categories of AI Incident
+
+**Definition.** Categories of AI incident are the kinds of harmful event involving AI systems that response must
+handle.
+
+**Purpose.** They let playbooks and severity criteria cover AI incidents explicitly.
+
+**What it includes.** Manipulation through prompt injection; data leakage through outputs; harmful or misleading
+outputs shown to customers; agents taking unauthorized or harmful actions; compromise of models, data or AI
+infrastructure; abuse of AI features for fraud or cost; and failures of AI used in security operations.
+
+**Why it is needed.** Without explicit categories, AI incidents are misclassified or fall between security, product and
+data teams.
+
+The incident categories described in Chapter 4 can be extended with an AI attribute rather than a new category for each
+case: a data leakage incident caused by an AI application is still a data incident, with an attribute that brings in the
+AI product owner and the machine learning platform team. Severity follows the shared scale, with impact assessed as for
+any incident.
+
+### 21.3.2 Investigating AI Incidents
+
+**Definition.** Investigating AI incidents is the reconstruction of what an AI system received, retrieved, decided and
+produced, and why.
+
+**Purpose.** It establishes scope, cause and impact.
+
+**What it includes.** Retrieval of prompts, retrieved content, tool calls and outputs from telemetry; identification of
+the model and configuration in use; reproduction attempts in a test environment; identification of affected users and
+conversations; and assessment of data exposed or actions taken.
+
+**Why it is needed.** AI behaviour is probabilistic and depends on context. Without logs and the exact configuration,
+investigators cannot tell what happened or how widely.
+
+Reproduction is often partial: the same input may not produce the same output. Investigation therefore relies on
+telemetry more than on reproduction. Scoping asks which conversations contained the malicious content or behaviour,
+which
+the telemetry should allow by searching for the injected content or the harmful output pattern, as in the 312
+conversations identified in Chapter 19.
+
+### 21.3.3 Containing AI Incidents
+
+**Definition.** Containing AI incidents is the use of AI-specific controls to stop harm quickly.
+
+**Purpose.** It limits harm while the cause is fixed.
+
+**What it includes.** Kill switches to disable an AI feature; disabling a retrieval source or tool; tightening output
+filters; revoking an agent's identity or permissions; rolling back a model or configuration; and blocking abusive users
+or sources.
+
+**Why it is needed.** AI applications may serve many users at once. Harm spreads as quickly as conversations.
+
+Kill switches and feature flags should be designed in, so that a product owner or incident commander can disable a
+capability in minutes without a release. The retailer's ability to disable review retrieval within an hour limited the
+incident in Chapter 19. Containment playbooks should list each AI feature's switches and who may use them.
+
+### 21.3.4 Regulatory Reporting for AI Incidents
+
+**Definition.** Regulatory reporting for AI incidents is the notification to authorities required by AI and other
+regulations when AI systems are involved in incidents.
+
+**Purpose.** It meets legal obligations.
+
+**What it includes.** Serious incident reporting by providers of high-risk AI systems under AI Act Article 73, to
+market surveillance authorities within deadlines that depend on the incident; reporting under other regimes, such as
+GDPR for personal data breaches, regardless of AI involvement; and the notification map described in Chapter 18.
+
+**Why it is needed.** AI-specific obligations are new and apply to specific roles and systems. Misjudging whether they
+apply can cause missed deadlines.
+
+The AI Act defines a serious incident and sets reporting deadlines for providers of high-risk AI systems, with deployers
+informing providers. Most retail AI applications, such as shopping assistants and recommendation systems, are not
+high-risk under the Act, but the classification must be documented and reviewed. Incidents involving AI systems that are
+not high-risk still trigger other regimes when personal data or services are affected, as Chapter 19's incident did.
+
+### 21.3.5 Learning from AI Incidents
+
+**Definition.** Learning from AI incidents is the post-incident review of AI incidents and the conversion of findings
+into lasting improvements in design, testing and monitoring.
+
+**Purpose.** It prevents recurrence and improves AI systems over time.
+
+**What it includes.** Blameless reviews as described in Chapter 19; new test cases in the AI application's evaluation
+suite; design changes such as stricter output allow lists; detection improvements; and changes to the threat models of
+AI features.
+
+**Why it is needed.** AI systems change frequently, and the same weakness can return with a model or prompt change
+unless
+it is tested for.
+
+Each AI incident should leave behind at least one evaluation test that would have caught it, so that future model or
+prompt changes are checked against it before release. This parallels the conversion of purple team test cases into lab
+tests described in Chapter 20.
+
+**Example.** The reference retailer's incident categories gained an AI attribute that routes incidents to the AI
+product owner and the machine learning platform team. Each AI feature has a documented kill switch and retrieval source
+switches that the incident commander may use, and the AI Act classification of every AI system is recorded in the
+notification map.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+No off switch. An AI feature starts showing harmful content, and the only way to stop it is an emergency release that
+takes hours. Harm continues in the meantime. Design kill switches and source switches into every AI feature and give the
+incident commander the right to use them.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose who leads response to AI incidents.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Security incident commander with AI product owner | Default for AI incidents with security or data impact | Consistent response; needs AI knowledge on call |
+| AI product team leads, security supports | Harmful outputs without security impact | Product expertise; security aspects may be missed |
+| Separate AI incident process | Large AI portfolios with dedicated AI safety teams | Specialized; coordination overhead with security |
+:::
+
+## 21.4 AI in the SOC {#sec-ai-in-soc}
+
+Security operations teams increasingly use AI to summarize alerts and cases, write queries, enrich investigations and,
+in some products, investigate and respond as agents. Used well, AI saves analysts' time and helps them focus on
+judgement; used badly, it introduces errors, can be manipulated through the data it reads and erodes skills. This
+section describes use cases, evaluating AI tools, risks, data protection and measuring benefit.
+
+### 21.4.1 Use Cases
+
+**Definition.** AI use cases in the SOC are the tasks in detection and response where AI can help analysts and
+engineers.
+
+**Purpose.** Choosing use cases carefully focuses adoption where it adds value with acceptable risk.
+
+**What it includes.** Summarizing alerts, cases and long timelines; translating questions into queries; explaining
+unfamiliar artefacts such as scripts or log formats; drafting reports and notifications for human review; suggesting
+detection logic and tests; investigation agents that gather evidence; and assistance with threat intelligence reading.
+
+**Why it is needed.** Not every task benefits from AI. Some, such as summarization and query drafting, have clear
+benefit and low risk; others, such as autonomous closure of alerts, carry higher risk.
+
+The retailer's AI assistant for triage, described in Chapter 12, produces summaries with citations to the underlying
+events, is labelled as AI output and cannot close or act on alerts; it reduced medium-severity triage time from about 11
+to about 7 minutes. The investigation agent pilot described in Chapter 13 matched analysts' conclusions on 88 percent of
+1,900 alerts but produced four false clearances, which is why it remains advisory.
+
+### 21.4.2 Evaluating AI Tools
+
+**Definition.** Evaluating AI tools is the testing of AI features and agents on the organization's own data and tasks
+before and during use.
+
+**Purpose.** It establishes whether a tool helps and how often it is wrong.
+
+**What it includes.** Test sets drawn from the organization's past alerts and cases with known outcomes; measures such
+as accuracy, false clearance rate, citation correctness and time saved; comparison with analysts; testing for
+manipulation through crafted alert content; and periodic re-evaluation after model updates.
+
+**Why it is needed.** Vendor claims are based on other organizations' data. Performance on your own alerts, systems and
+language may differ.
+
+False clearances — cases where the AI concludes that a true positive is benign — are the most important error, because
+they lead to missed incidents. Evaluation should report them separately from overall accuracy. Re-evaluation matters
+because vendors update models, sometimes without notice, and performance can change.
+
+### 21.4.3 Risks of AI in the SOC
+
+**Definition.** The risks of AI in the SOC are the ways AI use can harm detection and response.
+
+**Purpose.** Knowing them lets the team design safeguards.
+
+**What it includes.** Fabricated or wrong statements presented confidently; manipulation through adversary-controlled
+data in alerts, emails and files that the AI reads; over-reliance by analysts who stop checking; erosion of skills;
+leakage of sensitive data to AI providers; and automation of wrong decisions at scale.
+
+**Why it is needed.** An analyst who trusts a wrong AI summary may close a real incident; an adversary who knows the SOC
+uses AI may craft artefacts to mislead it.
+
+Adversary-controlled content is everywhere in security data: email bodies, file names, command lines, user agents. An
+AI that reads these may follow instructions hidden in them, as the agentic automation risks in Chapter 13 described.
+Safeguards include treating AI output as advice, requiring citations that analysts can check, restricting AI tools'
+permissions to read-only, and sampling AI-assisted decisions in quality review, as the retailer's weekly review of
+closed
+alerts does.
+
+### 21.4.4 Data Protection
+
+**Definition.** Data protection for AI in the SOC is the control of what security data is sent to AI models and
+providers, and how it is processed and retained.
+
+**Purpose.** It protects personal and sensitive data in security telemetry.
+
+**What it includes.** Assessment of the provider's processing, retention and training terms; data residency; exclusion
+or
+pseudonymization of sensitive fields; data protection impact assessment; and contractual terms prohibiting training on
+the organization's data.
+
+**Why it is needed.** Security telemetry contains personal data of employees and customers, credentials and details of
+weaknesses. Sending it to AI providers without assessment creates privacy and security risk.
+
+Many security platforms now embed AI features that send data to model providers. Each should be assessed like any
+processor, under the telemetry DPIA described in Chapter 5. Enterprise terms that exclude training on customer data and
+limit retention are a baseline.
+
+### 21.4.5 Measuring Benefit
+
+**Definition.** Measuring the benefit of AI in the SOC is the tracking of time saved, quality and errors attributable to
+AI use.
+
+**Purpose.** It shows whether AI is worth its cost and risk and where to extend or restrict it.
+
+**What it includes.** Time per task with and without AI; quality review results for AI-assisted work; errors caught in
+review; analyst satisfaction; and cost of licences and usage.
+
+**Why it is needed.** AI tools are expensive and their benefits can be overestimated. Measurement keeps adoption honest.
+
+The measures fit into the scorecard described in Chapter 22. A balanced view includes both time saved and errors: the
+retailer reports the reduction in triage time alongside the number of wrong summaries caught in weekly review, two in
+the first quarter of use.
+
+**Example.** The reference retailer evaluates every AI feature in its security tools on a test set of 500 past alerts
+with
+known outcomes before enabling it, reports false clearances separately, and repeats the evaluation after each announced
+model change and every six months. Two features were not enabled because their false clearance rates exceeded the
+threshold the team had set.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+The confident wrong summary. An AI assistant summarizes an alert as benign administrative activity, and a busy analyst
+closes it. The summary was wrong; the activity was an adversary using an administrative tool. Require citations to the
+underlying events, keep AI output advisory, measure false clearances and sample AI-assisted decisions in quality review.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the role of AI in alert triage.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Assistant with citations, analyst decides | Default for most SOCs | Time saved with human judgement; analysts must check |
+| Agent closes low-severity alerts with sampling | Evaluation shows very low false clearance on those alerts | More time saved; residual risk of missed incidents |
+| No AI in triage | Data protection constraints or poor evaluation results | No AI risk; no AI benefit |
+:::
+
+## 21.5 Governing AI in Response {#sec-governing-ai}
+
+AI in detection and response needs governance: rules on what may be used for what, who is accountable, how staff are
+trained and how use is recorded. The AI Act adds obligations such as AI literacy, and frameworks such as the NIST AI
+Risk Management Framework's Generative AI Profile, NIST AI 600-1, offer structure. This section describes policy,
+human accountability and autonomy, AI literacy, vendor assessment, and transparency and records.
+
+### 21.5.1 Policy for AI in Security Operations
+
+**Definition.** The policy for AI in security operations defines which AI uses are permitted, under what conditions and
+with what safeguards.
+
+**Purpose.** It gives the team clear rules and protects the organization from uncontrolled use.
+
+**What it includes.** Permitted use cases and their autonomy levels; prohibited uses, such as autonomous action on
+identity infrastructure; data rules; evaluation requirements before adoption; quality review; incident handling for AI
+failures; and review of the policy.
+
+**Why it is needed.** Without policy, each analyst uses AI differently, and risky uses appear without anyone deciding to
+allow them.
+
+The policy should be short and practical, aligned with the organization's general AI policy and the autonomy levels
+described in Chapter 13. It should be reviewed at least yearly, because both AI capabilities and the organization's
+experience change quickly.
+
+### 21.5.2 Human Accountability and Autonomy
+
+**Definition.** Human accountability and autonomy define which decisions AI may make or recommend and which require a
+human, and who is accountable for outcomes.
+
+**Purpose.** They keep humans responsible for consequential decisions.
+
+**What it includes.** Autonomy levels per use case; named owners for each AI tool; approval steps for actions; rules for
+when analysts must verify AI conclusions; and accountability for outcomes resting with people, not tools.
+
+**Why it is needed.** When AI is involved in a decision that goes wrong, it must be clear who was responsible and why
+the
+decision was made.
+
+The principle is simple: AI advises, people decide, unless a specific use case has been evaluated and approved for a
+higher autonomy level with safeguards. Even then, a named person owns the use case and its outcomes. This mirrors the
+approach to automation in Chapter 13 and the AI Act's emphasis on human oversight for high-risk systems.
+
+### 21.5.3 AI Literacy
+
+**Definition.** AI literacy is the knowledge and skill staff need to use AI tools appropriately, understand their
+limitations and recognize their risks.
+
+**Purpose.** It enables safe, effective use and meets the AI Act's literacy obligation.
+
+**What it includes.** Training on how the tools work and fail; recognizing fabricated or manipulated output; data rules;
+the organization's policy; and, for detection engineers, understanding of AI-specific threats such as prompt injection.
+
+**Why it is needed.** Article 4 of the AI Act requires providers and deployers to take measures to ensure a sufficient
+level of AI literacy among staff dealing with AI systems. Beyond compliance, untrained users misuse tools.
+
+Literacy training for the SOC should be practical: examples of wrong summaries, injected alert content and
+over-confident
+conclusions from the team's own evaluation. Detection engineers and incident responders also need to understand how AI
+applications are attacked, so that they can monitor and respond to incidents involving them.
+
+### 21.5.4 Vendor Assessment
+
+**Definition.** Vendor assessment for AI is the evaluation of AI features and providers in security tools before
+adoption.
+
+**Purpose.** It ensures AI features meet security, privacy and performance requirements.
+
+**What it includes.** Data processing and training terms; model sources and update practices; ability to evaluate on
+own data; security of the AI feature itself, including resistance to injection; logging of AI actions; controls to
+disable features; and contractual commitments.
+
+**Why it is needed.** AI features are added to security products quickly, sometimes enabled by default. Each changes the
+product's risk profile.
+
+Security teams should check new AI features in their tools as they would a new integration: what data does it see, where
+does it go, what can it do, can it be turned off? Features enabled by default should be reviewed promptly, and disabled
+until assessed if they send sensitive data externally.
+
+### 21.5.5 Transparency and Records
+
+**Definition.** Transparency and records are the labelling of AI-generated content and the recording of AI involvement
+in
+decisions.
+
+**Purpose.** They allow reviewers, auditors and regulators to see where AI was used and how.
+
+**What it includes.** Labels on AI-generated summaries and drafts; records in cases of AI suggestions and whether they
+were accepted; logs of AI agent actions; and inclusion of AI involvement in post-incident reviews and notifications
+where
+relevant.
+
+**Why it is needed.** If an AI-assisted decision is questioned later, the organization must be able to show what the AI
+said and what the human decided.
+
+The case management system described in Chapter 12 should record AI contributions alongside human ones. Reports and
+notifications drafted with AI help must be reviewed by a person who takes responsibility for their content.
+
+**Example.** The reference retailer's policy for AI in security operations is three pages long and lists eight permitted
+use cases with autonomy levels, three prohibited uses and the evaluation thresholds. All analysts and engineers
+completed
+a half-day AI literacy session built on examples from the team's own evaluations, and every AI suggestion in a case is
+labelled and recorded with the analyst's decision.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+AI features switched on by default. A security platform update adds an AI assistant that sends alert data to a model
+provider, enabled for all users. Nobody assessed it, and sensitive data has been leaving for weeks. Review new AI
+features in security tools as integrations, and disable them until assessed when they send data externally.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to govern AI adoption in the SOC.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Policy with use cases, evaluation thresholds and records | Most organizations | Controlled adoption with evidence; some overhead |
+| Case-by-case approval by the security lead | Small teams with few AI tools | Light; inconsistent over time |
+| Unrestricted use | Never | Fast adoption; unmanaged risk |
+:::
+
+## 21.6 Worked Example — A Deepfake Call to the Finance Team {#sec-ai-worked-example}
+
+**Context and constraints.** On a Thursday afternoon, a treasury analyst received an invitation to a video call from an
+external collaboration account displaying the chief financial officer's name and photograph. On the call, a person who
+looked and sounded like the chief financial officer, joined by an "acquisition adviser", explained that a confidential
+acquisition required an urgent transfer of 1.4 million euros to an escrow account before the end of the day. The request
+was plausible: the retailer had acquired a chain before, and confidentiality around deals was normal. The voice and face
+had been synthesized from recordings of the chief financial officer's conference talks and investor presentations.
+
+**Alternatives considered.** After the incident, the retailer considered three ways to strengthen its defence against
+such
+calls.
+
+| Option | Approach | Main drawback |
+| :--- | :--- | :--- |
+| Deepfake detection in the collaboration platform | Deploy a tool that analyses calls for synthetic media | Unreliable against current tools; false reassurance |
+| Restrict external meetings for finance staff | Block calls with external accounts for treasury | Disrupts legitimate work with banks and advisers |
+| Strengthen out-of-band verification and external labelling | Call-back to known numbers for all executive requests involving money, access or confidential data; clear external labels | Depends on people following process under pressure |
+
+**Outcome.** The attempt failed because the payment procedure required a second approval by the treasury manager, who
+called the chief financial officer on the number in the company directory and learned that no such request had been
+made. The treasury manager reported the call to security within 30 minutes. Investigation of the collaboration logs
+found that the same external tenant had invited two other finance employees and an executive assistant in the previous
+week; one call had been declined, the other had not yet taken place. The external tenant was blocked, the finance team
+and executive assistants were warned, the case was reported to the national cybercrime unit, and indicators were shared
+with the European retail sharing community. The retailer chose to strengthen out-of-band verification and labelling:
+the call-back rule was extended to all executive requests involving money, access or confidential data, and the
+collaboration platform's external participant label was made prominent and could no longer be hidden by display names.
+
+![Figure 21.4 — The deepfake call and the controls that stopped it](../../assets/diagrams/rendered/ch21-deepfake.png){#fig-21-4 width="100%"}
+
+**Costs and measures.** The response took about 6 person-days. A one-hour session on AI-enabled social engineering,
+built
+around this call, was given to about 120 finance, treasury and executive support staff. In the following six months,
+staff reported four further suspicious calls or messages invoking executives, all verified as fraudulent through
+call-back and none successful.
+
+**Failure scenario.** Two weeks later, a caller using a cloned voice of a regional operations director phoned the IT
+service desk, said the director was travelling and had lost the phone holding their authenticator, and asked for a
+reset. The service desk's procedure required a video check; the caller joined a video call with a real-time face swap
+and passed. The reset was performed, but conditional access required a compliant managed device, so the attacker's
+sign-in was blocked and a risky sign-in alert fired. The analyst contained the account within 15 minutes and confirmed
+with the real director. The service desk procedure was changed: video checks are no longer accepted as identity proof
+for authenticator resets, which now require either the person's line manager to approve through an authenticated channel
+or an in-person check at a store or office, and the detection for authenticator resets followed by sign-in from an
+unmanaged device was raised to high severity.
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Detection and Response in the Age of AI"}
+- [ ] The threat profile reflects AI-enhanced phishing, deepfakes and faster exploitation.
+- [ ] Requests involving money, access or confidential data are verified through known channels, whatever their form.
+- [ ] Service desk identity checks do not rely on voice or video alone.
+- [ ] AI applications log prompts, retrieved content, tool calls and outputs, with privacy safeguards, into the
+  telemetry pipeline.
+- [ ] Detections cover indirect injection in retrieved content and policy-violating outputs.
+- [ ] AI agents have dedicated least-privilege identities, baselines and rate limits.
+- [ ] Every AI feature has a kill switch the incident commander may use, and AI Act classification is recorded.
+- [ ] AI tools in the SOC are evaluated on the organization's own data, with false clearances reported separately.
+- [ ] AI output in the SOC is advisory, cited, labelled and sampled in quality review.
+- [ ] A policy for AI in security operations, AI literacy training and vendor assessment are in place.
+:::
+
+## 21.7 Further Reading
+
+- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Online knowledge base.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. 2024.
+- Regulation (EU) 2024/1689, Artificial Intelligence Act, Articles 4 and 73.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
+  Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+- European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.

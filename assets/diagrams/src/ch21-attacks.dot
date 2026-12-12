@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; ph df vx au}
+ ph [label="Fluent, personal\nphishing"]; df [label="Cloned voices\nand faces"]; vx [label="Faster exploit\ndevelopment"]; au [label="Automated\noperations"];
+ b [class="focal", label="Behaviour that does not change:\nsign-ins, enumeration, credential use,\ndata staging, payment requests"];
+ ph -> b; df -> b; vx -> b; au -> b;
+ d [label="Detection and verification\nthrough trusted channels"];
+ b -> d;
+}

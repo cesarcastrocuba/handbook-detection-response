@@ -47,6 +47,11 @@
       "title": "20.3 Team Structures at Enterprise Scale",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-team-structures"
     },
+    "EA:22.3": {
+      "number": "22.3",
+      "title": "22.3 AI Governance and Regulation",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch22-enterprise-ai-strategy-and-governance.html#sec-ai-governance"
+    },
     "SA:12.4": {
       "number": "12.4",
       "title": "12.4 Availability, Recovery and Continuity",
@@ -96,6 +101,11 @@
       "number": "15.5",
       "title": "15.5 Operational Security",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_5"
+    },
+    "SA:19.5": {
+      "number": "19.5",
+      "title": "19.5 AI Security, Privacy and Governance",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_5"
     },
     "SA:19.6": {
       "number": "19.6",
