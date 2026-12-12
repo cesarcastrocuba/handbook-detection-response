@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ o [label="Organization\nmain establishment"];
+ lsa [class="focal", label="Lead supervisory\nauthority (GDPR)"];
+ csirt [label="National CSIRT or\ncompetent authority\n(NIS2)"];
+ {rank=same; c1 c2}
+ c1 [label="Authorities in other\naffected member states"]; c2 [label="CSIRTs in other\nmember states"];
+ o -> lsa; o -> csirt; lsa -> c1 [style=dashed, label="cooperation"]; csirt -> c2 [style=dashed, label="informs"];
+}

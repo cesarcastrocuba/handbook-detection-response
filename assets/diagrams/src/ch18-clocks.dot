@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ aw [class="focal", label="Day 1, 03:10\nawareness recorded"];
+ ins [label="04:30\ninsurer"];
+ ew [label="14:00\nNIS2 early warning"];
+ gd [label="Day 3, 11:00\nGDPR authority\n~85,000 customers"];
+ nn [label="Day 3, 16:00\nNIS2 notification"];
+ cu [label="Day 7\ncustomers by\nemail and letter"];
+ fr [label="Day 29\nNIS2 final report"];
+ aw -> ins -> ew -> gd -> nn -> cu -> fr;
+}

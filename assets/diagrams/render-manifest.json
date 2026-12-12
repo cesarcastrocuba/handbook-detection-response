@@ -344,6 +344,26 @@
       "png_sha256": "5092f42f92ca9dafa67404235c54aaedd3b01b8736f5078124e4c91389065b39",
       "source_sha256": "368c9ad3294c4af6735e34c707b738cf0c4d663b8ca6bd2719108c772fc2e5c3",
       "styled_source_sha256": "4a51a871f6d63dd6defa20725ee91c40a72cfaf498a93aa80ad5b038b66693af"
+    },
+    "ch18-clocks": {
+      "png_sha256": "84c4f6aca9305be0bd03403ea09d3ab9e27b146509f88ccd9ff4a2586f7cb2b3",
+      "source_sha256": "68991d02be56663a3fd7f648796d67518142351b14fac2553798f654457faada",
+      "styled_source_sha256": "4815890f68f89119d523c9aff83db956e2e56cf8b07e290eb65f1345c9a656ae"
+    },
+    "ch18-crossborder": {
+      "png_sha256": "7de029a2e6a4204088f6452dd6e6f8d35748c7f19ececfe3abb4f6e179ac6831",
+      "source_sha256": "90bc78c4c609bcbd0bb88405592ea1f871e95d3ce3f9b82fcb044aff050ab43c",
+      "styled_source_sha256": "a541e1f5b79c10ae383b540414ab39b00ed142627bef5db2160b1eb3d2453231"
+    },
+    "ch18-decision": {
+      "png_sha256": "7908b1c2b20948ee219f58c3fe9c4c6c5555224feaa678a44309e210ea02f247",
+      "source_sha256": "669aa3d874d11517dc994b4c20a47ff6cee35b892d4f8cea960a6bfd75b5c918",
+      "styled_source_sha256": "352a06ce7815322f3af36deaa6e62bcf4145e160390fdbf4be3dc835052d6cb2"
+    },
+    "ch18-map": {
+      "png_sha256": "0f9d9a80f906d5de1696d46ad16af6d6f4f2c93897da2939c674420b7095739e",
+      "source_sha256": "10dc9ecd8c1c677a687758b73146973d87e7d4981059b54145fb000357a1b31e",
+      "styled_source_sha256": "4faa282f412ccc686b2ffef4c5cd53d2d3a2fa4d1589b56bf3a939d5201c0ca3"
     }
   },
   "style": {

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ f [class="focal", label="Incident facts\nfrom the fact sheet"];
+ q1 [label="Critical service disrupted\nor large damage?"]; q2 [label="Personal data\ncompromised?"]; q3 [label="Own product or\nAI system affected?"]; q4 [label="Contract or policy\naffected?"];
+ f -> q1; f -> q2; f -> q3; f -> q4;
+ r1 [label="NIS2 stages"]; r2 [label="GDPR risk assessment\nauthority, individuals"]; r3 [label="Product security team\nCRA, AI Act"]; r4 [label="Legal: partners,\ninsurer"];
+ q1 -> r1; q2 -> r2; q3 -> r3; q4 -> r4;
+}

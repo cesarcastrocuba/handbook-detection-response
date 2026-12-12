@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ inc [class="focal", label="One incident"];
+ n [label="NIS2\nsignificant incident\n24 h / 72 h / 1 month"];
+ g [label="GDPR\npersonal data breach\n72 h authority, individuals\nwithout undue delay"];
+ c [label="Cyber Resilience Act\nproduct incident or\nexploited vulnerability"];
+ a [label="AI Act\nserious incident,\nhigh-risk AI"];
+ k [label="Contracts and\ninsurance\nown deadlines"];
+ inc -> n; inc -> g; inc -> c; inc -> a; inc -> k;
+}
