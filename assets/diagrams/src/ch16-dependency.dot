@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ m [label="Maintainer account\ntaken over"];
+ c [label="14:10 canary 5%\nmalicious version"];
+ d [label="14:16 CSP reports spike\n14:25 synthetic check"];
+ r [class="focal", label="14:40 rollback\n14:50 SBOM query\nchecks platform only"];
+ f [label="Day 2: microsite found\n~2,300 emails sent out"];
+ m -> c -> d -> r -> f;
+}

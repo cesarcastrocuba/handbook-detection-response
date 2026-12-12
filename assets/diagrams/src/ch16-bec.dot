@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ rq [label="Bank change or\nurgent payment request"];
+ cb [class="focal", label="Call-back on a\nnumber already held"];
+ ok [label="Genuine:\nupdate details"];
+ fr [label="Fraud attempt:\nreport to security,\nwarn supplier"];
+ pd [label="Payment already sent"];
+ bk [label="Call bank fraud line\nsame day, recall"];
+ inv [label="Mailbox investigation\nand notification check"];
+ rq -> cb; cb -> ok; cb -> fr; pd -> bk; fr -> inv; bk -> inv;
+}

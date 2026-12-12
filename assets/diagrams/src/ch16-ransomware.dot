@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ia [label="Initial access"]; ct [label="Credential theft\nand discovery"]; lm [label="Lateral movement,\ndefences and backups\ndisabled"]; ex [label="Data staging and\nexfiltration"]; en [label="Encryption\nand extortion"];
+ ia -> ct -> lm -> ex -> en;
+ pb [class="focal", label="Playbook starts here:\nprecursors on servers\n= high severity"];
+ pb -> ct [style=dashed];
+ c [shape=note, label="Cost of response rises\nat every stage"];
+ c -> en [style=dashed, dir=none];
+}
