@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; till sco back}
+ till [label="Tills\nallow-listing, sensor"]; sco [label="Self-checkout\nand kiosks"]; back [label="Back-office PCs"];
+ srv [class="focal", label="Store server\nEDR, log forwarding"];
+ pay [label="Payment terminals\nP2PE, provider-managed"];
+ gw [label="Store gateway\nnetwork monitoring"];
+ sup [label="Supplier access gateway\nsession logging"];
+ till -> srv; sco -> srv; back -> srv; srv -> gw; pay -> gw [style=dashed]; sup -> srv [label=" remote support"];
+}

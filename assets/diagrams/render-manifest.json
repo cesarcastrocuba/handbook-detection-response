@@ -124,6 +124,26 @@
       "png_sha256": "aaaa5e0cf4a5fd254a3d04c0be77163c79b0b7674af15d66abb12eec11b27971",
       "source_sha256": "e4f8e828d1cbc7a471bbdfec08b50a592719944f4048231d9e6d28d4dd5f11c5",
       "styled_source_sha256": "e86db550660b66cb29dc26d722110cd68a091048ccb52fd500c9452e36a97595"
+    },
+    "ch07-edr": {
+      "png_sha256": "ed5db9d3bc47f4cc04d2e8a7cff5e3fcf846ede14706f9bb61f8ff3addf2756f",
+      "source_sha256": "d14491f93ee8efa29e10df216937a2003f2f7788a9ba4ee40890072a7addbf1c",
+      "styled_source_sha256": "3b5385124a004aae9a948fe2ace4b83467d199d6233d8efa7197f0b6698605e3"
+    },
+    "ch07-runtime": {
+      "png_sha256": "38c84bec937107b8149aabfcdc558e237304f98c7cb3676e41bd48708763ff82",
+      "source_sha256": "0533343e6f43d63471e9101581ac823f9acaeebd7316144b461fca88d1efeb15",
+      "styled_source_sha256": "775588a4d50c608b5322bf8bc637371285be27ec7bc3ef1ead1410551ac84a26"
+    },
+    "ch07-store": {
+      "png_sha256": "79ba479251bb2f423da1c79526ce780f9c8a53b193147b806d83116cc1b7a4ce",
+      "source_sha256": "b197223193778170085d469b89a5543e8a0147d4321f5461492aca33c8b7a40c",
+      "styled_source_sha256": "5ad746f6ef232ee617ccd047afd1c8aeebbbe5f692a99ba3ab9fde1adc15d8a3"
+    },
+    "ch07-tills": {
+      "png_sha256": "d06ff71947e5508c60fe61be1ec7530fe15715d89c618721ba23f131b94612e2",
+      "source_sha256": "c913bf272af7a930109c27fd5e90b69be2bb3217b79482e34d997828fb35906e",
+      "styled_source_sha256": "2240e4309ae9e369b118d084036863c8700c449bb0da76c044dbe9584fe284c0"
     }
   },
   "style": {

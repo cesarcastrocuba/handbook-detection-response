@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ del [label="Delivery hand-off\nSBOM, provenance,\nexpected processes"];
+ api [label="Kubernetes API audit\nprivileged pods, exec, secrets"];
+ rt [class="focal", label="Container runtime sensor\nshells, escapes, writes"];
+ host [label="Linux host sensor\neBPF, audit, file integrity"];
+ cloud [label="Cloud workload signals\nimages, snapshots"];
+ del -> rt [style=dashed]; api -> rt [dir=none, style=dotted]; rt -> host [dir=none]; host -> cloud [dir=none, style=dotted];
+}

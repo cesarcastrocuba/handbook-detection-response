@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ dev [label="Endpoints\nlaptops, servers,\ncloud instances, tills"];
+ sensor [label="Sensor\ntelemetry, prevention,\ntamper protection"];
+ back [class="focal", label="EDR back end\ndetections, investigation,\nremote response"];
+ siem [label="SIEM and data lake"];
+ roles [label="Role-based response\ninternal team, MDR provider"];
+ dev -> sensor -> back; back -> siem; roles -> back [label=" actions"];
+}
