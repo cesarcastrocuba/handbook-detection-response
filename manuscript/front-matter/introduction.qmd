@@ -1,0 +1,246 @@
+# Introduction {.unnumbered}
+
+## Purpose
+
+This handbook is a practitioner reference for detecting attacks and responding to incidents: from the operating model,
+threat intelligence and readiness that prepare an organization, through the telemetry and detection engineering that
+let it see an adversary, the triage, investigation, forensics, containment and recovery that end an incident, to the
+crisis management, regulatory notification, learning, exercises and measurement that make the next incident smaller.
+It explains what each practice means, why it matters, which options and trade-offs exist, and how to recognize whether
+it works. It is written to be consulted while setting up a security operations function, writing a detection, preparing
+a playbook, handling an incident at three in the morning or answering a regulator, rather than read once from cover to
+cover.
+
+Most organizations do not lack security alerts. They lack a detection and response system in which alerts mean
+something: telemetry that is collected, parsed and searchable where it matters, detections written for the adversaries
+they actually face and tested against them, analysts who have time to think, playbooks that the people on call have
+practised, and evidence that shows how quickly threats are found and stopped. Without that system, security operations
+grows one tool, one rule pack and one incident at a time, and simple questions go unanswered: would we notice an
+adversary on our payment path, who can isolate a store at night, which authority must we notify within 24 hours, or
+how long would recovery take if our identity provider were compromised. This handbook gives security operations and
+incident response teams the practices to answer those questions and to change the answers when they are wrong.
+
+## Objectives
+
+The handbook aims to help a security operations lead, incident responder, detection engineer or security leader
+responsible for detection and response:
+
+::: {.rc2-list-group}
+1. Set up and run a detection and response function with a clear operating model, threat-informed priorities and
+   practised readiness.
+2. Build the telemetry architecture and detection engineering practice that let the organization see the techniques
+   its adversaries use, across endpoints, identities, cloud, SaaS, networks, email and applications.
+3. Hunt for what detections miss and use deception to catch adversaries early.
+4. Triage, investigate, automate, preserve evidence, contain, eradicate and recover from incidents, with playbooks for
+   the incident types that matter most.
+5. Manage crises, communicate and notify authorities and affected people on time and consistently.
+6. Learn from incidents and exercises, adopt AI safely, measure the capability and evolve it over time.
+:::
+
+## Scope
+
+**In scope.** Security operations operating models, sourcing and service levels; cyber threat intelligence and threat
+profiles; incident response policy, plans, roles, severity, retainers and out-of-band communication. Security telemetry
+architecture, data tiers and schemas; detection engineering as code, testing and coverage; endpoint, workload,
+identity, cloud, SaaS, network, email and application detection. Threat hunting and deception. Triage, investigation
+and case management; automation and orchestration, including agentic automation; digital forensics across endpoints,
+memory, cloud, mobile and point-of-sale systems; containment, eradication and recovery, including identity recovery and
+recovery from isolated environments; playbooks for ransomware, business email compromise, payment card compromise,
+insider threat and supplier incidents. Crisis management and communication; regulatory notification under NIS2, GDPR,
+the Cyber Resilience Act, DORA and the AI Act; post-incident learning; tabletop exercises, purple teaming, breach and
+attack simulation and red teaming; detection and response for and with AI; measurement and benchmarking; roadmaps,
+platforms, skills and the joining of security and reliability operations.
+
+**Out of scope.** The design of the organization's security architecture — identity, network, cloud, data,
+cryptography and resilience controls — which the *Security Architecture Handbook* covers. The secure development and
+delivery of software, including product security incident response for shipped products, which the *Secure Software
+Delivery Handbook* covers. Enterprise portfolio management, the design documents of one solution and the internal
+structure of one system, which the architecture trilogy covers. Product-specific configuration, offensive tradecraft,
+certification syllabi, and legal, insurance or audit advice: regulations are described so that responders can recognize
+their consequences, not interpret them.
+
+## Detection and Response and the Two Trilogies
+
+This handbook is the third book of a security trilogy that follows an architecture trilogy. The *Enterprise
+Architecture Handbook* decides which capabilities and technologies the organization needs. The *Solutions Architecture
+Handbook* designs one solution across several systems. The *Software Architecture Handbook* gives one system its
+internal structure. Each touches detection and response — the security operations of {SA:14.3}, the incident and
+regulatory guidance of {SA:13.7} and the resilience design of {EA:15.6} — enough to place it in the architecture but not
+to practise it. This handbook practises it.
+
+The two sibling security books precede this one. The *Security Architecture Handbook* designs the controls: which
+identities, boundaries, keys, logs and recovery capabilities the organization needs and why. The *Secure Software
+Delivery Handbook* builds and ships software that implements those controls and secures the delivery system. This book
+operates the result under attack: it detects what the controls did not prevent and responds when they fail. It defines
+the interfaces with both — the telemetry and recovery capabilities that architecture must provide, the context and
+product incidents that delivery hands to operations — and links to them rather than repeating them.
+
+|  | Security architecture | Secure software delivery | Detection and incident response (this book) |
+| :--- | :--- | :--- | :--- |
+| Question | Which controls are needed, where do they sit and why? | How is software built and shipped so that it implements them? | How is an attack detected, contained and recovered from? |
+| Time horizon | Months to years | Commits, releases and iterations | Minutes to weeks |
+| Typical artefacts | Trust boundary models, control mappings, exceptions, roadmaps | Threat models per change, pipeline policies, test results, SBOMs, provenance, advisories | Detection rules, playbooks, incident records, post-incident reviews |
+| Primary readers | Security, enterprise and solutions architects | Engineers, product security and platform teams | Security operations and incident responders |
+
+: The three books of the security trilogy
+
+Where a topic appears in the architecture trilogy, this handbook treats it in more depth, from the operations
+perspective first, and then points to the section of the companion book that covers it at enterprise, solution or
+system level. Where a topic belongs to a sibling security book, this handbook describes what operations needs from it
+and names the sibling book that continues. A cross-reference never stands in for an explanation.
+
+## Audience and Prerequisites
+
+The primary readers are security operations leads, incident responders and incident commanders, detection engineers,
+threat hunters and intelligence analysts. Security analysts use the handbook to triage and investigate; IT, cloud and
+site reliability engineers to take part in response; chief information security officers and security managers to
+sponsor, staff and measure the function; legal, privacy, communications and business continuity professionals to play
+their part in incidents and crises; and risk, compliance and audit professionals to assess the capability.
+
+| Profile | What they use the handbook for | Start with |
+| :--- | :--- | :--- |
+| SOC lead or security operations manager | Operating model, service levels, measurement and evolution | The Incident Responder and SOC Lead Roles; Chapters 1, 2, 22 and 23 |
+| Incident responder or incident commander | Readiness, investigation, containment, recovery and crisis | Chapters 4, 12 and 14–17 |
+| Security analyst | Triage, investigation and playbooks | Chapters 12, 13 and 16 |
+| Detection engineer | Telemetry, detection as code, testing and coverage | Part II |
+| Threat hunter or intelligence analyst | Threat profiles, hunting and deception | Chapters 3 and 11 |
+| CISO or security manager | Sourcing, budget, executive reporting and roadmap | Chapters 1, 2, 17, 22 and 23 |
+| Legal, privacy or communications professional | Notification, crisis communication and evidence | Chapters 14, 17 and 18; Appendix E |
+| Risk, compliance or audit professional | Readiness, exercises, notification and measures | Chapters 4, 18, 20 and 22; Appendix G |
+
+: The handbook as a reference for each role and reader
+
+Readers are assumed to know the basics of networks, operating systems, identity, cloud and common attack techniques,
+and to be able to consult the security chapters of the architecture trilogy. No specific vendor, cloud provider or
+industry is assumed; where a framework or product is named, it is a labelled example. Specialized concepts are explained
+where they first appear and listed in the glossary (Appendix H).
+
+## Structure of the Handbook
+
+The chapters are grouped in five parts, each answering one question.
+
+| Part | Chapters | Question |
+| :--- | :--- | :--- |
+| I — Foundations and readiness | 1–4 | What is detection and response, how is the function organized, which threats does it face, and how is it ready? |
+| II — Telemetry and detection engineering | 5–11 | How does the organization collect what it needs and detect and hunt adversaries across its estate? |
+| III — Responding to incidents | 12–17 | How are incidents triaged, investigated, automated, evidenced, contained, recovered and managed as crises? |
+| IV — Regulation, learning and exercises | 18–20 | How are authorities notified, lessons learned and capabilities tested? |
+| V — AI, measurement and evolution | 21–23 | How does AI change the work, how is the capability measured, and how does it evolve? |
+
+: Parts of the handbook
+
+- **The Incident Responder and SOC Lead Roles** describes how the two leading roles work and how they relate to
+  architecture, delivery, legal, communications and the business.
+- **Part I (Chapters 1–4)** covers detection and response foundations, the security operations operating model, cyber
+  threat intelligence and incident response readiness.
+- **Part II (Chapters 5–11)** covers security telemetry architecture, detection engineering, endpoint and workload
+  detection, identity threat detection, cloud and SaaS detection, network, email and application detection, and threat
+  hunting and deception.
+- **Part III (Chapters 12–17)** covers triage, investigation and case management, automation and orchestration, digital
+  forensics, containment, eradication and recovery, incident playbooks, and crisis management and communication.
+- **Part IV (Chapters 18–20)** covers regulatory notification and reporting, post-incident learning, and exercises and
+  adversary emulation.
+- **Part V (Chapters 21–23)** covers detection and response in the age of AI, measuring detection and response, and
+  evolving the capability.
+- **Conclusions** draw the cross-cutting principles together. **Appendices** provide the worked incidents and the
+  canonical facts of the reference scenario, playbook and runbook templates, a detection specification and coverage
+  template, readiness and post-incident checklists, a regulatory notification matrix, a decision catalog, the standards,
+  frameworks and regulations cited, and the glossary. **References** list the sources cited and recommended for further
+  reading.
+
+Every chapter follows the same anatomy: when to use it, a key takeaway, sections made of units that answer what a
+practice is, what it is for, what it includes and why it is needed, an example from the reference scenario for each
+section, a common pitfall, a decision and trade-off table, a worked example with its alternatives, costs and a failure
+scenario, a review checklist and further reading. Each concept is explained in one primary location and referenced
+elsewhere.
+
+## How to Use This Handbook
+
+Rows are ordered by the handbook's reading sequence.
+
+| If you need to… | Start with |
+| :--- | :--- |
+| Explain what detection and response is and assess where you stand | Chapter 1 |
+| Choose between in-house, hybrid and managed operations | Chapter 2 |
+| Build a threat profile and turn intelligence into detections | Chapter 3 |
+| Write the incident response plan, roles and severity scale | Chapter 4 |
+| Decide which logs to collect, where to keep them and for how long | Chapter 5 |
+| Write, test and retire detections as code | Chapter 6 |
+| Detect attacks on endpoints, servers, tills and containers | Chapter 7 |
+| Detect identity attacks such as session theft and MFA fatigue | Chapter 8 |
+| Detect attacks on cloud accounts and SaaS applications | Chapter 9 |
+| Detect attacks on networks, email and applications | Chapter 10 |
+| Run threat hunts or deploy honeytokens | Chapter 11 |
+| Triage alerts, investigate and run cases | Chapter 12 |
+| Automate enrichment and response safely | Chapter 13 |
+| Preserve evidence and work with forensic investigators | Chapter 14 |
+| Contain, eradicate and recover, including identity systems | Chapter 15 |
+| Respond to ransomware, payment fraud, card compromise, insiders or suppliers | Chapter 16 |
+| Run a crisis team and communicate | Chapter 17 |
+| Decide whom to notify, by when and with what | Chapter 18 |
+| Run a blameless post-incident review | Chapter 19 |
+| Plan tabletops, purple teams and red teams | Chapter 20 |
+| Defend against AI-enabled attacks and use AI in the SOC | Chapter 21 |
+| Build a scorecard and report to executives | Chapter 22 |
+| Plan the next years of the capability | Chapter 23 |
+| Check readiness or close an incident | Appendix D |
+
+: Reading routes by need
+
+## Conventions
+
+**Normative language.** *Must* marks a condition without which the stated claim does not hold. *Should* marks a
+recommended default that may be overridden with a recorded reason. *May* marks an option.
+
+**Numbers, frameworks and products.** All numeric targets are illustrative and must be calibrated to each
+organization's size, sector, threats and constraints. Frameworks, standards, tools and products are named as labelled
+examples; the handbook does not endorse any vendor.
+
+**Standards and regulation.** Standards are cited with the edition checked when the text was written. Regulations are
+cited to show their consequences for detection and response, with the version in force at that time. Readers should
+confirm current requirements with their legal and compliance functions.
+
+**Attack techniques.** Attacks are described at the level needed to detect, emulate and respond to them, usually by
+reference to MITRE ATT&CK techniques. The handbook contains no exploit instructions.
+
+**Severity.** Examples use the four-level severity scale described in Chapter 4, shared with site reliability
+engineering: level 1 is the most severe.
+
+**Cross-references.** References such as "Section 6.2" or "Table 6.1" point within this handbook and, in the digital
+editions, are links to that place. References to the architecture trilogy name the companion book and link to the exact
+section in its published edition. References to the sibling security books name the book and the topic it continues.
+
+**Sources.** Each chapter's further reading lists the sources it draws on, including public standards, frameworks and
+guidance from bodies such as NIST, ISO, MITRE, FIRST, CISA, ENISA, OASIS and the European Data Protection Board.
+
+## Reference Scenario
+
+All the handbooks of both trilogies use the same organization, so that examples describe it at different levels and
+from different perspectives. This handbook uses the fictitious, mid-size omnichannel retailer of the architecture
+trilogy and focuses on its security operations and incident response. Its assumptions are fixed:
+
+- The retailer sells through about 180 own stores, a web shop and a mobile app with a loyalty programme of about 7.2
+  million accounts, and replenishes its stores from distribution centres. Card data is encrypted at the terminal in its
+  own stores and tokenized at the payment provider. During the period the book describes, it acquires a regional
+  competitor with 40 stores in three tranches.
+- It is an important entity under NIS2, a controller of customer and employee personal data under the GDPR, and a
+  manufacturer of products with digital elements under the Cyber Resilience Act through its own-brand smart kitchen
+  scales and loyalty app.
+- Its estate spans a primary cloud with 42 accounts, a second cloud provider for analytics, managed Kubernetes, a
+  remaining on-premises data centre, a collaboration suite and other major SaaS applications behind a central identity
+  provider, store servers, tills and payment terminals, and distribution centre systems.
+- At the baseline, nine analysts work business hours, a managed security service provider covers nights by email, the
+  SIEM ingests about 600 GB a day, 92 percent of about 4,200 daily alerts are false positives, and the median time to
+  contain a significant incident is four days.
+- Over the period the book describes, the function becomes a hybrid model of 14 internal staff — detection and response
+  operations, detection engineering and a telemetry platform team — with an MDR provider covering nights under
+  pre-authorized containment, a retainer for forensics and surge, and a rota of six incident commanders shared with
+  site reliability engineering.
+
+The facts published by the *Enterprise Architecture Handbook*, the *Security Architecture Handbook* and the *Secure
+Software Delivery Handbook* are inherited: the crown jewels, the minimum viable company and its recovery vault, the
+phishing-resistant authentication of most workforce sign-ins, and the delivery platform of the checkout. Each chapter
+of this book adds facts of its own, such as the number of detections retired, the time taken to contain an incident at a
+distribution centre or the deadline met for an early warning. Numbers in examples illustrate the reasoning and are not
+benchmarks. Appendix A assembles the worked incidents into one consistent case and lists the canonical facts of the
+scenario.

@@ -1,5 +1,8 @@
 # Reading order for the book. Every manuscript/*.qmd file must appear exactly once.
-front: []
+front:
+  - front-matter/document-control.qmd
+  - front-matter/introduction.qmd
+  - front-matter/incident-responder-soc-lead-roles.qmd
 chapters:
   - chapters/ch01-detection-and-response-foundations.qmd
   - chapters/ch02-security-operations-operating-model.qmd
