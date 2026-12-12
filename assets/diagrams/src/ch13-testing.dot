@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ u [label="Unit tests\nper action, mocked APIs"];
+ r [label="Replay\nhistorical alerts"];
+ s [class="focal", label="Staging run\nlab tenant, test mailboxes"];
+ m [label="Monitoring mode\nlog intended actions"];
+ p [label="Production\nwith canaries and\ndaily health checks"];
+ u -> r -> s -> m -> p;
+ p -> u [style=dashed, label="failures become tests"];
+}

@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ rep [label="User report\n~350 per week"];
+ an [label="Analysis\nheaders, URLs,\nattachments, sandbox"];
+ v [class="focal", label="Verdict\nbenign, spam,\nmalicious"];
+ fb [label="Feedback\nto reporter"];
+ cl [label="Find campaign\nsame sender, URL"];
+ ap [label="Approval if\n>500 mailboxes\nper campaign"];
+ rm [label="Remove from\nmailboxes, block"];
+ ck [label="Check clicks\nand sign-ins"];
+ rep -> an -> v; v -> fb; v -> cl -> ap -> rm -> ck;
+}
