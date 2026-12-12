@@ -164,6 +164,26 @@
       "png_sha256": "e66187969d8dfdc8e306c870d6b3501a0fa65af58c46057385e5bd3828a71745",
       "source_sha256": "a51ea628135665a022d55fac982cad57b18b9f911b20985db709bca6470eeb26",
       "styled_source_sha256": "a075d069263e7313f647869d2410b913fd60229b9d650d5e6a37028a44632665"
+    },
+    "ch09-attack-path": {
+      "png_sha256": "9aa6dd35b80a66e4c7fc106b2593ec96b300015f234840fa5cbce6dc6a05692a",
+      "source_sha256": "e7bab2b60e3534740428ec5dcbe844ae25073a3f26ca277f022a9bde84db4059",
+      "styled_source_sha256": "71ccee0afa438d1352bd73cd45f8465b70f3621c7d876a0e43042e1e4d222cb7"
+    },
+    "ch09-control-plane": {
+      "png_sha256": "4bcd8a862a18089a3d711d05c24df21d6a6dab576879027127fb55959898c4ad",
+      "source_sha256": "5515813425e69c3fef8e0d89f88705259f9d6ea7aaaecdbaf9ebdd96d26bea74",
+      "styled_source_sha256": "9f3cab1ec95dcaea88011d71a931f134f751b15a0027cf0b1dd3bcc29ea74412"
+    },
+    "ch09-leaked-key": {
+      "png_sha256": "14a4d7d67ad26877d5d2c0677a6cd91797033d0e7ef2f4d83a20709f8690ccf4",
+      "source_sha256": "6759043b28082fd77b90303a289a850de1a4d26bc6925e6aa548807267156eb7",
+      "styled_source_sha256": "3e5f408a7767ad2dca11bbe98df4058b2f9c4bc494878560ceb6a9d80fd0ab82"
+    },
+    "ch09-saas": {
+      "png_sha256": "62bc0b4858a548b46eeb5de6f636dfac4d0c1880e0abc7f05fa55900ca2d2917",
+      "source_sha256": "95f9f4c0ac1883441844e351d0b4f04ed5ef9086ebce1972dc4a73c1c48e98e4",
+      "styled_source_sha256": "25ea041c461b4a91ca87a3ddea10d9407425a44f66853d6717cd78bc00b8fe6e"
     }
   },
   "style": {

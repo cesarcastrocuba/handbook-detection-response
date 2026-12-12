@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ idp [label="Identity provider\nsingle sign-on, sessions"];
+ {rank=same; collab crm hr fin}
+ collab [label="Collaboration\nand email"]; crm [label="CRM"]; hr [label="HR platform"]; fin [label="Finance"];
+ integ [label="Third-party integrations\nOAuth apps, API tokens"];
+ det [class="focal", label="Detections\nexports, sharing,\nintegration behaviour"];
+ idp -> collab; idp -> crm; idp -> hr; idp -> fin; integ -> crm [style=dashed]; integ -> collab [style=dashed];
+ collab -> det; crm -> det; hr -> det; fin -> det;
+}
