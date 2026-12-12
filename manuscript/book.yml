@@ -5,6 +5,7 @@ chapters:
   - chapters/ch02-security-operations-operating-model.qmd
   - chapters/ch03-cyber-threat-intelligence.qmd
   - chapters/ch04-incident-response-readiness.qmd
+  - chapters/ch05-security-telemetry-architecture.qmd
 back: []
 appendices: []
 references: []

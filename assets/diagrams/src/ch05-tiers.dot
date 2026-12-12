@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ siem [class="focal", label="SIEM\n90 days hot\ndetections, alerts, cases"];
+ lake [label="Security data lake\n13 months, open formats\nhunting, investigation"];
+ arch [label="Immutable archive\naudit logs, legal hold"];
+ fed [label="Federated search\ncloud provider, SaaS"];
+ siem -> lake [label=" age out"]; lake -> arch [label=" retain"]; fed -> siem [style=dashed, dir=both]; fed -> lake [style=dashed, dir=both];
+}
