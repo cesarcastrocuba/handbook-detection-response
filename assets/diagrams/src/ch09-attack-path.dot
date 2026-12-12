@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ ia [label="Initial access\nleaked key, stolen session,\nmetadata credentials"];
+ disc [label="Discovery\nenumeration bursts"];
+ esc [class="focal", label="Privilege escalation\npolicy attach, new keys,\ntrust changes"];
+ pers [label="Persistence\nexternal trusts,\nnew identities"];
+ imp [label="Impact\nsnapshot sharing, mass reads,\nmining, deletion"];
+ ia -> disc -> esc -> pers -> imp;
+}

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; p1 p2 saas}
+ p1 [label="Primary cloud\n42 accounts"]; p2 [label="Second provider\nanalytics platform"]; saas [label="SaaS platforms\naudit logs"];
+ arch [class="focal", label="Log archive account\nimmutable, restricted"];
+ lake [label="Security data lake\nand SIEM"];
+ p1 -> arch [label=" control plane,\n data access"]; p2 -> arch; saas -> lake; arch -> lake;
+}
