@@ -244,6 +244,26 @@
       "png_sha256": "789ace6921232aff8a5c055386c5ce8813779313e213a4a3cb9e7d20dd6791d9",
       "source_sha256": "59bd2c01974769222e11b3b61cf1d36a3e1428b098fd9a363c97d6c204d59a91",
       "styled_source_sha256": "e6792960a800c2f8f3c0dadf328cabe73cbb816b4374ed8527e2310a747fd3f8"
+    },
+    "ch13-architecture": {
+      "png_sha256": "ffabeb930adde387052de1ba88f3b219e356971c4d014d35a0d89b3d91d8eaea",
+      "source_sha256": "c53484ccab162df36c3e77c6c4a0d85deae8d4743ad298bcc2f1452d4a94082d",
+      "styled_source_sha256": "b7d145a2833e7fe3f4cead680e0c7431c59043b9e2fa3adddfa3140bb54fd2dc"
+    },
+    "ch13-autonomy": {
+      "png_sha256": "c323a5d30a5b464e470a8992104264f5e0c348f4cee0105393293e7dc1810e29",
+      "source_sha256": "0be04bdd9f93517ec4c2e0616bde0358021ba22aeeac82c63850f646ab8ed4c0",
+      "styled_source_sha256": "7d68ac01d4c5c3a00308ad910860f036dabe941733f66e56e22bbb1d53c8ba46"
+    },
+    "ch13-phishing": {
+      "png_sha256": "d0d1f797e9b19ad818f1470689f09f65e08fddf7081e407c349a1b1eec4d09d9",
+      "source_sha256": "92439e636c275872913c6ba208298465fee07a9f346cfe3540640a9f2714a790",
+      "styled_source_sha256": "d5414aabc89523a6a0204e40059eac63cd4fca8f7c7c14c7a3c8b24dd446fb20"
+    },
+    "ch13-testing": {
+      "png_sha256": "a78727b6089b9a718560f4a15263b0743d6d10b4cd85e864f407fa1d88898e0f",
+      "source_sha256": "cea5d54cbd58eeef48bb0b6b05df53dd73b6555f6edfcb69d8f5bd6dc1e3c904",
+      "styled_source_sha256": "68a2323e3ff99c85f3e995ca47782780c814daebd64569dfd710acb88326837e"
     }
   },
   "style": {

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; siem edr idp}
+ siem [label="SIEM and\ndetections"]; edr [label="EDR"]; idp [label="Identity\nprovider"];
+ o [class="focal", label="Orchestration layer\nplaybooks, cases, approvals"];
+ {rank=same; mail fw chat tick}
+ mail [label="Email\nplatform"]; fw [label="Gateways and\nfirewalls"]; chat [label="Chat and\npaging"]; tick [label="Ticketing\nIT service"];
+ ti [label="Threat intel\nplatform"];
+ siem -> o; edr -> o; idp -> o [dir=both]; ti -> o [dir=both];
+ o -> mail; o -> fw; o -> chat; o -> tick; o -> edr [style=dashed, label="isolate"];
+}
