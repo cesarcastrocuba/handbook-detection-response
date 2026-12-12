@@ -4,6 +4,7 @@ chapters:
   - chapters/ch01-detection-and-response-foundations.qmd
   - chapters/ch02-security-operations-operating-model.qmd
   - chapters/ch03-cyber-threat-intelligence.qmd
+  - chapters/ch04-incident-response-readiness.qmd
 back: []
 appendices: []
 references: []
