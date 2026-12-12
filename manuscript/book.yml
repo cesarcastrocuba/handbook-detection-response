@@ -17,6 +17,7 @@ chapters:
   - chapters/ch14-digital-forensics.qmd
   - chapters/ch15-containment-eradication-recovery.qmd
   - chapters/ch16-incident-playbooks.qmd
+  - chapters/ch17-crisis-management-communication.qmd
 back: []
 appendices: []
 references: []

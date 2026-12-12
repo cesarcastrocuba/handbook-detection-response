@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ s [class="focal", label="Strategic: crisis management team\nobjectives, major decisions, decision log"];
+ t [label="Tactical: functional leads\noperations, communications, legal,\nHR, finance, technology"];
+ {rank=same; ir so cs}
+ ir [label="Incident response\nincident commander"]; so [label="Store and DC\noperations"]; cs [label="Customer service\nand communications"];
+ adv [shape=note, label="Advisers: counsel,\nretainer, insurer"];
+ s -> t; t -> ir; t -> so; t -> cs; adv -> s [style=dashed];
+ ir -> s [style=dashed, label="situation reports"];
+}

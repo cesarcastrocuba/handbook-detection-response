@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ h0 [label="Hour 0\nencryption, data\ncentre isolated"];
+ h1 [label="Hours 1-10\ncrisis team, staff,\npolice, holding statement"];
+ h20 [class="focal", label="Hours 20-31\nCSIRT early warning,\nlabels and warehouse\nrestored from vault"];
+ h36 [label="Hours 36-50\nleak site, press,\ncustomer export found"];
+ h72 [label="Hours 60-72\nsupervisory authority,\nemployees notified"];
+ h0 -> h1 -> h20 -> h36 -> h72;
+}

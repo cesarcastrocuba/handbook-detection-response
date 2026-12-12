@@ -324,6 +324,26 @@
       "png_sha256": "4a3804f1ef732724249f1ec2e2dd2de2e95a27b1a1e7cc72428d7b559450ee2c",
       "source_sha256": "244d98bcc3ce8dcb416c18c1ee487682be43c300f4c843c139cc63394838ac2c",
       "styled_source_sha256": "7012a0c00bce6dd7a46ed381fdb872b52b9bdb8a2fed3a542d198e744c14c25d"
+    },
+    "ch17-communication": {
+      "png_sha256": "8e072cb61d989021562898813246a4bd7a32e6b090269423713c3c7db24e92fb",
+      "source_sha256": "835766ac09ad3c8aabee7460d571a71c8785c22fcbf605450c4954e59bf4fef3",
+      "styled_source_sha256": "f7a806f738ee0e4d3a0d1e1c3cc5c15d01e4f7d272e82e5db39eb6686bc317a9"
+    },
+    "ch17-continuity": {
+      "png_sha256": "ea9e866e9817c5e014e3421301fee328cd310340b6702681d2dd2c279e6f8ed6",
+      "source_sha256": "ecb46b50c4f19e22a2877da77d3487b15a9b341c15a80e57d161a0e4b8a5e072",
+      "styled_source_sha256": "5951824ef47664a1d806320a83782017d68570f9baf14738d1b1dcd7be50bbff"
+    },
+    "ch17-ransomware": {
+      "png_sha256": "1ee9ac762d7aecddceeda0d7892e9f2426c7f609557c519578f8904f708777f5",
+      "source_sha256": "2de3543fc552159fa086999369456f119d8e5a8dbc516b6fe8cdc9964f7fa023",
+      "styled_source_sha256": "6412ad67c788b7f3871f93e5790a6fb24ea2790e3d32c35c79f9099b0d13eacd"
+    },
+    "ch17-structure": {
+      "png_sha256": "5092f42f92ca9dafa67404235c54aaedd3b01b8736f5078124e4c91389065b39",
+      "source_sha256": "368c9ad3294c4af6735e34c707b738cf0c4d663b8ca6bd2719108c772fc2e5c3",
+      "styled_source_sha256": "4a51a871f6d63dd6defa20725ee91c40a72cfaf498a93aa80ad5b038b66693af"
     }
   },
   "style": {
