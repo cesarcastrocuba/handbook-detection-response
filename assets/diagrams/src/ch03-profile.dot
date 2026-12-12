@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ skim [label="Card-skimming groups"]; ran [label="Ransomware operators\nand access brokers"]; cs [label="Credential stuffing\ncrews"]; fraud [label="Gift card and\nrefund fraud"]; hack [label="Hacktivists\n(denial of service)"]; sup [label="Supplier compromise"];
+ tech [class="focal", label="42 priority techniques\n9 business abuse patterns"];
+ scen [label="Scenarios: store ransomware,\ncheckout skimming,\naccount takeover"];
+ skim -> tech; ran -> tech; cs -> tech; fraud -> tech; hack -> tech; sup -> tech; tech -> scen;
+}
