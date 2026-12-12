@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; tel det}
+ {rank=same; tri resp}
+ tel [label="Telemetry\n54% of crown-jewel\nsources parsed"];
+ det [label="Detection\n9 of 30 techniques\nalerted"];
+ tri [label="Triage\n92% of 4,200 daily\nalerts false positive"];
+ resp [label="Response\nplan never exercised\nmedian contain 4 days"];
+ base [class="focal", label="Baseline\n2 of 8 incidents\nfound internally"];
+ tel -> det -> tri -> resp; tel -> base; det -> base; tri -> base; resp -> base;
+}

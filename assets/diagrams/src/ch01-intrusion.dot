@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ access [label="Initial access"];
+ exec [label="Execution and\npersistence"];
+ cred [label="Credential access"];
+ move [class="focal", label="Lateral movement"];
+ coll [label="Collection"];
+ exfil [label="Exfiltration\nor impact"];
+ access -> exec -> cred -> move -> coll -> exfil;
+ d [shape=note, label="Detection opportunity\nat every step"];
+ d -> exec [style=dashed]; d -> move [style=dashed]; d -> exfil [style=dashed];
+}

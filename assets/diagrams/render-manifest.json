@@ -1,0 +1,56 @@
+{
+  "diagrams": {
+    "ch01-baseline": {
+      "png_sha256": "0a26bd3dc7e1c7db715b8977c3b955d2faf5f253fe123ca0e1dd708be9b84c59",
+      "source_sha256": "a60641bf557c678f6941f0122f7202a3faab44674a5688c06a38cf69479e9ac9",
+      "styled_source_sha256": "8c24c717023167a466a614cc29cffcbbda4bb609f7e7cd94fe84e360f68bc75f"
+    },
+    "ch01-intrusion": {
+      "png_sha256": "e7e7955a3bd64b5857a661e4b4c18e2ef4247e2799ab673b58131a6480eb8c80",
+      "source_sha256": "627f05a35a18cdd811868a549894630c2711e0248fedbc0c66996bfc0025861e",
+      "styled_source_sha256": "647d34ceada3c5e7830c031bf28a30b45adb828150ab9a5a26ae5bdd248d6323"
+    },
+    "ch01-layers": {
+      "png_sha256": "6fe57412b534d829c30ca66fa3d3a445e87311ed67498b6b7d09de08e3fb713a",
+      "source_sha256": "306b0533990915121f3c8d5e7c273036b17aaddb68111f3a61790f0328b1ae4a",
+      "styled_source_sha256": "0dcf266f482065c8faaeef7e56b51fbc81b6d40368ac94c0904af674856a877a"
+    },
+    "ch01-lifecycle": {
+      "png_sha256": "48e5573c9f7d8eb326b85b939db30fd209eaedd86f833d9eb4426ae1a9333fa4",
+      "source_sha256": "7542c528586383371869528d02f8255c7644c785a34fa85d4159c29d5b4ae2c0",
+      "styled_source_sha256": "3ceaf72ac98304706b2be2efb97ed782fb9cd51a19d824ab3e10316b6e93b927"
+    },
+    "ch01-time-measures": {
+      "png_sha256": "a16cf8231edf42a5c0084491ebbd26f9fde4de8acb32b29514a3db99cdf45aca",
+      "source_sha256": "0aab323b99e76adfed51d064a55aa7a55d4e6a221508e1b47c060c17df2a26f5",
+      "styled_source_sha256": "92288637063933168adbb8e81f4dbb786d904a892a323159699cc8193c6ccc8a"
+    }
+  },
+  "style": {
+    "accent": "#0065b3",
+    "arrowsize": 0.7,
+    "background": "transparent",
+    "cluster_border": "#7f7f7f",
+    "cluster_fill": "#fafafa",
+    "diamond_fill": "#e6e6e6",
+    "dpi": 200,
+    "edge": "#7f7f7f",
+    "edge_label_fill": "#ffffff",
+    "edge_label_text": "#333333",
+    "focal_penwidth": 1.8,
+    "font": "Liberation Sans",
+    "fontsize": 11,
+    "margin": "0.14,0.07",
+    "max_width_px": 2000,
+    "name": "transparent",
+    "node_border": "#444444",
+    "node_fill": "#f2f2f2",
+    "nodesep": 0.3,
+    "pad": 0.15,
+    "penwidth": 1.0,
+    "ranksep": 0.4,
+    "target_width_px": 1700,
+    "text": "#000000"
+  },
+  "version": 3
+}
