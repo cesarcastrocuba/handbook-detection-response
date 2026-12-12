@@ -264,6 +264,26 @@
       "png_sha256": "a78727b6089b9a718560f4a15263b0743d6d10b4cd85e864f407fa1d88898e0f",
       "source_sha256": "cea5d54cbd58eeef48bb0b6b05df53dd73b6555f6edfcb69d8f5bd6dc1e3c904",
       "styled_source_sha256": "68a2323e3ff99c85f3e995ca47782780c814daebd64569dfd710acb88326837e"
+    },
+    "ch14-breach": {
+      "png_sha256": "3f35f1dcab1d2f6b2303dd92c973c37e8d6fd919e57b4ed395af1bae448351d9",
+      "source_sha256": "0c37bfe9941199db7ee7c4619a3aa62ea160bdc85dd5bd9f2f7a33bf2fa3574a",
+      "styled_source_sha256": "413e4ba1d352bcad24d8de19af0edbb6cf479d415bcb91298a4fcd51c4685295"
+    },
+    "ch14-cloud": {
+      "png_sha256": "0331d79557ba5a398d3c852758f7fde2b284a61f874f26564d597403152284f1",
+      "source_sha256": "4d4d297d19e0e909a995717e5cfda062cc63a5022bef8d7e1f44ab7c95c7b24d",
+      "styled_source_sha256": "fc51a251f6e00e8053951c519fc5792cc9dc856a95dd532f38fc5670f4eabb2b"
+    },
+    "ch14-custody": {
+      "png_sha256": "06f24c650ffe99f51ba77062965b25f62de30ff2bc0f561dd05d12c113aca562",
+      "source_sha256": "50e46dab3f6ee389d0b56c12c798cbc39b8b432656e261616c568dd436b2f7cb",
+      "styled_source_sha256": "e4ca258b81054e9141e47b2e785d1cceeb1c6b3148b495b5db63c7656ccde1c6"
+    },
+    "ch14-readiness": {
+      "png_sha256": "40539cfc53af0965b0dfde98aa922dfefd17a50564a9d54e05f74fdec3cd73d2",
+      "source_sha256": "f78bf2aebd518aa36bd713c0a050d060faa29c389b90aa23873dcf0a55dc6152",
+      "styled_source_sha256": "05d033391df69d482ec110d2b77233ac4fd1556900a074381d01bbcfb252496b"
     }
   },
   "style": {
