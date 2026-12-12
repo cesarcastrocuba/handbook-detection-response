@@ -384,6 +384,26 @@
       "png_sha256": "ac8b4cb06b256ce87ae36b64e2b0727c1d636516655d5d90a57d889a7df8ea2b",
       "source_sha256": "2074db8d19de948e4298a03115e7f79d5bfdff01973ea5a01fed4569c1469727",
       "styled_source_sha256": "0bf924772d5907c8822bace33b67610b48eddcd9e8ed9b62ba49caf9285a7915"
+    },
+    "ch20-payment": {
+      "png_sha256": "764711f9f87bfbd456b6a9cea6102664da838ce0b2eb4f1605dc358eccac7091",
+      "source_sha256": "637a319313c658f80e28e991fad787480b370877923cdd1d09455d05a95c524b",
+      "styled_source_sha256": "03de41c55e23753fbc4879715bdc10c9d45d27c91de858f1f780874b857f864e"
+    },
+    "ch20-purple": {
+      "png_sha256": "c3857af718f3bc7726148de1958f3d094833eaea84fb2a8e92707dd5b5dc8894",
+      "source_sha256": "80affa00cb9a206004c634ae3de251ce43df2a8bd03b83007a6841910109481f",
+      "styled_source_sha256": "be90203a9b39d149ac4fa123da63f5b6b71f158153b426d1d30ebdb7c6969b0a"
+    },
+    "ch20-redteam": {
+      "png_sha256": "670073c1fd62e4811c0ad1a533ba591feb686033549c25554f467dda83c90075",
+      "source_sha256": "c170670442c0d3cbe484dde769b52b1692097948c210f3eb4335f40cd27f1052",
+      "styled_source_sha256": "5e643df43b79c1d5facbcf6f91f5f66b796b744c0a65eae7631aabae89006d9a"
+    },
+    "ch20-tabletop": {
+      "png_sha256": "223be39fc2b03ccdc7f94aaecf4105279705e35c14ebb362bcac94c181ad7c77",
+      "source_sha256": "0add329f56df4d41df7d720a44cb660d7ebfda220cdf68e6b2587f5dfa2521ee",
+      "styled_source_sha256": "769f98187f191bc5d19054512c2c316ce165be9518f00f583ac4b68a5b527a92"
     }
   },
   "style": {

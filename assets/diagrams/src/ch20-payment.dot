@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ b [label="Start of week\n15 alert, 4 telemetry\nonly, 5 not seen"];
+ f [class="focal", label="Friday\n6 detections written,\n2 telemetry gaps raised"];
+ m [label="End of month\n22 of 24 alert,\n2 prevented"];
+ a [label="All 24 as daily lab\ntests or weekly\nsimulation"];
+ b -> f -> m -> a;
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ p [label="Plan\ntechniques and\nvariations"];
+ e [label="Emulate\ntest case"];
+ o [class="focal", label="Observe\ngenerated, collected,\nparsed, detected, alerted"];
+ i [label="Improve\ndetection or\ntelemetry"];
+ r [label="Re-test"];
+ a [label="Automate as\ndaily lab test"];
+ p -> e -> o -> i -> r; r -> e [style=dashed]; r -> a;
+}

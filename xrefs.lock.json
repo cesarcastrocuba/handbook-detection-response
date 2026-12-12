@@ -97,6 +97,11 @@
       "title": "15.5 Operational Security",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch15-deployment-and-operations.html#sec_15_5"
     },
+    "SA:19.6": {
+      "number": "19.6",
+      "title": "19.6 Reliability, Evaluation and Operations",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch19-ai-and-machine-learning-architecture.html#sec_19_6"
+    },
     "SW:20.1": {
       "number": "20.1",
       "title": "20.1 Instrumentation: Logs, Metrics and Traces",

@@ -20,6 +20,7 @@ chapters:
   - chapters/ch17-crisis-management-communication.qmd
   - chapters/ch18-regulatory-notification.qmd
   - chapters/ch19-post-incident-learning.qmd
+  - chapters/ch20-exercises-adversary-emulation.qmd
 back: []
 appendices: []
 references: []
