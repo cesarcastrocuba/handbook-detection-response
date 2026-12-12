@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ inc [label="Level 1 incident"];
+ cmt [class="focal", label="Crisis team\npriorities from the\nminimum viable company"];
+ ir [label="Cyber response\ncontain, recover"];
+ bc [label="Business continuity\nmanual workarounds,\nalternative routes"];
+ nm [label="Return to normal\nreconcile manual records"];
+ inc -> cmt; cmt -> ir; cmt -> bc; ir -> nm; bc -> nm;
+}

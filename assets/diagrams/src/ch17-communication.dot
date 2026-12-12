@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ st [class="focal", label="Staff\nall employees, store scripts"];
+ cu [label="Customers and partners\nstatus, advice, notifications"];
+ pb [label="Public and media\nholding statement, spokesperson"];
+ au [label="Authorities\nCSIRT, regulators, police"];
+ st -> cu -> pb; st -> au [style=dashed];
+ fl [shape=note, label="Forensic lead checks\nevery statement"];
+ fl -> cu [style=dashed]; fl -> pb [style=dashed];
+}
