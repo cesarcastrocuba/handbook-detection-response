@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ before [label="Before\n~600 GB/day to SIEM\n30 days retention\n54% crown-jewel coverage"];
+ map [class="focal", label="Detection-to-data map\nroute by value"];
+ after [label="After\n~290 GB/day to SIEM\n13 months in lake\n96% crown-jewel coverage"];
+ before -> map -> after;
+}

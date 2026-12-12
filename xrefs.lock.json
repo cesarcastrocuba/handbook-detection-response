@@ -15,10 +15,23 @@
       "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.1.2/book-source.zip",
       "source_sha256": "75042625c2a7aba2f6a08ad217b49409c1149b2202e8434aab415b5e989498bb",
       "tag": "v6.1.2"
+    },
+    "SW": {
+      "edition": "1.0.2",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
+      "slug": "software-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.0.2/book-source.zip",
+      "source_sha256": "d2d0572fb1dfb1007fcf23281362c14ed44e9351a6ef0d2a31d99d3560eeb541",
+      "tag": "v1.0.2"
     }
   },
   "schema_version": "1.0",
   "targets": {
+    "EA:13.1": {
+      "number": "13.1",
+      "title": "13.1 Technology Reference Model",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch13-technology-architecture-and-standards.html#sec-technology-reference-model"
+    },
     "EA:15.6": {
       "number": "15.6",
       "title": "15.6 Operational Resilience and Continuity",
@@ -39,15 +52,30 @@
       "title": "13.7.1 Security Monitoring and Incident Response",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_7_1"
     },
+    "SA:13.7.2": {
+      "number": "13.7.2",
+      "title": "13.7.2 Audit Trails",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_7_2"
+    },
     "SA:13.7.3": {
       "number": "13.7.3",
       "title": "13.7.3 Contractual Notification Obligations",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_7_3"
     },
+    "SA:14.1": {
+      "number": "14.1",
+      "title": "14.1 Telemetry Architecture",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_1"
+    },
     "SA:14.3": {
       "number": "14.3",
       "title": "14.3 Incident Response",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_3"
+    },
+    "SW:20.1": {
+      "number": "20.1",
+      "title": "20.1 Instrumentation: Logs, Metrics and Traces",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch20-observability-operability.html#sec-instrumentation"
     }
   }
 }
