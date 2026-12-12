@@ -6,6 +6,7 @@ chapters:
   - chapters/ch03-cyber-threat-intelligence.qmd
   - chapters/ch04-incident-response-readiness.qmd
   - chapters/ch05-security-telemetry-architecture.qmd
+  - chapters/ch06-detection-engineering.qmd
 back: []
 appendices: []
 references: []

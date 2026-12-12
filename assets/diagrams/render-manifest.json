@@ -104,6 +104,26 @@
       "png_sha256": "0804a9f4e332af5466b1307fb4dd6d6258f4ec4e82f9943e0dc56c9351dcf5f4",
       "source_sha256": "3953351fda7bf4785f7f543011a9a7cded0e946208bd9124c265497cc4278690",
       "styled_source_sha256": "4d7032c60e4c973eb3bf6f365a9b7418f3979c84fb48633528d1fc396922586e"
+    },
+    "ch06-backlog": {
+      "png_sha256": "2b43a1463518f2b36d74fc3505085b4b7b8398770cc9e300d7c43e76cb96bd95",
+      "source_sha256": "3894b74d20897f6c7a177ab9aab45bb89673dec370814a5d4e13485c2b013dca",
+      "styled_source_sha256": "996c42c03c2f121595aab5449adf97127f49d06bc9d756fe1e1b69372fd4654f"
+    },
+    "ch06-coverage": {
+      "png_sha256": "e6a5c942de153892d60e40bbf2e7b618879a6f1bd7d8b53c297695ac99fed5b2",
+      "source_sha256": "5695f4208799351041b782d6e5ec7bec5a2d7dfab9d1b20b2a70f38a4d77e35a",
+      "styled_source_sha256": "159e72d473c6b9a933b0f926ef2c305bcf69699a3e1f5e32431f9d534d7fcea0"
+    },
+    "ch06-lifecycle": {
+      "png_sha256": "776fe1ad793d97788804ffe3e841a995bc81249aa81b5acc41cca49c8e00a51c",
+      "source_sha256": "70557fba0c2359552fa108eb526bd9325bd94aea427b7b8723dca42ea06cad57",
+      "styled_source_sha256": "e0784aa63f50530267a9db5afdad5812abd7fce1e44b45485f31dc7d8866c839"
+    },
+    "ch06-pipeline": {
+      "png_sha256": "aaaa5e0cf4a5fd254a3d04c0be77163c79b0b7674af15d66abb12eec11b27971",
+      "source_sha256": "e4f8e828d1cbc7a471bbdfec08b50a592719944f4048231d9e6d28d4dd5f11c5",
+      "styled_source_sha256": "e86db550660b66cb29dc26d722110cd68a091048ccb52fd500c9452e36a97595"
     }
   },
   "style": {
