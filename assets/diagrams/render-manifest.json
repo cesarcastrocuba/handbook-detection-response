@@ -184,6 +184,26 @@
       "png_sha256": "62bc0b4858a548b46eeb5de6f636dfac4d0c1880e0abc7f05fa55900ca2d2917",
       "source_sha256": "95f9f4c0ac1883441844e351d0b4f04ed5ef9086ebce1972dc4a73c1c48e98e4",
       "styled_source_sha256": "25ea041c461b4a91ca87a3ddea10d9407425a44f66853d6717cd78bc00b8fe6e"
+    },
+    "ch10-app-fraud": {
+      "png_sha256": "7559f08bdb79a2f6c89423cc43f6302cd02d03366913693bdf1c4269bc708222",
+      "source_sha256": "0a036e3621c63261b68b9491e8f56b75ed91c2556641bcfe2f8fbfe7a2709345",
+      "styled_source_sha256": "3c587f3fc5a414888788eb3e5fb4ccfa62519421a3073caca8e75c2213ba01aa"
+    },
+    "ch10-bec": {
+      "png_sha256": "663bd72beab1e92a35a501fa1bd984efbab34c115c8341a818e38c7f7ec6e7ab",
+      "source_sha256": "c70360eafac6303633befd92b16b04581fd707d1aa5d3eb82913e44a4e6489cc",
+      "styled_source_sha256": "a60c94053ef0b4f4504050042e96533f1a6f800594bce312ef5a4123d3355ada"
+    },
+    "ch10-network": {
+      "png_sha256": "bca59cea0c36b39643903ce8de439b1077e836b93fe180176b8acb09d89c644b",
+      "source_sha256": "7e8748a0a86fd82bf02b4a538ab7854d36e0f3487d4da883b3ddac46a7e6f68e",
+      "styled_source_sha256": "412adb3acbc49c57443246966dc7ba8e6e91b20d0dc15f994c51009ca9788e36"
+    },
+    "ch10-stuffing": {
+      "png_sha256": "9e4d196720972ea5c85ac519b2d2e4ebdc380349ee758a7d5207958bf4a45d64",
+      "source_sha256": "5879594a80cc0e877bf1b47da1d20ec84912cf4498b8c7eeff6e760d3f5ce8b5",
+      "styled_source_sha256": "60a14aaef3954ab8f32a8df3f8455cb97c1aa86f2457de3c6fc2dc0600481106"
     }
   },
   "style": {

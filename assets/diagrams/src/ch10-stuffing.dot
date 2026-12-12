@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ atk [label="2.3 M sign-in attempts\n~180,000 proxy addresses"];
+ det [class="focal", label="Joint detection\nfailures 3% -> 70%\n+ bot scores"];
+ sec [label="Targeted challenge;\n2,900 accounts reset,\nsessions revoked"];
+ fr [label="Redemptions frozen\n31 of 47 blocked"];
+ gap [label="App API not covered\n9 more hours"];
+ atk -> det; det -> sec; det -> fr; atk -> gap [style=dashed];
+}
