@@ -42,6 +42,11 @@
       "title": "20.3 Team Structures at Enterprise Scale",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-team-structures"
     },
+    "SA:13.2": {
+      "number": "13.2",
+      "title": "13.2 Identity and Authentication",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch13-security-architecture.html#sec_13_2"
+    },
     "SA:13.7": {
       "number": "13.7",
       "title": "13.7 Detection, Response and Audit",

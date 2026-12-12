@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ cred [label="Credential attacks\nspraying, stuffing, theft"];
+ mfa [label="MFA bypass phishing\nAiTM, push fatigue,\ndevice code"];
+ hd [label="Help desk and\nrecovery abuse"];
+ idp [class="focal", label="Identity provider\nand directory"];
+ app [label="Consent and\napplication abuse"];
+ dir [label="Directory attacks\ntickets, replication,\nfederation trusts"];
+ cred -> idp; mfa -> idp; hd -> idp; app -> idp; dir -> idp;
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; svc sp wl key}
+ svc [label="Directory service\naccounts"]; sp [label="Service principals\nmanaged identities"]; wl [label="Federated workload\nidentities"]; key [label="API keys and\nintegration tokens"];
+ inv [label="Inventory\nowner, purpose, credential"];
+ base [class="focal", label="Behavioural baseline\nsources, times, resources"];
+ alert [label="Deviation alerts\ninteractive sign-in,\nnew network, new resource"];
+ svc -> inv; sp -> inv; wl -> inv; key -> inv; inv -> base -> alert;
+}

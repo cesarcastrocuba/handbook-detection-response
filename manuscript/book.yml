@@ -8,6 +8,7 @@ chapters:
   - chapters/ch05-security-telemetry-architecture.qmd
   - chapters/ch06-detection-engineering.qmd
   - chapters/ch07-endpoint-workload-detection.qmd
+  - chapters/ch08-identity-threat-detection.qmd
 back: []
 appendices: []
 references: []

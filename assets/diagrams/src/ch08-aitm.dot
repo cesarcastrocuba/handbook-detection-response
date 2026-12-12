@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ mail [label="Phishing email\n38 store managers"];
+ kit [label="AiTM kit\n6 credentials,\n4 sessions captured"];
+ replay [label="Replay from\nhosting provider"];
+ det [class="focal", label="Replay + mailbox rule\ndetection, 22 min"];
+ auto [label="Automation: revoke sessions,\nremove rules, block range"];
+ ic [label="Level 2 incident\non-call commander"];
+ mail -> kit -> replay -> det -> auto; det -> ic;
+}
