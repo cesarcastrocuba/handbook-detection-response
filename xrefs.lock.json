@@ -87,6 +87,11 @@
       "title": "14.3 Incident Response",
       "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_3"
     },
+    "SA:14.5": {
+      "number": "14.5",
+      "title": "14.5 Business Observability and Learning",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch14-observability-reliability-and-sre.html#sec_14_5"
+    },
     "SA:15.5": {
       "number": "15.5",
       "title": "15.5 Operational Security",
@@ -101,6 +106,11 @@
       "number": "20.4",
       "title": "20.4 Diagnosing Behaviour in Production",
       "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch20-observability-operability.html#sec-production-diagnosis"
+    },
+    "SW:25.2": {
+      "number": "25.2",
+      "title": "25.2 Quality Attributes of Model-Backed Components",
+      "url": "https://cesarcastrocuba.github.io/handbook-software-architecture/manuscript/chapters/ch25-ai-in-software-architecture.html#sec-ai-quality"
     }
   }
 }

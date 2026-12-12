@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rv [label="Malicious review\nhidden text not\nseen by moderation"];
+ rt [label="Reviews retrieved\nas trusted content"];
+ as [class="focal", label="Assistant shows\nphishing link\n312 conversations"];
+ fl [label="Output filter allowed\ntext links to any domain"];
+ sr [label="Extension not\nsecurity reviewed"];
+ dt [label="Detection watched\nprompts, not retrieved\ncontent or links"];
+ rv -> rt -> as; fl -> as; sr -> rt [style=dashed]; dt -> as [style=dashed];
+}

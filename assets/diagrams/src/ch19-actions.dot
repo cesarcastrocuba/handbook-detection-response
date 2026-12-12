@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ f [label="Contributing\nfactor"];
+ w [label="Action written\nspecific, done-definition"];
+ o [label="Owner accepts\npriority and date"];
+ tr [class="focal", label="Tracked in backlog\noverdue reported"];
+ d [label="Done"];
+ v [label="Verified by test,\nreplay or exercise"];
+ f -> w -> o -> tr -> d -> v;
+ v -> f [style=dashed, label="recurrence check"];
+}

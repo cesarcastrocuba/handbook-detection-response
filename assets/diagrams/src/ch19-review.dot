@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ t [label="Trigger\nlevel 1-2, missed target,\nsample, near miss"];
+ p [label="Prepare\ntimeline, one-to-ones,\nmeasures"];
+ r [class="focal", label="Blameless review\nfacilitated, decision points,\nwhat went well"];
+ a [label="Few owned actions\nin owners' backlogs"];
+ v [label="Verify\ntest or purple team"];
+ s [label="Share\nsummaries by role"];
+ t -> p -> r -> a -> v; r -> s;
+}
