@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ a [label="23:40 alert\ncredential access\non DC server"];
+ t [label="Triage: remote service\nby service account"];
+ d [label="00:25 level 2\nsilent partial containment"];
+ s [class="focal", label="Scoping: 9 hosts, 2 accounts,\nfile transfer server entry,\n1.2 GB exfiltrated"];
+ c [label="03:10 coordinated containment\nlevel 1; shipping via backup"];
+ a -> t -> d -> s -> c;
+}
