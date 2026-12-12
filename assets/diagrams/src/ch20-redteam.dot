@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Preparation\nscope, control group,\nrules of engagement"];
+ ti [label="Targeted threat\nintelligence\nscenarios"];
+ rt [class="focal", label="Red team testing\ncovert, objective-based"];
+ cl [label="Closure\nreplay, purple teaming,\nremediation plan"];
+ pr -> ti -> rt -> cl;
+}

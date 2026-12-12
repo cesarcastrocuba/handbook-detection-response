@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ s [label="Scenario from\nthreat profile\nobjectives set"];
+ i1 [label="Inject 1\nalert, partial facts"];
+ i2 [label="Inject 2\nkey person unavailable,\njournalist calls"];
+ i3 [label="Inject 3\nextortion note,\nsupplier silent"];
+ d [class="focal", label="Decisions recorded\nby observers"];
+ h [label="Hot debrief\nfindings to actions"];
+ s -> i1 -> i2 -> i3 -> d -> h;
+ w [shape=note, label="White cell plays press,\nregulators, adversary"];
+ w -> i2 [style=dashed];
+}
