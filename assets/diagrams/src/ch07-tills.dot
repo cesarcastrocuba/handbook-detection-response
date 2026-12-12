@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ till [label="Legacy till\ncard data in memory"];
+ al [label="Allow-listing\naudit, then enforce"];
+ mem [class="focal", label="Memory access detection\non till application"];
+ net [label="Connection detection\nonly store server and\npayment endpoints"];
+ iso [label="MDR isolates one till\n(pre-authorized)"];
+ mig [label="Migration to P2PE\nin five months"];
+ till -> al; till -> mem; till -> net; al -> iso; mem -> iso; net -> iso; till -> mig [style=dashed];
+}
