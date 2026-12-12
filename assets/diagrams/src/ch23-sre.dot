@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ sec [label="Security\noperations"];
+ sh [class="focal", label="Shared: severity scale,\nincident commanders,\ntelemetry pipeline, reviews"];
+ sre [label="Reliability\nengineering"];
+ sep [label="Separate: insider cases,\nmonitoring of privileged\nengineers, unfixed weaknesses"];
+ sec -> sh; sre -> sh; sec -> sep [style=dashed];
+}

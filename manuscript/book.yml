@@ -23,6 +23,7 @@ chapters:
   - chapters/ch20-exercises-adversary-emulation.qmd
   - chapters/ch21-detection-response-ai.qmd
   - chapters/ch22-measuring-detection-response.qmd
+  - chapters/ch23-evolving-capability.qmd
 back: []
 appendices: []
 references: []
