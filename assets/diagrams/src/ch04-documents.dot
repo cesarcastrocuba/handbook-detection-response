@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ pol [label="Policy\nauthority and scope\n(2-3 pages)"];
+ plan [class="focal", label="Plan\nroles, severity, escalation,\nnotification, outside help"];
+ pb [label="Playbooks\nper incident type"];
+ rb [label="Runbooks\nper technical task"];
+ auto [label="Automation"];
+ bcp [label="Continuity and\ncrisis management"];
+ pol -> plan -> pb -> rb -> auto; plan -> bcp [dir=both, style=dashed];
+}

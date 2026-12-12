@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ s4 [label="Level 4\nminor event\non-duty analyst"];
+ s3 [label="Level 3\ncontained, limited impact\nincident commander informed"];
+ s2 [label="Level 2\nadversary on crown jewels\nfull response team"];
+ s1 [class="focal", label="Level 1\nbeyond impact tolerance\ncrisis management"];
+ s4 -> s3 -> s2 -> s1 [label=" escalate"];
+ note [shape=note, label="Each review: could a\nnotification threshold apply?"];
+ note -> s2 [style=dashed]; note -> s1 [style=dashed];
+}
