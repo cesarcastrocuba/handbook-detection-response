@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ hyp [class="focal", label="Hypothesis\nwhat, where, why"];
+ prep [label="Prepare\nscope and data check"]; exe [label="Execute\nquery and investigate"]; ana [label="Analyse\nbenign or suspicious"];
+ out [label="Outcome\nincident, detection,\ntelemetry or hardening"];
+ src [label="Sources: intelligence,\ncoverage gaps, changes"];
+ src -> hyp -> prep -> exe -> ana -> out; out -> hyp [style=dashed, label=" new hypotheses"];
+}

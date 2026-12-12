@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ ia [label="Initial access"]; harv [label="Credential\nharvesting"]; explore [label="Network\nexploration"]; data [label="Data access"];
+ ht [label="Fake credentials\nin stores and servers"]; key [label="Fake cloud keys\nin repositories"]; dec [class="focal", label="Decoy store servers\nand admin hosts"]; rec [label="Seeded customer\nrecords"];
+ ia -> harv -> explore -> data;
+ ht -> harv [style=dashed]; key -> harv [style=dashed]; dec -> explore [style=dashed]; rec -> data [style=dashed];
+}
