@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ bg [label="Regain control\nbreak-glass, clean workstations,\nout-of-band tenant"];
+ inf [class="focal", label="Identity infrastructure\ndirectory, IdP admin plane,\nfederation trusts, signing keys"];
+ priv [label="Privileged accounts\nreset, re-register, ticket\naccount reset twice"];
+ nh [label="Non-human identities\nsecrets, keys, certificates"];
+ us [label="User sessions and tokens\ntenant-wide revocation"];
+ bg -> inf -> priv -> nh -> us;
+}

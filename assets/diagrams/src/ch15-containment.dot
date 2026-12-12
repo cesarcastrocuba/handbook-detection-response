@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ a [label="Account or session\nrevoke, disable"];
+ h [label="Host\nEDR isolation"];
+ s [class="focal", label="Segment\nstore, DC, cloud account"];
+ r [label="Region or\nall stores"];
+ o [label="Online store\noffline"];
+ a -> h -> s -> r -> o;
+ lo [shape=note, label="Narrow: low business cost,\nmay leave other access"];
+ hi [shape=note, label="Broad: high business cost,\nexecutive approval"];
+ lo -> a [style=dashed, dir=none]; hi -> o [style=dashed, dir=none];
+}

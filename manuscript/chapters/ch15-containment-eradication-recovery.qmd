@@ -1,0 +1,762 @@
+---
+title: "15. Containment, Eradication and Recovery"
+profile: standard
+---
+
+# 15. Containment, Eradication and Recovery {#sec-containment-eradication-recovery}
+
+Detection and investigation tell responders what is happening; containment, eradication and recovery end it.
+Containment stops the adversary from doing further harm, eradication removes their access and tools, and recovery
+returns the business to normal operation with confidence that the adversary is gone. Each stage involves trade-offs
+between speed and completeness, between evidence and service, and between the security team's caution and the
+business's need to trade. Mistakes here are expensive: containment that tips off the adversary too early, eradication
+that misses a backdoor, or recovery that restores compromised systems. This chapter describes containment strategies,
+eradication and rebuild, the recovery of identity systems, restoring services safely and verifying recovery. It builds
+on the resilience design in {EA:15.6} and the operational practices in {SA:12.4}, and on the cyber recovery
+architecture described in the *Security Architecture Handbook*.
+
+::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
+- Incidents are contained quickly, but the same adversary returns weeks later.
+- Responders disagree with business owners about when to isolate systems that are still trading.
+- The organization has never rebuilt its directory or rotated all privileged credentials.
+- Backups exist, but nobody knows whether they are clean or how long restoration would take.
+- Recovery is declared when systems are back online, without any check that the adversary is gone.
+:::
+
+::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
+Choose containment by weighing the harm of waiting against the cost of acting and the risk of alerting the adversary;
+scope fully before eradicating, and prefer rebuilding from trusted sources to cleaning; treat identity systems as the
+first thing to recover and the last to trust; restore services in business priority order from verified clean restore
+points; and declare recovery only after defined criteria, heightened monitoring and a hunt show the adversary is gone.
+:::
+
+## 15.1 Containment Strategies {#sec-containment-strategies}
+
+Containment limits the damage an incident can cause while the organization prepares a lasting fix. It ranges from
+disabling a single account to disconnecting every store from the network. The right strategy depends on what the
+adversary is doing, how much the organization knows, and what containment will cost the business. This section
+describes choosing a containment strategy, host and network isolation, identity containment, the timing of
+containment and the authority to contain.
+
+![Figure 15.1 — Containment options from narrow to broad, with their cost and the risk of tipping off the adversary](../../assets/diagrams/rendered/ch15-containment.png){#fig-15-1 width="100%"}
+
+### 15.1.1 Choosing a Containment Strategy
+
+**Definition.** A containment strategy is the planned set of actions that limits an incident's spread and impact,
+chosen for the incident's category, scope and business context.
+
+**Purpose.** It stops the harm from growing while responders prepare eradication and recovery.
+
+**What it includes.** Short-term containment, such as isolating hosts and revoking sessions; longer-term containment,
+such as segmenting networks or blocking a supplier connection until it is fixed; criteria for choosing between narrow
+and broad actions; the expected business impact; and the evidence that must be preserved first, as Chapter 14
+described.
+
+**Why it is needed.** Without a strategy, responders either act too narrowly and leave the adversary room to move, or
+too broadly and cause more disruption than the attacker.
+
+NIST SP 800-61 Revision 3 lists criteria for choosing a strategy: potential damage and theft of resources, the need
+for evidence preservation, service availability, the time and resources needed, the effectiveness of the strategy and
+its duration. Most incidents need a combination: immediate narrow actions to stop the known harm, followed by broader
+measures once the scope is understood. Playbooks, as Chapter 16 describes, should give default containment options for
+each incident category, so that the incident commander chooses among prepared options rather than designing them under
+pressure.
+
+### 15.1.2 Host and Network Isolation
+
+**Definition.** Host and network isolation is the separation of compromised or suspect systems from the rest of the
+network while keeping them available for investigation.
+
+**Purpose.** It prevents an adversary from using compromised systems to spread, communicate with command and control or
+exfiltrate data.
+
+**What it includes.** EDR network isolation that keeps the management channel open; network access control and
+firewall rules; cloud security groups and network policies; segment isolation for stores, distribution centres or
+cloud accounts; blocking of command and control domains and addresses; and, in severe cases, disconnection from the
+internet.
+
+**Why it is needed.** Compromised systems are the adversary's foothold. Leaving them connected lets the adversary keep
+working while responders investigate.
+
+EDR isolation has become the default for endpoints and servers because it is fast, reversible and preserves memory.
+Systems without EDR, such as legacy tills or network devices, need network-based isolation prepared in advance.
+Broader isolation — cutting a store, a data centre or a cloud account off from the rest — is a powerful tool against
+fast-moving threats such as ransomware, and the cell design described in the *Security Architecture Handbook* makes it
+possible to isolate stores without stopping trading entirely, because each store can sell offline for four hours.
+
+### 15.1.3 Identity Containment
+
+**Definition.** Identity containment is the use of identity controls to cut off an adversary's access: disabling
+accounts, revoking sessions and tokens, resetting credentials and removing malicious grants.
+
+**Purpose.** It stops adversaries who operate through stolen identities, which today is most of them.
+
+**What it includes.** Disabling or restricting user and service accounts; revoking sessions and refresh tokens per
+application, as Chapter 8 described; resetting passwords and re-registering authenticators; rotating keys and secrets of
+non-human identities; removing malicious application consents, mailbox rules and federation trusts; and conditional
+access blocks.
+
+**Why it is needed.** Isolating hosts does nothing against an adversary who holds a valid cloud session or service
+key. Identity containment is often the decisive action.
+
+Identity containment must be complete to work: revoking a password but not the refresh tokens, or disabling a user but
+not the access keys they created, leaves the door open. The failure scenario in Chapter 8, where a mobile email refresh
+token kept access for six hours, is typical. Containment playbooks should list every credential type an identity can
+hold and every place it can be used. For privileged identities, containment may need to extend to the identity
+infrastructure itself, which Section 15.3 describes.
+
+### 15.1.4 Timing and Adversary Awareness
+
+**Definition.** Timing of containment is the decision about when to act — immediately, or after more investigation —
+taking into account whether the adversary will notice and react.
+
+**Purpose.** It balances stopping harm now against the risk that partial containment alerts the adversary, who then
+changes tactics, accelerates or destroys evidence.
+
+**What it includes.** Assessment of ongoing harm, such as active exfiltration or encryption; the completeness of scope;
+the adversary's likely reaction; silent measures that limit harm without signalling; coordinated containment, where all
+actions happen at once; and pre-agreed triggers for immediate action.
+
+**Why it is needed.** Containing piecemeal as each compromised system is found teaches the adversary which access has
+been discovered and encourages them to use the access that has not.
+
+When harm is ongoing — data leaving, encryption starting, fraud happening — responders act at once. When the adversary
+appears to be quiet and the scope is still unclear, a short period of silent monitoring and scoping followed by a
+coordinated containment at a planned time often works better, as the distribution centre incident in Chapter 12 showed:
+silent partial containment at 00:25 and coordinated containment at 03:10. Silent measures include blocking exfiltration
+destinations at the network edge, restricting the adversary's accounts in ways that look like ordinary failures, and
+increasing monitoring. The incident commander decides and records the reasoning in the case.
+
+### 15.1.5 Authority to Contain
+
+**Definition.** Authority to contain is the delegated right of named roles to take containment actions without waiting
+for further approval.
+
+**Purpose.** It ensures containment happens at the speed the threat demands, including at night and at weekends.
+
+**What it includes.** The incident response policy's delegation of containment by asset class, described in Chapter 4;
+pre-authorized actions for analysts, the MDR provider and automation, described in Chapters 2 and 13; actions that need
+the incident commander; actions that need business owners or executives, such as stopping online sales; and records of
+every decision.
+
+**Why it is needed.** Containment delayed while someone finds an executive to approve it gives the adversary hours.
+Containment without any limits can cause outages the business never accepted.
+
+The policy should make clear that the incident commander may take containment actions that cause business disruption
+within defined limits, and that wider actions, such as taking the online store offline or isolating all stores, need a
+named executive who is reachable at any hour. Business owners should agree these limits in advance, in calm, rather
+than debate them during an incident. Exercises, as Chapter 20 describes, test whether the people with authority can
+actually be reached.
+
+**Example.** The reference retailer's containment options are listed per asset class in its playbooks: EDR isolation
+for laptops and servers, with backup servers excepted; network isolation of a single store through the store gateway;
+isolation of a whole store region by the incident commander with the retail operations director informed; session and
+token revocation through automation for non-privileged identities; and taking the online store offline only with the
+chief digital officer's approval. All options were exercised at least once in the first year.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Whack-a-mole containment. Each compromised host or account is contained as soon as it is found. The adversary
+notices, moves to access the responders have not yet found and may deploy ransomware early. Unless harm is ongoing,
+scope first, apply silent measures and contain everything known at once at a planned time.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose when to contain.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Immediately, as each item is found | Ongoing harm such as encryption, exfiltration or fraud | Stops harm now; may alert the adversary and leave other access |
+| Coordinated after scoping | Adversary quiet; scope still being established | More complete; risk of harm during the scoping window |
+| Monitor without containing | Law enforcement request or intelligence value, with legal advice | Most insight; accepts continued risk and needs executive approval |
+:::
+
+## 15.2 Eradication and Rebuild {#sec-eradication-rebuild}
+
+Eradication removes the adversary's access, tools and persistence, and fixes the weaknesses that let them in.
+Incomplete eradication is the main reason adversaries return. This section describes scoping before eradication,
+choosing between rebuilding and cleaning, rebuilding from trusted sources, removing persistence and remediating root
+causes.
+
+### 15.2.1 Scoping Before Eradication
+
+**Definition.** Scoping before eradication means establishing the full extent of the compromise — systems,
+identities, persistence and entry points — before removing the adversary.
+
+**Purpose.** It ensures eradication removes all of the adversary's access at once.
+
+**What it includes.** The scoping practices of Chapter 12; sweeps of the whole estate for indicators and techniques
+found; review of all identities the adversary used or created; review of persistence mechanisms; threat hunts, as
+Chapter 11 described; and an explicit decision that scope is sufficient.
+
+**Why it is needed.** An adversary with one remaining backdoor can return after eradication, often more carefully
+than before.
+
+Scoping is never perfect, so the decision to eradicate is a judgement that the known scope is sufficient and that
+remaining uncertainty is acceptable. Scoping by technique as well as by indicator matters, because adversaries change
+tools between hosts: the extra host at another distribution centre in Chapter 12 was found by tracing the compromised
+administrator account, not by searching for the remote tool seen elsewhere. Heightened monitoring after eradication, as
+Section 15.5 describes, catches what scoping missed.
+
+### 15.2.2 Rebuild or Clean
+
+**Definition.** The rebuild-or-clean decision chooses between replacing compromised systems from trusted sources and
+removing malicious artefacts from them in place.
+
+**Purpose.** It determines the confidence with which a system can be returned to service.
+
+**What it includes.** Criteria such as the adversary's privilege on the system, the sophistication of their tools, the
+availability of trusted images and configuration, the cost and time of rebuilding, and the system's criticality.
+
+**Why it is needed.** Cleaning is faster but leaves doubt: an adversary with administrative or kernel access may have
+left persistence that cleaning misses. Rebuilding removes the doubt but costs time.
+
+For any system where the adversary gained administrative privilege, rebuilding from a trusted source is the safer
+default. Cleaning may be acceptable for commodity malware on a user laptop with no privilege escalation, where EDR
+confirms the infection and its removal. Infrastructure as code, golden images and configuration management make
+rebuilding much cheaper than it once was, which shifts the balance strongly towards rebuilding in cloud and modern
+server environments.
+
+### 15.2.3 Rebuilding from Trusted Sources
+
+**Definition.** Rebuilding from trusted sources means recreating systems from images, code and configuration whose
+integrity is known and which predate or are independent of the compromise.
+
+**Purpose.** It ensures rebuilt systems do not inherit the adversary's changes.
+
+**What it includes.** Golden images and container images with verified provenance; infrastructure as code from
+protected repositories; configuration management; software from verified sources; application data restored from clean
+restore points, as Section 15.4 describes; and verification that the build pipeline itself was not compromised.
+
+**Why it is needed.** A system rebuilt from a compromised image or pipeline is compromised again.
+
+The trust in rebuild sources must be established, not assumed. If the adversary had access to the build pipeline,
+the artefact registry or the infrastructure repositories, those must be verified first; the provenance and signing
+controls described in the *Secure Software Delivery Handbook* make that verification possible. A copy of images, code
+and configuration in a separate recovery environment, such as the recovery vault described in the *Security
+Architecture Handbook*, provides a source that the adversary is unlikely to have reached.
+
+### 15.2.4 Removing Persistence
+
+**Definition.** Removing persistence is the elimination of all mechanisms an adversary has set up to regain access:
+accounts, keys, scheduled tasks, services, web shells, implants, malicious grants and configuration changes.
+
+**Purpose.** It closes the doors the adversary left open for themselves.
+
+**What it includes.** An inventory of persistence found during investigation; sweeps for common persistence
+techniques across the estate; review of accounts, keys, tokens, application registrations, federation trusts and
+mailbox rules; review of network and firewall changes; and review of cloud resources and policies created during the
+incident window.
+
+**Why it is needed.** Modern adversaries rarely depend on a single foothold. Removing the malware while leaving a
+created account or a federated trust lets them return.
+
+Identity and cloud persistence are often missed because they are configuration rather than malware: an extra
+application registration with credentials, a new federation trust, an access key on a forgotten user, a role binding in
+a cluster or an inbox forwarding rule. Comparing the current configuration with infrastructure as code and with
+snapshots from before the incident window reveals these changes. The ATT&CK persistence tactic provides a useful
+checklist for sweeps.
+
+### 15.2.5 Remediating the Root Cause
+
+**Definition.** Remediating the root cause is fixing the weakness that allowed initial access and the weaknesses that
+allowed the adversary to progress.
+
+**Purpose.** It prevents the same or another adversary from repeating the attack.
+
+**What it includes.** Patching or mitigating the exploited vulnerability; fixing misconfigurations; strengthening
+authentication; closing exposed services; adding detections for the techniques used; and tracking longer-term
+improvements through post-incident learning, as Chapter 19 describes.
+
+**Why it is needed.** Eradication without remediation invites a repeat; the entry point is often known to other
+adversaries too.
+
+Some root-cause fixes can happen during the incident, such as patching an exploited server before it returns to
+service. Others, such as replacing a legacy system or redesigning network segmentation, take months and become
+improvement actions with owners and dates. The incident should not be closed until immediate fixes are in place and
+longer-term actions are recorded, and the detection gaps the incident revealed should be filed as detection requests,
+as Chapter 6 described.
+
+**Example.** After the distribution centre incident in Chapter 12, the retailer rebuilt all ten affected hosts from
+golden images rather than cleaning them, because the adversary had held administrative rights. The managed file
+transfer server was rebuilt on a patched version behind the supplier access gateway, both compromised accounts were
+replaced with new ones, and a sweep of directory and cloud configuration against snapshots from before the intrusion
+found and removed a scheduled task and a second remote access tool installation.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Clean and hope. To save time, compromised servers are cleaned in place by deleting known malware. The adversary,
+who held administrative rights, had left a second implant and a created service account, and returns three weeks
+later. Rebuild systems where the adversary held privilege, and sweep identity and cloud configuration as carefully as
+files.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to return compromised systems to service.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Rebuild from trusted sources | Adversary had privilege; trusted images and code exist | High confidence; needs rebuild capability and time |
+| Clean in place | Commodity malware, no privilege escalation, EDR confirms removal | Fast; residual doubt |
+| Replace and retire | Legacy or unsupported system | Removes the weakness; longest and most costly |
+:::
+
+## 15.3 Recovering Identity Systems {#sec-recovering-identity}
+
+Identity systems — directories, identity providers, federation services, certificate authorities and secrets managers
+— are the foundation of every other system. An adversary who controls them controls everything, and recovery of every
+other service depends on them. Recovering identity is therefore both the first step and the hardest. This section
+describes identity compromise scenarios, on-premises directory recovery, resetting privileged credentials, cloud
+identity provider recovery and rotating non-human credentials.
+
+![Figure 15.2 — Recovery order for identity systems after a privileged compromise](../../assets/diagrams/rendered/ch15-identity.png){#fig-15-2 width="100%"}
+
+### 15.3.1 Identity Compromise Scenarios
+
+**Definition.** Identity compromise scenarios describe the levels of control an adversary can gain over identity
+systems, from a single user account to full control of the directory or identity provider.
+
+**Purpose.** They help responders choose the right recovery approach for the level of compromise.
+
+**What it includes.** Compromise of individual accounts; compromise of privileged accounts; compromise of identity
+infrastructure, such as domain controllers, federation servers or the identity provider's administrative plane;
+theft of signing keys or certificates that allow forging tokens; and compromise of the synchronization between
+on-premises and cloud identity.
+
+**Why it is needed.** Resetting a few passwords is enough for the first level and useless for the last. Misjudging the
+level leads to recovery that leaves the adversary in control.
+
+Indicators of infrastructure-level compromise include access to domain controller databases, replication requests
+from unusual hosts, changes to federation trusts or token-signing certificates, and administrative actions in the
+identity provider from unexpected sources. The identity threat detections of Chapter 8 are designed to find these.
+When infrastructure-level compromise is suspected, the incident is treated as level 1 under the severity scale of
+Chapter 4, and the out-of-band communication tenant becomes essential, because the corporate identity provider can no
+longer be trusted.
+
+### 15.3.2 Directory Recovery
+
+**Definition.** Directory recovery is the restoration of an on-premises directory service to a trusted state after
+compromise or destruction, up to recovery of the entire forest.
+
+**Purpose.** It re-establishes the trust foundation for systems that depend on the directory.
+
+**What it includes.** Clean backups of directory controllers kept offline or in an isolated vault; documented forest
+recovery procedures, such as the vendor's published forest recovery guidance, used here as a labelled example;
+isolated recovery networks; seizing operations roles; removing compromised controllers; and staged reconnection.
+
+**Why it is needed.** A destroyed or deeply compromised directory stops sign-in, file access and many applications.
+Without a practised procedure, recovery can take weeks.
+
+Forest recovery is rarely practised because it is disruptive, yet ransomware groups routinely target directory
+controllers. Organizations should keep clean directory backups outside the directory's own trust boundary, document the
+recovery procedure for their environment, and rehearse it in an isolated environment at least yearly. Where the
+directory has shrunk to support only legacy systems, as at many organizations moving to cloud identity, reducing its
+footprint further reduces the recovery burden.
+
+### 15.3.3 Resetting Privileged Credentials
+
+**Definition.** Resetting privileged credentials is the systematic rotation of all credentials that grant
+administrative control, including those of built-in and service accounts.
+
+**Purpose.** It removes the adversary's ability to use stolen privileged credentials or forged tickets.
+
+**What it includes.** Resetting passwords of all privileged accounts; re-registering their authenticators; resetting
+the directory's ticket-granting service account twice, with replication between resets, to invalidate forged tickets;
+rotating token-signing certificates in federation services; rotating keys of privileged service accounts; and verifying
+that no unknown privileged accounts remain.
+
+**Why it is needed.** An adversary who stole privileged credentials or forged tickets keeps access through any number
+of password resets of ordinary users.
+
+The order matters. Resets should begin from a clean administrative workstation, not from systems the adversary may
+control, and should cover the highest tier first. Resetting the ticket-granting account twice, with an interval long
+enough for replication and ticket expiry, invalidates tickets forged with the old key. Service accounts often run
+critical applications, so their rotation must be coordinated with application owners to avoid outages. The retailer's
+discovery in Chapter 8 that a third of service accounts had no owner shows why the inventory matters before an incident.
+
+### 15.3.4 Cloud Identity Provider Recovery
+
+**Definition.** Cloud identity provider recovery is the restoration of control and trust in a cloud identity service
+after administrative compromise.
+
+**Purpose.** It removes adversary control from the identity plane on which cloud and SaaS access depend.
+
+**What it includes.** Break-glass accounts outside federation and conditional access dependencies, described in
+Chapter 4; review and removal of administrative role assignments; review of federation trusts, application
+registrations, service principals and consents; revocation of sessions and tokens tenant-wide; review of conditional
+access and authentication policies; provider support escalation; and configuration backups for comparison.
+
+**Why it is needed.** Cloud identity providers cannot be restored from a backup like a directory controller. Recovery
+means finding and reversing every malicious change.
+
+Configuration export, kept in the recovery vault and compared regularly with the live tenant, makes this recovery
+possible: it shows what the tenant should look like. Adversaries who reach the identity provider's administrative plane
+commonly add federation trusts or application credentials that let them forge or obtain tokens independently of user
+passwords; finding these is the priority. Break-glass accounts protected by hardware keys and stored in safes, like the
+retailer's four, are what allows responders to regain control when administrator accounts are compromised.
+
+### 15.3.5 Rotating Non-Human Credentials
+
+**Definition.** Rotating non-human credentials is the replacement of keys, secrets, certificates and tokens used by
+services, workloads, pipelines and integrations that may have been exposed.
+
+**Purpose.** It removes adversary access through machine identities, which are numerous and often long-lived.
+
+**What it includes.** An inventory of secrets in the secrets manager and elsewhere; identification of those exposed
+or possibly exposed; rotation in dependency order; replacing long-lived secrets with workload identity federation where
+possible; certificate reissue; and verification that old credentials no longer work.
+
+**Why it is needed.** An adversary who dumped a secrets store or a pipeline's variables may hold hundreds of
+credentials. Missing one leaves access.
+
+Mass rotation is disruptive and is a reason to minimize long-lived secrets before any incident, as the
+*Secure Software Delivery Handbook* describes for pipelines. Rotation runbooks should list dependencies so that
+rotating a database password does not break the applications that use it in the middle of recovery. Where a secrets
+manager itself was compromised, recovery of the secrets manager comes before rotation, and its root keys may need to
+be restored from escrow.
+
+**Example.** The reference retailer's identity recovery runbook defines three levels — account, privileged account and
+identity infrastructure — with actions for each. It was exercised in the recovery vault's clean room with a copy of
+the directory and the identity provider's configuration export: the directory recovery took 6 hours, matching the
+identity stage of the minimum viable company recovery described in the *Security Architecture Handbook*. The exercise
+also found 14 service accounts whose rotation would break warehouse integrations, which were moved to managed identities
+over the following quarter.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Resetting passwords from a compromised workstation. Responders reset privileged passwords from their usual
+administrative laptops, which the adversary had keylogged. The new passwords are captured within minutes. Recover
+identity from clean, dedicated workstations or from the out-of-band environment, and assume any system the adversary
+touched can see what is typed on it.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose the scope of identity recovery after a privileged compromise.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Targeted reset of affected accounts | Compromise limited to known accounts; no infrastructure access | Fast and low disruption; risky if scope is wrong |
+| Full privileged credential reset | Privileged accounts compromised; infrastructure not reached | Strong; coordinated outage risk for service accounts |
+| Full identity infrastructure recovery | Domain controllers, federation keys or identity admin plane compromised | Removes adversary control; days of disruption |
+:::
+
+## 15.4 Restoring Services Safely {#sec-restoring-services}
+
+Recovery returns business services to operation. Doing it safely means restoring in the right order, from restore
+points that are known to be clean, into environments the adversary cannot reach, with data reconciled and connections
+re-established in stages. NIST SP 800-184 describes planning for recovery from cybersecurity events, and ISO 22301
+provides the business continuity framework. This section describes recovery priorities, clean restore points, isolated
+recovery environments, data reconciliation and staged reconnection.
+
+![Figure 15.3 — Restoring a service safely, from priority to staged reconnection](../../assets/diagrams/rendered/ch15-restore.png){#fig-15-3 width="100%"}
+
+### 15.4.1 Recovery Priorities
+
+**Definition.** Recovery priorities are the order in which business services and their dependencies are restored,
+derived from business impact.
+
+**Purpose.** They focus scarce recovery effort on what the business needs most.
+
+**What it includes.** The minimum viable company — the smallest set of services the business needs to keep trading —
+described in the *Security Architecture Handbook*; recovery time and recovery point objectives from business impact
+analysis under ISO 22301; dependency maps, especially on identity, PKI and secrets; and decision authority for changing
+priorities during an incident.
+
+**Why it is needed.** In a large incident, everything cannot be restored at once. Without agreed priorities, teams
+restore what they know best, not what the business needs.
+
+Dependencies decide the real order: almost every service depends on identity, name resolution, certificates and
+secrets, so these come first whatever the business priority. Priorities should be agreed with business owners before
+incidents and confirmed by the crisis management team during them, as Chapter 17 describes. Business owners may
+accept manual workarounds for some services, which can change the order: if stores can take card payments offline, the
+online store may come first.
+
+### 15.4.2 Clean Restore Points
+
+**Definition.** A clean restore point is a backup, snapshot or copy taken before the compromise or verified to be free
+of the adversary's changes, from which a system or dataset can be restored.
+
+**Purpose.** It prevents recovery from restoring the adversary's access along with the data.
+
+**What it includes.** Immutable backups with retention longer than typical dwell time; knowledge of the compromise
+window from investigation; scanning of restore points for malware and indicators; integrity checks such as volume and
+record counts; separation of data from executable content; and choosing the latest restore point that is verified clean.
+
+**Why it is needed.** Adversaries often dwell for weeks before acting, so recent backups may contain their tools or
+backdoors. Restoring them restores the compromise.
+
+The dwell times found in Chapter 11 — 11 days and about 7 months — show why backup retention and the investigation's
+timeline matter. Data, such as database records, is usually safe to restore from a point inside the compromise window
+once scanned and checked, provided executables and configuration come from trusted sources instead. Executables,
+scripts and configuration should come from before the compromise window or from trusted rebuild sources. The choice of
+restore point trades data loss against confidence, and the incident commander records it.
+
+### 15.4.3 Isolated Recovery Environments
+
+**Definition.** An isolated recovery environment, often called a clean room, is a separate environment with its own
+identity and network where systems are restored and verified before reconnection.
+
+**Purpose.** It lets the organization rebuild while the adversary may still be present in the main environment.
+
+**What it includes.** A separate cloud organization or account set with its own identity provider; network separation
+from production; pre-staged images, infrastructure as code and tools; access for named recovery custodians; and
+procedures to promote verified systems back into production or to run from the clean room temporarily.
+
+**Why it is needed.** Restoring into an environment the adversary still controls undoes the recovery. Waiting until the
+main environment is fully trusted can take days.
+
+The retailer's recovery vault, described in the *Security Architecture Handbook*, includes a clean room that can be
+built in about two hours. Restoring services into it lets the business resume trading while responders continue to
+verify the main environment. The trade-off is complexity: services run temporarily from a different environment,
+integrations must be re-pointed, and the move back must itself be planned.
+
+### 15.4.4 Data Reconciliation
+
+**Definition.** Data reconciliation is the process of identifying and recovering data created or changed between the
+restore point and the incident, and resolving inconsistencies between systems.
+
+**Purpose.** It closes the gap that restoring from an earlier point creates.
+
+**What it includes.** Identifying the data gap; sources for recovering transactions, such as event streams, payment
+provider records, partner systems and logs; reprocessing procedures; reconciliation between dependent systems;
+communication with affected customers; and decisions on data that cannot be recovered.
+
+**Why it is needed.** Orders, payments and stock changes made in the gap affect customers and finances; ignoring them
+creates errors, complaints and financial loss.
+
+Reconciliation is business work as much as technical work and needs the service owners, finance and customer service
+involved. Event streams and integration logs that retain messages for several days are valuable here, because they
+allow transactions to be replayed. Reprocessing must avoid side effects, such as sending duplicate customer
+notifications or charging payments twice, which the worked example in this chapter illustrates.
+
+### 15.4.5 Staged Reconnection
+
+**Definition.** Staged reconnection is the gradual return of restored systems to production networks, integrations and
+users, with monitoring at each stage.
+
+**Purpose.** It limits the impact if a restored system is still compromised or a restored integration misbehaves.
+
+**What it includes.** Reconnection order; verification at each stage; heightened monitoring; outbound integrations
+disabled until data is reconciled; limited user groups before full opening; and rollback criteria.
+
+**Why it is needed.** Reconnecting everything at once makes it hard to tell what went wrong if something does, and
+exposes the whole business to any remaining compromise.
+
+A typical sequence is to restore identity and core infrastructure, restore the service in isolation and test it,
+connect it to dependencies one at a time, open it to internal users, then to a small group of customers or stores, and
+then to everyone. Each stage has a check: authentication works, no unexpected outbound connections occur, data matches
+expectations. The incident commander and service owner agree to move to each stage.
+
+**Example.** The retailer's recovery runbooks follow the minimum viable company order: identity, PKI and secrets, then
+platforms and data, then applications. Restore points for data are checked for malware and record volumes before use;
+images and code come from the recovery vault. Every runbook starts with outbound integrations — email, SMS, payment
+capture and supplier feeds — disabled, and enables them one at a time after reconciliation.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Restoring the backdoor. The latest backup is restored to get the business running quickly. It was taken two weeks
+into an adversary's dwell time and includes their web shell and a created account. The adversary is back the same
+night. Determine the compromise window, restore executables and configuration from trusted sources, and scan data
+restore points before use.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose where to restore a critical service while the main environment is not yet trusted.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Restore into the main environment after verification | Scope contained; verification can finish quickly | Simplest end state; service waits for verification |
+| Restore into an isolated recovery environment | Main environment untrusted; service is urgent | Trading resumes sooner; temporary complexity and a later move back |
+| Manual workaround until main environment is trusted | Service can be replaced by manual processes for a while | No technical risk; business cost and staff effort |
+:::
+
+## 15.5 Verifying Recovery {#sec-verifying-recovery}
+
+Recovery is complete only when the organization is confident that the adversary is gone and the business is
+operating normally. Verification provides that confidence. This section describes recovery criteria, heightened
+monitoring, post-recovery hunting, business validation and declaring the end of the incident.
+
+### 15.5.1 Recovery Criteria
+
+**Definition.** Recovery criteria are the explicit conditions that must be met before a service or the organization
+is declared recovered.
+
+**Purpose.** They make the end of recovery a decision based on evidence rather than on systems being online.
+
+**What it includes.** Technical criteria, such as systems rebuilt or verified, credentials rotated, root cause fixed and
+no adversary activity for a defined period; business criteria, such as services operating within normal ranges and
+data reconciled; and governance criteria, such as notifications made and lessons learned scheduled.
+
+**Why it is needed.** Without criteria, recovery ends when people are tired, and the adversary's continued presence or
+an unreconciled data gap is found later.
+
+Criteria should be defined per incident category in the playbooks and confirmed by the incident commander for each
+incident. A period without adversary activity, such as 14 or 30 days of heightened monitoring, is a common criterion for
+severe incidents. The criteria also mark when the incident moves from response to post-incident learning, described in
+Chapter 19.
+
+### 15.5.2 Heightened Monitoring
+
+**Definition.** Heightened monitoring is a period of increased detection sensitivity and attention on recovered
+systems, identities and the techniques the adversary used.
+
+**Purpose.** It catches remaining adversary access or a return attempt quickly.
+
+**What it includes.** Specific detections for the adversary's indicators and techniques; lower thresholds on recovered
+systems; alerts for use of rotated credentials; monitoring of entry points; increased hunting cadence; and a defined
+period and owner.
+
+**Why it is needed.** Adversaries who are evicted often try to return, through remaining access or the same entry
+point. The weeks after recovery are when they are most likely to be caught.
+
+Old credentials make good tripwires: an attempt to use a rotated key or a disabled account is a strong signal that the
+adversary still holds it. Honeytokens, described in Chapter 11, can be placed in the recovered environment to detect a
+returning adversary. The MDR provider should be told which systems are under heightened monitoring so that night alerts
+are handled with the right urgency.
+
+### 15.5.3 Post-Recovery Hunting
+
+**Definition.** Post-recovery hunting is a set of threat hunts run after recovery to look for signs that the adversary
+remains or has returned.
+
+**Purpose.** It actively tests the assumption that eradication was complete.
+
+**What it includes.** Hunts for the adversary's techniques across the estate, not just the known scope; review of new
+accounts, keys and configuration changes since recovery; checks of persistence locations; and, for severe incidents, an
+independent compromise assessment.
+
+**Why it is needed.** Heightened monitoring waits for the adversary to act; hunting looks for them while they are
+quiet.
+
+The hunting programme of Chapter 11 provides the method. Hunts should be scheduled at intervals after recovery, for
+example after one week and after one month. For severe incidents, an independent compromise assessment by the retainer,
+using the pre-paid hours described in Chapter 4, gives an outside view that the internal team, which may have missed
+the adversary once, cannot.
+
+### 15.5.4 Business Validation
+
+**Definition.** Business validation is the confirmation by business owners that restored services work correctly
+and that data is complete and accurate.
+
+**Purpose.** It ensures recovery meets business needs, not just technical checks.
+
+**What it includes.** Functional testing by business users; checks of key data such as orders, stock and finances;
+review of performance and error rates against normal ranges; customer-facing checks; and formal sign-off by the service
+owner.
+
+**Why it is needed.** A service can be technically online but functionally broken: missing data, wrong prices or failed
+integrations.
+
+Business validation should be planned in the recovery runbooks, with named validators and test scripts, so that it does
+not wait for people to work out what to check. The service level objectives defined with site reliability engineering
+give objective measures of normal operation. Sign-off is recorded in the case.
+
+### 15.5.5 Declaring the End of the Incident
+
+**Definition.** Declaring the end of the incident is the formal decision that response and recovery are complete and
+that remaining work moves to normal improvement processes.
+
+**Purpose.** It releases people and resources and starts post-incident learning.
+
+**What it includes.** Confirmation that recovery criteria are met; handover of open actions to owners; communication to
+stakeholders; closure of the case with its timeline and decisions; scheduling of the post-incident review; and release
+of crisis arrangements.
+
+**Why it is needed.** Incidents that never formally end keep people in crisis mode, while incidents ended too early
+leave work undone.
+
+The incident commander declares the end after confirming criteria with the service owners and, for severe incidents,
+the crisis management team. Communication should state what remains, such as heightened monitoring continuing for 30
+days. The post-incident review, described in Chapter 19, should take place within a few weeks while memories are fresh.
+
+**Example.** The reference retailer's recovery criteria for level 1 and level 2 incidents require rebuilt or verified
+systems, rotated credentials, fixed root cause, business sign-off, 30 days of heightened monitoring with no adversary
+activity, and hunts after one week and one month. After the acquired estate web shell found in Chapter 11, the
+retainer's compromise assessment used 40 of the pre-paid hours and found nothing further, which allowed the incident to
+be closed.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Online equals recovered. The service is back, the bridge call ends and everyone goes home. Nobody watches the rotated
+credentials or hunts for remaining access, and a forgotten access key is used again a fortnight later. Define recovery
+criteria, keep heightened monitoring for an agreed period and run post-recovery hunts before declaring the end.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to confirm the adversary is gone after a severe incident.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Heightened monitoring only | Contained incident with high confidence in scope | Low effort; relies on the adversary acting |
+| Monitoring plus internal hunts | Most level 1 and level 2 incidents | Active check; uses internal skills and time |
+| Independent compromise assessment | Long dwell, infrastructure compromise or external scrutiny | Outside view and assurance; cost and time |
+:::
+
+## 15.6 Worked Example — Restoring Click and Collect from the Recovery Vault {#sec-recovery-worked-example}
+
+**Context and constraints.** At 05:40 on a Sunday, an adversary using a stolen browser session of a platform engineer
+deleted the database clusters, replicas and in-account snapshots of the click and collect service in its three
+production accounts in the primary cloud. The session had been stolen by information-stealing malware on the engineer's
+laptop, and the engineer held a standing elevated role in the order domain's accounts that included the right to
+assign roles. The adversary also tried to delete the central backups and to shorten their retention; organization
+policies and the two-administrator rule blocked both. A detection for mass deletion of databases alerted at 05:52, the
+MDR provider paged the incident commander, and the session and the engineer's accounts were revoked by 06:20. The
+incident was declared at level 1. Click and collect was suspended on the storefront at 06:30; home delivery, which runs
+on a separate service, continued. Investigation found two users with access keys created by the adversary in other
+order domain accounts, and responders could not yet be sure there was no other persistence in the organization.
+
+**Alternatives considered.** Three ways to restore click and collect were compared at 07:30.
+
+| Option | Approach | Main drawback |
+| :--- | :--- | :--- |
+| Restore in the primary cloud from central backups | Wait until the order domain accounts are verified, then restore | Verification estimated at two to three days |
+| Restore in the recovery vault's clean room | Build the service in the clean room from vault images and code with the 02:00 daily copy | About 3 hours 40 minutes of data to reconcile; temporary environment |
+| Manual operation in stores | Stores serve collections from order records by hand | Feasible only for orders already placed; no new orders |
+
+**Outcome.** The crisis team chose the clean room, while stores served existing Sunday collections by looking up orders
+in the order service, which was unaffected. Two of the four recovery custodians approved access to the vault at 07:50.
+The clean room was built by 09:55, the service was deployed from vault images and infrastructure code, and the database
+was restored from the 02:00 copy after a malware scan and record-count check against the previous days. The storefront
+was re-pointed to the clean room through the edge configuration. Orders placed between 02:00 and the deletion — about
+1,100 — were reconstructed from the storefront's order event stream and checked against payment provider records.
+Outbound integrations were enabled one at a time. Internal users tested the service at 17:00, a store region was opened
+at 18:30 and click and collect reopened nationally at 19:30, 13 hours 50 minutes after the deletion. The service moved
+back to the primary cloud nine days later, after the order domain accounts had been verified and a compromise
+assessment had found no further persistence.
+
+![Figure 15.4 — Timeline of the click and collect recovery from the vault](../../assets/diagrams/rendered/ch15-vault.png){#fig-15-4 width="100%"}
+
+**Costs and measures.** The response took about 90 person-days over three weeks, including the move back and 30
+retainer hours. Lost click and collect sales were estimated at about 0.3 million euros. No data was lost permanently.
+Standing elevated roles in production accounts were replaced with just-in-time elevation for all platform engineers
+within six weeks, browser session binding to managed devices was enabled for the cloud console, and the mass deletion
+detection was extended to trigger automatic suspension of the acting identity after approval by the on-call incident
+commander.
+
+**Failure scenario.** When the notification integration was enabled at 17:20, the restored service reprocessed its
+queue of pending messages from the restore point and sent "your order is ready" text messages for about 4,000 orders
+that had already been collected the previous evening. Customer service received several hundred calls, and some
+customers came to stores for orders they already had. The integration was disabled within 25 minutes and an apology
+message was sent. The recovery runbook was changed so that queues restored with a database are drained and checked
+against order status before any outbound integration is enabled, and reconciliation now includes a dry run that counts
+the messages each integration would send.
+
+::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Containment, Eradication and Recovery"}
+- [ ] Playbooks give default containment options per incident category and asset class, with delegated authority.
+- [ ] Identity containment covers every credential type: passwords, sessions, refresh tokens, keys and grants.
+- [ ] Containment timing weighs ongoing harm against adversary awareness, and the reasoning is recorded.
+- [ ] Eradication follows scoping by indicator and technique, and systems where the adversary held privilege are
+  rebuilt.
+- [ ] Persistence sweeps cover identity, cloud and network configuration, not only files.
+- [ ] Identity recovery procedures cover account, privileged and infrastructure levels and are rehearsed yearly.
+- [ ] Recovery follows business priorities and dependencies, from restore points verified clean.
+- [ ] An isolated recovery environment can run critical services while the main environment is untrusted.
+- [ ] Restored outbound integrations stay disabled until data is reconciled and queues are checked.
+- [ ] Recovery criteria, heightened monitoring and post-recovery hunts are completed before the incident is closed.
+:::
+
+## 15.7 Further Reading
+
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
+  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
+- Bartock, M., Cichonski, J., Souppaya, M., Smith, M., Witte, G. and Scarfone, K. *Guide for Cybersecurity Event
+  Recovery*. NIST SP 800-184, 2016.
+- ISO 22301:2019. *Security and resilience — Business continuity management systems — Requirements*.
+- Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of vendor directory
+  recovery guidance).
+- MITRE. *ATT&CK Enterprise Matrix: Persistence (TA0003)*. Online knowledge base.
