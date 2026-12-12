@@ -1,0 +1,136 @@
+# Appendix B — Playbook and Runbook Templates
+
+This appendix gives five templates that recur in the chapters: an incident response plan, a playbook for a class of
+incident, a runbook for one technical task, an incident report and a post-incident review. Each template lists the
+fields, what goes in them, whether they are required and the section that explains why. They are written to live as
+Markdown or structured files in a repository, next to the detections and automation they refer to, so that they are
+reviewed, versioned and searchable like any other change (Sections 4.1 and 6.2). A copy of the plan, the playbooks and
+the
+contact lists must also be reachable when corporate systems are not, through the out-of-band workspace and on paper in
+the jump kits (Section 4.5). Adapt the fields to the organization; keep the ones marked as required.
+
+## B.1 Incident Response Plan
+
+The plan sets out who does what, with which authority, at which severity (Chapter 4). It is short enough to be read in
+an
+incident; detail lives in playbooks and runbooks.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Scope and authority | What the plan covers; the policy that gives it authority; who owns and approves it | Yes | 4.1 |
+| Severity scale | Levels with impact criteria and examples, shared with reliability operations | Yes | 4.3 |
+| Categories and attributes | Incident categories and attributes such as data exposure or AI system involved | Yes | 4.3, 21.3 |
+| Roles | Incident commander, technical lead, scribe, communications, legal, data protection; role cards | Yes | 4.2 |
+| Declaration and escalation | Who may declare, how to page, who joins at each level, crisis team trigger | Yes | 4.2, 17.1 |
+| Containment authority | Actions pre-authorized by asset class, actions that need a call, actions never taken without the business | Yes | 2.6, 15.1 |
+| Notification triggers | Which events start which legal and contractual clocks, and who assesses them | Yes | 18.1 |
+| Outside help | Retainer, insurer, counsel, law enforcement: contacts and when to call | Yes | 4.4 |
+| Out-of-band | Workspace, bridge, contact list, how to reach it without corporate identity | Yes | 4.5 |
+| Evidence | Preservation defaults and the evidence register | Yes | 14.2 |
+| Closure and review | Closure criteria, recovery monitoring, review requirement by level | Yes | 15.5, 19.1 |
+| Maintenance | Review cycle, exercise schedule, change log | Yes | 4.1, 20.5 |
+
+: Incident response plan
+
+**Example entry.** "Containment authority — employee laptops, employee accounts, gateway blocks: pre-authorized for the
+on-shift analyst and the MDR provider. Store servers, warehouse systems and service accounts: call the incident
+commander
+first. Payment systems: never contained without the payments owner" (Section 2.6).
+
+## B.2 Playbook
+
+A playbook covers one class of incident from the first signal to closure (Chapter 16). It is a decision aid, not a
+script: it states the decisions that will have to be taken, who takes them and what information they need.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Class and triggers | The incident class; the detections, reports or intelligence that start the playbook | Yes | 16.1 |
+| First hour | The first actions, in order, and who does them; what not to do | Yes | 16.1 |
+| Key decisions | Each decision with its owner, options and criteria, such as isolate a region or pay a ransom | Yes | 16.1, 17.2 |
+| Scoping questions | What must be known to scope this class: accounts, hosts, data, suppliers | Yes | 12.4 |
+| Containment and eradication | Options by asset class, with the runbooks that implement them | Yes | 15.1, 15.2 |
+| Evidence | What to preserve first for this class | Yes | 14.2 |
+| Notification | Clocks this class typically starts; templates to use | Yes | 18.1 |
+| Communication | Internal, customer, partner and media messages; approvers | If relevant | 17.3 |
+| Recovery criteria | Conditions to return to normal and the monitoring period | Yes | 15.5 |
+| Tests | When the playbook was last exercised and with which findings | Yes | 20.1 |
+| Owner and version | Owner, approver, version, date | Yes | 4.1 |
+
+: Playbook
+
+**Example entry.** "Decision: isolate all stores in a region. Owner: incident commander, with the retail operations
+director informed. Criteria: confirmed ransomware precursors on store servers in two or more stores of the region, or
+encryption observed in one. Information needed: list of affected stores, trading hours, manual till fallback status"
+(Sections 15.1 and 16.1).
+
+## B.3 Runbook
+
+A runbook gives the exact steps for one technical task, such as isolating a host, revoking a user's sessions or
+snapshotting a cloud instance (Sections 4.1 and 13.2). Many runbooks are automated; the document then describes what the
+automation does, how to run it by hand and how to undo it.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Task | One action, such as "revoke all sessions of a workforce user" | Yes | 4.1 |
+| Preconditions | Access, approvals and information needed | Yes | 13.3 |
+| Steps | Numbered steps with commands or console paths; expected output after each | Yes | 4.1 |
+| Automation | The playbook or script that implements it; its autonomy level and rate limits | If automated | 13.3 |
+| Verification | How to confirm the action took effect, such as a failed token refresh | Yes | 8.4 |
+| Side effects | What the action breaks, who to tell | Yes | 15.1 |
+| Rollback | How to undo it | Yes | 13.3 |
+| Evidence | What the action destroys or changes; what to capture before | Yes | 14.2 |
+| Last tested | Date and result of the last test or drill | Yes | 13.5 |
+
+: Runbook
+
+**Example entry.** "Verification: after revocation, confirm that no new sign-ins or token refreshes occur for the user
+for 60 minutes, including mobile email clients, which may hold refresh tokens until they recheck" (Section 8.6).
+
+## B.4 Incident Report
+
+The incident report is the record of what happened, for the organization, auditors and, in part, regulators (Sections
+14.5 and 18.3). It is written from the case and the fact sheet of record, separates fact from interpretation, and states
+what is unknown.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Summary | Three to five sentences for executives: what, impact, status | Yes | 14.5 |
+| Classification | Severity, category, attributes; changes during the incident and why | Yes | 4.3 |
+| Timeline | First access, detection, declaration, containment, eradication, recovery; with sources | Yes | 12.2 |
+| Scope | Hosts, accounts, data, suppliers and customers affected, with confidence | Yes | 12.4 |
+| Impact | Service disruption, data exposure, financial impact, people affected | Yes | 18.2 |
+| Response | Key decisions, who took them and on what information | Yes | 17.2 |
+| Notifications | Each notification with recipient, time and fact sheet version | If any | 18.3 |
+| Evidence | Reference to the evidence register | Yes | 14.2 |
+| Open questions | What could not be determined and why | Yes | 14.5 |
+| Measures | Time to detect, declare, contain and recover, as defined in the measure register | Yes | 22.1 |
+
+: Incident report
+
+**Example entry.** "Open question: whether a fourth instance, terminated by autoscaling six days before detection, was
+accessed. Its disk no longer exists; flow logs show no connections to the adversary's addresses but cannot exclude use
+of
+the role through the metadata service" (Section 14.6).
+
+## B.5 Post-Incident Review
+
+The review explains how the incident became possible and why the response went as it did, and agrees actions (Chapter
+19). It uses the same format as reliability reviews, is blameless, names roles rather than people and has a privileged
+version where counsel requires one.
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Facilitator | Trained facilitator not involved in the response; second facilitator check | Yes | 19.1 |
+| Narrative | What happened, from the perspectives of those involved, with what they knew at each point | Yes | 19.1 |
+| Contributing factors | Conditions in technology, process and organization that made the incident possible or worse | Yes | 19.2 |
+| What went well | Practices that limited impact and should be kept | Yes | 19.1 |
+| Actions | Each action with owner, backlog item, due date and how completion will be verified | Yes | 19.3 |
+| Techniques replayed | Adversary techniques to replay in the next purple team | If L1 or L2 | 19.3, 20.2 |
+| Sharing | Open summary for staff; extract for sector sharing at the right TLP | If relevant | 19.4 |
+| Follow-up date | When the actions are reviewed | Yes | 19.3 |
+
+: Post-incident review
+
+**Example entry.** "Contributing factor: the assistant retrieved product reviews, which any customer can write, into the
+same context as its instructions; the change that added reviews was not assessed as a new trust boundary" (Section
+19.6).
