@@ -15,6 +15,7 @@ chapters:
   - chapters/ch12-triage-investigation-case-management.qmd
   - chapters/ch13-automation-orchestration.qmd
   - chapters/ch14-digital-forensics.qmd
+  - chapters/ch15-containment-eradication-recovery.qmd
 back: []
 appendices: []
 references: []

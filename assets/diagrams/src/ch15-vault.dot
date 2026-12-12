@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ d [label="05:40 databases\ndeleted"];
+ c [label="06:20 session and\naccounts revoked\nlevel 1"];
+ v [label="07:50 custodians\napprove vault access"];
+ cr [class="focal", label="09:55 clean room built\nrestore 02:00 copy,\nreconcile ~1,100 orders"];
+ t [label="17:00 internal test\n18:30 one region"];
+ o [label="19:30 national\nreopening"];
+ d -> c -> v -> cr -> t -> o;
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ p [label="Priorities\nminimum viable company\nand dependencies"];
+ rp [label="Clean restore point\nscanned, counted"];
+ env [class="focal", label="Restore into trusted or\nisolated environment"];
+ rec [label="Reconcile data\nevent streams, payments"];
+ st [label="Staged reconnection\ninternal, pilot, all"];
+ v [label="Verify\ncriteria, monitoring, hunts"];
+ p -> rp -> env -> rec -> st -> v;
+}
