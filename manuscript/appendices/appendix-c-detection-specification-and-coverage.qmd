@@ -1,0 +1,119 @@
+# Appendix C — Detection Specification and Coverage
+
+This appendix gives the three working artefacts of detection engineering that the chapters refer to: a detection
+specification, stored with each detection in the repository (C.1); a coverage template that grades each priority
+technique and abuse pattern by quality level (C.2); and a table of the data sources that each kind of technique needs,
+used to plan telemetry from detection requirements rather than from what is easy to collect (C.3). C.4 lists the
+measures each detection reports about itself. The structure follows the Alerting and Detection Strategy framework and
+the coverage quality levels of Chapter 6; field names are examples and should match the organization's repository
+schema.
+
+## C.1 Detection Specification
+
+Each detection is a file in version control with its logic, its tests and this specification, in a structured format
+that tools can read, so that coverage reports, analyst guidance and dependency checks are generated from the same source
+(Sections 6.1 and 6.2).
+
+| Field | Content | Required | Section |
+| :--- | :--- | :--- | :--- |
+| Identifier and name | Stable identifier; short name stating the behaviour detected | Yes | 6.1 |
+| Goal | The adversary behaviour or abuse the detection is meant to find, in one sentence | Yes | 6.1 |
+| Mapping | ATT&CK technique or sub-technique; threat profile scenario or business abuse pattern | Yes | 6.4 |
+| Requirement source | Threat profile, intelligence report, incident, hunt or exercise that asked for it | Yes | 6.1 |
+| Data sources | Log sources and fields used, with the schema; minimum retention the detection assumes | Yes | 5.1, 5.2 |
+| Strategy | How the logic identifies the behaviour, in prose | Yes | 6.1 |
+| Logic | The rule, in Sigma where possible or the platform's native language | Yes | 6.2 |
+| Blind spots and assumptions | What the detection will not catch, and what must be true for it to work | Yes | 6.1 |
+| Expected benign activity | Known benign causes and the exclusions applied, each with an owner and expiry | Yes | 6.5 |
+| Severity and priority | Alert severity and its basis; risk contribution if it feeds risk-based alerting | Yes | 6.5 |
+| Triage guidance | Questions to answer, pivots, enrichment, related detections | Yes | 12.1 |
+| Response | Playbook to start; automated actions and their autonomy level | Yes | 13.3, 16.1 |
+| Tests | Sample events for unit tests; emulation test case for end-to-end validation | Yes | 6.3 |
+| Owner and status | Owning engineer or team; state such as monitoring, production or retiring | Yes | 6.1 |
+| Change history | Generated from version control | Yes | 6.2 |
+
+: Detection specification
+
+**Example entry.** "Blind spots: the detection relies on process creation events from the EDR agent and does not see
+memory scraping on legacy tills without the agent. It assumes that the allow-listed payment application path is not
+writable by store users" (Section 7.6).
+
+**Review questions.** A reviewer of a new or changed detection asks whether the goal is a behaviour rather than an
+indicator; whether the data sources are collected, parsed and retained as the detection assumes; whether the blind spots
+are honest; whether each exclusion has an owner and expiry; whether the tests fail when the logic is broken; and whether
+an analyst who has never seen the detection could triage its alert at night from the guidance alone (Section 6.2).
+
+## C.2 Coverage Template
+
+The coverage template records, for each priority technique and business abuse pattern of the threat profile, how well it
+is covered, and is regenerated from the detection repository and validation results rather than edited by hand (Section
+6.4). It reports visibility and detection separately because the remedies differ.
+
+| Level | Meaning | Evidence | Remedy |
+| :--- | :--- | :--- | :--- |
+| 0 No telemetry | The data needed to see the technique is not collected | Data source inventory | Telemetry work (Chapter 5) |
+| 1 Telemetry only | Data is collected, parsed and searchable; no detection | Validated log source; hunts possible | Detection engineering or hunting |
+| 2 Detection, not validated | A detection exists but has not been shown to fire end to end | Detection file | Validation (Section 6.3) |
+| 3 Validated | The detection fired on an emulation of the technique in the last validation cycle | Validation result | Precision measurement |
+| 4 Validated and precise | Validated, with measured precision above the threshold set for its severity | Validation and alert quality data | Maintain; revalidate |
+
+: Coverage quality levels
+
+| Technique or pattern | Scenario | Visibility | Detection level | Hunt | Prevention | Last validated |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| ID and name | Threat class from the profile | Data sources, validated yes or no | 0 to 4 | Last hunt and result | Preventive control, if any | Date and method |
+
+: Coverage template, one row per technique or abuse pattern
+
+**Example entry.** "T1003 OS Credential Dumping — ransomware precursors — EDR process and memory access events,
+validated
+— level 4, precision above the threshold for critical alerts over the last 90 days — included in the acquired estate
+hunts — credential protection enabled on servers — validated in the weekly breach and attack simulation" (Sections 6.6
+and 20.3).
+
+**Reporting.** Report the number of priority techniques and abuse patterns at each level, not a single percentage, and
+show the trend; a move from level 2 to level 3 is often worth more than a new level 2 detection (Section 6.4). Mark
+techniques that are prevented rather than detected, and techniques covered only by periodic hunting, explicitly.
+
+## C.3 Data Sources by Technique
+
+The table groups common techniques of the retail threat profile by the telemetry they require (Sections 3.3 and 5.1). It
+is a planning aid: the detection specifications state the exact fields.
+
+| Technique group | Examples | Primary data sources | Supporting sources | Chapters |
+| :--- | :--- | :--- | :--- | :--- |
+| Initial access through phishing | Malicious links, AiTM sign-in pages, attachments | Email gateway and mailbox events, identity provider sign-ins | Proxy and DNS, EDR | 8, 10 |
+| Exploitation of public services | File transfer, web and VPN vulnerabilities | Web server and application logs, WAF, EDR on the server | Network metadata, vulnerability data | 7, 10 |
+| Valid accounts and session theft | Token replay, infostealer cookies, MFA fatigue | Identity provider interactive and non-interactive sign-ins, token events | Device compliance, EDR | 8 |
+| Execution and living off the land | Script interpreters, remote management tools | EDR process creation and command lines | Application allow-listing logs | 7 |
+| Persistence | Scheduled tasks, services, new accounts, cloud keys | EDR, directory changes, cloud control-plane audit | Configuration baselines | 7, 8, 9 |
+| Credential access | Memory dumping, directory replication, secrets access | EDR memory access, directory and identity logs, secrets manager audit | Kubernetes audit | 7, 8, 9 |
+| Lateral movement | Remote services, administrative shares, jump servers | EDR network and logon events, directory authentication | Network flow and NSM metadata | 7, 10 |
+| Cloud control-plane abuse | Role assumption, policy change, snapshot sharing, mass deletion | Cloud audit logs from all accounts | Organization policy logs | 9 |
+| Data collection and exfiltration | Archives, bulk exports, transfers to hosting providers | EDR file events, SaaS and database data access logs, egress and DNS | Data lake, DLP | 9, 10 |
+| Impact | Encryption, backup deletion, retention change, service stop | EDR, backup platform audit, hypervisor management logs | Synthetic monitoring | 7, 15 |
+| Payment skimming | Script injection in checkout, POS memory scraping | CSP reports, build and dependency events, POS EDR or light sensor | Synthetic checkout | 7, 10, 16 |
+| Business abuse | Credential stuffing, gift card and refund fraud, loyalty theft | Customer identity events, application and fraud events, bot management | Payment provider events | 10 |
+| AI application abuse | Prompt injection, data extraction, tool misuse | AI gateway prompts, responses and tool calls, retrieval logs | Application logs | 10, 21 |
+
+: Data sources by technique group
+
+## C.4 Detection Health Measures
+
+Each detection reports measures about itself, collected automatically and reviewed in the detection engineering stand-up
+or monthly review (Sections 6.3 and 6.5).
+
+| Measure | Definition | Use |
+| :--- | :--- | :--- |
+| Alert volume | Alerts per day or week, with trend | Capacity; sudden changes signal breakage or attack |
+| Precision | True positives as a share of triaged alerts over a period | Tuning priority; level 4 threshold |
+| Time since last alert | Days since the detection last fired | Silent detections may be broken |
+| Last validation | Date and result of the last end-to-end validation | Coverage level |
+| Data source health | Whether the sources it depends on are flowing and parsed | Telemetry breakage |
+| Exclusions | Number of exclusions and how many are past expiry | Hidden blind spots |
+| Analyst feedback | Share of alerts marked unhelpful, with comments | Guidance and tuning |
+
+: Detection health measures
+
+A detection that has not fired, has not been validated and depends on a source that stopped flowing is a liability: it
+appears on the coverage map while protecting nothing. The weekly health report lists such detections first.

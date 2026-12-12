@@ -1,0 +1,174 @@
+# Appendix H — Glossary of Terms and Acronyms
+
+The glossary is **Table H.1**. Terms are listed alphabetically; the last column points to the section that defines or discusses each term. Terms that belong to the enterprise, solution or system level, such as capability, value stream, solution building block or bounded context, are defined in the glossaries of the *Enterprise Architecture Handbook* (Appendix H), the *Solutions Architecture Handbook* (Appendix K) and the *Software Architecture Handbook*. Terms of security architecture and secure software delivery are defined in the sibling security books.
+
+Where a framework, standard or regulation is named, the definition gives its role in this book, not a full summary; the edition used is listed in Appendix G and the References.
+
+| Term | Meaning | Defined in |
+| :--- | :--- | :--- |
+| Acquired estate | The systems, accounts and sites of an acquired company before they are brought onto the acquirer's standards, a recurring blind spot for detection and response. | 11.6 |
+| Acquirer (card) | The bank that processes card payments for a merchant and must be notified of a suspected card data compromise. | 16.3.3 |
+| Adversary emulation | Executing an adversary's documented techniques, in sequence and with intent, to test whether defences prevent, detect and respond to them. | 6.3.2 |
+| Adversary-in-the-middle (AiTM) phishing | Phishing that proxies a real sign-in page to steal the session token issued after multi-factor authentication. | 8.6 |
+| Alert | A notification raised by a detection that something may require analyst attention. | 6.5.1 |
+| Alert fatigue | Loss of attention and accuracy among analysts exposed to a high volume of low-value alerts. | 1.4.4 |
+| Allow list (detection) | A maintained list of known-good entities excluded from a detection, with an owner and an expiry. | 10.2.4 |
+| Anomaly detection | Detection of deviations from a learned baseline of normal behaviour, rather than of a known pattern. | 6.1.3 |
+| ATLAS | MITRE's knowledge base of adversary techniques against AI systems. | 10.5.1 |
+| ATT&CK | MITRE's knowledge base of adversary tactics and techniques, used to describe threats, plan detections and measure coverage. | 1.3.3 |
+| Attack surface | The set of exposed systems, identities and interfaces through which an attacker can act. | 5.1.4 |
+| Autonomy level | The degree to which an automated playbook may act on its own, from enrichment to autonomous containment. | 13.3.5 |
+| Backlog (detection) | The prioritized list of detections to build or improve, fed by the threat profile, incidents, hunts and exercises. | 6.1.2 |
+| Baseline (behaviour) | The normal pattern of an entity's activity against which anomalies are measured. | 1.6 |
+| Beaconing | Regular outbound connections from implanted malware to its command-and-control infrastructure. | 5.6 |
+| Blameless review | A review that examines how the system made an action reasonable at the time, rather than who is at fault. | 19.1 |
+| Bot management | Detection and mitigation of automated traffic, such as credential stuffing and scraping, at the web edge. | 10.4.1 |
+| Breach and attack simulation (BAS) | Automated, repeated execution of safe attack simulations to check that controls and detections keep working. | 20.3 |
+| Business email compromise (BEC) | Fraud in which an attacker uses or imitates a business email account to have money or data sent to them. | 10.3 |
+| Call-back | Verification of a request by calling the requester on a number already on record, not one given in the request. | 8.6 |
+| Canary (deployment) | A release to a small share of traffic first, whose signals can stop the rollout. | 6.7 |
+| Canary token | A decoy credential, file or record that raises an alert when used. | 8.5.4 |
+| Case | The record of an investigation in case management, holding the alerts, evidence, decisions and actions. | 12.3.2 |
+| Case management | The system and practice of recording, assigning and tracking investigations and incidents. | 12.3.1 |
+| Chain of custody | The record of who collected, held and transferred an item of evidence, and when. | 14.2.4 |
+| Clean room (recovery) | An isolated environment in which systems are rebuilt and verified before they return to production. | 15.3.5 |
+| Containment | Actions that stop an incident from spreading or causing further harm while keeping evidence and business options. | 9.5.2 |
+| Content security policy (CSP) | A browser mechanism that restricts the scripts and connections a page may use; its violation reports are a detection signal. | 16.3.5 |
+| Contributing factor | A condition that made an incident possible or worse, identified in a review instead of a single root cause. | 19.2 |
+| Coverage (detection) | The share of relevant techniques or scenarios for which a validated detection exists. | 6.4.3 |
+| Credential stuffing | Automated sign-in attempts with credentials leaked from other services. | 10.6 |
+| Crisis management team | The executive team that manages the business consequences of a severe incident, separate from technical response. | 17.1.2 |
+| Crown jewel | An asset whose compromise would cause the greatest harm to the organization. | 1.5.2 |
+| CSIRT | Computer security incident response team: a team that responds to incidents; also a national body that receives notifications under NIS2. | 2.1.2 |
+| Cyber Resilience Act (CRA) | EU Regulation 2024/2847, which requires manufacturers to report actively exploited vulnerabilities and severe incidents in products with digital elements. | 18.1.1 |
+| Cyber threat intelligence (CTI) | Analysed information about adversaries, their intent, capability and techniques, produced to support decisions. | 2.1.1 |
+| Data lake (security) | Low-cost storage of security telemetry for long retention, hunting and investigation, queried less often than the SIEM. | 5.4 |
+| Deception | Planting decoys, such as honeytokens or fake systems, that legitimate users never touch, so that any use signals an intruder. | 11.4.1 |
+| Decision paper | A short, pre-drafted brief for a recurring crisis decision, listing options, criteria and owners. | 17.2.5 |
+| Deconfliction | Checking whether observed activity is an authorized test before treating it as an attack. | 20.5.3 |
+| Deepfake | Synthetic audio, video or images that impersonate a real person. | 21.1.2 |
+| Detection as code | Managing detections as versioned, reviewed, tested and automatically deployed code. | 6.2.1 |
+| Detection engineering | The discipline of designing, building, testing, deploying and maintaining detections as a product. | 11.3.5 |
+| Detection specification | The documented design of a detection: purpose, technique, data, logic, triage, response and tests. | 6.1.4 |
+| Diamond model | An intrusion analysis model relating adversary, capability, infrastructure and victim. | 3.3.3 |
+| Digital forensics | The identification, preservation, collection, analysis and reporting of digital evidence. | 9.5.3 |
+| DMARC | Domain-based Message Authentication, Reporting and Conformance: an email standard that lets a domain owner publish how to treat spoofed mail. | 10.3.1 |
+| DORA | EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable to the reference retailer. | 18.1.1 |
+| Dwell time | The time from an intruder's first access to their discovery. | 1.1.5 |
+| Early warning (NIS2) | The first notification of a significant incident to the CSIRT or authority, due within 24 hours of awareness. | 3.1.4 |
+| ECSF | European Cybersecurity Skills Framework: ENISA's profiles of cybersecurity roles, used for role mapping and career paths. | 23.7 |
+| EDR | Endpoint detection and response: agent-based telemetry, detection and response actions on endpoints and servers. | 7.1 |
+| Egress control | Restricting and monitoring outbound connections from systems to approved destinations. | 10.2 |
+| Enrichment | Adding context, such as asset owner, user role or threat intelligence, to an alert or event. | 12.1.3 |
+| Eradication | Removing the adversary's access, persistence and tools from the environment. | 15.2 |
+| Escalation | Passing an alert or incident to a higher level of expertise or authority. | 9.2.3 |
+| Evidence register | The list of evidence items in an investigation, with their source, hash, location and custody. | 14.2.5 |
+| Exercise | A planned activity, such as a tabletop or simulation, that tests people, plans and tools against a scenario. | 19.5.3 |
+| Exfiltration | Unauthorized transfer of data out of the organization. | 9.2.5 |
+| Fact sheet of record | The single, versioned statement of established facts about an incident that all notifications and statements cite. | 18.3.1 |
+| False clearance | An automated or human verdict that closes a malicious alert as benign. | 13.4.5 |
+| False positive | An alert raised on benign activity. | 1.6 |
+| Flow logs | Records of network connections, without content, used to reconstruct communication in investigation. | 9.1.1 |
+| Gift card fraud | Abuse of gift card issuance, balance checks or refunds to extract value, a retail business abuse pattern. | 3.3.1 |
+| Hash (evidence) | A cryptographic digest recorded at collection to show that evidence has not changed. | 14.2.3 |
+| Honeytoken | A decoy credential, key or record whose use raises an alert. | 11.4.2 |
+| Hot, warm and cold storage | Tiers of telemetry storage trading query speed against cost and retention. | 4.5.3 |
+| Hunt hypothesis | A testable statement that a specific adversary behaviour may be present, which a threat hunt sets out to confirm or refute. | 11.1.2 |
+| Hybrid SOC | A security operations model that combines an in-house team with a managed provider for some hours or services. | 2.2.4 |
+| Identity threat detection and response (ITDR) | Detection and response focused on attacks against identity systems, sessions and credentials. | 8.6 |
+| IMDS | Instance metadata service: the cloud endpoint that provides credentials to workloads, a common target of server-side request forgery. | 9.2.1 |
+| Immutable storage | Storage in which objects cannot be changed or deleted until a retention period ends. | 5.5.2 |
+| Impossible travel | Sign-ins from locations too far apart for the time between them, a signal of credential misuse. | 8.2.4 |
+| Incident | An event that actually or potentially jeopardizes the confidentiality, integrity or availability of systems or data and requires response. | 1.4.3 |
+| Incident commander | The person who leads the response to an incident, coordinating work and decisions rather than doing the technical analysis. | 4.2.1 |
+| Incident report | The written account of an incident's facts, impact, response and lessons. | 18.1.1 |
+| Incident response plan | The document that sets out roles, severity levels, escalation, authority and communication for responding to incidents. | 4.1.2 |
+| Indicator of compromise (IOC) | An observable artefact, such as a hash, domain or address, associated with malicious activity. | 16.3.1 |
+| Indirect prompt injection | Instructions planted in content that an AI system retrieves, which the model then follows. | 10.5.3 |
+| Insider threat | Harm caused, deliberately or negligently, by a person with legitimate access. | 1.3.5 |
+| Intelligence requirement | A question that decision-makers need intelligence to answer; priority intelligence requirements guide collection. | 3.1 |
+| Isolation (host) | Cutting a host's network connections, except to the response tooling, to stop an intrusion while keeping evidence. | 15.1.2 |
+| Jump server | A hardened host through which administrators reach managed systems. | 17.6 |
+| Just-in-time (JIT) elevation | Granting privileged access only when needed, for a limited time, with approval and logging. | 9.2.3 |
+| Kill chain | A model of an intrusion as a sequence of stages, used to place detections at several points. | 1.3.2 |
+| Kill switch (AI feature) | A tested means of disabling an AI feature, or one of its capabilities, quickly during an incident. | 13.3.3 |
+| Lateral movement | Moving from one compromised system or account to others. | 7.2.4 |
+| Legal hold | An instruction to preserve data relevant to a legal matter, suspending normal deletion. | 5.5 |
+| Lessons learned | Findings from an incident or exercise that are turned into owned, tracked actions. | 19.4 |
+| Living off the land | Using legitimate tools and features already present in the environment to avoid detection. | 7.2.1 |
+| Log source | A system or service that produces telemetry ingested by the security platform. | 5.1 |
+| Managed detection and response (MDR) | A service in which a provider monitors, investigates and responds to threats on the customer's tools or its own. | 2.2.3 |
+| Mean time to contain | The average time from detection to containment; percentiles by severity are more informative. | 1.4.5 |
+| Memory acquisition | Capturing the contents of a system's memory for forensic analysis before shutdown or isolation changes it. | 14.3.2 |
+| Memory scraping | Malware that reads payment card data from the memory of point-of-sale processes. | 7.3.4 |
+| MFA fatigue | Repeated multi-factor push requests sent until a user approves one. | 17.2.4 |
+| Minimum viable company | The smallest set of systems and data needed to keep the business operating, restored first after a destructive attack. | 17.5.3 |
+| MSSP | Managed security service provider: a provider that operates security monitoring and devices for customers. | 2.2.2 |
+| NDR | Network detection and response: detection based on network traffic and flow analysis. | 5.2 |
+| Near miss | An event that could have become an incident but did not, recorded for learning. | 19.5 |
+| NIS2 | EU Directive 2022/2555 on a high common level of cybersecurity, including incident notification for essential and important entities. | 18.2.1 |
+| Normalization | Mapping events from different sources to a common schema so that detections and queries work across them. | 5.2 |
+| Notification clock | A legal or contractual deadline for notifying an authority, partner or person, starting from a defined trigger. | 18.1.3 |
+| OCSF | Open Cybersecurity Schema Framework: an open schema for normalizing security events. | 5.2 |
+| On-call | A rota of people who can be paged to respond outside normal hours. | 2.4.3 |
+| Out-of-band communication | Communication channels independent of the possibly compromised corporate systems, prepared for incidents. | 4.5.1 |
+| Packet capture | Recording full network packets for analysis; costly, so usually targeted. | 10.1.2 |
+| Paging | Alerting a person on call by a channel that demands acknowledgement, such as phone or a paging application. | 2.4.3 |
+| Parsing | Extracting fields from raw events so that they can be searched and used by detections. | 5.2.1 |
+| Payment card industry forensic investigator (PFI) | An investigator approved by the PCI Security Standards Council to investigate payment card compromises. | 14.7 |
+| Persistence | Mechanisms an adversary uses to keep access across reboots and credential changes. | 7.2.3 |
+| Phishing-resistant authentication | Authentication, such as FIDO2 passkeys, that cannot be relayed by a phishing site. | 1.1.5 |
+| Playbook | A documented response to a class of incident, setting out decisions, roles and steps. | 4.1.3 |
+| Point of sale (POS) | The till and its supporting systems in a store. | 14.4.3 |
+| Post-incident review | A structured, blameless analysis of an incident to understand contributing factors and agree actions. | 1.2.5 |
+| Precision (detection) | The share of a detection's alerts that are true positives. | 6.5.1 |
+| Preservation | Protecting evidence from change or loss, for example by snapshot, legal hold or retention lock. | 4.5.4 |
+| Purple team | Red and blue teams working together, technique by technique, to improve detection and response. | 20.2 |
+| Pyramid of pain | A model ranking indicators by how costly it is for an adversary to change them, from hashes to techniques. | 1.3.4 |
+| Ransomware | Malware or an operation that encrypts or steals data to extort payment. | 7.2.5 |
+| Readiness (forensic) | Preparation that ensures the evidence needed for an investigation will exist and can be collected. | 14.1.1 |
+| Recovery | Restoring systems and services to normal, verified operation after an incident. | 8.1.5 |
+| Recovery vault | An isolated, immutable store of backups that an attacker in the production environment cannot alter or delete. | 15.6 |
+| Red team | An authorized team that emulates a real adversary end to end, usually without the defenders' knowledge. | 19.5.3 |
+| Retainer (incident response) | A contract with an external incident response provider for guaranteed response times and pre-paid hours. | 4.4.1 |
+| Retention | How long telemetry or evidence is kept, by tier and source. | 2.4.5 |
+| Root cause | A misleading single-cause framing of an incident; reviews look for contributing factors instead. | 15.2.5 |
+| Runbook | Step-by-step technical instructions for one task, such as isolating a host, used within playbooks. | 4.1.3 |
+| Scorecard | A short set of measures, with targets and narrative, reported to executives on detection and response. | 22.3.2 |
+| Sector sharing community | A trusted group of organizations in one sector that share threat information, such as an ISAC. | 3.2.5 |
+| Security data pipeline | The components that collect, filter, transform and route telemetry to its destinations. | 5.3 |
+| Service account | A non-human account used by an application or automation, often over-privileged and rarely monitored. | 2.2.3 |
+| Service level (SOC) | A committed target for security operations, such as time to triage critical alerts. | 2.5.2 |
+| Session token theft | Stealing an authenticated session cookie or token to bypass sign-in and multi-factor authentication. | 8.3 |
+| Severity | The level assigned to an incident from its impact and urgency, which sets who is involved and how fast. | 4.3.1 |
+| Shared Signals Framework | OpenID specifications for exchanging security events, such as session revocation, between identity providers and applications. | 8.3.5 |
+| SIEM | Security information and event management: the platform that collects, correlates and alerts on security telemetry. | 5.4 |
+| Sigma | An open, vendor-neutral format for writing detection rules over log data. | 6.2.2 |
+| Snapshot | A point-in-time copy of a disk or volume, used to preserve cloud workload evidence. | 4.5.3 |
+| SOAR | Security orchestration, automation and response: tooling that runs playbooks across security and IT systems. | 13.1.1 |
+| SOC | Security operations centre: the function that monitors, detects, investigates and responds to security events. | 2.1 |
+| SOC-CMM | A capability and maturity model for security operations centres, used for self-assessment. | 2.1.2 |
+| Software bill of materials (SBOM) | A list of the components in a piece of software, used during incidents to find what is affected. | 7.4.5 |
+| SSRF | Server-side request forgery: making a server send requests to destinations the attacker chooses, such as a metadata service. | 14.6 |
+| STIX and TAXII | OASIS standards for representing threat intelligence (STIX) and exchanging it (TAXII). | 3.2.4 |
+| Supply chain compromise | An attack through a supplier, service provider or software dependency. | 16.5 |
+| Synthetic event | A known, harmless event generated on purpose to check that telemetry flows and detections fire. | 1.6 |
+| Tabletop exercise | A discussion-based exercise in which participants talk through their response to a scenario. | 20.1 |
+| Telemetry | Logs, events and other signals that systems produce and that detection and investigation use. | 1.4.2 |
+| Threat hunting | A proactive, hypothesis-driven search for adversary activity that detections have not found. | 11.1.1 |
+| Threat profile | The organization's prioritized set of relevant adversaries, threat classes and techniques. | 3.3 |
+| TIBER-EU | The European framework for threat-intelligence-based ethical red teaming. | 20.4 |
+| Timeline | The ordered reconstruction of events in an incident, from first access to recovery. | 12.2.2 |
+| TLP | Traffic Light Protocol: FIRST's labels for how widely shared information may be passed on. | 3.2.4 |
+| Tokenization | Replacing payment card numbers with tokens so that systems outside the payment provider never hold card data. | 1.1.5 |
+| Triage | The first assessment of an alert to decide whether it is benign, needs investigation or is an incident. | 12.1.1 |
+| True positive | An alert raised on activity that is actually malicious or matches the detection's intent. | 1.5.3 |
+| Tuning | Adjusting a detection's logic, thresholds or exclusions to improve its precision without losing recall. | 6.5.2 |
+| UEBA | User and entity behaviour analytics: detection based on baselines of user and entity behaviour. | 5.4.1 |
+| Use case (detection) | A described scenario that a detection or group of detections addresses. | 6.4.2 |
+| Validation (detection) | Testing that a detection fires on the behaviour it targets, for example by emulation. | 6.3.3 |
+| Web shell | A script planted on a web server that gives an attacker remote command execution. | 7.2.3 |
+| Worked example | The end-of-chapter account of the reference retailer applying the chapter's practices, including what went wrong. | 1.6 |
+| XDR | Extended detection and response: a platform that combines telemetry and response across endpoint, identity, email, cloud and network. | 7.5 |
+
+: Glossary of terms and acronyms

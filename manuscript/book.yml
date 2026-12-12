@@ -29,5 +29,14 @@ chapters:
   - chapters/ch23-evolving-capability.qmd
 back:
   - back-matter/conclusions.qmd
-appendices: []
-references: []
+appendices:
+  - appendices/appendix-a-worked-incidents.qmd
+  - appendices/appendix-b-playbook-and-runbook-templates.qmd
+  - appendices/appendix-c-detection-specification-and-coverage.qmd
+  - appendices/appendix-d-readiness-and-post-incident-checklists.qmd
+  - appendices/appendix-e-regulatory-notification-matrix.qmd
+  - appendices/appendix-f-decision-catalog.qmd
+  - appendices/appendix-g-standards-frameworks-and-regulations.qmd
+  - appendices/appendix-h-glossary.qmd
+references:
+  - back-matter/references.qmd
