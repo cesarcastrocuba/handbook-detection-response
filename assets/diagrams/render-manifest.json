@@ -404,6 +404,26 @@
       "png_sha256": "223be39fc2b03ccdc7f94aaecf4105279705e35c14ebb362bcac94c181ad7c77",
       "source_sha256": "0add329f56df4d41df7d720a44cb660d7ebfda220cdf68e6b2587f5dfa2521ee",
       "styled_source_sha256": "769f98187f191bc5d19054512c2c316ce165be9518f00f583ac4b68a5b527a92"
+    },
+    "ch21-attacks": {
+      "png_sha256": "650d7cf03219259195b2c59c9fee4c5e968e73ed4dca460089e682dbf07d973f",
+      "source_sha256": "b07c9dd61e1747559c50939a9675ea2cddb331f6099ed65b4db25e7eefef181d",
+      "styled_source_sha256": "66ecbbab2c757fff48e8217acfea29d60b8ca5bf66bb5525b9035ac09e9e365c"
+    },
+    "ch21-deepfake": {
+      "png_sha256": "4c0d84efac4a7bbf51131a6e7858e7a433d29bfa9a2da0f6967c5f59fb421234",
+      "source_sha256": "4f5c5f1a7b57321ea20ba2af26bc00945c8db03881592bac11e56d1e756eda8f",
+      "styled_source_sha256": "ddcf2daf32239766d3b314a579a6990c03202ca73f4094a3a7145512888b85c0"
+    },
+    "ch21-incident": {
+      "png_sha256": "c53cfae175e7a08cedd099a9d239db0a09253d98387b633ba8c2bf477119072e",
+      "source_sha256": "5f06736f09a73a700326a58e93d0db573d87b5e3bca03f037ad97870bfc81bdc",
+      "styled_source_sha256": "e8f8fb5ce4c8d9644ff3db2105bbf917a5107156baad84f2844eba768ff524e9"
+    },
+    "ch21-monitoring": {
+      "png_sha256": "525a772a3f5ec0f0eb7ccbb123cc8a525c45f00016d7f7a6068a8fd42d012b99",
+      "source_sha256": "f1b6bed68f4b28122d2e390c0fbcad8ffa601095cd9ba1b0ebb3e9baa832a894",
+      "styled_source_sha256": "81fd0f8c83d0798de77f959a38d5471e643337a542b9d950287566d74585285b"
     }
   },
   "style": {
