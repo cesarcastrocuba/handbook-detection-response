@@ -1,0 +1,6 @@
+digraph G {
+ rankdir=LR;
+ dir [class="focal", label="Direction\npriority intelligence\nrequirements"];
+ col [label="Collection"]; proc [label="Processing"]; ana [label="Analysis"]; dis [label="Dissemination"]; fb [label="Feedback\nfrom consumers"];
+ dir -> col -> proc -> ana -> dis -> fb; fb -> dir [style=dashed];
+}

@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; isac csirt com}
+ org [class="focal", label="Intelligence platform\nnormalize, score, expire"];
+ int [label="Internal sources\nincidents, fraud, blocked attacks"];
+ isac [label="Sector sharing\ncommunity"]; csirt [label="National CSIRT"]; com [label="Commercial and\nopen sources"];
+ out [label="SIEM, endpoint, email\nand web controls"];
+ int -> org; isac -> org [dir=both, label=" TLP"]; csirt -> org; com -> org; org -> out;
+}

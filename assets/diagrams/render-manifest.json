@@ -44,6 +44,26 @@
       "png_sha256": "ee8edd40014e1f1f37c2a629867816a9f0b476f4bb999215477ff8d2b32b3f08",
       "source_sha256": "557bb33fc65f3b0bd226b14b3546180765bfd1b2ba7033c26fdb98d184026234",
       "styled_source_sha256": "5633ffb8c93860612f7294761a164b70cfe8b3f6ebd5467daca2cd5162b0e695"
+    },
+    "ch03-cycle": {
+      "png_sha256": "3a1123e1fa865dbebaac8ef7ae3c116c3d6eb742afda7c966e1ef80a62abdb91",
+      "source_sha256": "3026b4986f961e2f81cf13f3604b62446e0cd6a61aa14d7bea11486329daf121",
+      "styled_source_sha256": "b52e6185f0fc17e20d93aa1262ef333009e8b5451cb0d7f025b2f3728a65a864"
+    },
+    "ch03-pos-campaign": {
+      "png_sha256": "7069dfda84336d78beed7a4891693e3ed0c3afde350150372c7962a33972c787",
+      "source_sha256": "469edc2749930008b6b2163ad909c9ae090c2019ba07dada521b46ca97e58c61",
+      "styled_source_sha256": "2d343f6c6a25b0a8068ecce33feae83642b67ee86e6288ea9d1af27ec3b313a5"
+    },
+    "ch03-profile": {
+      "png_sha256": "0e6e0eefdcfe54d958f4b5ef46dc998f741bd2d1f961e37109a4173b601e5925",
+      "source_sha256": "497499fd81d535b3c4cdb6da423702aef2231fda6d84badf8a4d0ac510d02e63",
+      "styled_source_sha256": "e45f634eab0d29a65a02ae2fb9961aa08a41ecbbe6ad51b581128b5617770bf4"
+    },
+    "ch03-sharing": {
+      "png_sha256": "cd87890a84abb52e07cbf56e2533ab86ef215aad2a7a2821202bd319fbf406b2",
+      "source_sha256": "4406755b65613832947cb91358463ebd58b89828740652c96f1202421ccba314",
+      "styled_source_sha256": "cb9f224e1ec8984928fe819f195869f45a8c8e3362b57292a8d06487619033a5"
     }
   },
   "style": {

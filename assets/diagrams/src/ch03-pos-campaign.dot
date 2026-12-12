@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ rep [label="Sector report\nTLP:AMBER, 31 indicators"];
+ ass [class="focal", label="Assessment in 4 hours\n7 techniques, 4 undetected"];
+ hunt [label="Hunt over 90 days\nof store telemetry"];
+ det [label="4 behavioural detections\nemulated, deployed in 2 days"];
+ ctl [label="Remote tool removed\nsupplier access revoked"];
+ blk [label="High-confidence indicators\nblocked at gateways"];
+ rep -> ass; ass -> hunt; ass -> det; ass -> blk; hunt -> ctl;
+}
