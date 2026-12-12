@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ al [label="Alert\nwith detection docs"];
+ enr [label="Enrichment\nasset, identity, history"];
+ q [class="focal", label="Six triage questions\nincl. before and after"];
+ fp [label="False or benign\ntrue positive"]; inv [label="Investigation"]; inc [label="Incident declared"];
+ al -> enr -> q; q -> fp; q -> inv; q -> inc;
+}

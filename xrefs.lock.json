@@ -42,6 +42,11 @@
       "title": "20.3 Team Structures at Enterprise Scale",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-team-structures"
     },
+    "SA:12.4": {
+      "number": "12.4",
+      "title": "12.4 Availability, Recovery and Continuity",
+      "url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/manuscript/chapters/ch12-infrastructure-and-cloud-architecture.html#sec_12_4"
+    },
     "SA:13.2": {
       "number": "13.2",
       "title": "13.2 Identity and Authentication",

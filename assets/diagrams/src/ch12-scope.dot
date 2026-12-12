@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ inc [class="focal", label="Incident scope"];
+ entry [label="Entry point"]; sys [label="Systems"]; ids [label="Identities\nhuman and non-human"]; data [label="Data accessed,\nstaged, exfiltrated"]; time [label="Time window"]; pers [label="Persistence\nand tools"];
+ inc -> entry; inc -> sys; inc -> ids; inc -> data; inc -> time; inc -> pers;
+ sys -> ids [dir=both, style=dashed]; ids -> data [style=dashed];
+}

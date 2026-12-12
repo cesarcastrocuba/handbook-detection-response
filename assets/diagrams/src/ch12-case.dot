@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ c [class="focal", label="Case\nseverity, category, owner, status"];
+ {rank=same; tl hyp ev dec}
+ tl [label="Timeline\nevents with sources"]; hyp [label="Hypotheses\nand findings"]; ev [label="Evidence\nqueries, artefacts"]; dec [label="Decisions\nrationale, who"];
+ {rank=same; task notif close}
+ task [label="Tasks"]; notif [label="Notification\nassessment"]; close [label="Closure\nroot cause, lessons"];
+ c -> tl; c -> hyp; c -> ev; c -> dec; c -> task; c -> notif; c -> close;
+}
