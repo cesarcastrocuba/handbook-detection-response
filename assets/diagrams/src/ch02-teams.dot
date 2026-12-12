@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ subgraph cluster_a { label="Tiered queues"; t1 [label="Tier 1 triage"]; t2 [label="Tier 2 investigation"]; t3 [label="Tier 3 incidents"]; t1 -> t2 -> t3; }
+ subgraph cluster_b { label="Engineering-led teams"; ops [class="focal", label="Detection and response\noperations"]; eng [label="Detection engineering\n(enabling)"]; plat [label="Telemetry platform\n(as a service)"]; spec [label="Specialist forensics\n(complicated subsystem)"];
+  eng -> ops [style=dashed, label=" coach"]; plat -> ops [label=" service"]; spec -> ops [style=dashed]; }
+ t3 -> ops [style=invis];
+}

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=TB;
+ cat [class="focal", label="Service catalogue\nowner, hours, service levels"];
+ ev [label="Event management\nmonitoring, triage"];
+ inc [label="Incident management\ncoordination, forensics"];
+ vul [label="Vulnerability\ncoordination"];
+ sit [label="Situational awareness\nthreat intelligence"];
+ kt [label="Knowledge transfer\ntraining, exercises"];
+ cat -> ev; cat -> inc; cat -> vul; cat -> sit; cat -> kt;
+}
