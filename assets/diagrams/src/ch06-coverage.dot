@@ -1,0 +1,5 @@
+digraph G {
+ rankdir=LR;
+ l0 [label="No telemetry"]; l1 [label="Telemetry,\nno detection"]; l2 [label="Detection,\nnot validated"]; l3 [label="Validated\nend to end"]; l4 [class="focal", label="Validated with\nmeasured precision"];
+ l0 -> l1 [label=" telemetry work"]; l1 -> l2 [label=" engineering"]; l2 -> l3 [label=" emulation"]; l3 -> l4 [label=" tuning"];
+}

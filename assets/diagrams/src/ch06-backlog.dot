@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; tp ab}
+ tp [label="42 priority techniques"]; ab [label="9 business abuse patterns"];
+ rank [class="focal", label="Ranked backlog\nby scenarios affected and\nposition in the intrusion"];
+ build [label="ADS design, repository,\nunit tests, lab emulation"];
+ res [label="12 months: 31 of 42 techniques,\n6 of 9 abuse patterns validated;\nalerts 4,200 -> 900 a day"];
+ tp -> rank; ab -> rank; rank -> build -> res;
+}

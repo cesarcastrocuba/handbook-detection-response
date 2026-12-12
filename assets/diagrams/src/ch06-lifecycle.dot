@@ -1,0 +1,6 @@
+digraph G {
+ rankdir=LR;
+ req [label="Requirement\nbacklog"]; res [label="Research"]; des [label="Design\nADS document"]; build [label="Build\nin repository"];
+ test [class="focal", label="Test\nunit + emulation"]; dep [label="Deploy\nmonitoring mode first"]; op [label="Operate\nmeasure precision"]; tune [label="Tune"]; ret [label="Retire"];
+ req -> res -> des -> build -> test -> dep -> op -> tune; tune -> test [style=dashed]; op -> ret [style=dashed];
+}

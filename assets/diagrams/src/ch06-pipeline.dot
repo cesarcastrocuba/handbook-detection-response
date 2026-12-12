@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pr [label="Pull request\nSigma or native rule\n+ metadata"];
+ rev [label="Peer review\nlogic, exclusions, docs"];
+ ci [class="focal", label="Pipeline checks\nsyntax, unit tests,\ndata sources, conversion"];
+ mon [label="Monitoring mode\n7 days"];
+ prod [label="Alerting in SIEM"];
+ pr -> rev -> ci -> mon -> prod; prod -> pr [style=dashed, label=" feedback"];
+}
