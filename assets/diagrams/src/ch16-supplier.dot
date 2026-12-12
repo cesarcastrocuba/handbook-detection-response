@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ s [class="focal", label="Supplier incident"];
+ {rank=same; ac sw dt}
+ ac [label="Access\nremote access, accounts"]; sw [label="Software\npackages, updates, builds"]; dt [label="Data held\nservice provider breach"];
+ s -> ac; s -> sw; s -> dt;
+ a1 [label="Revoke via supplier\ngateway in one action"]; s1 [label="SBOM query and\nwhat the code did"]; d1 [label="Questionnaire and\nnotification assessment"];
+ ac -> a1; sw -> s1; dt -> d1;
+}

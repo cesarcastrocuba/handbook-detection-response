@@ -16,6 +16,7 @@ chapters:
   - chapters/ch13-automation-orchestration.qmd
   - chapters/ch14-digital-forensics.qmd
   - chapters/ch15-containment-eradication-recovery.qmd
+  - chapters/ch16-incident-playbooks.qmd
 back: []
 appendices: []
 references: []
