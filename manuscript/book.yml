@@ -19,6 +19,7 @@ chapters:
   - chapters/ch16-incident-playbooks.qmd
   - chapters/ch17-crisis-management-communication.qmd
   - chapters/ch18-regulatory-notification.qmd
+  - chapters/ch19-post-incident-learning.qmd
 back: []
 appendices: []
 references: []

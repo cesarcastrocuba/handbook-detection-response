@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; pr de rs og}
+ pr [label="Prevention\nmissing or weak control"]; de [label="Detection\ngap or delay"]; rs [label="Response\nslow escalation,\ncontainment"]; og [label="Organization\nownership, priorities,\nchange review"];
+ i [class="focal", label="Incident and its impact"];
+ pr -> i; de -> i; rs -> i; og -> i;
+ adv [label="Adversary's choices\nexploit the conditions"];
+ adv -> i [style=dashed];
+}
