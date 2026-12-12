@@ -22,6 +22,7 @@ chapters:
   - chapters/ch19-post-incident-learning.qmd
   - chapters/ch20-exercises-adversary-emulation.qmd
   - chapters/ch21-detection-response-ai.qmd
+  - chapters/ch22-measuring-detection-response.qmd
 back: []
 appendices: []
 references: []

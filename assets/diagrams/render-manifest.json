@@ -424,6 +424,26 @@
       "png_sha256": "525a772a3f5ec0f0eb7ccbb123cc8a525c45f00016d7f7a6068a8fd42d012b99",
       "source_sha256": "f1b6bed68f4b28122d2e390c0fbcad8ffa601095cd9ba1b0ebb3e9baa832a894",
       "styled_source_sha256": "81fd0f8c83d0798de77f959a38d5471e643337a542b9d950287566d74585285b"
+    },
+    "ch22-audiences": {
+      "png_sha256": "4536ed824ecab391a9eb938b815c9b2bf9383962b80ecc2de95d735ed95c2c53",
+      "source_sha256": "e49411b038bbc60e83da076eed27c40e034fea30e3d5e245c7d03fa17f9cdba5",
+      "styled_source_sha256": "7a2032c1335160ec5ddc14f3bc9a8ca5c8ee6f33c11ad60c550861057aa7dec0"
+    },
+    "ch22-maturity": {
+      "png_sha256": "80568008c997babc3502f01e2c6735c826a8a3a87d8abd0dd9e135076a4d7ddb",
+      "source_sha256": "23a86a7e51a389f37dae01ca68eff6d80bfad7c669c5a013196ef2a273132a61",
+      "styled_source_sha256": "8c17368925c6228489a574d6dc2949ea13f5271639a9277733bda9b64ed526b1"
+    },
+    "ch22-scorecard": {
+      "png_sha256": "8021047f27a8a81aa257a278b2f5e045c14371fe162664e9068aeacb0ccc2420",
+      "source_sha256": "36a4ca4cb96aea654283b00037023449660d352013bc4f4e9565d4214a27e504",
+      "styled_source_sha256": "e7b9943172d26c1dd47c351b0f9a81babbf94a84dbf5f918c7cab90ab0c8ff26"
+    },
+    "ch22-time": {
+      "png_sha256": "0b5820defd22e884187646a436804c8c24626d2cf6859c1bbc0877f589992ddf",
+      "source_sha256": "b737ee14dfaf03e07ab2a98233556c6d7de4c8dfcc312c327e6866d72fd827a6",
+      "styled_source_sha256": "f82692f31687b2c0b6ebc53d393e2f2c534fc293485c8e8c355b93655d5dbdea"
     }
   },
   "style": {

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ o [label="Outcomes\ntime to contain, internal\ndetection, incidents"];
+ c [class="focal", label="Capability\ntechnique coverage, crown-jewel\ntelemetry, exercise findings"];
+ h [label="Health\nprecision, triage service level,\nescalation quality, attrition"];
+ n [shape=note, label="Target, status, 12-month trend\nand a 150-word narrative"];
+ o -> c -> h; n -> c [style=dashed, dir=none];
+}

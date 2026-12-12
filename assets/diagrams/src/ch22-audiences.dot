@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ b [label="Board\n5 measures with key risk\nindicators, quarterly"];
+ x [class="focal", label="Executive committee\none-page scorecard, monthly"];
+ l [label="Security leadership\nregister of 24 measures, monthly"];
+ t [label="Operations team\ndashboards, continuous"];
+ t -> l -> x -> b;
+}

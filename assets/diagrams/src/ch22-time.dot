@@ -1,0 +1,5 @@
+digraph G {
+ rankdir=LR;
+ a [label="First adversary\nactivity"]; d [label="Detection\nalert"]; t [label="Triage"]; e [label="Escalation\nincident declared"]; c [class="focal", label="Containment\nall known access\npaths removed"]; r [label="Recovery"];
+ a -> d [label="dwell time"]; d -> t; t -> e; e -> c [label="time to contain"]; c -> r;
+}

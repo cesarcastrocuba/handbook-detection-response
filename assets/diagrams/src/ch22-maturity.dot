@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cur [label="Current profile\nSOC-CMM, SIM3,\nCSF 2.0"];
+ tgt [class="focal", label="Target profile\nset by threat profile\nand business needs"];
+ gap [label="Gaps in two or\nthree domains"];
+ rm [label="Roadmap items\neach tied to an\noutcome measure"];
+ cur -> gap; tgt -> gap; gap -> rm;
+ rm -> cur [style=dashed, label="reassess yearly"];
+}
