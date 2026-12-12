@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; tp sc mg rf bc}
+ tp [label="Threat profile"]; sc [label="Scorecard trends"]; mg [label="Maturity gaps"]; rf [label="Recurring incident\nfactors"]; bc [label="Business and\ncontract changes"];
+ r [class="focal", label="Roadmap\nthemes, initiatives,\nowners, quarters"];
+ m [label="Judged by outcome\nmeasures, not milestones"];
+ tp -> r; sc -> r; mg -> r; rf -> r; bc -> r; r -> m; m -> sc [style=dashed];
+}

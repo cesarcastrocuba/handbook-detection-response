@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ b [label="Baseline\nMSSP nights, email\nnotices, ~9 h to act"];
+ p1 [label="Months 1-3\ncatalogue, team 9 -> 14,\ndetections as code"];
+ p2 [class="focal", label="Months 4-6\nMDR onboarded,\n8 weeks parallel run"];
+ p3 [label="Months 7-9\nold provider exited"];
+ y [label="Years 2-3\nnight containment ~40 min,\nmodel kept"];
+ b -> p1 -> p2 -> p3 -> y;
+}
