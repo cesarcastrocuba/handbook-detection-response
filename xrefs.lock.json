@@ -24,6 +24,11 @@
       "title": "15.6 Operational Resilience and Continuity",
       "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch15-enterprise-security-architecture-and-risk.html#sec-operational-resilience"
     },
+    "EA:20.3": {
+      "number": "20.3",
+      "title": "20.3 Team Structures at Enterprise Scale",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/manuscript/chapters/ch20-operating-model-and-organization-design.html#sec-team-structures"
+    },
     "SA:13.7": {
       "number": "13.7",
       "title": "13.7 Detection, Response and Audit",

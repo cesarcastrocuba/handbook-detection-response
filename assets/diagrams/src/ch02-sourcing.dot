@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ inh [label="In-house\ncontext and control"];
+ hyb [class="focal", label="Hybrid\ninternal core +\nprovider coverage"];
+ man [label="Managed\nMSSP or MDR"];
+ inh -> hyb [dir=both, label=" services, hours"]; hyb -> man [dir=both, label=" services, hours"];
+}

@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; day mdr}
+ tel [label="Retailer platforms\nendpoint, identity, cloud telemetry"];
+ day [label="Internal day shifts\ntriage, tuning"];
+ mdr [label="MDR provider at night\npre-authorized containment"];
+ cases [class="focal", label="One case system\none severity scale"];
+ oncall [label="Internal on-call\nincident commander"];
+ eng [label="Detection engineering\nand threat intelligence"];
+ tel -> day; tel -> mdr; day -> cases; mdr -> cases; mdr -> oncall [label=" phone escalation"]; eng -> tel [label=" detections"];
+}

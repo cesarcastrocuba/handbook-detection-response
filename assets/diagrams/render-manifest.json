@@ -24,6 +24,26 @@
       "png_sha256": "a16cf8231edf42a5c0084491ebbd26f9fde4de8acb32b29514a3db99cdf45aca",
       "source_sha256": "0aab323b99e76adfed51d064a55aa7a55d4e6a221508e1b47c060c17df2a26f5",
       "styled_source_sha256": "92288637063933168adbb8e81f4dbb786d904a892a323159699cc8193c6ccc8a"
+    },
+    "ch02-hybrid": {
+      "png_sha256": "72281ad200408d31723a5da5f7ef37066e617c1afa4db0852c1892cdab64c1a6",
+      "source_sha256": "8752f9d472a7fcb29afee72c3e39e10b83172a2535fcc30bc1c232f6defeb4f8",
+      "styled_source_sha256": "384b3ae9411782ee6e772a1af6082a4431562031316b52c256758146da12ec91"
+    },
+    "ch02-services": {
+      "png_sha256": "6f73a54e538f9a7fa8c5a9013b890b6e4dfac0de647541a90c72c46fa4987c2b",
+      "source_sha256": "578ccc62915e264d5d3a061520149fdadbb3378c6fe8493f303db28ce208d6dc",
+      "styled_source_sha256": "e73803d34ea84f0cf0b93b3f71fa1fa61bdcc662c478de106615050e293a2a96"
+    },
+    "ch02-sourcing": {
+      "png_sha256": "f2a08df9e773d2175413a3d4421d731f92855178fc95ffb95538de861cb30766",
+      "source_sha256": "17fe4f7e3668248ee7da11b781f9f8b7b6fe0700878aef252a0b7177ae33dec5",
+      "styled_source_sha256": "b2311d01009b300c89aeda4c163d6afd223220cd25695d725279e03cdde7f378"
+    },
+    "ch02-teams": {
+      "png_sha256": "ee8edd40014e1f1f37c2a629867816a9f0b476f4bb999215477ff8d2b32b3f08",
+      "source_sha256": "557bb33fc65f3b0bd226b14b3546180765bfd1b2ba7033c26fdb98d184026234",
+      "styled_source_sha256": "5633ffb8c93860612f7294761a164b70cfe8b3f6ebd5467daca2cd5162b0e695"
     }
   },
   "style": {
