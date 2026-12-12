@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ a [label="10:15 alert\ninstance credentials\nused externally"];
+ rv [label="Revoke sessions\ndeny policy"];
+ c [class="focal", label="Collect from 3 instances\nmemory, snapshots, logs\n26 minutes"];
+ iso [label="Isolate\ninstances"];
+ f [label="Findings: 1 instance abused,\n214 objects, ~1,300 supplier\ncontacts, 9-day window"];
+ g [label="Gap: 4th instance\nterminated 6 days earlier"];
+ a -> rv -> c -> iso -> f; g -> f [style=dashed];
+}

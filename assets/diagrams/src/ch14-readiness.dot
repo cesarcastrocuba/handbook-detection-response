@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ sc [label="Likely incidents\nthreat profile"];
+ q [class="focal", label="Forensic questions\nwhat was accessed,\nwhich account, when"];
+ {rank=same; ev tl pp}
+ ev [label="Evidence sources\nand retention"]; tl [label="Collection tools\nand access"]; pp [label="People, retainer,\naccredited examiners"];
+ lg [label="Legal and privacy\nframework"];
+ t [label="Quarterly tests\nand exercises"];
+ sc -> q; q -> ev; q -> tl; q -> pp; lg -> q [style=dashed];
+ ev -> t; tl -> t; pp -> t; t -> q [style=dashed, label="gaps"];
+}

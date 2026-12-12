@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ p [label="1. Protect from deletion\ntermination protection,\ndetach from autoscaling"];
+ m [class="focal", label="2. Capture memory\nthrough the agent"];
+ s [label="3. Snapshot volumes\ncopy to forensic account"];
+ l [label="4. Export audit, data access\nand flow logs with hashes"];
+ i [label="5. Isolate\nsecurity group to forensic only"];
+ p -> m -> s -> l -> i;
+ r [label="Revoke credentials\nany time: no evidence lost"];
+ r -> i [style=dashed];
+}

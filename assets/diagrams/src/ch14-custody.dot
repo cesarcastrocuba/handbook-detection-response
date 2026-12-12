@@ -1,0 +1,7 @@
+digraph G {
+ rankdir=LR;
+ id [label="Identify"]; co [label="Collect or\nacquire"]; h [label="Hash\nSHA-256"]; st [class="focal", label="Evidence store\nisolated, retention locks"]; an [label="Analyse\ncopies only"]; rp [label="Report"];
+ id -> co -> h -> st -> an -> rp;
+ coc [shape=note, label="Chain of custody in the case\nwho, when, how, transfers, access"];
+ co -> coc [style=dashed, dir=none]; st -> coc [style=dashed, dir=none]; an -> coc [style=dashed, dir=none];
+}
