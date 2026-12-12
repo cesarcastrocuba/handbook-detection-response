@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=LR;
+ start [label="Intrusion begins"];
+ detected [label="Detected"];
+ ack [label="Acknowledged\nand triaged"];
+ contained [class="focal", label="Contained"];
+ recovered [label="Recovered"];
+ start -> detected [label=" time to detect"];
+ detected -> ack [label=" time to respond"];
+ ack -> contained [label=" time to contain"];
+ contained -> recovered [label=" time to recover"];
+}

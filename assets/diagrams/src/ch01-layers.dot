@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; prev det}
+ threat [label="Threat actor\nand intrusion attempts"];
+ prev [label="Prevention\ncontrols that block"];
+ det [class="focal", label="Detection\nsee what got through"];
+ resp [label="Response\ncontain, eradicate, recover"];
+ learn [label="Lessons learned\nimprove controls"];
+ threat -> prev; threat -> det [style=dashed, label=" bypasses"];
+ det -> resp -> learn; learn -> prev; learn -> det;
+}

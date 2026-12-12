@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ prep [label="Prepare\nGovern, Identify, Protect"];
+ detect [class="focal", label="Detect\ntelemetry, analytics,\ntriage"];
+ analyse [label="Analyse\nscope and impact"];
+ contain [label="Contain and eradicate\nRespond"];
+ recover [label="Recover\nrestore services"];
+ improve [label="Improve\nlessons learned"];
+ prep -> detect -> analyse -> contain -> recover -> improve; improve -> prep [style=dashed];
+}
