@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; web app partner}
+ web [label="Website sign-in"]; app [label="Mobile app API"]; partner [label="Partner API"];
+ bot [label="Bot management\nat the edge"];
+ ev [class="focal", label="Normalized authentication\nand account events"];
+ sec [label="Security operations\nbots, resets, sessions"]; fraud [label="Fraud team\nredemptions, orders"];
+ web -> bot; app -> bot; partner -> bot; bot -> ev; ev -> sec; ev -> fraud; sec -> fraud [dir=both, style=dashed, label=" shared case"];
+}

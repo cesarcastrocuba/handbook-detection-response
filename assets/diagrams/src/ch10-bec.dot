@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=TB;
+ sup [label="Compromised supplier\nmailbox"]; look [label="Lookalike domain"]; int [label="Compromised internal\nmailbox (rules)"];
+ req [class="focal", label="Payment change or\nurgent payment request"];
+ ap [label="Accounts payable\ncall-back to known contact"];
+ soc [label="Security operations case\nsupplier notified"];
+ sup -> req; look -> req; int -> req; req -> ap -> soc;
+}

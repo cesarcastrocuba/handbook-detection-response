@@ -10,6 +10,7 @@ chapters:
   - chapters/ch07-endpoint-workload-detection.qmd
   - chapters/ch08-identity-threat-detection.qmd
   - chapters/ch09-cloud-saas-detection.qmd
+  - chapters/ch10-network-email-application-detection.qmd
 back: []
 appendices: []
 references: []

@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ {rank=same; inet cde core}
+ inet [label="Internet edge\nmetadata + 7-day capture"]; cde [label="Cardholder data\nenvironment"]; core [label="Data centre core\neast-west"];
+ store [label="Store gateway\naggregation points"]; cloud [label="Cloud flow logs"];
+ nsm [class="focal", label="Network detections\nsegmentation violations,\nbeaconing, TLS fingerprints"];
+ inet -> nsm; cde -> nsm; core -> nsm; store -> nsm; cloud -> nsm;
+}
