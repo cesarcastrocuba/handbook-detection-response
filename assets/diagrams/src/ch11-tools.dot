@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; siem lake edr}
+ siem [label="SIEM\nrecent data"]; lake [label="Data lake\n13 months"]; edr [label="EDR live query\ncurrent state"];
+ nb [class="focal", label="Hunter's notebooks\nand templates"];
+ ctx [label="Context\nassets, identities, approved tools"];
+ rec [label="Hunt records\nlinked to backlog"];
+ siem -> nb; lake -> nb; edr -> nb; ctx -> nb; nb -> rec;
+}

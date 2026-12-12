@@ -204,6 +204,26 @@
       "png_sha256": "9e4d196720972ea5c85ac519b2d2e4ebdc380349ee758a7d5207958bf4a45d64",
       "source_sha256": "5879594a80cc0e877bf1b47da1d20ec84912cf4498b8c7eeff6e760d3f5ce8b5",
       "styled_source_sha256": "60a14aaef3954ab8f32a8df3f8455cb97c1aa86f2457de3c6fc2dc0600481106"
+    },
+    "ch11-acquired": {
+      "png_sha256": "f9ef41de5a9900468522bdd4b48d48cc8f5dc6427f8851eabe259017c9b68823",
+      "source_sha256": "ba9a43770132dbda3b60571eb15be22aabe718d22ec482c54f69421cffff0826",
+      "styled_source_sha256": "2d63952f8c8921a98e9590718e880ec29faf6c6f4929d8e5f0353adb9d43ef48"
+    },
+    "ch11-cycle": {
+      "png_sha256": "f528e2fd17427fa19117f0517932053547499b8b58285d8ca053ab31f5f326b8",
+      "source_sha256": "1977384b7bf25586a2e6b2dbc3d0d873fd868b63e84c61a804a8cce186d806e0",
+      "styled_source_sha256": "07d791948e33ed59d8b9361303f6a60a30563406b02aa8ca93a666744f7a23e9"
+    },
+    "ch11-deception": {
+      "png_sha256": "c4ae656cf6cf9a7acbdac7b3cb813c96d7a27a11ecedcaa2a3fc8171c45e13c3",
+      "source_sha256": "f57adb95f55246b5db0f562f37ce24d518e0620eb14d41b53e592662b32ea656",
+      "styled_source_sha256": "e914f4e05a5df3b6f565b78de91f0b4b7dd820cdf53109ecb889c1c8897ffd45"
+    },
+    "ch11-tools": {
+      "png_sha256": "41a2849d87b0441591cdc3e11f23336e7a512c7fc25d642a25be43024b08c35e",
+      "source_sha256": "321acf034346a65809aa7f1f0833e29692350acd73da046346fb8ba8b37baeac",
+      "styled_source_sha256": "1b9af791340c4e550c2c5cb51c4afda83d570f51ba0f499b2adc6e23a215bdcf"
     }
   },
   "style": {

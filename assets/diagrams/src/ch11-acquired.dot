@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=TB;
+ edr [label="EDR deployed\nto acquired estate (2 weeks)"];
+ hunts [class="focal", label="7 persistence hunts"];
+ {rank=same; f1 f2 f3 f4}
+ f1 [label="3 unapproved\nremote tools"]; f2 [label="2 scheduled tasks to\nformer IT provider"]; f3 [label="17 dormant\nprivileged accounts"]; f4 [label="Web shell on legacy\nwebshop server (L2)"];
+ gap [label="Later: 11 hosts missing\nfrom asset list"];
+ edr -> hunts; hunts -> f1; hunts -> f2; hunts -> f3; hunts -> f4; hunts -> gap [style=dashed];
+}
