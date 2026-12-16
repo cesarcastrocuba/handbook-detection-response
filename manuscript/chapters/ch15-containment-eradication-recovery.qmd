@@ -13,7 +13,7 @@ business's need to trade. Mistakes here are expensive: containment that tips off
 that misses a backdoor, or recovery that restores compromised systems. This chapter describes containment strategies,
 eradication and rebuild, the recovery of identity systems, restoring services safely and verifying recovery. It builds
 on the resilience design in {EA:15.6} and the operational practices in {SA:12.4}, and on the cyber recovery
-architecture described in the *Security Architecture Handbook*.
+architecture described in the [*Security Architecture Handbook*]({SEC:21.2}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Incidents are contained quickly, but the same adversary returns weeks later.
@@ -81,7 +81,7 @@ working while responders investigate.
 EDR isolation has become the default for endpoints and servers because it is fast, reversible and preserves memory.
 Systems without EDR, such as legacy tills or network devices, need network-based isolation prepared in advance.
 Broader isolation — cutting a store, a data centre or a cloud account off from the rest — is a powerful tool against
-fast-moving threats such as ransomware, and the cell design described in the *Security Architecture Handbook* makes it
+fast-moving threats such as ransomware, and the cell design described in the [*Security Architecture Handbook*]({SEC:21.1}) makes it
 possible to isolate stores without stopping trading entirely, because each store can sell offline for four hours.
 
 ### 15.1.3 Identity Containment
@@ -231,7 +231,7 @@ restore points, as Section 15.4 describes; and verification that the build pipel
 
 The trust in rebuild sources must be established, not assumed. If the adversary had access to the build pipeline,
 the artefact registry or the infrastructure repositories, those must be verified first; the provenance and signing
-controls described in the *Secure Software Delivery Handbook* make that verification possible. A copy of images, code
+controls described in the [*Secure Software Delivery Handbook*]({SSD:13.3}) make that verification possible. A copy of images, code
 and configuration in a separate recovery environment, such as the recovery vault described in the *Security
 Architecture Handbook*, provides a source that the adversary is unlikely to have reached.
 
@@ -408,7 +408,7 @@ possible; certificate reissue; and verification that old credentials no longer w
 credentials. Missing one leaves access.
 
 Mass rotation is disruptive and is a reason to minimize long-lived secrets before any incident, as the
-*Secure Software Delivery Handbook* describes for pipelines. Rotation runbooks should list dependencies so that
+[*Secure Software Delivery Handbook*]({SSD:15.5}) describes for pipelines. Rotation runbooks should list dependencies so that
 rotating a database password does not break the applications that use it in the middle of recovery. Where a secrets
 manager itself was compromised, recovery of the secrets manager comes before rotation, and its root keys may need to
 be restored from escrow.
@@ -416,7 +416,7 @@ be restored from escrow.
 **Example.** The reference retailer's identity recovery runbook defines three levels — account, privileged account and
 identity infrastructure — with actions for each. It was exercised in the recovery vault's clean room with a copy of
 the directory and the identity provider's configuration export: the directory recovery took 6 hours, matching the
-identity stage of the minimum viable company recovery described in the *Security Architecture Handbook*. The exercise
+identity stage of the minimum viable company recovery described in the [*Security Architecture Handbook*]({SEC:21.4}). The exercise
 also found 14 service accounts whose rotation would break warehouse integrations, which were moved to managed identities
 over the following quarter.
 
@@ -455,7 +455,7 @@ derived from business impact.
 **Purpose.** They focus scarce recovery effort on what the business needs most.
 
 **What it includes.** The minimum viable company — the smallest set of services the business needs to keep trading —
-described in the *Security Architecture Handbook*; recovery time and recovery point objectives from business impact
+described in the [*Security Architecture Handbook*]({SEC:21.4}); recovery time and recovery point objectives from business impact
 analysis under ISO 22301; dependency maps, especially on identity, PKI and secrets; and decision authority for changing
 priorities during an incident.
 
@@ -502,7 +502,7 @@ procedures to promote verified systems back into production or to run from the c
 **Why it is needed.** Restoring into an environment the adversary still controls undoes the recovery. Waiting until the
 main environment is fully trusted can take days.
 
-The retailer's recovery vault, described in the *Security Architecture Handbook*, includes a clean room that can be
+The retailer's recovery vault, described in the [*Security Architecture Handbook*]({SEC:21.2}), includes a clean room that can be
 built in about two hours. Restoring services into it lets the business resume trading while responders continue to
 verify the main environment. The trade-off is complexity: services run temporarily from a different environment,
 integrations must be re-pointed, and the move back must itself be planned.

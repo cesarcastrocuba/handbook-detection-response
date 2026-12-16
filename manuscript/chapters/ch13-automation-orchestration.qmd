@@ -434,7 +434,7 @@ playbooks cannot express that variety.
 
 The difference from playbook automation is that the agent decides which steps to take. That flexibility is the source
 of both its value and its risk: the agent can investigate an unusual alert in a sensible way nobody scripted, and it
-can also take an unexpected path, misinterpret data or be manipulated. The *Secure Software Delivery Handbook*'s
+can also take an unexpected path, misinterpret data or be manipulated. The [*Secure Software Delivery Handbook*]({SSD:10.2})'s
 treatment of coding agents — sandboxing, own identity, limited egress — applies by analogy to security operations
 agents.
 

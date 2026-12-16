@@ -79,7 +79,7 @@ authorizing an adversary's device.
 code, they succeed whenever the user is deceived.
 
 Phishing-resistant methods, such as passkeys and security keys based on the FIDO2 and WebAuthn standards, bind
-authentication to the legitimate site and defeat AiTM proxies. The *Security Architecture Handbook* describes their
+authentication to the legitimate site and defeat AiTM proxies. The [*Security Architecture Handbook*]({SEC:6.2}) describes their
 rollout. Detection remains necessary for the accounts and situations not yet covered, and for the session tokens that
 even phishing-resistant sign-in produces, which can still be stolen from a compromised device. The characteristic
 signal of AiTM is a successful sign-in followed shortly by use of the same session from a different address, often a
@@ -140,7 +140,7 @@ targeting of privileged users and their support staff.
 **Why it is needed.** Several high-profile intrusions in recent years, including against retailers and hospitality
 companies, began with help desk social engineering that gave adversaries a privileged account.
 
-Prevention lies in strong identity verification for resets, as the *Security Architecture Handbook* describes.
+Prevention lies in strong identity verification for resets, as the [*Security Architecture Handbook*]({SEC:6.5}) describes.
 Detection complements it: a method reset followed by registration of a new device, a sign-in from an unusual location
 and access to privileged functions within hours is a strong pattern. Help desk tickets should be correlated with
 identity events, so that a reset performed without a matching ticket, or a ticket for a user who is on holiday, raises
@@ -583,8 +583,8 @@ automation and integration platforms; identities used by AI agents; and their ow
 **Why it is needed.** Non-human identities are often the most privileged and least monitored accounts, and many have
 no owner.
 
-The *Secure Software Delivery Handbook* describes the reduction of long-lived credentials in delivery pipelines
-through workload identity federation. The *Security Architecture Handbook* describes their governance. For detection,
+The [*Secure Software Delivery Handbook*]({SSD:15.3}) describes the reduction of long-lived credentials in delivery pipelines
+through workload identity federation. The [*Security Architecture Handbook*]({SEC:9.1}) describes their governance. For detection,
 the essential step is an inventory that links each non-human identity to its owner, purpose, expected behaviour and
 credential type, because detection depends on knowing what normal looks like.
 
@@ -640,7 +640,7 @@ of logs and tickets; and canary tokens planted to detect access to sensitive loc
 **Why it is needed.** Leaked secrets are exploited quickly; automated scanners search public repositories for
 credentials within minutes of publication.
 
-Secret scanning in the delivery process is covered by the *Secure Software Delivery Handbook*. For security
+Secret scanning in the delivery process is covered by the [*Secure Software Delivery Handbook*]({SSD:7.3}). For security
 operations, the key points are fast alerting when a leaked secret is found, an owner to revoke it and detections for
 its use. A secret found in a public repository should be treated as compromised and revoked at once, and its recent
 use investigated. Chapter 9's worked example follows such a leak through to response.

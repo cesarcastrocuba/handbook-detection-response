@@ -332,7 +332,7 @@ Without agreement, actions sit in security's list and are never done.
 Owners should be present at or consulted after the review and agree to the action and its date. Actions that need
 funding or significant effort should go through the normal planning process with the incident's evidence as
 justification. Where an action is not accepted, the risk should be recorded and accepted explicitly, as the exception
-process described in the *Security Architecture Handbook* requires.
+process described in the [*Security Architecture Handbook*]({SEC:22.4}) requires.
 
 ### 19.3.3 Tracking to Completion
 
@@ -459,7 +459,7 @@ built and operated.
 **Purpose.** It feeds security lessons into engineering practice so that new systems avoid old weaknesses.
 
 **What it includes.** Lessons translated into engineering terms; updates to secure design guidance, threat models and
-paved road templates; new tests or policies in delivery pipelines, as the *Secure Software Delivery Handbook* describes;
+paved road templates; new tests or policies in delivery pipelines, as the [*Secure Software Delivery Handbook*]({SSD:17.2}) describes;
 and participation of engineers in reviews.
 
 **Why it is needed.** Many contributing factors lie in design and delivery choices. Unless engineering teams learn from
@@ -679,7 +679,7 @@ and the product team's ability to disable a retrieval source without a release l
 **Costs and measures.** The response took about 10 person-days and the review about 6 person-days including
 preparation. Five actions were agreed: links in assistant responses limited to an allow list of the retailer's domains;
 retrieved content wrapped, labelled as untrusted and screened for instruction patterns; any new data source for an AI
-feature defined as a change that requires a threat model update, as the *Secure Software Delivery Handbook* describes;
+feature defined as a change that requires a threat model update, as the [*Secure Software Delivery Handbook*]({SSD:4.4}) describes;
 detections for links outside the allow list and for instruction patterns in retrieved content; and indirect injection
 tests added to the assistant's evaluation suite. All five were completed within ten weeks and verified by a red team
 exercise in which none of 50 indirect injection attempts produced an external link. The data protection officer

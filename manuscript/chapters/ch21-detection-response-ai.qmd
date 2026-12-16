@@ -13,8 +13,8 @@ own. And security operations teams use AI to summarize, query, triage and invest
 risks of error and manipulation. Each of these has appeared in earlier chapters; this chapter brings them together. It
 describes attacks using AI, monitoring AI applications and agents, incidents involving AI systems, AI in the security
 operations centre and governing AI in response. It builds on the AI architecture in {EA:22.3} and the AI security
-guidance in {SA:19.5}, and on the AI security architecture described in the *Security Architecture Handbook* and the
-secure delivery of AI features described in the *Secure Software Delivery Handbook*.
+guidance in {SA:19.5}, and on the AI security architecture described in the [*Security Architecture Handbook*]({SEC:20}) and the
+secure delivery of AI features described in the [*Secure Software Delivery Handbook*]({SSD:10}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Phishing and social engineering have become more convincing, and staff ask how to tell real requests from fakes.
@@ -94,7 +94,7 @@ scanning of exposed services; analysis of source code for flaws; and generation 
 **Why it is needed.** The time between disclosure and exploitation, already short, continues to shrink. Detection and
 mitigation must work in that window.
 
-The vulnerability management practices described in the *Secure Software Delivery Handbook*, with their 48-hour
+The vulnerability management practices described in the [*Secure Software Delivery Handbook*]({SSD:20.3}), with their 48-hour
 mitigation target for vulnerabilities that demand action, become more important. Detection teams can help by writing
 detections for exploitation of critical new vulnerabilities in internet-facing systems quickly, using intelligence and
 the vendor's indicators, while patching is under way. Defenders can use the same AI capabilities to find flaws first.
@@ -242,7 +242,7 @@ monitoring of changes to training and retrieval data; and awareness of incidents
 **Why it is needed.** AI applications have supply chains like other software, with some new elements. MITRE ATLAS
 describes techniques such as poisoning training data and publishing malicious models.
 
-The software supply chain practices described in the *Secure Software Delivery Handbook* — inventories, provenance,
+The software supply chain practices described in the [*Secure Software Delivery Handbook*]({SSD:10.5}) — inventories, provenance,
 verification — extend to models and datasets. Retrieval data deserves particular attention because it changes
 constantly and, as Chapter 19 showed, may include content from untrusted sources. Breaches or outages at AI service
 providers are supplier incidents, handled with the playbook described in Chapter 16.

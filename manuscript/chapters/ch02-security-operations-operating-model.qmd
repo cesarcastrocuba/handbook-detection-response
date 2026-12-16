@@ -122,7 +122,7 @@ worst moment.
 Constituency also determines the authority model. A function may have authority to isolate endpoints in the core
 organization but only to advise an acquired subsidiary that runs its own IT. Writing this down, and having it approved
 by leadership, prevents hours of negotiation during an incident. Product security incidents, handled by a product
-security incident response team as described in the *Secure Software Delivery Handbook*, need an agreed interface
+security incident response team as described in the [*Secure Software Delivery Handbook*]({SSD:21.1}), need an agreed interface
 rather than an overlapping constituency.
 
 ### 2.1.5 Prioritizing Services
@@ -278,7 +278,7 @@ under MDR, the ability to act on systems. Its compromise or failure is a risk th
 Exit terms deserve particular attention. If detection rules, case history and playbooks belong to the provider,
 leaving means starting again. A customer-owned platform with provider access, or a contractual right to export content
 and records in usable formats, keeps options open. The provider's access should follow the privileged access practices
-of the *Security Architecture Handbook*: named accounts, strong authentication, least privilege, logging and periodic
+of the [*Security Architecture Handbook*]({SEC:7.4}): named accounts, strong authentication, least privilege, logging and periodic
 review.
 
 **Example.** The reference retailer's managed provider had monitored endpoint alerts at night since before the
@@ -587,7 +587,7 @@ where coverage gaps are accepted or funded; and the board or audit committee's o
 **Why it is needed.** Security operations makes decisions with business impact, such as containing systems and
 accepting coverage gaps. These decisions need legitimate authority.
 
-The governance structure should mirror the wider security governance described in the *Security Architecture Handbook*
+The governance structure should mirror the wider security governance described in the [*Security Architecture Handbook*]({SEC:2.1})
 rather than add a parallel one. Security operations reports into the same risk forum that owns the risk scenarios, so
 that a gap in detection for store ransomware is discussed alongside the preventive controls for the same scenario.
 Decision rights for containment, in particular, should be written down and approved: which roles may isolate which

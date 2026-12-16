@@ -75,7 +75,7 @@ exercises and adversary emulation.
 **Why it is needed.** Most of the damage in serious incidents occurs after initial access, during the attacker's
 movement towards valuable systems and data; that phase is the window in which detection can change the outcome.
 
-The *Security Architecture Handbook* applies assume breach to design: limiting blast radius, separating recovery
+The [*Security Architecture Handbook*]({SEC:21.1}) applies assume breach to design: limiting blast radius, separating recovery
 identity, building isolated recovery environments. This book applies it to operations: making sure that the movement
 an attacker must make is visible, that someone is watching, and that they can act in time. The two applications depend
 on each other; a design without telemetry cannot be defended, and telemetry without containment points only records
@@ -136,7 +136,7 @@ reduce loss for each scenario; gaps where no layer is effective; and periodic re
 **Why it is needed.** Organizations often over-invest in one layer, typically prevention tools or a large monitoring
 platform, while leaving gaps that attackers exploit.
 
-The risk scenarios of the *Security Architecture Handbook*, such as store ransomware and account takeover fraud, provide
+The risk scenarios of the [*Security Architecture Handbook*]({SEC:4.1}), such as store ransomware and account takeover fraud, provide
 a common basis. For each scenario, the question is which layer reduces loss most for the next unit of investment. For
 ransomware that spreads from a supplier's remote access, earlier detection of lateral movement can reduce loss as much
 as another preventive control, because it shortens the time the attacker has before encryption.
@@ -265,7 +265,7 @@ and dates; updates to detections, playbooks and controls; and tracking of whethe
 
 Learning connects detection and response to the other security disciplines. A detection gap leads to a new telemetry
 source or rule; a containment delay leads to a new playbook or automation; a root cause in code or configuration leads to
-a change in the delivery system, as the *Secure Software Delivery Handbook* describes. Chapter 19 covers learning in
+a change in the delivery system, as the [*Secure Software Delivery Handbook*]({SSD:19.3}) describes. Chapter 19 covers learning in
 depth.
 
 **Example.** The reference retailer's incident response plan, written years earlier, described a linear four-phase

@@ -54,7 +54,7 @@ retirement when the detection no longer adds value.
 **Why it is needed.** Without a lifecycle, detections are created in haste after incidents and never revisited. Over
 time, the content becomes a mixture of useful, broken and obsolete rules that nobody understands.
 
-The lifecycle resembles the software development lifecycle, and the *Secure Software Delivery Handbook* describes many
+The lifecycle resembles the software development lifecycle, and the [*Secure Software Delivery Handbook*]({SSD:1.1}) describes many
 practices that carry over: requirements, review, testing, controlled deployment and ownership. The main difference is
 feedback speed. A detection begins producing evidence of its quality — alerts, true and false positives — as soon as
 it is deployed, and the lifecycle should use that evidence continuously rather than waiting for periodic reviews.

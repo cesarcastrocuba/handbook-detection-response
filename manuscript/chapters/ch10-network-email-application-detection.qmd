@@ -13,7 +13,7 @@ fraud happens, often without any malware or intrusion in the classic sense. And 
 models introduce new kinds of abuse. This chapter describes network security monitoring, DNS and egress analytics,
 email and business email compromise detection, application, API and fraud detection, and the detection of abuse of AI
 applications. It builds on the telemetry architecture in {SA:14.1} and complements the network and application
-security architecture of the *Security Architecture Handbook*.
+security architecture of the [*Security Architecture Handbook*]({SEC:11}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Network logs are collected in volume, but few detections use them.
@@ -98,7 +98,7 @@ response products that combine these.
 intelligence matching misses new infrastructure.
 
 Behavioural rules based on segmentation are often the most precise network detections. The segmentation designed in
-the *Security Architecture Handbook* defines which zones should talk to which. A connection from a store till to
+the [*Security Architecture Handbook*]({SEC:11.1}) defines which zones should talk to which. A connection from a store till to
 anything other than its store server and payment endpoints, or from a workstation segment directly to a database
 segment, violates the design and deserves attention whether or not it matches a signature. Beaconing detection, which
 looks for regular connections to the same destination, catches command-and-control channels that blend into normal web
@@ -122,7 +122,7 @@ network monitoring sees only that a connection happened.
 Fingerprints identify client software by the way it negotiates TLS; a fingerprint associated with known malware or
 with tools unusual in the environment is a useful signal, though adversaries can mimic common browsers. Certificates
 offer further signals: self-signed or newly issued certificates for domains registered days ago are suspicious. The
-*Security Architecture Handbook* describes the retailer's selective TLS inspection, with a bypass list agreed with the
+[*Security Architecture Handbook*]({SEC:11.5}) describes the retailer's selective TLS inspection, with a bypass list agreed with the
 works council; detection should make the most of metadata where decryption is not used.
 
 ### 10.1.5 Sensor Placement
@@ -242,7 +242,7 @@ for allowed destinations; logging of denied connections; and alerts on denials f
 **Why it is needed.** When servers are allowed to reach only a handful of destinations, any attempt to reach another
 is suspicious.
 
-The *Security Architecture Handbook* describes the retailer's default-deny server egress, with about nine destinations
+The [*Security Architecture Handbook*]({SEC:11.5}) describes the retailer's default-deny server egress, with about nine destinations
 per application. Denied connections from such servers are high-precision signals: either a configuration change that
 should have updated the allow list, or an adversary trying to reach their infrastructure. Routing denied-connection
 events from crown jewel segments to the SIEM with high priority, while keeping others in the data lake, is a cheap and
@@ -264,7 +264,7 @@ before transfer; and correlation with data access logs.
 Volume baselines per host are effective for servers, whose outbound traffic is regular; a database server that
 suddenly sends gigabytes to an unfamiliar destination is a clear signal. For workstations, whose traffic varies,
 detections focus on destinations: uploads to personal cloud storage or file transfer services not sanctioned by the
-organization. The *Security Architecture Handbook* described a volume baseline that caught an analytics export to a
+organization. The [*Security Architecture Handbook*]({SEC:11.5}) described a volume baseline that caught an analytics export to a
 supplier's test environment; similar baselines in detection produce precise alerts.
 
 **Example.** The reference retailer's internal resolvers logged queries but without client addresses for most stores,
@@ -314,7 +314,7 @@ post-delivery actions such as removal of messages.
 entered credentials.
 
 Email authentication results matter for both prevention and detection. With the organization's own domains protected
-by DMARC at reject, as the *Security Architecture Handbook* described, spoofing of exact domains fails; adversaries
+by DMARC at reject, as the [*Security Architecture Handbook*]({SEC:11.4}) described, spoofing of exact domains fails; adversaries
 then turn to lookalike domains and compromised supplier accounts. Detections must therefore look beyond
 authentication: a message that passes DMARC from a supplier's real domain can still be fraudulent if the supplier's
 mailbox has been compromised.
@@ -444,7 +444,7 @@ controls do not see them as attacks.
 The OWASP catalogue helps security, fraud and product teams agree on what they are seeing. Many automated threats show
 common signals: high request rates from distributed sources, often residential proxy networks; unusual user agents or
 client fingerprints; failure rates far above normal; and sequences of requests no human would make. Bot management
-services at the edge, which the *Security Architecture Handbook* describes as part of the web application and API
+services at the edge, which the [*Security Architecture Handbook*]({SEC:11.3}) describes as part of the web application and API
 protection layer, detect many of these, and their decisions should flow into the SIEM as detection signals.
 
 ### 10.4.2 Account Takeover Detection
@@ -463,7 +463,7 @@ and harvest personal data.
 
 The strongest signals combine a risky sign-in with a high-risk action shortly afterwards: a sign-in from a new device
 followed within minutes by a change of email address and a loyalty redemption is far more suspicious than either
-alone. Passkeys reduce account takeover sharply for customers who adopt them; the *Security Architecture Handbook*
+alone. Passkeys reduce account takeover sharply for customers who adopt them; the [*Security Architecture Handbook*]({SEC:8.5})
 records that 34 percent of the retailer's active customers had adopted them. Detection must cover the remaining
 password-based accounts and the recovery processes adversaries use to take over passkey-protected accounts.
 
@@ -484,7 +484,7 @@ callers who should not see it.
 
 The OWASP API Security Top 10 lists the most common API risks, with broken object-level authorization first. Detection
 relies on application telemetry that records which user requested which object, as Chapter 5 described for application
-security events. API discovery, which the *Security Architecture Handbook* used to find 63 unknown endpoints, is also
+security events. API discovery, which the [*Security Architecture Handbook*]({SEC:11.3}) used to find 63 unknown endpoints, is also
 a detection input: traffic to an endpoint not in the catalogue is a signal of either shadow development or attack.
 
 ### 10.4.4 Business Logic and Fraud
@@ -553,7 +553,7 @@ Decide how security and fraud teams divide application abuse.
 Retailers increasingly deploy applications built on large language models: shopping assistants, customer service
 chatbots, internal knowledge assistants and agents that take actions. These applications introduce new forms of abuse
 that need detection. This section describes the threats, the telemetry AI applications should produce, and detection
-of prompt injection, data leakage and cost abuse. The *Security Architecture Handbook* covers the architecture of AI
+of prompt injection, data leakage and cost abuse. The [*Security Architecture Handbook*]({SEC:20}) covers the architecture of AI
 systems; Chapter 21 returns to AI in detection and response more broadly.
 
 ### 10.5.1 Threats to AI Applications
@@ -591,7 +591,7 @@ unauthorized action or was abused at scale.
 
 Prompts and responses can contain personal data, so their logging needs the same privacy treatment as other telemetry
 described in Chapter 5: a lawful basis, minimization, retention limits and access control. Tool calls deserve the most
-complete logging, because they are where an AI application acts on systems. The *Secure Software Delivery Handbook*
+complete logging, because they are where an AI application acts on systems. The [*Secure Software Delivery Handbook*]({SSD:10.2})
 recommends that AI agents have their own identities, which makes their actions attributable in telemetry.
 
 ### 10.5.3 Detecting Prompt Injection

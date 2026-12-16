@@ -324,7 +324,7 @@ frequent automated checks.
 Segmentation testing is a strong use: agents in different zones attempt connections that should be blocked, such as from
 a store network to the cardholder data environment, and alert if they succeed. Regular email and web gateway tests show
 whether filtering still works after configuration changes. Results can feed the control effectiveness evidence described
-in the *Security Architecture Handbook*.
+in the [*Security Architecture Handbook*]({SEC:5.4}).
 
 ### 20.3.3 Limitations
 

@@ -604,7 +604,7 @@ Sending it to services without appropriate terms creates legal and security risk
 Assistants integrated into security platforms usually process data under the platform's terms, which should be
 reviewed like any other supplier, as Chapter 2 described for providers. General-purpose AI services used informally by
 analysts are a greater risk; the organization should provide an approved assistant and a clear rule against pasting
-case data into unapproved services. The *Secure Software Delivery Handbook*'s approach of approving a small number of
+case data into unapproved services. The [*Secure Software Delivery Handbook*]({SSD:10.3})'s approach of approving a small number of
 assistants applies equally to security operations.
 
 ### 12.5.5 Measuring AI Assistance

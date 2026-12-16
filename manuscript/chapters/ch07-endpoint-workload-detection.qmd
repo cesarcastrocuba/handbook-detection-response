@@ -13,7 +13,7 @@ architecture of endpoint detection and response, the behavioural detections that
 of store and point-of-sale endpoints, detection on Linux servers and container runtimes, and the correlation across
 endpoints, identity, network and cloud that is often called extended detection and response. It builds on the
 telemetry architecture in {SA:14.1}, complements the platform security controls of the *Security Architecture
-Handbook* and picks up the runtime detection hand-off described in the *Secure Software Delivery Handbook*.
+Handbook* and picks up the runtime detection hand-off described in the [*Secure Software Delivery Handbook*]({SSD:18.5}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Endpoint protection is deployed, but nobody knows which devices it misses or whether its detections are tuned.
@@ -78,7 +78,7 @@ device class without a sensor.
 Coverage must be measured against an independent inventory, not against the EDR console, which only knows about
 devices that already have a sensor. Comparing the asset inventory, directory, cloud inventories and network discovery
 with the EDR's device list reveals the gaps. Coverage should be reported per device class and per business unit,
-because averages hide concentrated gaps, as the *Security Architecture Handbook* observed for the acquired stores.
+because averages hide concentrated gaps, as the [*Security Architecture Handbook*]({SEC:19.6}) observed for the acquired stores.
 
 ### 7.1.3 Sensor Health
 
@@ -243,7 +243,7 @@ ransomware or data theft.
 Lateral movement is often best detected by correlating endpoint and identity events, which is why it features
 prominently in risk-based alerting and extended detection. A single remote execution is common; the same account
 performing remote execution on ten servers in fifteen minutes, from a workstation that has never done so, is not.
-Network segmentation designed in the *Security Architecture Handbook* also simplifies detection, because connections
+Network segmentation designed in the [*Security Architecture Handbook*]({SEC:11.1}) also simplifies detection, because connections
 across segments that should not talk become high-signal events.
 
 ### 7.2.5 Ransomware Precursors
@@ -391,7 +391,7 @@ devices; detection of unapproved remote access tools; and joint incident procedu
 **Why it is needed.** Supplier remote access has been the entry point for several major retail breaches and was the
 path in the campaign described in Chapter 3.
 
-The supplier access gateway designed in the *Security Architecture Handbook* gives a single point where supplier
+The supplier access gateway designed in the [*Security Architecture Handbook*]({SEC:19.1}) gives a single point where supplier
 sessions can be logged and analysed. Detections there — sessions at unusual hours, from unusual locations, to unusual
 stores or by accounts that have been dormant — complement endpoint detections on the devices themselves. Unapproved
 remote access tools, such as the one found in Chapter 3's hunt, should be detected on store devices and the network.
@@ -504,7 +504,7 @@ integration with cloud provider threat detection services.
 **Why it is needed.** Cloud workloads are created and destroyed constantly. Agents installed manually miss most of them.
 
 Sensors should be part of the golden images and cluster templates, so that every new workload is covered by default,
-in line with the paved road approach of the *Secure Software Delivery Handbook*. Coverage measurement must handle
+in line with the paved road approach of the [*Secure Software Delivery Handbook*]({SSD:23.3}). Coverage measurement must handle
 ephemerality: rather than counting hosts, measure the share of running workload hours covered by a sensor. Chapter 9
 describes cloud control plane detection, which complements workload sensors.
 
@@ -522,7 +522,7 @@ back to delivery teams.
 **Why it is needed.** Runtime detection without knowledge of what a workload should do produces either noise or blind
 spots.
 
-The *Secure Software Delivery Handbook* describes the hand-off from the delivery side. From the detection side, the
+The [*Secure Software Delivery Handbook*]({SSD:18.5}) describes the hand-off from the delivery side. From the detection side, the
 most valuable inputs are the expected process set and network destinations for each workload, which turn generic
 runtime rules into precise allow-list style detections, and deployment events, which explain sudden changes. Runtime
 findings should flow back to the owning team through the same channels as other vulnerabilities and defects, so that a

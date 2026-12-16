@@ -13,7 +13,7 @@ withstand attack. Good measurement combines time, coverage and quality, uses mat
 reports to executives in terms of risk, connects cost to value and compares carefully with others. This chapter
 describes time, coverage and quality measures, maturity models, reporting to executives, cost and value, and
 benchmarking. It builds on the measurement architecture in {EA:15.5} and on the board key risk indicators described in
-the *Security Architecture Handbook*.
+the [*Security Architecture Handbook*]({SEC:22.5}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Reports show alert and ticket counts but cannot say whether detection and response are improving.

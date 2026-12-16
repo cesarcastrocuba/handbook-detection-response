@@ -119,7 +119,7 @@ consumers, such as fraud teams who see the business effects of attacks.
 
 Each stakeholder should have an agreed product: a format, a channel and a frequency. Vulnerability management needs to
 know which vulnerabilities are being exploited in the wild, a need served partly by public catalogues such as the CISA
-Known Exploited Vulnerabilities catalogue, as the *Secure Software Delivery Handbook* describes. Fraud teams need
+Known Exploited Vulnerabilities catalogue, as the [*Secure Software Delivery Handbook*]({SSD:20.2}) describes. Fraud teams need
 early warning of credential stuffing campaigns and new fraud techniques. Procurement needs intelligence on supplier
 compromises. Writing these products down turns a vague service into specific commitments.
 
@@ -394,7 +394,7 @@ or leadership why it matters.
 
 The mapping is the bridge between intelligence and the rest of the book. For each priority scenario, it shows the path
 an adversary would take, the techniques at each step and the points where the organization can detect them. It reuses
-the scenarios and crown jewels already defined by the *Security Architecture Handbook* and the impact tolerances of
+the scenarios and crown jewels already defined by the [*Security Architecture Handbook*]({SEC:4.4}) and the impact tolerances of
 {EA:15.6}, so that detection priorities and resilience priorities are expressed in the same terms.
 
 ### 3.3.5 Keeping the Profile Current
@@ -504,7 +504,7 @@ Automated blocking based on indicators needs care. High-confidence indicators fr
 automatically at email and web gateways, but indicators of shared infrastructure, such as content delivery networks
 and cloud hosting, can block legitimate services. Rules should define which sources and confidence levels may be
 blocked automatically, which require review, and which are used only for detection. The architecture decisions of the
-*Security Architecture Handbook* also benefit from strategic intelligence, for example on the exploitation of edge
+[*Security Architecture Handbook*]({SEC:4.1}) also benefit from strategic intelligence, for example on the exploitation of edge
 devices.
 
 ### 3.4.4 Prioritizing Vulnerabilities
@@ -521,7 +521,7 @@ management and asset owners when a vulnerability in the organization's technolog
 **Why it is needed.** Organizations face far more vulnerabilities than they can fix quickly. Exploitation status is
 one of the strongest predictors of risk.
 
-The *Secure Software Delivery Handbook* describes vulnerability management for the organization's own software,
+The [*Secure Software Delivery Handbook*]({SSD:20.2}) describes vulnerability management for the organization's own software,
 including the use of stakeholder-specific decision models. Security operations and intelligence contribute the
 external view: when an edge device vulnerability is exploited by a ransomware group in the profile, the intelligence
 team alerts vulnerability management and detection engineering at the same time, so that patching and detection of
