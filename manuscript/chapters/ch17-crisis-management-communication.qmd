@@ -597,7 +597,7 @@ identity, PKI and secrets; the manual workarounds that support them; and the rec
 **Why it is needed.** In a severe crisis, the organization cannot restore everything at once. The minimum viable company
 tells the crisis team what to protect first.
 
-The retailer's minimum viable company, described in the *Security Architecture Handbook*, includes store trading with
+The retailer's minimum viable company, described in the [*Security Architecture Handbook*]({SEC:21.4}), includes store trading with
 cards and cash, the online core range with home delivery, replenishment from the two largest distribution centres, store
 refunds, and supplier and staff payments, with price file distribution, label printing and bank connectivity identified
 as hidden dependencies. Its recovery objective in a severe scenario is 24 hours, and the crisis team uses the list to

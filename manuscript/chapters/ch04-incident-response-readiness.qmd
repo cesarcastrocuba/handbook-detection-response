@@ -14,7 +14,7 @@ covers the incident response policy and plan, the roles and on-call arrangements
 and classification scheme that drives escalation, the retainers, insurance and legal arrangements that bring in
 outside help, and the out-of-band communication and tooling that keep responders working when normal systems cannot be
 trusted. It deepens the monitoring and response overview in {SA:13.7.1} and the incident roles in {SA:14.3}, and
-connects to the cyber resilience practices of the *Security Architecture Handbook*.
+connects to the cyber resilience practices of the [*Security Architecture Handbook*]({SEC:21}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The incident response plan exists but has not been read, updated or exercised for years.
@@ -615,7 +615,7 @@ physical access arrangements for data centres and stores; and procedures to rota
 their use of administrative accounts.
 
 Break-glass accounts are themselves high-value targets. They need strong protection, such as hardware security keys
-stored in a safe, alerting on every use, and regular checks that they work. The *Security Architecture Handbook*
+stored in a safe, alerting on every use, and regular checks that they work. The [*Security Architecture Handbook*]({SEC:7.4})
 describes privileged access design; readiness ensures that the emergency paths exist, are known to the rota and have
 been tested. A break-glass account that has never been used is likely to fail when it is needed.
 

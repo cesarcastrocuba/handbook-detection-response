@@ -177,7 +177,7 @@ analysts switching between many consoles.
 
 An inventory of tools with their cost, the capabilities actually used, the data they collect and the detections they
 produce reveals the overlaps. The security programme's consolidation from 27 to 16 tools over three years, described in
-the *Security Architecture Handbook*, included detection and response tools; within the detection and response function,
+the [*Security Architecture Handbook*]({SEC:23.6}), included detection and response tools; within the detection and response function,
 the retailer reduced its tools from 11 to 7.
 
 ### 23.2.2 Consolidation Options
@@ -619,7 +619,7 @@ into prioritization.
 
 Attack paths found by exposure analysis are natural priorities for detection: where a path cannot be closed quickly, it
 should be monitored. Conversely, incidents and exercises reveal paths that exposure analysis missed. The domain
-administrator path measures among the board's key risk indicators, described in the *Security Architecture Handbook*,
+administrator path measures among the board's key risk indicators, described in the [*Security Architecture Handbook*]({SEC:12.3}),
 show how exposure management reaches executive reporting.
 
 ### 23.5.5 Regulation-Driven Resilience

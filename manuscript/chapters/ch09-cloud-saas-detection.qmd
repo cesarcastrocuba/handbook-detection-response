@@ -14,7 +14,7 @@ on the audit logs that providers and platforms choose to expose. This chapter de
 attack paths adversaries follow in cloud environments, the integration of Kubernetes with cloud identity, detection in
 SaaS platforms and the response permissions needed to act across several clouds. It builds on the telemetry
 architecture in {SA:14.1} and the instrumentation guidance in {SW:20.1}, and complements the preventive cloud controls
-of the *Security Architecture Handbook*.
+of the [*Security Architecture Handbook*]({SEC:12}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Cloud audit logs are collected, but few detections use them, and data access logs are disabled.
@@ -77,7 +77,7 @@ disabling or altering logging; and monitoring of log delivery.
 **Why it is needed.** Logging configured account by account leaves gaps as new accounts are created and can be
 disabled by anyone with administrative rights in the account.
 
-The *Security Architecture Handbook* describes the landing zone with its security tooling and log archive accounts.
+The [*Security Architecture Handbook*]({SEC:12.2}) describes the landing zone with its security tooling and log archive accounts.
 For detection, the important properties are that logs leave the account where they were generated quickly, that nobody
 with access to workload accounts can delete them, and that log delivery is monitored. Attempts to stop or alter
 logging are themselves high-severity detections, because they are one of the first actions an adversary takes after
@@ -98,7 +98,7 @@ data store actually read the data, which matters for both investigation and regu
 
 Data access logs can be large, so they should be enabled based on data classification: all access to data stores
 holding personal, payment or other restricted data, and sampling or none for public and low-sensitivity data. The data
-classification and inventory work of the *Security Architecture Handbook* provides the basis. A decision not to log
+classification and inventory work of the [*Security Architecture Handbook*]({SEC:14.1}) provides the basis. A decision not to log
 access to a store should be recorded, because it will matter later when legal counsel asks whether a breach
 notification is required.
 
@@ -222,12 +222,12 @@ lack.
 profiles for privileged identities; passing privileged roles to new compute resources; modifying trust policies to
 allow assumption of privileged roles; and exploiting overly permissive automation roles.
 
-**Why it is needed.** Cloud permission models offer many escalation paths, and the *Security Architecture Handbook*'s
+**Why it is needed.** Cloud permission models offer many escalation paths, and the [*Security Architecture Handbook*]({SEC:12.3})'s
 review found 23 at the retailer before just-in-time access was introduced.
 
 Escalation actions are usually rare in production and deserve high-severity detections: policy attachment to users or
 roles outside the infrastructure-as-code pipeline, creation of access keys for other identities, and changes to role
-trust policies. The infrastructure-as-code practices of the *Secure Software Delivery Handbook* make detection easier,
+trust policies. The infrastructure-as-code practices of the [*Secure Software Delivery Handbook*]({SSD:16.3}) make detection easier,
 because legitimate changes come from the pipeline identity, and the same change from a human or unexpected identity
 stands out.
 
@@ -335,7 +335,7 @@ adversary with cloud administrator rights can grant themselves cluster access.
 
 Detections compare actual use of workload identities with their expected use: a cloud role mapped to a payment
 service's pods that is suddenly used to list all storage buckets indicates compromise. Changes to the mapping of cloud
-identities to cluster administrator roles deserve high-severity alerts. The *Secure Software Delivery Handbook*'s
+identities to cluster administrator roles deserve high-severity alerts. The [*Secure Software Delivery Handbook*]({SSD:18.3})'s
 practice of giving each workload its own narrowly scoped identity makes this detection precise.
 
 ### 9.3.3 Node Compromise
@@ -356,7 +356,7 @@ often, to cloud credentials attached to the node.
 Blocking pod access to the instance metadata service, except for pods that need it, is an effective preventive control
 and makes access attempts a high-signal detection. Node credentials used from outside the node, as described in
 section 9.2, are a strong signal that an adversary has extracted them. Short node lifetimes, such as the 14-day
-replacement cycle described in the *Security Architecture Handbook*, limit persistence on nodes.
+replacement cycle described in the [*Security Architecture Handbook*]({SEC:13.6}), limit persistence on nodes.
 
 ### 9.3.4 Cluster Configuration Benchmarks
 
@@ -515,7 +515,7 @@ management.
 authentication, rather than technical vulnerabilities.
 
 Posture and detection meet at configuration changes: a change that weakens security is both a posture finding and a
-potential attack signal. The *Security Architecture Handbook* described the retailer's review of 140 user-approved
+potential attack signal. The [*Security Architecture Handbook*]({SEC:19.2}) described the retailer's review of 140 user-approved
 integrations, of which 96 were revoked. Ongoing monitoring prevents the same accumulation from recurring and alerts on
 new integrations requesting broad permissions.
 

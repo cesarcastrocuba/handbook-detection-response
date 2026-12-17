@@ -99,7 +99,7 @@ actions; and input validation failures that suggest attack.
 **Why it is needed.** Credential stuffing, account takeover, gift card fraud and refund abuse all look like normal web
 traffic at the network layer. Only the application knows what the request meant.
 
-The *Secure Software Delivery Handbook* describes how to make security logging part of application requirements, and
+The [*Secure Software Delivery Handbook*]({SSD:3.1}) describes how to make security logging part of application requirements, and
 {SW:20.1} covers instrumentation patterns. For security operations, the key is a short, stable event vocabulary that
 application teams can implement consistently, with fields that link events to users, sessions and devices. Security
 teams should provide the vocabulary and a library or logging convention rather than asking each team to invent its
@@ -621,7 +621,7 @@ such as PCI DSS require audit trails for systems in their scope.
 The audit trail design in {SA:13.7.2} covers what applications should record. For security operations, two points
 matter. First, audit trails of the telemetry platforms themselves — who searched what, who changed rules, who deleted
 data — are needed both to detect insider misuse and to defend the integrity of evidence. Second, actions by automation
-and AI agents must be attributable to the identity that performed them, as the *Secure Software Delivery Handbook*
+and AI agents must be attributable to the identity that performed them, as the [*Secure Software Delivery Handbook*]({SSD:15.3})
 emphasizes for delivery pipelines.
 
 ### 5.5.4 Legal Hold

@@ -13,7 +13,7 @@ insider case brings human resources and employment law; a supplier compromise br
 responsibility. Playbooks capture this specific knowledge so that responders do not have to rediscover it under
 pressure. This chapter describes playbooks for five incident types that matter to most organizations and particularly
 to retailers. It builds on the incident roles in {SA:14.3} and the crisis design in {EA:15.6}, and on the product
-security incident response described in the *Secure Software Delivery Handbook*.
+security incident response described in the [*Secure Software Delivery Handbook*]({SSD:21}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - The incident response plan is generic, and responders improvise the specifics of each incident type.
@@ -79,7 +79,7 @@ complete information lose systems.
 Ransomware is the main case where immediate, broad containment beats careful scoping, because harm is ongoing and fast.
 The playbook should pre-authorize the incident commander to isolate segments and to take systems offline when
 encryption is observed. Protecting backups comes first: backup administrative access should be checked and, if
-necessary, locked down with the separate backup identity domain described in the *Security Architecture Handbook*. For
+necessary, locked down with the separate backup identity domain described in the [*Security Architecture Handbook*]({SEC:21.2}). For
 the retailer, store isolation is acceptable because each store can trade offline for four hours.
 
 ### 16.1.3 Data Extortion and Leak Sites
@@ -317,7 +317,7 @@ or changes on payment pages; skimming devices found on terminals; and reports fr
 analysis by card brands and banks.
 
 The retailer's own detections cover the main internal indicators: payment page script monitoring, described in the
-*Secure Software Delivery Handbook*, terminal integrity checks in stores and the till detections of Chapter 7. External
+[*Secure Software Delivery Handbook*]({SSD:19.3}), terminal integrity checks in stores and the till detections of Chapter 7. External
 notification from the acquirer is handled as an incident at level 2 at least, even before any internal evidence is
 found, because the card brands set deadlines from that moment.
 
@@ -587,7 +587,7 @@ accounts when the supplier or its access is suspected to be compromised.
 **Purpose.** It cuts off an adversary who is using a supplier's trusted path.
 
 **What it includes.** An inventory of supplier access paths, ideally concentrated in a supplier access gateway as the
-*Security Architecture Handbook* describes; the ability to revoke a supplier's access in one action; review of what the
+[*Security Architecture Handbook*]({SEC:19.1}) describes; the ability to revoke a supplier's access in one action; review of what the
 supplier's accounts did; contact with the supplier through known channels; and criteria for restoring access.
 
 **Why it is needed.** Supplier access is often broad and lightly monitored. Revocation that requires finding accounts
@@ -605,7 +605,7 @@ malicious versions of open source packages, compromised vendor updates, or tampe
 **Purpose.** A specific playbook allows fast identification of where the affected software runs and what it did.
 
 **What it includes.** Advisories from vendors, registries and threat intelligence; queries of software bills of
-materials to find affected components, as the *Secure Software Delivery Handbook* describes; analysis of the malicious
+materials to find affected components, as the [*Secure Software Delivery Handbook*]({SSD:14.2}) describes; analysis of the malicious
 behaviour; detection of that behaviour in telemetry; rollback or replacement; credential rotation where the code could
 have stolen secrets; and coordination with the product security response for the organization's own products.
 
@@ -613,7 +613,7 @@ have stolen secrets; and coordination with the product security response for the
 organization cannot say quickly whether it is affected.
 
 Software bills of materials turn "are we affected?" from days of manual searching into a query. The retailer's SBOM
-query in the *Secure Software Delivery Handbook* found a vulnerable library in 60 components in 20 minutes. Malicious
+query in the [*Secure Software Delivery Handbook*]({SSD:20.6}) found a vulnerable library in 60 components in 20 minutes. Malicious
 packages differ from vulnerable ones: they act, so the playbook must also ask what the code did while it ran — whether
 it
 read secrets, contacted external hosts or altered pages — and treat any secrets in the affected environment as exposed.
@@ -654,7 +654,7 @@ information.
 NIS2 requires essential and important entities to address supply chain security, including security aspects of
 relationships with direct suppliers, and the retailer, as an important entity, includes incident notification and
 cooperation clauses in contracts with critical suppliers. Security contacts at suppliers should be verified yearly,
-because, as the product security response in the *Secure Software Delivery Handbook* found with a partner, contacts
+because, as the product security response in the [*Secure Software Delivery Handbook*]({SSD:21.2}) found with a partner, contacts
 change without notice.
 
 **Example.** The reference retailer's supplier incident playbook covers the three types with separate first pages.
@@ -716,7 +716,7 @@ signal that triggers automatic rollback; and the payment page script inventory g
 destinations of each build with the previous release.
 
 **Failure scenario.** The SBOM query covered the checkout platform, but not a marketing microsite run by the acquired
-chain's former e-commerce team outside the paved road, which the *Secure Software Delivery Handbook* notes was never in
+chain's former e-commerce team outside the paved road, which the [*Secure Software Delivery Handbook*]({SSD:23.3}) notes was never in
 the scorecard. Two days later, an advisory from the registry led an analyst to search all repositories and find the
 same malicious version in the microsite's newsletter sign-up form, live for three days without any content security
 policy. About 2,300 email addresses and names had been sent to the lookalike domain. The incident was reopened, the

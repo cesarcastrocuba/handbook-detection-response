@@ -16,7 +16,7 @@ recipient. Missing a deadline, notifying inconsistently or notifying wrongly can
 reputational harm. This chapter describes the notification map, assessing significance and materiality, evidence and
 records, cross-border incidents and notifying customers and partners. It builds on the compliance architecture in
 {EA:15.5} and the regulatory guidance in {SA:13.7.3}, and on the compliance mapping described in the *Security
-Architecture Handbook* and the product vulnerability reporting described in the *Secure Software Delivery Handbook*.
+Architecture Handbook* and the product vulnerability reporting described in the [*Secure Software Delivery Handbook*]({SSD:21.4}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say quickly which authorities must be notified of a given incident, and by when.
@@ -125,7 +125,7 @@ and named submitters with access to each authority's portal.
 **Why it is needed.** Security teams know the facts but not always the law; legal teams know the law but not always the
 facts. Notification needs both.
 
-The retailer uses one reporting decision tree, described in the *Security Architecture Handbook*, owned jointly by the
+The retailer uses one reporting decision tree, described in the [*Security Architecture Handbook*]({SEC:22.2}), owned jointly by the
 security operations lead and the data protection officer. The tree routes an incident to the applicable regimes based on
 a few questions: is personal data involved, is a critical service disrupted, is one of our products affected, is a
 contract affected. Access to authority portals is tested yearly, because a forgotten password or an expired certificate
@@ -259,7 +259,7 @@ within deadlines set in Article 73; and coordination with the product security r
 **Why it is needed.** These regimes are new and their triggers differ from data and service incidents. Security
 operations may detect the incident, but product teams own the products.
 
-For the retailer, the product security incident response team described in the *Secure Software Delivery Handbook*
+For the retailer, the product security incident response team described in the [*Secure Software Delivery Handbook*]({SSD:21.4})
 owns Cyber Resilience Act reporting for the smart scales and loyalty app, and security operations hands over any
 incident that touches them. The retailer's AI systems, such as the shopping assistant in Chapter 10, were assessed as
 not
