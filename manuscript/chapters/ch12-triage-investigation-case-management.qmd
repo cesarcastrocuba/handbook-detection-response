@@ -717,4 +717,4 @@ traced across the whole estate, and scoping searches always include techniques, 
 - Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed. McGraw-Hill, 2014.
 - Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central Intelligence
   Agency, 1999.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
