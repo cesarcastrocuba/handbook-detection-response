@@ -5,7 +5,7 @@
 | Title | Detection and Incident Response Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.1.0 |
+| Version | 1.2.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.2.0 | December 2026 | AI edition: AI risks are covered in the chapters outside Chapter 21 where they apply, and the AI frameworks are brought up to date (OWASP Top 10 for LLM Applications 2026 and for Agentic Applications 2026, ETSI EN 304 223 and the preliminary draft of NIST IR 8596) |
 | 1.1.0 | December 2026 | Links edition: each worked example links to its worked case on the companion DocForge case site, and the references to the sibling security books link to the section they mean |
 | 1.0.0 | December 2026 | First edition: front matter, Chapters 1–23 in five parts, Conclusions, Appendices A–H and References, written to the standard handbook profile with the omnichannel retailer reference scenario of the architecture trilogy |
 
@@ -35,7 +36,7 @@ The handbook follows a single-maintainer model: the maintainer is the author and
 - **Substantive changes**, including the maintainer's own, are published as proposals open for comments and independently reviewed before approval.
 - **Contributions** from analysts, detection engineers, incident responders and other practitioners are welcome as proposals with a short rationale and supporting sources. Contributions are accepted under the same CC BY-SA 4.0 license.
 
-Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Detection and response guidance and regulation move quickly: the text reflects the editions in force in December 2026, including NIST SP 800-61 Revision 3, NIST CSF 2.0, ISO/IEC 27035-1 and -2:2023, ISO/IEC 27037:2012, ISO 22361:2022, MITRE ATT&CK, STIX and TAXII 2.1, FIRST TLP 2.0, PCI DSS v4.0.1, the NIS2 Directive and Implementing Regulation (EU) 2024/2690, the GDPR, DORA, the Cyber Resilience Act, whose reporting obligations apply from September 2026, and the AI Act.
+Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Detection and response guidance and regulation move quickly: the text reflects the editions in force in December 2026, including NIST SP 800-61 Revision 3, NIST CSF 2.0, ISO/IEC 27035-1 and -2:2023, ISO/IEC 27037:2012, ISO 22361:2022, MITRE ATT&CK, STIX and TAXII 2.1, FIRST TLP 2.0, PCI DSS v4.0.1, the NIS2 Directive and Implementing Regulation (EU) 2024/2690, the GDPR, DORA, the Cyber Resilience Act, whose reporting obligations apply from September 2026, and the AI Act; for AI, the OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026, ETSI EN 304 223 and the preliminary draft of NIST IR 8596.
 
 #### License and Usage Notice
 

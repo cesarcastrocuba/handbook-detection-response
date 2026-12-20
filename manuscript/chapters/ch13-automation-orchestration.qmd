@@ -721,4 +721,4 @@ the register are always routed to an analyst.
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
 - Bainbridge, L. "Ironies of Automation". *Automatica* 19(6), 1983.
 - Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human Factors* 39(2), 1997.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.

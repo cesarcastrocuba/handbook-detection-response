@@ -559,7 +559,7 @@ systems; Chapter 21 returns to AI in detection and response more broadly.
 ### 10.5.1 Threats to AI Applications
 
 **Definition.** Threats to AI applications are the ways adversaries misuse applications built on large language
-models, as catalogued by the OWASP Top 10 for LLM Applications 2025 and MITRE ATLAS.
+models, as catalogued by the OWASP Top 10 for LLM Applications 2026 and MITRE ATLAS.
 
 **Purpose.** Understanding the threats guides what to log and detect.
 
@@ -737,7 +737,7 @@ check for authentication endpoints to the coverage report.
 - Bejtlich, R. *The Practice of Network Security Monitoring*. No Starch Press, 2013.
 - OWASP Foundation. *OWASP Automated Threats to Web Applications*. Current version.
 - OWASP Foundation. *OWASP API Security Top 10*. 2023.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
 - Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center, annual report.
 - Zeek Project. *Zeek documentation*. Current version (labelled example).
