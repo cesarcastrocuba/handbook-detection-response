@@ -105,6 +105,13 @@ token kept access for six hours, is typical. Containment playbooks should list e
 hold and every place it can be used. For privileged identities, containment may need to extend to the identity
 infrastructure itself, which Section 15.3 describes.
 
+AI agents need containment actions of their own, prepared before they are needed. Revoking an agent's credentials stops
+its calls but may leave queued tasks and stored memory that resume the behaviour later; disabling one tool can stop a
+harmful action while the rest of the feature keeps serving customers; and switching the feature off at the model
+gateway stops everything at once. The retailer gives every AI feature a kill switch that the incident commander can use
+without a release, and its playbooks say which action to take first: the narrowest one that stops the harm, followed by
+a review of memory and queued tasks before the agent is restarted (Chapter 21).
+
 ### 15.1.4 Timing and Adversary Awareness
 
 **Definition.** Timing of containment is the decision about when to act — immediately, or after more investigation —

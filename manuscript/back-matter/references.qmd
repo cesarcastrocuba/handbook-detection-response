@@ -80,7 +80,8 @@ of the sibling security books. Products and open-source projects are named only 
   Coordination Profile*. Current versions.
 - OWASP Foundation. *OWASP API Security Top 10*. 2023.
 - OWASP Foundation. *OWASP Automated Threats to Web Applications*. Current version.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. 2024.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
 - Palantir. *Alerting and Detection Strategy Framework*. 2017.
 - PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. Current version.
 - Red Canary. *Atomic Red Team*. Open-source project, current version.
@@ -162,10 +163,15 @@ of the sibling security books. Products and open-source projects are named only 
 
 ## Part V — AI, Measurement and Evolution
 
+- European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline
+  Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - European Union Agency for Cybersecurity (ENISA). *European Cybersecurity Skills Framework (ECSF)*. 2022.
+- ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
 - Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*. Second Edition. Wiley, 2023.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
   Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI
+  Profile)*. NIST IR 8596, preliminary draft, 2025.
 - Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.
 - Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE
   Framework)*. NIST SP 800-181 Revision 1, 2020.

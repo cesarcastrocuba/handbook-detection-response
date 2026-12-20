@@ -335,6 +335,14 @@ attackers are active, and long supplier chains with remote access. ENISA's annua
 reports from ISACs give a view of which classes are currently most active. The organization's own incident history is
 the best guide to which ones target it.
 
+AI changes these classes less than headlines suggest, and the profile should say so. The retailer's assessment is that
+AI raises the likelihood and lowers the cost of attacks it already faces, through more convincing phishing in more
+languages, faster reconnaissance and exploitation, and voice and video impersonation for payment fraud, rather than
+creating a new class of adversary (Chapter 21). Intelligence about AI use is recorded against the existing classes as
+a capability, and MITRE ATLAS is used alongside ATT&CK for techniques aimed at the retailer's own AI systems, such as
+prompt injection against the shopping assistant. Reports that claim AI-enabled attacks deserve the same scrutiny of
+evidence as any other: many describe what is possible, few describe operations that were observed.
+
 ### 3.3.2 Modelling Techniques With ATT&CK
 
 **Definition.** Technique modelling with ATT&CK is the description of adversary behaviour using the tactics,

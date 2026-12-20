@@ -215,6 +215,14 @@ verified, so that analysts can check for a mailbox compromise behind it. Interna
 identity signals and mailbox rule creation; supplier mailbox compromise can only be inferred from the request itself
 and the supplier's response to verification.
 
+Business email compromise increasingly leaves email. Attackers follow a spoofed message with a call in a cloned voice,
+or join a video call with a synthetic face, to add urgency and authority, as in the attempted fraud on the retailer's
+finance team (Chapter 21). The signals then sit in collaboration logs as well as mail: external accounts in meetings
+that use an internal executive's name, unfamiliar external tenants inviting finance staff, and payment requests that
+arrive outside the normal process. The control that worked was process rather than detection: a call-back to a known
+number and a second approval for any payment change, which the playbook treats as mandatory whatever channel the request
+came through.
+
 ### 16.2.3 Payment Recall
 
 **Definition.** Payment recall is the attempt to stop or reverse a fraudulent payment through the organization's bank,

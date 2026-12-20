@@ -352,6 +352,13 @@ classification taxonomy maintained by ENISA and the CSIRT community, are useful 
 often too detailed for first classification. A practical approach uses a short internal list and maps it to external
 taxonomies when reporting.
 
+AI systems need a place in the scheme without a separate taxonomy. The retailer adds an AI attribute to its existing
+categories instead of new categories: a data breach through an assistant is still a data breach, but the attribute
+routes the case to the AI product owner and the machine learning platform team, records which model, prompt version
+and tools were involved, and lets incident data show how often AI is part of an incident (Chapter 21). The same
+attribute reminds the incident commander that the feature's kill switch is a containment option, and that a serious
+incident report under the AI Act must be considered if the system is high-risk (Chapter 18).
+
 ### 4.3.3 One Scale With Reliability Operations
 
 **Definition.** A shared severity scale is a single set of severity levels used for both security and reliability

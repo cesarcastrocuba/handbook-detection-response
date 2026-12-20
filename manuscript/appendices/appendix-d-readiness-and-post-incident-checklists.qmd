@@ -402,6 +402,9 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Detections cover indirect injection in retrieved content and policy-violating outputs.
 - [ ] AI agents have dedicated least-privilege identities, baselines and rate limits.
 - [ ] Every AI feature has a kill switch the incident commander may use, and AI Act classification is recorded.
+- [ ] AI incidents are recorded once, in the incident process, and feed the AI management system where one exists.
+- [ ] Exercises include a synthetic voice or video request and an AI agent manipulated through injected content.
+- [ ] Forensic readiness names AI evidence sources (prompts, retrieval, tool calls, model and prompt versions, memory) and their retention.
 - [ ] AI tools in the SOC are evaluated on the organization's own data, with false clearances reported separately.
 - [ ] AI output in the SOC is advisory, cited, labelled and sampled in quality review.
 - [ ] A policy for AI in security operations, AI literacy training and vendor assessment are in place.

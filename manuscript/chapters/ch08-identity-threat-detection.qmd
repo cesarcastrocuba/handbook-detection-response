@@ -146,6 +146,12 @@ and access to privileged functions within hours is a strong pattern. Help desk t
 identity events, so that a reset performed without a matching ticket, or a ticket for a user who is on holiday, raises
 an alert.
 
+Voice and video cloning make this technique cheaper and more convincing. A caller who sounds like a known director, or
+who appears on a video call with their face, passes the informal checks that help desks have relied on, and live face
+swapping defeats a video identity check. The retailer stopped accepting video as proof of identity for resets after
+such an attempt (Chapter 21): a reset now needs the manager's approval through an authenticated channel or a visit in
+person, and the detection pattern above applies to every reset regardless of how convincing the request seemed.
+
 **Example.** The reference retailer's identity rollout had made 93 percent of workforce sign-ins phishing-resistant:
 administrators used security keys, office staff platform passkeys, and store staff badge and PIN on enrolled shared
 devices. The remaining 7 percent included about 1,100 store managers and shift leaders who accessed email and the
@@ -587,6 +593,14 @@ The [*Secure Software Delivery Handbook*]({SSD:15.3}) describes the reduction of
 through workload identity federation. The [*Security Architecture Handbook*]({SEC:9.1}) describes their governance. For detection,
 the essential step is an inventory that links each non-human identity to its owner, purpose, expected behaviour and
 credential type, because detection depends on knowing what normal looks like.
+
+AI agents are the fastest-growing part of this landscape. An agent acting for a user holds delegated tokens, often
+obtained through token exchange, and may call several APIs and tool servers in one task; a background agent may hold
+its own workload identity. Detection depends on telling the agent and the person apart: sign-in and API logs should
+carry both the acting agent and the user on whose behalf it acts, and each agent should be registered with an owner
+and the tools it may use, so that a call outside that list stands out (Chapter 21). Agents also inherit the oldest
+problem of non-human identities: an agent given a shared service account produces logs that cannot say who asked it to
+act.
 
 ### 8.5.2 How Non-Human Identities Are Abused
 
