@@ -62,7 +62,8 @@ guidance; check the current edition before relying on a specific clause.
 | WebAuthn and CTAP | W3C and FIDO Alliance, current versions | Phishing-resistant authentication | 8 |
 | Security Guidance | Cloud Security Alliance, version 5 (2024) | Cloud security operations practices | 9 |
 | CIS Kubernetes Benchmark | Center for Internet Security, current versions | Cluster configuration baselines | 9 |
-| OWASP Automated Threats, API Security Top 10, Top 10 for LLM Applications | OWASP Foundation (current; 2023; 2025) | Application, API and AI abuse classes | 10, 21 |
+| OWASP Automated Threats, API Security Top 10, Top 10 for LLM Applications | OWASP Foundation (current; 2023; 2026) | Application, API and AI abuse classes | 10, 21 |
+| OWASP Top 10 for Agentic Applications | OWASP Foundation, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 8, 15, 21 |
 | Point-to-Point Encryption Standard | PCI Security Standards Council, current version | Reducing card data exposure in stores | 7 |
 
 : Telemetry and detection engineering
@@ -110,6 +111,9 @@ guidance; check the current edition before relying on a specific clause.
 | CISA Tabletop Exercise Packages | CISA, online | Scenarios for tabletop exercises | 20 |
 | Atomic Red Team and Adversary Emulation Library | Red Canary; Center for Threat-Informed Defense, current versions (labelled examples) | Test cases for detection validation and emulation | 6, 20 |
 | AI Risk Management Framework, Generative AI Profile | NIST (2024) | Risks of generative AI in products and in the SOC | 21 |
+| Cyber AI Profile (NIST IR 8596) | NIST, preliminary draft (2025) | CSF 2.0 outcomes for AI-enabled defence and thwarting AI-enabled attacks | 21 |
+| ISO/IEC 42001 | ISO/IEC, 2023 edition | AI management system, including handling of AI incidents | 21 |
+| ETSI EN 304 223 | ETSI, V2.1.1 (2025) | Baseline security requirements for AI systems, including monitoring of behaviour | 21 |
 | European Cybersecurity Skills Framework | ENISA (2022) | Role profiles and career paths | 23 |
 | NICE Framework (SP 800-181) | NIST, Revision 1 (2020) | Work roles and competencies | 23 |
 

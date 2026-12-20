@@ -445,6 +445,14 @@ Platforms outside single sign-on have their own credentials and their own sign-i
 priority list, based on data sensitivity and privilege, determines which platforms get deep monitoring of their own
 audit logs.
 
+AI services are now a large part of that landscape, and much of it arrives without a decision. Staff sign up for
+assistants with their work accounts, grant AI tools consent to read mail and files, and switch on AI features inside
+SaaS products already in use. The retailer's discovery through web and SaaS logs found 23 AI services in use; four
+were approved and consent for the rest was blocked (Chapter 21). For detection, AI services are SaaS like any other:
+their audit logs, where they exist, belong in the lake, consent grants to AI applications deserve the same alerts as
+other high-risk consents (Chapter 8), and uploads of classified data to unapproved AI services are a data-exposure
+signal.
+
 ### 9.4.2 SaaS Audit Logs
 
 **Definition.** SaaS audit logs are the records that SaaS platforms keep of user and administrative actions, data

@@ -81,6 +81,14 @@ only 30 days, while incidents are often discovered months after initial access, 
 is only available in an expensive licence tier. The telemetry decisions of Chapter 5 should treat forensic value as
 one of the criteria for retention, alongside detection value.
 
+AI applications and agents add evidence sources that readiness planning should name in advance: prompts and responses,
+the content retrieved for each answer, tool calls with their parameters and results, the model and prompt versions in
+use, and any memory or notes the agent keeps. Without them, an investigation into what an assistant disclosed or why an
+agent acted can only guess, because the model keeps no record and its behaviour cannot be replayed exactly. Retention
+needs a decision, because these logs hold personal data and business secrets; the retailer's shopping assistant keeps
+pseudonymized prompts for 30 days (Chapter 21), so an incident involving it must place the relevant records under legal
+hold within that window, before they expire.
+
 ### 14.1.3 Collection Capability
 
 **Definition.** Collection capability is the combination of tools, access and skills that lets responders acquire

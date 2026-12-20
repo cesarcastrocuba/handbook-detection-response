@@ -82,6 +82,14 @@ that the retailer made standard after the failure described in Chapter 4 is an e
 work without the corporate identity system. Scenarios should be varied over time to cover the main incident categories
 and the playbooks described in Chapter 16.
 
+Two AI scenarios belong in the plan. The first uses AI as the attacker's tool: a synthetic voice or video of an
+executive asking for a payment, an access change or a public statement during a crisis, which tests call-back and
+second-approval rules under pressure. The second targets the organization's own AI: an assistant or agent manipulated
+through injected content into disclosing data or taking actions, which tests whether the team recognizes an AI incident,
+reaches the right owner, uses the kill switch and preserves prompts and tool calls as evidence. Technical testing of the
+AI systems themselves, such as red teaming an assistant with attack prompts, belongs to the product teams, as [*Secure
+Software Delivery*]({SSD:8.3}) describes; the exercise programme tests the response around them.
+
 ### 20.1.3 Running the Exercise
 
 **Definition.** Running a tabletop exercise is the facilitation of the session so that participants engage honestly and

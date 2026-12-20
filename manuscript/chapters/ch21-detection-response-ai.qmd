@@ -162,7 +162,7 @@ Choose how to defend against deepfake requests.
 
 AI applications and agents are new kinds of systems: they take natural language input, retrieve content, call tools
 and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The OWASP
-Top 10 for LLM Applications 2025 and MITRE ATLAS describe their threats. This section describes telemetry for AI
+Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026 and MITRE ATLAS describe their threats. This section describes telemetry for AI
 applications, detecting prompt injection and jailbreaks, monitoring agents' actions and identities, model and AI supply
 chain monitoring, and shadow AI.
 
@@ -559,6 +559,14 @@ The policy should be short and practical, aligned with the organization's genera
 described in Chapter 13. It should be reviewed at least yearly, because both AI capabilities and the organization's
 experience change quickly.
 
+Three frameworks help structure that policy. The NIST Cyber AI Profile (NIST IR 8596), published as a preliminary draft
+in December 2025, maps CSF 2.0 outcomes to three focus areas, two of which are this chapter's subject: using AI for
+cyber defence and thwarting AI-enabled attacks. ISO/IEC 42001, for organizations that run an AI management system,
+expects AI incidents and nonconformities to be handled and learned from within that system; aligning its records with
+the incident process of Chapter 4, instead of keeping a second register, keeps one account of what happened. ETSI EN 304
+223, published in December 2025, makes monitoring the behaviour of AI systems one of its baseline principles, which the
+telemetry of Section 21.2 provides.
+
 ### 21.5.2 Human Accountability and Autonomy
 
 **Definition.** Human accountability and autonomy define which decisions AI may make or recommend and which require a
@@ -710,6 +718,7 @@ unmanaged device was raised to high severity.
 - [ ] Detections cover indirect injection in retrieved content and policy-violating outputs.
 - [ ] AI agents have dedicated least-privilege identities, baselines and rate limits.
 - [ ] Every AI feature has a kill switch the incident commander may use, and AI Act classification is recorded.
+- [ ] AI incidents are recorded once, in the incident process, and feed the AI management system where one exists.
 - [ ] AI tools in the SOC are evaluated on the organization's own data, with false clearances reported separately.
 - [ ] AI output in the SOC is advisory, cited, labelled and sampled in quality review.
 - [ ] A policy for AI in security operations, AI literacy training and vendor assessment are in place.
@@ -718,7 +727,13 @@ unmanaged device was raised to high severity.
 ## 21.7 Further Reading
 
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Online knowledge base.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2025*. 2024.
+- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
+- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI
+  Profile)*. NIST IR 8596, preliminary draft, 2025.
+- ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
+- European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline
+  Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - Regulation (EU) 2024/1689, Artificial Intelligence Act, Articles 4 and 73.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
   Artificial Intelligence Profile*. NIST AI 600-1, 2024.

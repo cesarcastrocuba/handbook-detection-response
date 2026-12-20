@@ -368,6 +368,14 @@ should anticipate this and prepare statements for the likely moments, such as th
 media monitoring shows what customers are experiencing, such as empty shelves or failed payments, often before internal
 reports do. Only the designated spokesperson speaks to the media.
 
+Crises now attract synthetic content. A fake statement attributed to the chief executive, a cloned voice message to
+store managers or a fabricated screenshot of stolen customer data can spread faster than the organization's own
+updates. Preparation helps: publishing statements only through a few known channels and telling staff, customers and
+journalists which they are; agreeing in advance how the crisis team verifies instructions that arrive by voice or
+video, such as a call-back to a known number; and keeping platform contacts ready to request removal of impersonating
+accounts. The retailer's crisis exercises now include a synthetic voice message from an executive as an inject (Chapter
+20).
+
 ### 17.3.5 Preparing Statements in Advance
 
 **Definition.** Prepared statements are templates for holding statements, staff messages, customer notices and media
