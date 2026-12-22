@@ -246,6 +246,16 @@ results into coverage measures.
 to; results before and after improvement; time from execution to alert; mapping to ATT&CK coverage, as Chapter 6
 described; and trends across exercises.
 
+Each test case ends at one outcome level, and the level points to the improvement needed, as the table shows.
+
+| Outcome level | Meaning | Improvement |
+| :--- | :--- | :--- |
+| Not seen | No telemetry recorded the activity | Add or fix telemetry |
+| Telemetry only | Data exists but no detection used it | Write a detection |
+| Detected, not alerted | A detection matched but did not raise an alert | Tune or raise the detection to alert |
+| Alerted | An alert reached the analysts | Check triage and response |
+| Responded to | The team acted correctly | Keep and validate continuously |
+
 **Why it is needed.** Without consistent classification, results cannot be compared over time or reported meaningfully.
 
 The outcome levels should match the coverage quality levels used in detection engineering, so that purple team results
@@ -580,6 +590,16 @@ together answer the organization's questions.
 **What it includes.** Frequent, low-cost methods for broad coverage, such as simulation and technical tabletops;
 periodic, deeper methods such as purple team weeks and operational and executive tabletops; and occasional,
 comprehensive methods such as red team engagements.
+
+The exercise methods balance frequency, cost and depth, as the table compares.
+
+| Method | Frequency | Cost | Depth |
+| :--- | :--- | :--- | :--- |
+| Breach and attack simulation | Daily or weekly | Low | Known techniques, safe variants |
+| Technical tabletop | Monthly or quarterly | Low | Decisions and procedures |
+| Purple team week | Quarterly or half-yearly | Medium | Techniques with detection improvement |
+| Operational and executive tabletop | Yearly or half-yearly | Medium | Crisis decisions and communication |
+| Red team engagement | Every one to three years | High | Realistic end-to-end attack |
 
 **Why it is needed.** Relying on one method leaves gaps: tabletops do not test detection, simulations do not test people
 and red teams are too infrequent for drift.

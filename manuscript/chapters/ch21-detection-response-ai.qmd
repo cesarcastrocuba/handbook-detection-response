@@ -52,6 +52,16 @@ context-aware lures at scale.
 that continue conversations convincingly; lures imitating internal processes; and rapid variation that defeats
 content-based filters.
 
+AI changes phishing in ways that weaken some controls and leave others intact, as the table summarizes.
+
+| AI-enabled change | Control it weakens | Control that still works |
+| :--- | :--- | :--- |
+| Fluent messages in any language | Training to spot poor language | Phishing-resistant authentication |
+| Personalization from public and stolen data | Suspicion of generic lures | Out-of-band verification of requests |
+| Convincing ongoing replies | Doubts raised by odd replies | Payment controls, such as call-backs |
+| Lures that imitate internal processes | Recognition of unusual requests | Sender authentication and banners for external mail |
+| Rapid variation | Content-based filters | Detection of behaviour after delivery |
+
 **Why it is needed.** Users were taught to look for spelling mistakes and generic greetings. Those signals have largely
 disappeared.
 
@@ -309,6 +319,18 @@ handle.
 **What it includes.** Manipulation through prompt injection; data leakage through outputs; harmful or misleading
 outputs shown to customers; agents taking unauthorized or harmful actions; compromise of models, data or AI
 infrastructure; abuse of AI features for fraud or cost; and failures of AI used in security operations.
+
+Each category of AI incident has its own first containment action, as the table summarizes.
+
+| Category | Example | First containment |
+| :--- | :--- | :--- |
+| Prompt injection | A product review steers the shopping assistant | Disable the retrieval source |
+| Data leakage through outputs | The assistant reveals another customer's order | Tighten output filters or disable the feature |
+| Harmful or misleading outputs | Wrong refund terms shown to customers | Kill switch for the feature |
+| Unauthorized agent actions | An agent issues refunds it should only propose | Remove the tool or its permission |
+| Compromise of models, data or infrastructure | A tampered model file | Roll back to a verified model |
+| Abuse for fraud or cost | Bots drive up model usage | Rate limits per user and source |
+| Failure of AI in security operations | An agent closes true positive alerts | Return to human review |
 
 **Why it is needed.** Without explicit categories, AI incidents are misclassified or fall between security, product and
 data teams.

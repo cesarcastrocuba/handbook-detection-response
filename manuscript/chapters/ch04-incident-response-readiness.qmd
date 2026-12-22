@@ -231,6 +231,18 @@ officer for personal data breaches; communications for customers, media and staf
 and staff welfare; business owners for impact decisions; the payment provider and card brands' processes for payment
 incidents; and an executive sponsor for decisions beyond the incident commander's authority.
 
+Each role beyond security brings its own decisions to the response, as the table summarizes.
+
+| Role | Responsible for |
+| :--- | :--- |
+| Legal counsel | Privilege, contracts, law enforcement and litigation risk |
+| Data protection officer | Personal data breach assessment and notification |
+| Communications | Messages to customers, media and staff |
+| Human resources | Insider cases and staff welfare |
+| Business owners | Impact decisions, such as taking a service offline |
+| Payment provider and card brands | Their processes for payment incidents |
+| Executive sponsor | Decisions beyond the incident commander's authority |
+
 **Why it is needed.** Many of the hardest decisions in an incident — whether to notify, what to tell customers,
 whether to pay a ransom, whether to involve police — are not technical.
 
@@ -390,6 +402,15 @@ rather than discovered late.
 **What it includes.** Personal data breach criteria under GDPR; significant incident criteria under NIS2 and national
 implementing laws; payment card industry obligations to the acquirer and card brands; contractual notification duties
 to business customers and partners, as described in {SA:13.7.3}; and the people responsible for each decision.
+
+Each external obligation has its own threshold and decision owner, as the table summarizes.
+
+| Obligation | Threshold | Decision owner |
+| :--- | :--- | :--- |
+| GDPR | Personal data breach | Data protection officer with legal counsel |
+| NIS2 and national law | Significant incident | Incident commander with legal counsel |
+| Payment card obligations | Suspected compromise of card data | Payment owner with the acquirer |
+| Contracts | Incidents affecting business customers and partners | Legal counsel with contract owners |
 
 **Why it is needed.** Notification clocks often start when the organization becomes aware of an incident, not when the
 investigation ends. Late recognition of a threshold can turn an incident into a compliance failure.

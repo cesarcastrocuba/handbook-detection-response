@@ -51,6 +51,19 @@ design of the detection logic and response; implementation; testing against emul
 deployment through a controlled process; operation with measures of volume and precision; tuning from feedback; and
 retirement when the detection no longer adds value.
 
+Each lifecycle stage produces something the next one needs, as the table summarizes.
+
+| Stage | Output |
+| :--- | :--- |
+| Intake | A backlog item with the requirement and its source |
+| Research | Understanding of the technique and the telemetry available |
+| Design | Detection logic and the expected response |
+| Implementation | A detection file in version control |
+| Testing | Results against emulated activity and historical data |
+| Deployment | The detection running in production |
+| Operation and tuning | Volume and precision measures, adjustments from feedback |
+| Retirement | Removal with a recorded reason |
+
 **Why it is needed.** Without a lifecycle, detections are created in haste after incidents and never revisited. Over
 time, the content becomes a mixture of useful, broken and obsolete rules that nobody understands.
 
@@ -477,6 +490,16 @@ precise detection.
 **What it includes.** Levels such as: no telemetry; telemetry available but no detection; detection exists but not
 validated; detection validated end to end; detection validated with measured precision above a threshold. Tools such
 as DeTT&CT, an open-source framework, also score visibility and detection separately.
+
+Coverage quality is measured in levels, each adding confidence, as the table shows.
+
+| Level | State | What it tells you |
+| :--- | :--- | :--- |
+| 0 | No telemetry | The technique cannot be seen |
+| 1 | Telemetry available, no detection | Hunting is possible, alerting is not |
+| 2 | Detection exists, not validated | Coverage is claimed but unproven |
+| 3 | Detection validated end to end | The alert fires on emulated activity |
+| 4 | Validated with measured precision above a threshold | The alert fires and is worth an analyst's time |
 
 **Why it is needed.** A coverage map without quality levels overstates capability.
 

@@ -367,6 +367,17 @@ adversary to change them when defenders detect them.
 **What it includes.** From bottom to top: hash values, IP addresses, domain names, network and host artefacts, tools, and
 tactics, techniques and procedures; with the observation that detecting higher levels imposes more cost on the attacker.
 
+The higher a detection sits on the pyramid, the more it costs the attacker to evade it, as the table shows.
+
+| Level | Example | Cost to the attacker of changing it |
+| :--- | :--- | :--- |
+| Hash values | Hash of a ransomware binary | Trivial: recompile or repack |
+| IP addresses | Address of a command-and-control server | Easy: move to new infrastructure |
+| Domain names | Domain used for phishing | Simple: register another |
+| Network and host artefacts | A distinctive user agent or registry key | Annoying: change the tooling configuration |
+| Tools | A specific remote administration tool | Challenging: find or build another tool |
+| Tactics, techniques and procedures | Credential dumping followed by lateral movement | Tough: change how the attacker operates |
+
 **Why it is needed.** Detection programmes built mostly on indicator lists, such as hashes and IP addresses, are easily
 evaded and generate work without lasting protection.
 
@@ -554,6 +565,16 @@ detect, time to respond and dwell time.
 
 **What it includes.** Dwell time from initial compromise to detection; time to detect from first observable activity to
 alert; time to triage; time to contain; time to recover; and the timestamps in case records needed to compute them.
+
+Each time measure spans a different part of an incident, as the table summarizes.
+
+| Measure | Starts | Ends |
+| :--- | :--- | :--- |
+| Dwell time | Initial compromise | Detection |
+| Time to detect | First observable activity | Alert |
+| Time to triage | Alert | Triage decision |
+| Time to contain | Triage decision or incident declaration | Containment confirmed |
+| Time to recover | Containment | Service restored |
 
 **Why it is needed.** Attackers' impact grows with time; shortening the time from compromise to containment is the most
 direct way to reduce damage.

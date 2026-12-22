@@ -73,6 +73,14 @@ operational intelligence on campaigns, actors and their techniques for security 
 responders; and tactical intelligence, such as indicators, detection logic and technical details, for analysts and
 engineers.
 
+The three levels of intelligence serve different audiences and decisions, as the table summarizes.
+
+| Level | Content | Audience | Example decision |
+| :--- | :--- | :--- | :--- |
+| Strategic | Trends, adversary motivations and risk | Executives and risk forums | Funding for checkout protection |
+| Operational | Campaigns, actors and their techniques | Security operations leaders and incident responders | Which hunts to run this month |
+| Tactical | Indicators, detection logic and technical details | Analysts and engineers | Which rule to write or indicator to block |
+
 **Why it is needed.** A board does not need hash values, and a detection engineer does not need a geopolitical essay.
 Mixing levels makes intelligence useless to both.
 
@@ -250,6 +258,16 @@ pass it on.
 indicators, attack patterns, threat actors, campaigns and relationships; TAXII 2.1, the OASIS protocol for exchanging
 STIX over HTTPS; TLP 2.0, maintained by FIRST, with the labels TLP:RED, TLP:AMBER+STRICT, TLP:AMBER, TLP:GREEN and
 TLP:CLEAR; and the organization's own handling rules.
+
+The TLP 2.0 labels set how far shared information may travel, as the table summarizes.
+
+| Label | May be shared with |
+| :--- | :--- |
+| TLP:RED | Only the people present when it was shared |
+| TLP:AMBER+STRICT | The recipient's own organization only |
+| TLP:AMBER | The recipient's organization and its clients, on a need-to-know basis |
+| TLP:GREEN | The recipient's community, but not publicly |
+| TLP:CLEAR | Anyone, without restriction |
 
 **Why it is needed.** Without standards, every source arrives in a different format and must be handled by hand.
 Without markings, sensitive information leaks or useful information is hoarded.

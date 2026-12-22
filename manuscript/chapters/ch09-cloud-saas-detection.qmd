@@ -52,6 +52,17 @@ resources and policies; data access logs, recording reads and writes of data in 
 network flow logs; resource configuration history; identity and access logs for the cloud's own identity service; and
 service-specific logs, such as those of load balancers, functions and managed databases.
 
+Each type of cloud log answers a different investigation question, as the table summarizes.
+
+| Log type | Records | Answers |
+| :--- | :--- | :--- |
+| Control plane audit | API calls that create, change or delete resources and policies | Who changed what, and when? |
+| Data access | Reads and writes in storage, databases and secrets | Was sensitive data read or copied? |
+| Network flow | Connections between addresses | Where did traffic go? |
+| Configuration history | The state of resources over time | What did the resource look like before? |
+| Identity and access | Sign-ins and token use in the cloud identity service | Which identity was used, from where? |
+| Service-specific | Load balancers, functions, managed databases | What happened inside a service? |
+
 **Why it is needed.** Each log type answers different questions. Control plane logs show what an adversary changed;
 data access logs show what they read; flow logs show where traffic went.
 
@@ -592,6 +603,18 @@ environments, should have its own roles matching its pre-authorized actions.
 to compromised identities; isolating instances with restrictive network rules; removing suspicious trust
 relationships; blocking external sharing; and applying service control policies at account or organizational unit
 level for severe cases.
+
+Each cloud containment action fits a different situation, as the table shows.
+
+| Action | Use when |
+| :--- | :--- |
+| Disable or delete access keys | A long-lived key has leaked |
+| Revoke active role sessions | Temporary credentials are being used by an adversary |
+| Attach deny policies to an identity | An identity is compromised but cannot be deleted yet |
+| Isolate instances with restrictive network rules | A workload is compromised and evidence must be kept |
+| Remove suspicious trust relationships | An adversary added federation or cross-account trust |
+| Block external sharing | Data is leaving through shares or public links |
+| Apply service control policies | The compromise spans an account or organizational unit |
 
 **Why it is needed.** Cloud attacks progress quickly; a leaked key can be used within minutes.
 

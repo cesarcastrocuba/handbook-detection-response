@@ -229,6 +229,16 @@ investigation by the provider's analysts; pre-authorized response actions such a
 account or blocking an indicator; escalation to the customer for decisions beyond the authorized actions; and threat
 hunting across the provider's customer base.
 
+Managed security services and managed detection and response differ in depth of analysis and in authority to act, as the table compares.
+
+| Aspect | Managed security services | Managed detection and response |
+| :--- | :--- | :--- |
+| Telemetry | Alerts from the customer's platforms | Raw telemetry on a detection platform |
+| Analysis | Alert triage and notification | Investigation by the provider's analysts |
+| Response | Notification to the customer | Pre-authorized actions, such as isolating an endpoint |
+| Hunting | Rarely included | Across the provider's customer base |
+| Other services | Device management, reporting, sometimes scanning | Escalation for decisions beyond authorized actions |
+
 **Why it is needed.** Attackers often act in the hours when internal teams are absent. Pre-authorized containment
 shortens time to contain for the most common intrusion paths.
 
@@ -324,6 +334,15 @@ tier to higher tiers by escalation.
 **What it includes.** Tier 1 triage of alerts against runbooks; tier 2 investigation of escalated alerts; tier 3
 incident handling, forensics and hunting; separate content or engineering roles, often outside the SOC; and metrics
 based on alert volumes and handling times.
+
+Each tier has its own work and its own limits, as the table summarizes.
+
+| Tier | Work | Limitation |
+| :--- | :--- | :--- |
+| Tier 1 | Triage of alerts against runbooks | Repetitive work, high turnover, little context |
+| Tier 2 | Investigation of escalated alerts | Hand-offs lose context and add delay |
+| Tier 3 | Incident handling, forensics and hunting | Scarce experts pulled into routine escalations |
+| Content or engineering roles | Rules and integrations, often outside the SOC | Detections built far from those who handle their alerts |
 
 **Why it is needed.** Understanding the model's limits explains why many organizations move away from it.
 

@@ -222,6 +222,15 @@ defence did not stop, detect or contain it sooner.
 detection or response action existed and why it did not work; the timing of each stage; and comparison with the threat
 profile described in Chapter 3.
 
+For each adversary technique, the review asks which defence existed and why it did not work, as the table illustrates with a store ransomware case.
+
+| Technique | Prevention | Detection | Response |
+| :--- | :--- | :--- | :--- |
+| Phishing for supplier credentials | Supplier accounts without phishing-resistant authentication | Sign-in from a new country not alerted | None |
+| Remote access through the supplier gateway | Gateway allowed access outside agreed hours | Session logged but not monitored | None |
+| Credential dumping on a store server | No credential protection on legacy servers | EDR alert raised | Triage delayed by a queue backlog |
+| Shadow copy deletion | Not preventable with the rights held | Detected | Isolation of store servers within minutes |
+
 **Why it is needed.** Focusing only on the adversary — "it was a sophisticated attack" — excuses defensive gaps.
 Focusing only on the defence ignores what the adversary's choices reveal about future attacks.
 
@@ -480,6 +489,16 @@ cooldown became part of the standard pipeline for all teams, not only the storef
 **What it includes.** Indicators and techniques shared through sector communities under the Traffic Light Protocol;
 anonymized case studies shared with peers; conference talks and publications; and public post-incident reports where
 appropriate.
+
+Each audience receives lessons in its own form, as the table summarizes.
+
+| Audience | Form | Content |
+| :--- | :--- | :--- |
+| Staff across the organization | Summaries, sessions, review library, training | What happened and what changed |
+| Leadership | Summaries and trends | Impact, contributing factors, action status, decisions needed |
+| Engineering teams | Guidance, templates, pipeline tests | Lessons in engineering terms |
+| Sector communities | Indicators and techniques under TLP | What peers can detect and block |
+| The public | Post-incident reports, where appropriate | An account of the incident and the response |
 
 **Why it is needed.** Adversaries reuse techniques across organizations. Sharing what worked and what did not helps the
 whole sector.

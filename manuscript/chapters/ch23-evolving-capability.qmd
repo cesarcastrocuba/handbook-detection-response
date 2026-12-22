@@ -83,6 +83,16 @@ over three years is manageable for most organizations; more usually means some w
 coverage measurement; process and roles before tools; quick wins that build credibility early; and alignment with
 business calendars and contract dates.
 
+Roadmap initiatives depend on one another, as the table summarizes.
+
+| Initiative | Depends on | Reason |
+| :--- | :--- | :--- |
+| Detection | Telemetry | Rules cannot match data that is not collected |
+| Automation | Detection | Automating noisy alerts automates mistakes |
+| Coverage measurement | Asset and identity inventories | Coverage needs a known population |
+| Tools | Process and roles | Tools amplify how the team already works |
+| Large initiatives | Quick wins | Early results build credibility and funding |
+
 **Why it is needed.** Many detection and response initiatives fail because they depend on something that is not yet in
 place: automation without reliable detections, hunting without telemetry, AI without evaluation data.
 
@@ -320,6 +330,15 @@ frameworks makes skills gaps visible and supports hiring.
 incident responder, forensic examiner, intelligence analyst and automation engineer; leadership roles such as incident
 commander and team lead; technical and management tracks; and routes to and from other teams such as engineering,
 reliability and architecture.
+
+Roles in detection and response form paths from entry to leadership, as the table summarizes.
+
+| Stage | Roles | Main focus |
+| :--- | :--- | :--- |
+| Entry | Analyst | Triage and investigation |
+| Specialist | Detection engineer, threat hunter, incident responder, forensic examiner, intelligence analyst, automation engineer | Depth in one discipline |
+| Leadership | Incident commander, team lead | Coordination and people |
+| Moves | To and from engineering, reliability and architecture | Broader context for both sides |
 
 **Why it is needed.** Analysts who see no path beyond triage leave. Clear paths retain them and build specialist
 capability internally.

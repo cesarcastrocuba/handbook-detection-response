@@ -76,6 +76,19 @@ configuration changes. SaaS: audit logs from business applications. Application:
 security events from the organization's own software. Email and web gateways. Store and operational technology:
 point-of-sale servers, store networks and devices.
 
+Each source category shows a different part of an attack, as the table summarizes.
+
+| Category | Typical sources | Shows |
+| :--- | :--- | :--- |
+| Identity | Identity providers and directories | Sign-ins, authorization and directory changes |
+| Endpoint and workload | Endpoint detection agents, container sensors | Processes, files, registry and network activity on hosts |
+| Network | Firewalls, DNS, proxies, flow data | Connections, lookups and data movement |
+| Cloud | Control plane, data access and configuration logs | Changes to resources and access to data |
+| SaaS | Business application audit logs | Administration and use of data in SaaS |
+| Application | The organization's own software | Authentication, transactions and abuse of business flows |
+| Email and web gateways | Mail and web filtering | Phishing and malicious downloads |
+| Store and operational technology | Point-of-sale servers, store networks and devices | Activity in stores |
+
 **Why it is needed.** Each category reveals different steps of an intrusion. An organization strong in endpoint
 telemetry but weak in identity and cloud telemetry will miss the intrusions that never touch an endpoint.
 
@@ -344,6 +357,14 @@ without losing it.
 **What it includes.** A classification of data types by use: real-time detection, investigation and hunting,
 compliance only; destinations for each class, such as the SIEM, a security data lake or archive storage; rules in the
 pipeline that implement the classification; and review as detections change.
+
+Each class of data goes to the destination that matches its use, as the table shows.
+
+| Use class | Destination | Retention |
+| :--- | :--- | :--- |
+| Real-time detection | SIEM | Short, hot storage |
+| Investigation and hunting | Security data lake | Longer, cheaper storage with query on demand |
+| Compliance only | Archive storage | As long as required, rarely queried |
 
 **Why it is needed.** Sending all data to the most expensive destination wastes money; dropping data to save money
 loses evidence.

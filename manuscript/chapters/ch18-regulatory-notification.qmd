@@ -101,6 +101,16 @@ information provided in phases if necessary, and to individuals without undue de
 early warning within 24 hours, a notification within 72 hours and a final report; for Form 8-K Item 1.05, four business
 days after the incident is determined to be material; and the deadlines in contracts and policies.
 
+The main regimes set different clocks and stages, as the table summarizes.
+
+| Regime | First stage | Second stage | Final stage |
+| :--- | :--- | :--- | :--- |
+| NIS2 | Early warning within 24 hours | Incident notification within 72 hours | Final report within one month |
+| GDPR, to the authority | Notification without undue delay, where feasible within 72 hours | Further information in phases | Not fixed |
+| GDPR, to individuals | Without undue delay, when risk is high | Not applicable | Not applicable |
+| Cyber Resilience Act | Early warning within 24 hours | Notification within 72 hours | Final report |
+| SEC Form 8-K Item 1.05 | Four business days after materiality is determined | Amendments as facts emerge | Not applicable |
+
 **Why it is needed.** The clocks start at different moments, such as becoming aware or determining materiality, and run
 in parallel. Without a clear view, deadlines are missed.
 
@@ -255,6 +265,13 @@ the security of a product with digital elements, reported through the single rep
 as coordinator and to ENISA, with a stated sequence of early warning, notification and final report, and information to
 users; for the AI Act, serious incidents involving high-risk AI systems reported to market surveillance authorities
 within deadlines set in Article 73; and coordination with the product security response.
+
+Product and AI incidents follow their own reporting routes, as the table compares.
+
+| Regime | What is reported | Reported to |
+| :--- | :--- | :--- |
+| Cyber Resilience Act | Actively exploited vulnerabilities and severe incidents affecting a product with digital elements | The coordinating CSIRT and ENISA, through the single reporting platform; information to users |
+| AI Act | Serious incidents involving high-risk AI systems | Market surveillance authorities, within the Article 73 deadlines |
 
 **Why it is needed.** These regimes are new and their triggers differ from data and service incidents. Security
 operations may detect the incident, but product teams own the products.

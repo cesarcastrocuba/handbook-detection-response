@@ -453,6 +453,17 @@ theft.
 sabotage; negligent data exposure, such as sharing files publicly; policy violations; and compromised accounts that look
 like insider activity.
 
+Insider threats differ in intent and in the signals they leave, as the table summarizes.
+
+| Type | Intent | Typical signal |
+| :--- | :--- | :--- |
+| Data theft | Deliberate, often on departure | Mass downloads or uploads to personal storage |
+| Fraud | Deliberate gain | Unusual refunds or gift card activity at a till |
+| Sabotage | Deliberate harm | Deletion or configuration changes outside duties |
+| Negligent exposure | Accidental | Files shared publicly |
+| Policy violation | Often convenience | Use of unapproved tools or services |
+| Compromised account | External adversary acting as an insider | Activity at odd times or from unusual devices |
+
 **Why it is needed.** Treating a negligent employee as a criminal damages trust and may break employment law; treating
 a malicious insider as a mistake lets harm continue.
 
@@ -580,6 +591,17 @@ organization cannot investigate itself.
 **What it includes.** Compromised supplier remote access or accounts; malicious or vulnerable software and updates;
 compromised open source dependencies; breaches of service providers holding the organization's data; outages of
 critical providers caused by attacks; and compromised supplier mailboxes, covered in Section 16.2.
+
+Each kind of supplier incident needs a different first response, as the table summarizes.
+
+| Type | First response |
+| :--- | :--- |
+| Compromised supplier remote access or accounts | Restrict or revoke the supplier's access paths |
+| Malicious or vulnerable software and updates | Find affected installations and stop updates |
+| Compromised open source dependencies | Query SBOMs for the affected versions |
+| Breach at a provider holding the organization's data | Verify the notification and identify the data affected |
+| Outage of a critical provider caused by an attack | Invoke continuity plans |
+| Compromised supplier mailbox | Contact the supplier through a known channel; hold payment changes |
 
 **Why it is needed.** Supplier incidents are increasing and often affect many organizations at once, which changes how
 information arrives and how much control the organization has.

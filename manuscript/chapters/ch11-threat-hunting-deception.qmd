@@ -115,6 +115,15 @@ hunts starting from a campaign report and its indicators and techniques; baselin
 behaviour and look for outliers, such as rare processes or unusual parent and child relationships; and model-assisted
 hunts using statistical or machine learning models to surface anomalies for human review.
 
+The four hunt types start from different places and suit different questions, as the table compares.
+
+| Hunt type | Starts from | Example |
+| :--- | :--- | :--- |
+| Hypothesis-driven | A specific technique or behaviour | Remote management tools used from unusual hosts |
+| Intelligence-driven | A campaign report with its indicators and techniques | A skimming campaign aimed at e-commerce sites |
+| Baseline | Normal behaviour, looking for outliers | Rare processes or unusual parent and child pairs on tills |
+| Model-assisted | Statistical or machine learning anomalies for human review | Unusual data volumes from a service account |
+
 **Why it is needed.** Each type finds different things. Intelligence-driven hunts are fast and focused; baseline hunts
 find the unexpected.
 
@@ -446,6 +455,16 @@ find and use them, which raise an alert when used.
 access keys in code repositories, configuration files and developer machines; documents with embedded beacons; fake
 database records that trigger alerts when accessed or appear in leaks; fake entries in password stores; and canary
 tokens offered by open-source and commercial services.
+
+Each kind of honeytoken sits where an adversary looks for something specific, as the table shows.
+
+| Honeytoken | Placed in | Triggers on |
+| :--- | :--- | :--- |
+| Fake directory account | The directory, with an attractive name | Any authentication attempt |
+| Fake cloud access key | Code repositories, configuration files, developer machines | Any use of the key |
+| Document with an embedded beacon | File shares and mailboxes | Opening of the document |
+| Fake database record | Customer and loyalty databases | Access, or appearance in a leak |
+| Fake password store entry | Password managers and vaults | Use of the credential |
 
 **Why it is needed.** Credential harvesting is a near-universal adversary step. A fake credential used anywhere is a
 clear sign of compromise.
