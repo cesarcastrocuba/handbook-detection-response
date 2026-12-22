@@ -745,7 +745,33 @@ the playbook's first query now runs across all repositories rather than the affe
 - [ ] Each playbook is linked to its detections and automation, exercised yearly and updated after every use.
 :::
 
-## 16.7 Further Reading
+## 16.7 Chapter Review
+
+### 16.7.1 Key Takeaways
+
+- Modern ransomware groups steal data before encrypting and extort victims twice, which makes
+  ransomware the most disruptive threat.
+- Business email compromise tricks organizations into paying fraudsters, and verification of payment
+  changes is the key control.
+- A payment card compromise involves acquiring banks, card brands and investigators, and scope
+  reduction in advance limits its impact.
+- Insider incidents involve people with legitimate access, so monitoring must be targeted and
+  proportionate.
+- Suppliers' access, software and data are part of the attack surface, and supplier incidents need
+  their own playbook.
+
+### 16.7.2 Review Questions
+
+1. How broadly should the organization contain when ransomware precursors appear on servers
+   (Section 16.1)?
+2. How should supplier bank detail changes be verified (Section 16.2)?
+3. How can the scope of card data incidents be reduced in advance (Section 16.3)?
+4. What are the trade-offs of targeted monitoring and behavioural analytics for insider threat
+   (Section 16.4)?
+5. In the compromised storefront dependency, why was the marketing microsite missed, and what did it
+   show about inventories outside the paved road (Section 16.6)?
+
+## 16.8 Further Reading
 
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center.
   *#StopRansomware Guide*. 2023.

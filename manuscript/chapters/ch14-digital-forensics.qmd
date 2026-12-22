@@ -773,7 +773,29 @@ scoping checklist.
   advance.
 :::
 
-## 14.7 Further Reading
+## 14.7 Chapter Review
+
+### 14.7.1 Key Takeaways
+
+- Forensic readiness, the ability to collect credible evidence quickly and at reasonable cost, is
+  mostly decided before the incident.
+- Evidence is only useful if its integrity can be shown, through handling and chain of custody.
+- Endpoints, servers and cloud services each have their own evidence, tools and pitfalls.
+- Mobile phones and point-of-sale devices need specialist methods and sometimes accredited
+  examiners.
+- Forensic findings have value only when they are reported clearly to executives, regulators,
+  insurers and card brands.
+
+### 14.7.2 Review Questions
+
+1. How should forensic capability be sourced (Section 14.1)?
+2. How formal should evidence handling be from the start of an incident (Section 14.2)?
+3. What default collection depth suits affected systems (Section 14.3)?
+4. How should evidence from mobile devices be handled (Section 14.4)?
+5. In the cloud breach, why could some questions not be answered from the hosts, and how did the
+   report deal with the gap (Section 14.6)?
+
+## 14.8 Further Reading
 
 - ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification, collection,
   acquisition and preservation of digital evidence*.

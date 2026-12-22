@@ -718,7 +718,32 @@ an expiry date and are re-reviewed at expiry.
 - [ ] Alert volume is managed as a capacity budget, with analysts and engineers reviewing noisy detections weekly.
 :::
 
-## 6.7 Further Reading
+## 6.7 Chapter Review
+
+### 6.7.1 Key Takeaways
+
+- A detection has a lifecycle from need to retirement, and managing it explicitly is what
+  distinguishes detection engineering.
+- Detection as code puts detections in version control, in structured formats, with peer review and
+  automated deployment after tests.
+- A detection that has never been seen to fire on its target behaviour is a hypothesis, not a
+  control.
+- An honest coverage map tells leadership what can and cannot be seen, and guides the backlog.
+- When most alerts are false positives, analysts learn to dismiss them, so alert quality and tuning
+  matter as much as coverage.
+
+### 6.7.2 Review Questions
+
+1. How should vendor default detection content be used (Section 6.1)?
+2. What are the trade-offs of native queries and a portable format such as Sigma (Section 6.2)?
+3. What does continuous automated validation add to unit tests and emulation at creation
+   (Section 6.3)?
+4. Why is a percentage of ATT&CK techniques a weak way to report coverage to leadership
+   (Section 6.4)?
+5. In the threat-driven detection backlog, how did an old exclusion let the red team go undetected
+   for two days, and how was it replaced (Section 6.6)?
+
+## 6.8 Further Reading
 
 - Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt, 2023.
 - SigmaHQ. *Sigma Specification*. Version 2.0, 2024.

@@ -724,7 +724,30 @@ unmanaged device was raised to high severity.
 - [ ] A policy for AI in security operations, AI literacy training and vendor assessment are in place.
 :::
 
-## 21.7 Further Reading
+## 21.7 Chapter Review
+
+### 21.7.1 Key Takeaways
+
+- Generative AI rarely creates new attack techniques, but it makes existing ones faster, cheaper and
+  more convincing.
+- AI applications and agents take natural language input, retrieve content, call tools and act with
+  identities, and need monitoring of their own.
+- Incidents involving AI systems need the same response discipline as any incident, with some
+  differences specific to AI.
+- AI in the SOC can summarize, write queries and investigate, but analysts must keep the decisions
+  it cannot be trusted with.
+- AI in detection and response needs governance: allowed uses, accountability, training and records.
+
+### 21.7.2 Review Questions
+
+1. How should the organization defend against deepfake requests (Section 21.1)?
+2. How much AI application content should be logged (Section 21.2)?
+3. Who should lead response to AI incidents (Section 21.3)?
+4. What role should AI play in alert triage (Section 21.4)?
+5. In the deepfake call case, how did the attacker pass the service desk's video check, and which
+   control still stopped the takeover (Section 21.6)?
+
+## 21.8 Further Reading
 
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Online knowledge base.
 - OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
@@ -738,3 +761,4 @@ unmanaged device was raised to high severity.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
   Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.

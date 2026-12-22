@@ -740,7 +740,32 @@ before deployment.
 - [ ] Critical telemetry is stored outside the reach of production administrators, with immutable retention.
 :::
 
-## 5.7 Further Reading
+## 5.7 Chapter Review
+
+### 5.7.1 Key Takeaways
+
+- The first question in telemetry architecture is which data is needed, answered from the threat
+  profile and the crown jewels.
+- Telemetry arrives in hundreds of formats, and normalization to a schema makes detections and
+  searches work across sources.
+- A telemetry pipeline that reduces and routes data is one of the most effective ways to control
+  cost without losing coverage.
+- Rising volumes have led many organizations from a SIEM alone to a SIEM with a security data lake
+  or federated search.
+- Telemetry deleted too soon, altered or rejected as evidence fails when it matters most, so
+  retention, integrity and legal hold need design.
+
+### 5.7.2 Review Questions
+
+1. What do threat- and asset-driven requirements give that collecting everything or a compliance
+   minimum does not (Section 5.1)?
+2. Where should normalization happen, and what does each choice cost (Section 5.2)?
+3. What are the options for controlling telemetry cost, and what does each risk (Section 5.3)?
+4. When does a security data lake beside the SIEM pay off (Section 5.4)?
+5. In halving ingest cost, why did a DNS beaconing detection stop firing, and what did it show about
+   mapping detections to sources (Section 5.6)?
+
+## 5.8 Further Reading
 
 - Kent, K. and Souppaya, M. *Guide to Computer Security Log Management*. NIST SP 800-92, 2006.
 - Scarfone, K. and Souppaya, M. *Cybersecurity Log Management Planning Guide*. NIST SP 800-92 Revision 1, initial

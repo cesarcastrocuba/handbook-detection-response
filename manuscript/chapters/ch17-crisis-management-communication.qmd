@@ -737,7 +737,30 @@ accuracy, and departures from approved templates need the communications lead's 
 - [ ] Continuity plans cover cyber scenarios where systems are unavailable everywhere, and are exercised jointly.
 :::
 
-## 17.7 Further Reading
+## 17.7 Chapter Review
+
+### 17.7.1 Key Takeaways
+
+- A crisis structure separates strategic decisions, tactical coordination and technical work.
+- Cyber crises bring hard decisions under pressure, and delegating common decisions in advance
+  speeds them up.
+- Communication can preserve or destroy trust: customers, staff and media each need timely and
+  accurate information.
+- Cyber crises often involve law enforcement, national CSIRTs and competent authorities.
+- Cyber crises are business continuity events, and continuity plans keep critical processes running
+  during long disruptions.
+
+### 17.7.2 Review Questions
+
+1. Should cyber crises use the organization's general crisis structure or a separate one
+   (Section 17.1)?
+2. How much crisis decision-making should be delegated in advance (Section 17.2)?
+3. When should a first public statement be made (Section 17.3)?
+4. When should law enforcement be involved (Section 17.4)?
+5. In the 72-hour ransomware crisis, why did the retailer have to correct its holding statement, and
+   what does it teach about statement templates (Section 17.6)?
+
+## 17.8 Further Reading
 
 - ISO 22361:2022. *Security and resilience — Crisis management — Guidelines*.
 - ISO 22301:2019. *Security and resilience — Business continuity management systems — Requirements*.

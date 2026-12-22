@@ -750,7 +750,33 @@ list of the retailer's own dependencies before deployment, and automatic blocks 
 - [ ] Intelligence value is reported as impact and timeliness, not volume.
 :::
 
-## 3.7 Further Reading
+## 3.7 Chapter Review
+
+### 3.7.1 Key Takeaways
+
+- Intelligence is a service to decision makers, and without requirements it collects and reports
+  whatever is available.
+- Each source of intelligence, internal, commercial, open, governmental or from peers, has strengths
+  and weaknesses.
+- A threat profile connects intelligence to the organization: which adversaries are likely, what
+  they want and which techniques matter most.
+- Intelligence earns its keep when it changes a detection, a control, a hunt or a decision.
+- Intelligence functions that cannot show their value are among the first to be cut, so measures
+  should show changed decisions and outcomes.
+
+### 3.7.2 Review Questions
+
+1. What are the trade-offs of analyst-defined topics, stakeholder PIRs and scenario-driven
+   requirements (Section 3.1)?
+2. How should external intelligence sources be chosen and judged (Section 3.2)?
+3. Why do most organizations build the threat profile around adversary classes with techniques
+   rather than named groups (Section 3.3)?
+4. When is automatic blocking of indicators acceptable, and when should blocking be reviewed
+   (Section 3.4)?
+5. In acting on the POS malware report, why did an automatic block remove images from the loyalty
+   app, and which rule was added for shared infrastructure (Section 3.6)?
+
+## 3.8 Further Reading
 
 - Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*. 2nd ed. O'Reilly,
   2023.

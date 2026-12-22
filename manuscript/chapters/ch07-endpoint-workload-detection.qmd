@@ -728,7 +728,31 @@ sensor before release.
   the right order.
 :::
 
-## 7.7 Further Reading
+## 7.7 Chapter Review
+
+### 7.7.1 Key Takeaways
+
+- EDR platforms combine a sensor on each device with a back end that stores telemetry, runs
+  detections and allows remote response.
+- Custom behavioural detections built for the threat profile give EDR most of its value for a
+  specific organization.
+- Store and point-of-sale endpoints are numerous, physically exposed and often fixed-function, so
+  they need detection approaches of their own.
+- Linux servers and containers are often monitored for performance and barely for security, and
+  runtime sensors close that gap.
+- Endpoint signals become far more powerful when combined with identity, network, email and cloud
+  signals.
+
+### 7.7.2 Review Questions
+
+1. How much endpoint telemetry should be kept beyond the EDR platform (Section 7.1)?
+2. When should endpoint detections trigger automatic containment (Section 7.2)?
+3. What are the options for detection on fixed-function store devices (Section 7.3)?
+4. What do delivery-supplied expectations add to a runtime sensor for containers (Section 7.4)?
+5. In detecting memory scraping on tills, why did 61 silent sensors go unnoticed for nine days, and
+   what did it show about monitoring sensor health (Section 7.6)?
+
+## 7.8 Further Reading
 
 - MITRE. *ATT&CK for Enterprise and Containers*. Current version.
 - Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP 800-167, 2015.

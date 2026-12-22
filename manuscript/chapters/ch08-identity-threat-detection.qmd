@@ -759,7 +759,30 @@ reviewed quarterly.
 - [ ] Leaked secrets are revoked immediately and their recent use investigated.
 :::
 
-## 8.7 Further Reading
+## 8.7 Chapter Review
+
+### 8.7.1 Key Takeaways
+
+- Identity attacks range from password guessing to theft of session tokens and manipulation of
+  federation trust.
+- Identity systems produce some of the most valuable security telemetry per gigabyte.
+- As phishing-resistant authentication spreads, adversaries steal what authentication produces:
+  session cookies and tokens.
+- Identity attacks move in minutes, so response often has to be automated, with approval kept for
+  privileged accounts.
+- Non-human identities outnumber human users, often hold broad privileges and need detection of
+  their own.
+
+### 8.7.2 Review Questions
+
+1. Where should identity detection effort go first (Section 8.1)?
+2. How far should an organization rely on identity provider risk signals (Section 8.2)?
+3. What are the options for limiting the value of stolen tokens (Section 8.3)?
+4. Which identity response actions can safely run automatically (Section 8.4)?
+5. In the adversary-in-the-middle attack on store managers, how did one adversary keep mailbox
+   access after revocation, and how was the runbook extended (Section 8.6)?
+
+## 8.8 Further Reading
 
 - MITRE. *ATT&CK*, Credential Access, Lateral Movement and Persistence tactics. Current version.
 - OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk Incident Sharing and

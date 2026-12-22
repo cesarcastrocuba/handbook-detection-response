@@ -748,7 +748,30 @@ monthly test page. A joint night-time exercise was added every quarter.
 - [ ] Night-time escalation is tested regularly and exercised jointly with providers.
 :::
 
-## 2.7 Further Reading
+## 2.7 Chapter Review
+
+### 2.7.1 Key Takeaways
+
+- Security operations is a portfolio of services, and the organization must know what the work is
+  before deciding who does it.
+- The sourcing decision sets which services are run internally, by providers or in a hybrid model.
+- Traditional tiered SOCs are giving way to engineering-led teams that automate repetitive work and
+  own threat areas.
+- Security operations is a continuous service delivered by people, and many functions fail through
+  staffing and burnout rather than tools.
+- Governance and service levels hold internal teams and providers to account for outcomes.
+
+### 2.7.2 Review Questions
+
+1. How broad should the security operations service catalogue be (Section 2.1)?
+2. What are the trade-offs of in-house 24x7, hybrid with MDR and fully managed detection and
+   response (Section 2.2)?
+3. When do engineering-led teams by threat area serve better than tiered queues (Section 2.3)?
+4. How can nights and weekends be covered sustainably (Section 2.4)?
+5. In the hybrid SOC, why was the on-call not paged for five hours, and what did the gap show about
+   runbooks and contracts (Section 2.6)?
+
+## 2.8 Further Reading
 
 - Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT) Services
   Framework*. Version 2.1, 2019.

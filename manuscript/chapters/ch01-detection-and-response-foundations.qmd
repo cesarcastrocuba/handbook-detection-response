@@ -703,7 +703,34 @@ synthetic event per source type and an alert when it does not arrive.
 - [ ] Coverage is measured as parsed, searchable and validated telemetry and detections, not connections.
 :::
 
-## 1.7 Further Reading
+## 1.7 Chapter Review
+
+### 1.7.1 Key Takeaways
+
+- Prevention is essential, but intrusions still happen, so detection, response and recovery decide
+  how much damage they cause.
+- Detection and response follow a lifecycle that starts long before an incident and continues after
+  it is closed.
+- Detection priorities should rest on adversaries' behaviour and techniques, not on artefacts such
+  as indicators that attackers change easily.
+- Security and reliability incidents look alike at first, so the two forms of incident management
+  need a defined relationship.
+- Counts of alerts, tickets or blocked attacks say little about whether real intrusions are found
+  and stopped in time.
+
+### 1.7.2 Review Questions
+
+1. When should the next unit of investment go to detection or to response and recovery rather than
+   to more prevention (Section 1.1)?
+2. What does a reference model such as NIST SP 800-61 Rev. 3 aligned with CSF 2.0 add to linear
+   incident phases (Section 1.2)?
+3. What are the trade-offs of indicator feeds, broad ATT&CK coverage and priority scenarios mapped
+   to techniques as a basis for detection priorities (Section 1.3)?
+4. How should security and reliability incident management relate (Section 1.4)?
+5. In the retailer's baseline, why was a telemetry measure of 88 percent misleading, and how was it
+   redefined (Section 1.6)?
+
+## 1.8 Further Reading
 
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.

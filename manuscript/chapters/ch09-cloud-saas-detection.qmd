@@ -732,7 +732,31 @@ logging to the parity report.
 - [ ] A parity report shows telemetry, detection and response gaps across providers, and drills test response monthly.
 :::
 
-## 9.7 Further Reading
+## 9.7 Chapter Review
+
+### 9.7.1 Key Takeaways
+
+- Cloud control-plane audit logs record actions taken through the provider's management interface
+  and are the basis of cloud detection.
+- Cloud attacks follow recognizable paths from credentials to discovery, escalation, persistence and
+  objectives.
+- Managed Kubernetes clusters are tightly connected to the cloud's identity and control plane, which
+  shapes both attacks and detection.
+- Each SaaS platform holds data and offers attack paths, and needs monitoring in proportion to its
+  sensitivity.
+- Detecting an attack in a cloud account is useless if responders cannot act there, so response
+  permissions must be prepared in advance.
+
+### 9.7.2 Review Questions
+
+1. How widely should data access logging be enabled (Section 9.1)?
+2. How should high-impact cloud actions with no legitimate use be handled (Section 9.2)?
+3. How should cluster workloads obtain cloud permissions (Section 9.3)?
+4. What are the options for monitoring SaaS platforms (Section 9.4)?
+5. In the leaked access key case, why could the retailer not prove that some data was not read, and
+   what changed in logging (Section 9.6)?
+
+## 9.8 Further Reading
 
 - MITRE. *ATT&CK Cloud Matrix* and *Containers Matrix*. Current version.
 - Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes benchmarks.

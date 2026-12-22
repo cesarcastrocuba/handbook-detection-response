@@ -733,7 +733,29 @@ the fact sheet version it was drafted from.
 - [ ] Customer service is briefed and staffed before mass notifications are sent.
 :::
 
-## 18.7 Further Reading
+## 18.7 Chapter Review
+
+### 18.7.1 Key Takeaways
+
+- A notification map inventories every statutory, regulatory, contractual and insurance obligation
+  to report an incident.
+- Whether notification is required usually depends on an assessment of significance, risk to
+  individuals or materiality.
+- Notifications are statements of fact to authorities, so records must be accurate, consistent and
+  supported.
+- Cross-border incidents need coordination of responsible authorities, deadlines and content.
+- Notifying affected customers and partners is often a legal duty and always a matter of trust.
+
+### 18.7.2 Review Questions
+
+1. Who should own the notification map (Section 18.1)?
+2. How should borderline significance under NIS2 be handled (Section 18.2)?
+3. Where should notification records be kept (Section 18.3)?
+4. How should cross-border notifications be coordinated (Section 18.4)?
+5. In the incident with five notification clocks, why did two notifications give different figures,
+   and what does it teach about consistent records (Section 18.6)?
+
+## 18.8 Further Reading
 
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2 Directive),
   2022.
