@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; cpp; pres; acq;}
+ {rank=same; scope; rem;}
+ cpp [label="Acquirer reports\ncommon point\nof purchase"];
+ pres [label="Contain without\ndestroying evidence"];
+ acq [class="focal", label="Acquirer and\ncard brands\nPCI Forensic Investigator"];
+ scope [label="Scope and window\ntills, stores, pages,\nfirst evidence"];
+ rem [label="Remediation and\nreporting"];
+ cpp -> pres -> acq -> scope -> rem;
+}

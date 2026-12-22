@@ -159,6 +159,8 @@ are still present. It turns a suspicious alert into an understood incident. This
 reasoning, timelines, pivoting between data sources, evidence handling during investigation and collaboration with
 outside responders.
 
+![Figure 12.2 — Investigative reasoning towards one timeline](../../assets/diagrams/rendered/ch12-investigation.png){#fig-12-2 width="100%"}
+
 ### 12.2.1 Investigative Reasoning
 
 **Definition.** Investigative reasoning is the structured approach investigators use to form, test and revise
@@ -281,7 +283,7 @@ A case is the record of everything known and done about a potential or actual in
 and discipline that keep cases complete, coordinated and useful afterwards. This section describes case systems, case
 structure, workflow, collaboration and the use of case data for learning.
 
-![Figure 12.2 — The structure of a case](../../assets/diagrams/rendered/ch12-case.png){#fig-12-2 width="100%"}
+![Figure 12.3 — The structure of a case](../../assets/diagrams/rendered/ch12-case.png){#fig-12-3 width="100%"}
 
 ### 12.3.1 Case Management Systems
 
@@ -403,7 +405,7 @@ and whether they are still present. Containing before scoping often alerts the a
 scoping too long lets damage continue. This section describes the dimensions of scope, scoping methods, the balance
 with containment, the assessment of data impact and the communication of scope.
 
-![Figure 12.3 — The dimensions of incident scope](../../assets/diagrams/rendered/ch12-scope.png){#fig-12-3 width="100%"}
+![Figure 12.4 — The dimensions of incident scope](../../assets/diagrams/rendered/ch12-scope.png){#fig-12-4 width="100%"}
 
 ### 12.4.1 Dimensions of Scope
 
@@ -676,7 +678,7 @@ provider before the first alert. At 03:10, all nine hosts were isolated, both ac
 server taken offline and carriers switched to a backup exchange route. The incident was raised to level 1 when the
 exfiltration of personal data was confirmed.
 
-![Figure 12.4 — From one alert to a scoped incident: the first five hours](../../assets/diagrams/rendered/ch12-scoped.png){#fig-12-4 width="100%"}
+![Figure 12.5 — From one alert to a scoped incident: the first five hours](../../assets/diagrams/rendered/ch12-scoped.png){#fig-12-5 width="100%"}
 
 **Costs and measures.** Outbound shipping continued throughout, using the backup route from 03:10. The response,
 including the retainer firm's forensic support on the file transfer server, took about 70 person-days over three
@@ -741,3 +743,4 @@ traced across the whole estate, and scoping searches always include techniques, 
 - Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central Intelligence
   Agency, 1999.
 - OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
+- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.

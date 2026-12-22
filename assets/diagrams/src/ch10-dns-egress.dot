@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ host [label="Host or\nworkload"];
+ dns [class="focal", label="Protective DNS\nresolver logs"];
+ px [label="Egress proxy\ndefault deny"];
+ an [label="Analytics\nDGA, tunnelling,\nvolume anomalies"];
+ out [label="Internet"];
+ host -> dns; host -> px -> out; dns -> an; px -> an [label=" denied and\nallowed logs"];
+}

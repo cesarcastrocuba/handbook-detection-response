@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; ex; cred; per;}
+ {rank=same; lat; pre;}
+ ex [label="Execution\nliving off the land"];
+ cred [label="Credential\naccess"];
+ per [label="Persistence"];
+ lat [label="Lateral\nmovement"];
+ pre [class="focal", label="Ransomware precursors\nshadow copies deleted,\nbackups stopped"];
+ ex -> cred -> per -> lat -> pre;
+}

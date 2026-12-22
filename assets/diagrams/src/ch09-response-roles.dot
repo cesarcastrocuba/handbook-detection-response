@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ tool [label="Security tooling\naccount"];
+ ro [label="Read-only\ninvestigation role"];
+ cont [class="focal", label="Containment role\ndisable keys, revoke\nsessions, isolate"];
+ for [label="Forensic account\nsnapshots and\nmemory captures"];
+ acc [label="Every cloud\naccount"];
+ tool -> ro -> acc; tool -> cont -> acc; acc -> for [label=" copies"];
+}

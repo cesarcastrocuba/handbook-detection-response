@@ -300,6 +300,8 @@ hold cloud credentials, and the managed control plane writes its own logs. These
 section describes the managed control plane, the bridges between cluster and cloud identity, node compromise, cluster
 configuration benchmarks and the correlation of cluster and cloud events.
 
+![Figure 9.3 — Correlating a cluster compromise with cloud activity](../../assets/diagrams/rendered/ch09-cluster-cloud.png){#fig-9-3 width="100%"}
+
 ### 9.3.1 The Managed Control Plane
 
 **Definition.** The managed Kubernetes control plane is the API server, scheduler and associated components operated
@@ -423,7 +425,7 @@ resources, finance, marketing, analytics and many niche tools. Each holds data a
 abuse, and each has its own audit logs of varying quality. This section describes the SaaS landscape, audit log
 collection, integration and token abuse, data exposure and SaaS posture management.
 
-![Figure 9.3 — SaaS platforms, integrations and detection sources](../../assets/diagrams/rendered/ch09-saas.png){#fig-9-3 width="100%"}
+![Figure 9.4 — SaaS platforms, integrations and detection sources](../../assets/diagrams/rendered/ch09-saas.png){#fig-9-4 width="100%"}
 
 ### 9.4.1 The SaaS Landscape
 
@@ -557,6 +559,8 @@ Detecting an attack in a cloud account is useless if responders cannot act there
 permissions, tools and procedures, prepared in every account, provider and platform before an incident. This section
 describes response roles, containment actions, forensic access, cross-provider consistency and the testing of response
 readiness.
+
+![Figure 9.5 — Response roles prepared in every cloud account](../../assets/diagrams/rendered/ch09-response-roles.png){#fig-9-5 width="100%"}
 
 ### 9.5.1 Response Roles
 
@@ -701,7 +705,7 @@ standing containment role, an analytics administrator was paged; 34 minutes afte
 permissions and then deleted. Data access logs for the main analytics storage showed listing of object names but no
 reads.
 
-![Figure 9.4 — Timeline of the leaked key incident and the parity gaps it revealed](../../assets/diagrams/rendered/ch09-leaked-key.png){#fig-9-4 width="100%"}
+![Figure 9.6 — Timeline of the leaked key incident and the parity gaps it revealed](../../assets/diagrams/rendered/ch09-leaked-key.png){#fig-9-6 width="100%"}
 
 **Costs and measures.** The response took about eight person-days, including legal and data protection review. The
 export job was moved to workload identity federation within a week, removing the long-lived key. The contractor's

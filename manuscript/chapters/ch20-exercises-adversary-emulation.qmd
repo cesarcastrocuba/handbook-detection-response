@@ -297,6 +297,8 @@ check whether controls prevented or detected them. They complement human-led exe
 validation. This section describes what breach and attack simulation is, its uses, its limitations, integration with
 continuous validation and managing scenarios and noise.
 
+![Figure 20.3 — Breach and attack simulation checking prevention and detection](../../assets/diagrams/rendered/ch20-bas.png){#fig-20-3 width="100%"}
+
 ### 20.3.1 What Breach and Attack Simulation Is
 
 **Definition.** Breach and attack simulation is the automated execution of attack techniques, usually through agents on
@@ -420,7 +422,7 @@ TIBER-EU, updated in 2025 to align with DORA's threat-led penetration testing re
 around current threat intelligence. This section describes red teaming, threat-led frameworks, rules of engagement,
 scenarios and targeted intelligence, and replay after the engagement.
 
-![Figure 20.3 — Phases of a threat-led red team engagement](../../assets/diagrams/rendered/ch20-redteam.png){#fig-20-3 width="100%"}
+![Figure 20.4 — Phases of a threat-led red team engagement](../../assets/diagrams/rendered/ch20-redteam.png){#fig-20-4 width="100%"}
 
 ### 20.4.1 What Red Teaming Is
 
@@ -548,6 +550,8 @@ Choose how often to run red team engagements.
 Individual exercises are useful; a programme that combines them over time, aligned with the threat profile and the
 organization's changes, is far more valuable. This section describes the annual exercise plan, the mix of methods,
 safety and deconfliction, tracking findings and measuring the programme.
+
+![Figure 20.5 — The exercise programme as a cycle](../../assets/diagrams/rendered/ch20-exercise-programme.png){#fig-20-5 width="100%"}
 
 ### 20.5.1 The Annual Exercise Plan
 
@@ -691,7 +695,7 @@ payment gateway console, whose logs were not forwarded. By Friday, six detection
 committed,
 and two telemetry gaps had been raised as actions.
 
-![Figure 20.4 — Payment path coverage before and after the purple team week](../../assets/diagrams/rendered/ch20-payment.png){#fig-20-4 width="100%"}
+![Figure 20.6 — Payment path coverage before and after the purple team week](../../assets/diagrams/rendered/ch20-payment.png){#fig-20-6 width="100%"}
 
 **Costs and measures.** The week took about 40 person-days, of which 10 were retainer hours from the pre-paid pool.
 By the end of the month, after the two telemetry gaps were closed, 22 of the 24 test cases alerted, and the remaining

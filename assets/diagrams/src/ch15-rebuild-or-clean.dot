@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ scope [label="Scope sweeps\nindicators, identities,\npersistence"];
+ dec [shape=diamond, label="Adversary privilege,\ntrusted images,\ncost and time"];
+ reb [class="focal", label="Rebuild from\ntrusted sources"];
+ cln [label="Clean in place\nremove persistence"];
+ root [label="Fix the root cause\nand add detections"];
+ scope -> dec; dec -> reb [label=" rebuild"]; dec -> cln [label=" clean"]; reb -> root; cln -> root;
+}

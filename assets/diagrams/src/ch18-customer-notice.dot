@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; risk; exc;}
+ {rank=same; msg; ch; sup;}
+ risk [shape=diamond, label="High risk to\nindividuals?"];
+ exc [label="Exception\nencrypted, mitigated\nor public notice"];
+ msg [class="focal", label="Notification in plain\nlanguage, consequences,\nmeasures, contact"];
+ ch [label="Channels\nemail, app, letters"];
+ sup [label="Support\npage, FAQ, extra\nservice capacity"];
+ risk -> msg [label=" yes"]; risk -> exc [label=" exception\napplies"]; msg -> ch -> sup;
+}

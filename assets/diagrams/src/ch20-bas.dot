@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ prof [label="Scenarios from\nthe threat profile"];
+ bas [class="focal", label="Breach and attack\nsimulation agents\ntagged activity"];
+ prev [label="Prevention\ntools"];
+ det [label="Detections\nand alerts"];
+ res [label="Results routed to\ndetection engineering"];
+ prof -> bas; bas -> prev; bas -> det; prev -> res; det -> res;
+}

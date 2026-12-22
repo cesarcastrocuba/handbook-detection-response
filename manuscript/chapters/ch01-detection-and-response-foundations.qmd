@@ -423,6 +423,8 @@ Whether the cause is a faulty release, an exhausted database or an attacker, the
 on-call engineers. This section describes how security operations and reliability operations relate and how to make them
 work together.
 
+![Figure 1.4 — One incident process shared by security and reliability operations](../../assets/diagrams/rendered/ch01-shared-incidents.png){#fig-1-4 width="100%"}
+
 ### 1.4.1 Two Disciplines, One Production
 
 **Definition.** Security operations detect and respond to malicious activity; reliability operations, often organized as
@@ -541,7 +543,7 @@ What gets measured gets managed, and detection and response are often measured b
 blocked attacks, which say little about whether real intrusions are found and stopped. This section introduces the
 measures used throughout the book; Chapter 22 develops them into a full measurement programme.
 
-![Figure 1.4 — Time measures across the life of an incident](../../assets/diagrams/rendered/ch01-time-measures.png){#fig-1-4 width="100%"}
+![Figure 1.5 — Time measures across the life of an incident](../../assets/diagrams/rendered/ch01-time-measures.png){#fig-1-5 width="100%"}
 
 ### 1.5.1 Time Measures
 
@@ -676,7 +678,7 @@ produced an alert; the median time to contain significant incidents was four day
 the externally discovered ones; about 92 percent of the 4,200 daily alerts were closed as false positives; and the
 incident response plan had never been exercised.
 
-![Figure 1.5 — Baseline findings across the lifecycle](../../assets/diagrams/rendered/ch01-baseline.png){#fig-1-5 width="100%"}
+![Figure 1.6 — Baseline findings across the lifecycle](../../assets/diagrams/rendered/ch01-baseline.png){#fig-1-6 width="100%"}
 
 **Costs and measures.** The baseline took six weeks and about 45 person-days, plus the facilitator's fees. It led to a
 12-month plan of about 1.3 million euros covering telemetry, detection engineering, a 24-hour hybrid operating model,
@@ -740,3 +742,4 @@ synthetic event per source type and an alert when it does not arrive.
 - Hutchins, E. M., Cloppert, M. J. and Amin, R. M. "Intelligence-Driven Computer Network Defense Informed by Analysis of
   Adversary Campaigns and Intrusion Kill Chains". Lockheed Martin, 2011.
 - MITRE. *ATT&CK*. Current version.
+- Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.

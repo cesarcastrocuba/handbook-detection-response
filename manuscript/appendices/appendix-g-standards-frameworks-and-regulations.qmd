@@ -43,6 +43,7 @@ guidance; check the current edition before relying on a specific clause.
 | Traffic Light Protocol | FIRST, version 2.0 (2022) | Labelling how widely shared information may travel | 3, 19 |
 | Diamond Model and kill chain | Caltagirone and others (2013); Hutchins and others (2011) | Structuring intrusion analysis | 1, 3 |
 | ENISA Threat Landscape | ENISA, annual | Sector-relevant threat trends | 3 |
+| Summiting the Pyramid | MITRE Center for Threat-Informed Defense (2023) | Scoring how hard a detection is for an adversary to evade | 6 |
 
 : Threat intelligence and adversary knowledge
 
@@ -65,6 +66,8 @@ guidance; check the current edition before relying on a specific clause.
 | OWASP Automated Threats, API Security Top 10, Top 10 for LLM Applications | OWASP Foundation (current; 2023; 2026) | Application, API and AI abuse classes | 10, 21 |
 | OWASP Top 10 for Agentic Applications | OWASP Foundation, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 8, 15, 21 |
 | Point-to-Point Encryption Standard | PCI Security Standards Council, current version | Reducing card data exposure in stores | 7 |
+| Implementing SIEM and SOAR Platforms | ASD's ACSC, CISA and partners (2025) | Executive and practitioner guidance for SIEM and SOAR | 5, 13 |
+| D3FEND | MITRE, current | Countermeasure knowledge graph linked to ATT&CK techniques | 6, 11 |
 
 : Telemetry and detection engineering
 
@@ -100,6 +103,8 @@ guidance; check the current edition before relying on a specific clause.
 | SEC cybersecurity disclosure rule | US Securities and Exchange Commission (2023) | Material incident disclosure for registrants | 18 |
 | OFAC ransomware advisory | US Department of the Treasury (updated 2021) | Sanctions risk of ransom payments | 16 |
 | CAST Handbook | Leveson (2019) | Systems-based incident analysis | 19 |
+| EU Blueprint for cyber crisis management | Council Recommendation C/2025/3445 (2025) | EU coordination of large-scale cyber crises | 17 |
+| NIS2 Technical Implementation Guidance | ENISA (2025) | Guidance and evidence examples for the NIS2 implementing regulation | 18 |
 
 : Crisis, notification and learning
 
@@ -116,5 +121,6 @@ guidance; check the current edition before relying on a specific clause.
 | ETSI EN 304 223 | ETSI, V2.1.1 (2025) | Baseline security requirements for AI systems, including monitoring of behaviour | 21 |
 | European Cybersecurity Skills Framework | ENISA (2022) | Role profiles and career paths | 23 |
 | NICE Framework (SP 800-181) | NIST, Revision 1 (2020) | Work roles and competencies | 23 |
+| Agentic AI: Threats and Mitigations | OWASP GenAI Security Project (2025) | Threats to AI agents and their mitigations | 13, 21 |
 
 : Exercises, AI, measurement and skills

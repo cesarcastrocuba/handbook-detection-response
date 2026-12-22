@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ rev [class="focal", label="Post-incident\nreview"];
+ int [label="Internal library\nand sessions"];
+ lead [label="Leadership\ntrends and decisions"];
+ eng [label="Engineering\nguidance, templates,\npipeline tests"];
+ ext [label="Sector communities\nunder TLP"];
+ prot [label="Sensitive details\nrestricted"];
+ rev -> int; rev -> lead; rev -> eng; rev -> ext; prot -> ext [style=dashed];
+}

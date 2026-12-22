@@ -1,0 +1,8 @@
+digraph G {
+ rankdir=LR;
+ ep [label="Endpoint"]; id [label="Identity"]; em [label="Email"]; cl [label="Cloud"]; nw [label="Network"];
+ ent [label="Entity resolution\nusers, devices,\nworkloads"];
+ cor [class="focal", label="Correlation into\none incident"];
+ resp [label="Coordinated response\nacross domains"];
+ ep -> ent; id -> ent; em -> ent; cl -> ent; nw -> ent; ent -> cor -> resp;
+}

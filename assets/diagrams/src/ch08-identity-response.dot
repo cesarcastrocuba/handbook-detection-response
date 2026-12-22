@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; det; safe; appr;}
+ {rank=same; auto; user;}
+ det [label="Correlated identity\ndetection"];
+ safe [shape=diamond, label="Privileged or\nbreak-glass?"];
+ auto [class="focal", label="Automated playbook\nrevoke sessions, remove\nmethods and rules"];
+ appr [label="Analyst approval"];
+ user [label="User confirms and\nre-enrols strong\nauthentication"];
+ det -> safe; safe -> auto [label=" no"]; safe -> appr [label=" yes"]; appr -> auto; auto -> user;
+}

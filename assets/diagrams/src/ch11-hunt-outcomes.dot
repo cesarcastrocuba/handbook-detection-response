@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ hyp [label="Hunt hypothesis\nfrom coverage gaps"];
+ hunt [class="focal", label="Hunt\nqueries and notebooks"];
+ inc [label="Incident"];
+ det [label="New detection"];
+ tel [label="Telemetry fix"];
+ hard [label="Hardening change"];
+ rec [label="Hunt record"];
+ hyp -> hunt; hunt -> inc; hunt -> det; hunt -> tel; hunt -> hard; hunt -> rec [style=dashed];
+}

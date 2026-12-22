@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ plan [class="focal", label="Annual exercise plan\nlinked to threat profile"];
+ sim [label="Simulation and\ntechnical tabletops\nfrequent"];
+ pt [label="Purple team weeks"];
+ rt [label="Red team and\nexecutive exercises"];
+ fnd [label="Findings in owners'\nbacklogs, re-tested"];
+ meas [label="Programme measures"];
+ plan -> sim; plan -> pt; plan -> rt; sim -> fnd; pt -> fnd; rt -> fnd; fnd -> meas; meas -> plan [style=dashed];
+}

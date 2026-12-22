@@ -310,6 +310,8 @@ of PCI DSS version 4.0.1 requires an incident response plan that covers card dat
 brands' specific procedures. This section describes the card data compromise playbook: indicators, immediate actions,
 working with the acquirer and card brands, establishing scope and window, and e-commerce skimming.
 
+![Figure 16.3 — Handling a payment card data compromise with the acquirer and card brands](../../assets/diagrams/rendered/ch16-card-compromise.png){#fig-16-3 width="100%"}
+
 ### 16.3.1 Indicators of Card Data Compromise
 
 **Definition.** Indicators of card data compromise are signals, internal or external, that cardholder data may have
@@ -565,7 +567,7 @@ the data they hold on its behalf can all be compromised. NIST SP 800-161 Revisio
 risk management practices. This section describes supplier incident types, containing supplier access, software supply
 chain incidents, breaches at service providers, and coordination through contracts.
 
-![Figure 16.3 — Three kinds of supplier incident and the first response to each](../../assets/diagrams/rendered/ch16-supplier.png){#fig-16-3 width="100%"}
+![Figure 16.4 — Three kinds of supplier incident and the first response to each](../../assets/diagrams/rendered/ch16-supplier.png){#fig-16-4 width="100%"}
 
 ### 16.5.1 Types of Supplier Incident
 
@@ -715,7 +717,7 @@ protection officer assessed the risk to those 40 customers as low but decided to
 notification to the supervisory authority was required. The registry and the library's maintainers were informed, and
 indicators were shared with the European retail sharing community.
 
-![Figure 16.4 — Timeline of the compromised dependency response](../../assets/diagrams/rendered/ch16-dependency.png){#fig-16-4 width="100%"}
+![Figure 16.5 — Timeline of the compromised dependency response](../../assets/diagrams/rendered/ch16-dependency.png){#fig-16-5 width="100%"}
 
 **Costs and measures.** The response took about 14 person-days across security, the storefront team and the platform
 team. Three changes followed: automated dependency updates now wait for a new version to be at least 72 hours old

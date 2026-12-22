@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; kn; opt; recm;}
+ {rank=same; dec; log;}
+ kn [label="Known, assumed\nand unknown"];
+ opt [label="Two to four options\noutcome, risk, cost,\nreversibility"];
+ recm [label="Recommendation\nfrom the lead"];
+ dec [class="focal", label="Executive decision\nby a stated time"];
+ log [label="Decision log and\ntime to revisit"];
+ kn -> opt -> recm -> dec -> log; log -> kn [style=dashed];
+}

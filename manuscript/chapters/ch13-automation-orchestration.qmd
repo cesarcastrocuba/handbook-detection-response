@@ -166,6 +166,8 @@ The safest and most valuable automation is enrichment: gathering context for ana
 Response automation — changing systems to contain threats — brings greater benefit and greater risk. This section
 describes what to automate first, enrichment, evidence collection, containment and notification and coordination.
 
+![Figure 13.2 — Enrichment first, containment only when pre-authorized](../../assets/diagrams/rendered/ch13-enrichment-first.png){#fig-13-2 width="100%"}
+
 ### 13.2.1 Choosing What to Automate
 
 **Definition.** Automation selection is the prioritization of manual steps for automation based on frequency, effort,
@@ -288,7 +290,7 @@ other fields has long shown that people both over-trust and under-trust automate
 of the loop can erode the skills needed when automation fails. This section describes levels of autonomy, approval
 steps, rate limits and kill switches, exclusions, and the preservation of human skills.
 
-![Figure 13.2 — Levels of autonomy matched to confidence and impact](../../assets/diagrams/rendered/ch13-autonomy.png){#fig-13-2 width="100%"}
+![Figure 13.3 — Levels of autonomy matched to confidence and impact](../../assets/diagrams/rendered/ch13-autonomy.png){#fig-13-3 width="100%"}
 
 ### 13.3.1 Levels of Autonomy
 
@@ -418,6 +420,8 @@ actions. They promise to handle volumes that rule-based automation cannot, but b
 what agentic automation is, appropriate uses, identity and permissions for agents, defences against manipulation and
 evaluation.
 
+![Figure 13.4 — A SOC agent with its own identity and human review](../../assets/diagrams/rendered/ch13-agent-guardrails.png){#fig-13-4 width="100%"}
+
 ### 13.4.1 What Agentic Automation Is
 
 **Definition.** Agentic automation is the use of AI agents that interpret goals, plan steps, call tools and adapt
@@ -544,7 +548,7 @@ Playbooks are code that changes production systems during the most stressful mom
 deserve testing at least as rigorous as detections. This section describes unit and integration tests, staging
 environments, simulated incidents, monitoring in production and the review of automated decisions.
 
-![Figure 13.3 — Testing layers for response playbooks](../../assets/diagrams/rendered/ch13-testing.png){#fig-13-3 width="100%"}
+![Figure 13.5 — Testing layers for response playbooks](../../assets/diagrams/rendered/ch13-testing.png){#fig-13-5 width="100%"}
 
 ### 13.5.1 Unit and Integration Tests
 
@@ -683,7 +687,7 @@ risky activity as in Chapter 8, and opens a case with everything attached; users
 feedback. Low-confidence verdicts go to an analyst with the analysis prepared. Removal from more than 500 mailboxes
 requires approval from the shift lead or on-call through the paging tool.
 
-![Figure 13.4 — The automated phishing response playbook](../../assets/diagrams/rendered/ch13-phishing.png){#fig-13-4 width="100%"}
+![Figure 13.6 — The automated phishing response playbook](../../assets/diagrams/rendered/ch13-phishing.png){#fig-13-6 width="100%"}
 
 **Costs and measures.** The playbook took about 45 person-days to build and test. After three months, 81 percent of
 reports were closed automatically, the median time from first report to removal of all copies fell from 47 to 6

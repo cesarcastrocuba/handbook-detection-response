@@ -22,6 +22,7 @@ references of the sibling security books. Products and open-source projects are 
 - European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
 - European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*. ENISA, 2010.
 - European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.
+- FIRST. *Computer Security Incident Response Team (CSIRT) Services Framework*. Version 2.1, FIRST, 2019.
 - Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT) Services
   Framework*. Version 2.1, 2019.
 - Forum of Incident Response and Security Teams. *Traffic Light Protocol (TLP)*. Version 2.0, 2022.
@@ -33,9 +34,12 @@ references of the sibling security books. Products and open-source projects are 
   incident management — Part 2: Guidelines to plan and prepare for incident response*. ISO, 2023.
 - Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations Center*. MITRE,
   2022.
+- Mandiant. *M-Trends 2025*. Google Cloud, 2025.
 - MITRE. *ATT&CK*, including the Enterprise, Cloud and Containers matrices, data sources and detection strategies.
   Current
   version.
+- Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and Maintaining Your
+  SOC*. Cisco Press, 2015. Recommended acquisition.
 - National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
@@ -43,23 +47,29 @@ references of the sibling security books. Products and open-source projects are 
 - OASIS. *TAXII Version 2.1*. OASIS Standard, 2021.
 - Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*. 2nd ed. O'Reilly,
   2023.
+- Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017. Recommended acquisition.
 - Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*. IT Revolution,
   2019.
 - van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
+- Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.
 
 ## Part II — Telemetry and Detection Engineering
 
 - Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and Threat
   Detection*. 2024.
+- Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and
+  SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.
 - Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source project, current
   version.
 - Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.
+- Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015. Recommended acquisition.
 - Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes benchmarks.
   Current versions.
 - Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current version.
 - Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).
 - Cloud providers' audit logging and threat detection documentation. Current versions (labelled examples).
 - Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing*. Version 5, 2024.
+- Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017. Recommended acquisition.
 - Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and Access Management
   Recommended Best Practices for Administrators*. 2023.
 - Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*. 2018.
@@ -71,6 +81,8 @@ references of the sibling security books. Products and open-source projects are 
 - Lee, R. M. and Lee, R. *The Who, What, Where, When, Why and How of Effective Threat Hunting*. SANS Institute, 2016.
 - Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
+- MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
+- MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
 - MITRE. *MITRE Engage*. Current version.
 - Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation Capabilities
   Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
@@ -106,6 +118,9 @@ references of the sibling security books. Products and open-source projects are 
 - Boyens, J., Smith, A., Bartol, N., Winkler, K., Holbrook, A. and Fallon, M. *Cybersecurity Supply Chain Risk
   Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.
 - Brezinski, D. and Killalea, T. *Guidelines for Evidence Collection and Archiving*. RFC 3227, 2002.
+- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
+- Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis management*. Official
+  Journal of the European Union, C/2025/3445, 2025.
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center.
   *#StopRansomware Guide*. 2023.
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2 Directive), 2022.
@@ -122,6 +137,7 @@ references of the sibling security books. Products and open-source projects are 
 - ISO/IEC 27043:2015. *Incident investigation principles and processes*.
 - Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques into Incident Response*.
   NIST SP 800-86, 2006.
+- Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014. Recommended acquisition.
 - Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed. McGraw-Hill, 2014.
 - Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of vendor directory
   recovery guidance).
@@ -135,6 +151,7 @@ references of the sibling security books. Products and open-source projects are 
   Threats*, Seventh Edition. Carnegie Mellon University, 2022.
 - U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential Sanctions Risks
   for Facilitating Ransomware Payments*. 2021.
+- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.
 
 ## Part IV — Regulation, Learning and Exercises
 
@@ -146,6 +163,7 @@ references of the sibling security books. Products and open-source projects are 
   Ethical Red Teaming*. Updated 2025.
 - European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*. Version 2.0,
   2023.
+- European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA, 2025.
 - Hollnagel, E. *Safety-I and Safety-II: The Past and Future of Safety Management*. Ashgate, 2014.
 - Leveson, N. *CAST Handbook: How to Learn More from Incidents and Accidents*. 2019.
 - MITRE. *ATT&CK Evaluations* methodology. Online.
@@ -165,14 +183,14 @@ references of the sibling security books. Products and open-source projects are 
 - European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline
   Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - European Union Agency for Cybersecurity (ENISA). *European Cybersecurity Skills Framework (ECSF)*. 2022.
+- Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*. Second Edition. Wiley, 2023.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025. Recommended acquisition.
 - ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
-- Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*. Second Edition. Wiley, 2023.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
   Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI
   Profile)*. NIST IR 8596, preliminary draft, 2025.
 - Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.
+- OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
 - Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE
   Framework)*. NIST SP 800-181 Revision 1, 2020.
-

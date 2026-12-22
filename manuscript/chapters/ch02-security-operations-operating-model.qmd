@@ -445,6 +445,8 @@ work. Many functions fail not because of tools or design but because the people 
 covers how to size the team, choose a shift pattern, organize on-call for responders, build skills and protect the
 team's wellbeing.
 
+![Figure 2.4 — What drives the size and shifts of the security operations team](../../assets/diagrams/rendered/ch02-sizing.png){#fig-2-4 width="100%"}
+
 ### 2.4.1 Sizing the Team
 
 **Definition.** Team sizing is the estimation of the number of people needed to deliver the service catalogue at the
@@ -718,7 +720,7 @@ before acting on store servers, warehouse systems or service accounts, and never
 payment provider's procedures apply. Internal teams kept detection engineering, threat intelligence, incident command
 and all business-specific detections. Both parties work in the retailer's case system with one severity scale.
 
-![Figure 2.4 — The retailer's hybrid security operations model](../../assets/diagrams/rendered/ch02-hybrid.png){#fig-2-4 width="100%"}
+![Figure 2.5 — The retailer's hybrid security operations model](../../assets/diagrams/rendered/ch02-hybrid.png){#fig-2-5 width="100%"}
 
 **Costs and measures.** The MDR service costs about 0.4 million euros a year, replacing a notification contract of
 about 0.15 million euros. Two detection engineers were hired and the tender, contract work and integration took about
@@ -783,3 +785,5 @@ monthly test page. A joint night-time exercise was added every quarter.
 - European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
+- Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and Maintaining Your
+  SOC*. Cisco Press, 2015.

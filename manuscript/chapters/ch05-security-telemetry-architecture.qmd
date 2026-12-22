@@ -179,6 +179,8 @@ console and the organization's own application. Detection and investigation need
 event. This section describes parsing and normalization, common schemas such as OCSF, enrichment, data quality and how
 schemas are governed.
 
+![Figure 5.2 — From source formats to a common, enriched schema](../../assets/diagrams/rendered/ch05-normalization.png){#fig-5-2 width="100%"}
+
 ### 5.2.1 Parsing and Normalization
 
 **Definition.** Parsing extracts fields from raw events; normalization maps those fields to a common schema with
@@ -308,7 +310,7 @@ transform it and decide where it goes. A well-designed pipeline is one of the mo
 improve quality. This section describes pipeline architecture, routing by value, reduction techniques, reliability and
 the economics of telemetry.
 
-![Figure 5.2 — A telemetry pipeline routing data by value](../../assets/diagrams/rendered/ch05-pipeline.png){#fig-5-2 width="100%"}
+![Figure 5.3 — A telemetry pipeline routing data by value](../../assets/diagrams/rendered/ch05-pipeline.png){#fig-5-3 width="100%"}
 
 ### 5.3.1 Pipeline Architecture
 
@@ -441,7 +443,7 @@ The traditional answer to security telemetry was a SIEM: one platform that inges
 everything. Rising volumes and costs have led many organizations to combine a SIEM with a security data lake or to
 search data where it lives. This section describes the roles of each, how they combine, and how to choose.
 
-![Figure 5.3 — Storage and analytics tiers: SIEM, security data lake and archive](../../assets/diagrams/rendered/ch05-tiers.png){#fig-5-3 width="100%"}
+![Figure 5.4 — Storage and analytics tiers: SIEM, security data lake and archive](../../assets/diagrams/rendered/ch05-tiers.png){#fig-5-4 width="100%"}
 
 ### 5.4.1 The Security Information and Event Management Platform
 
@@ -564,6 +566,8 @@ Choose the telemetry platform architecture.
 Telemetry that is deleted too soon, altered by an adversary or rejected as evidence fails when it matters most. This
 section describes retention policy, integrity protection, audit trails, legal hold and the privacy obligations that
 apply to security data.
+
+![Figure 5.5 — Retention, immutable storage and legal hold](../../assets/diagrams/rendered/ch05-retention-hold.png){#fig-5-5 width="100%"}
 
 ### 5.5.1 Retention Policy
 
@@ -711,7 +715,7 @@ intelligence or rare-domain filters sent to the SIEM. Debug and health check eve
 was filtered to the event types used by detections, with full telemetry kept for 30 days on the endpoint platform. The
 23 missing source types, mostly low-volume identity, cloud and application events, were added to the SIEM.
 
-![Figure 5.4 — SIEM ingest before and after routing by value](../../assets/diagrams/rendered/ch05-cost.png){#fig-5-4 width="100%"}
+![Figure 5.6 — SIEM ingest before and after routing by value](../../assets/diagrams/rendered/ch05-cost.png){#fig-5-6 width="100%"}
 
 **Costs and measures.** The work took the telemetry platform team about 70 person-days over four months, with lake
 storage and query costs of about 0.1 million euros a year. SIEM ingest fell from about 600 GB to about 290 GB a day,
@@ -777,3 +781,5 @@ before deployment.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
 - Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
 - MITRE. *ATT&CK Data Sources*. Current version.
+- Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and
+  SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.

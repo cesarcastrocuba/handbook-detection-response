@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ cti [class="focal", label="Threat intelligence\nthreat profile,\ncampaign reports"];
+ det [label="Detection requests"];
+ hunt [label="Hunt hypotheses"];
+ ctl [label="Preventive controls\nblocking, hardening"];
+ vul [label="Vulnerability priority\nKEV, EPSS"];
+ ir [label="Incident support\nexpected next steps"];
+ cti -> det; cti -> hunt; cti -> ctl; cti -> vul; cti -> ir;
+}

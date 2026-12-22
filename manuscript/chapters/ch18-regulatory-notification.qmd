@@ -557,6 +557,8 @@ When an incident affects customers or partners, notifying them is often a legal 
 Notifications must be timely, specific and useful. This section describes when individual notification is required,
 the content of notifications, channels and timing, notifications to and from partners, and support for affected people.
 
+![Figure 18.4 — Deciding on and delivering customer notifications](../../assets/diagrams/rendered/ch18-customer-notice.png){#fig-18-4 width="100%"}
+
 ### 18.5.1 When Individual Notification Is Required
 
 **Definition.** Individual notification is the communication of a personal data breach to the people affected, required
@@ -701,7 +703,7 @@ that information would be completed in phases. The NIS2 incident notification fo
 initial assessment and indicators of compromise. Customers were notified on day seven, by email and, for about 12,000
 without an email address, by letter. The NIS2 final report was submitted on day 29.
 
-![Figure 18.4 — Five notification clocks running from the moment of awareness](../../assets/diagrams/rendered/ch18-clocks.png){#fig-18-4 width="100%"}
+![Figure 18.5 — Five notification clocks running from the moment of awareness](../../assets/diagrams/rendered/ch18-clocks.png){#fig-18-5 width="100%"}
 
 **Costs and measures.** Notification work took about 25 person-days across legal counsel, the data protection officer,
 communications, compliance and customer service, plus printing and postage for the letters. All statutory deadlines
@@ -770,3 +772,4 @@ the fact sheet version it was drafted from.
 - Regulation (EU) 2024/1689, Artificial Intelligence Act, Article 73.
 - U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance, and Incident
   Disclosure*. Final rule, 2023 (Form 8-K Item 1.05).
+- European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA, 2025.

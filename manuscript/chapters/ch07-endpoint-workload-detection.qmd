@@ -168,6 +168,8 @@ detections built for its threat profile and tuned for its environment. This sect
 endpoint behaviours worth detecting: execution, credential access, persistence, lateral movement and ransomware
 precursors.
 
+![Figure 7.2 — Behavioural detections along the intrusion, ending in ransomware precursors](../../assets/diagrams/rendered/ch07-behaviours.png){#fig-7-2 width="100%"}
+
 ### 7.2.1 Execution and Living off the Land
 
 **Definition.** Living-off-the-land execution is the adversary's use of legitimate system tools, such as scripting
@@ -293,7 +295,7 @@ kiosks, handheld scanners and back-office computers. They are physically exposed
 constrained in what software they can run and critical to sales. This section describes how to approach detection on
 these devices.
 
-![Figure 7.2 — Store endpoints, their constraints and detection points](../../assets/diagrams/rendered/ch07-store.png){#fig-7-2 width="100%"}
+![Figure 7.3 — Store endpoints, their constraints and detection points](../../assets/diagrams/rendered/ch07-store.png){#fig-7-3 width="100%"}
 
 ### 7.3.1 The Store Estate
 
@@ -426,7 +428,7 @@ workloads are often monitored thoroughly for performance and barely at all for s
 detection on Linux hosts, container runtime security, Kubernetes audit signals, cloud workload sensors and the
 hand-off from delivery to runtime.
 
-![Figure 7.3 — Detection layers for Linux hosts and container workloads](../../assets/diagrams/rendered/ch07-runtime.png){#fig-7-3 width="100%"}
+![Figure 7.4 — Detection layers for Linux hosts and container workloads](../../assets/diagrams/rendered/ch07-runtime.png){#fig-7-4 width="100%"}
 
 ### 7.4.1 Linux Host Detection
 
@@ -558,6 +560,8 @@ Endpoint signals become far more powerful when combined with identity, network, 
 combination is often marketed as extended detection and response (XDR). Whether bought as a product or built on a SIEM
 and data lake, the underlying need is the same: correlate signals across domains into one view of an incident. This
 section describes what correlation requires and how to achieve it.
+
+![Figure 7.5 — Extended detection: signals from several domains correlated into one incident](../../assets/diagrams/rendered/ch07-xdr.png){#fig-7-5 width="100%"}
 
 ### 7.5.1 What Extended Detection Means
 
@@ -696,7 +700,7 @@ and any connection from a till to a destination other than its store server and 
 emulated in a lab store with a benign memory-reading tool. The MDR provider was pre-authorized to isolate a single
 till, since the store can keep selling on its other tills, but must call the on-call before isolating a store server.
 
-![Figure 7.4 — Layered detection on legacy tills until migration](../../assets/diagrams/rendered/ch07-tills.png){#fig-7-4 width="100%"}
+![Figure 7.6 — Layered detection on legacy tills until migration](../../assets/diagrams/rendered/ch07-tills.png){#fig-7-6 width="100%"}
 
 **Costs and measures.** The work took about 18 person-days for the retailer and a fee for the vendor's certification.
 In the first weeks, the memory access detection produced about 11 alerts a week from the vendor's diagnostic tool,

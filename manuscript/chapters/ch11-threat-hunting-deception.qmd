@@ -293,6 +293,8 @@ change is valuable every day afterwards. The lasting value of hunting comes from
 describes hunt outcomes, conversion to detections, telemetry and hardening improvements, documentation and the
 relationship with detection engineering.
 
+![Figure 11.3 — The lasting outcomes of a hunt](../../assets/diagrams/rendered/ch11-hunt-outcomes.png){#fig-11-3 width="100%"}
+
 ### 11.3.1 Hunt Outcomes
 
 **Definition.** Hunt outcomes are the results of a hunt: adversary activity found, no activity found, data
@@ -412,7 +414,7 @@ reason to touch. Any interaction with them is a strong signal of an intruder or 
 to its precision, but it must be designed carefully. This section describes the types of deception, placement,
 honeytokens, decoy systems and the operational and legal considerations.
 
-![Figure 11.3 — Deception placed along the adversary's path](../../assets/diagrams/rendered/ch11-deception.png){#fig-11-3 width="100%"}
+![Figure 11.4 — Deception placed along the adversary's path](../../assets/diagrams/rendered/ch11-deception.png){#fig-11-4 width="100%"}
 
 ### 11.4.1 Why Deception Works
 
@@ -683,7 +685,7 @@ the former provider's management servers, 17 dormant privileged accounts and a w
 hosted the acquired chain's old webshop. The web shell was declared a level 2 incident; it had been placed about seven
 months earlier, and the limited logs showed no evidence of use in the available 30 days.
 
-![Figure 11.4 — Persistence hunts in the acquired estate and their findings](../../assets/diagrams/rendered/ch11-acquired.png){#fig-11-4 width="100%"}
+![Figure 11.5 — Persistence hunts in the acquired estate and their findings](../../assets/diagrams/rendered/ch11-acquired.png){#fig-11-5 width="100%"}
 
 **Costs and measures.** The assessment took about 40 person-days internally and about 60 retainer hours. All findings
 were remediated before integration: the remote tools were removed, the scheduled tasks and the former provider's

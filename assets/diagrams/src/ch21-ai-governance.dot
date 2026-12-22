@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ pol [class="focal", label="Policy\npermitted uses and\nautonomy levels"];
+ own [label="Named owner\nper AI tool"];
+ lit [label="AI literacy\ntraining"];
+ ven [label="Vendor\nassessment"];
+ rec [label="Records\nlabels, accepted\nsuggestions, agent logs"];
+ pol -> own; pol -> lit; pol -> ven; own -> rec;
+}
