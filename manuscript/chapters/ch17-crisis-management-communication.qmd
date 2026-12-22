@@ -93,6 +93,19 @@ with a named holder and deputies.
 legal lead; operations lead; human resources lead; technology and security leads; a scribe; and role cards that state
 each role's responsibilities, first actions and contacts.
 
+Each crisis role has its own focus, as the table summarizes.
+
+| Role | Focus |
+| :--- | :--- |
+| Crisis lead | Decisions and priorities |
+| Crisis coordinator | Meeting rhythm and decision log |
+| Communications lead | Staff, customer and media messages |
+| Legal lead | Notifications, liability and privilege |
+| Operations lead | Stores, distribution and online trading |
+| Human resources lead | Staff welfare and insider aspects |
+| Technology and security leads | Response and recovery status |
+| Scribe | Record of meetings and actions |
+
 **Why it is needed.** In a crisis, people default to what they normally do. Without defined roles, several people do
 the same things and important tasks are left undone.
 
@@ -342,6 +355,16 @@ including service disruption and data exposure.
 **What it includes.** Service status messages on the website, app and in stores; notifications to affected customers
 as required by law, as Chapter 18 describes; practical advice such as password changes or vigilance against phishing;
 customer service scripts and capacity; and follow-up as facts become clearer.
+
+Each audience needs different messages through different channels, as the table summarizes.
+
+| Audience | What they need | Channels |
+| :--- | :--- | :--- |
+| All staff | What is happening and what not to do | Channels that work if corporate systems are down |
+| Store and customer service teams | What to tell customers and how to work | Briefings and scripts |
+| Customers | Service status and practical advice | Website, app, in-store notices, direct notifications |
+| Media | Facts and a contact | Spokesperson, holding statements |
+| Authorities | Formal reports within deadlines | Reporting channels of each authority |
 
 **Why it is needed.** Customers who learn from the news that their data was taken, without having heard from the
 organization, lose trust and complain to regulators.

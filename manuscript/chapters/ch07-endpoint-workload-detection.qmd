@@ -110,6 +110,18 @@ physical access.
 processes; quarantining files; collecting files, memory and forensic artefacts; running scripts; blocking hashes or
 behaviours across the fleet; and restoring devices from isolation.
 
+Each EDR response action has its own effect and caution, as the table summarizes.
+
+| Action | Effect | Caution |
+| :--- | :--- | :--- |
+| Network isolation | Cuts the device off, except from the EDR back end | Stops the user working; till or server isolation affects business |
+| Kill process | Stops a running malicious process | May alert the adversary |
+| Quarantine file | Removes a file from use | Confirm the file is malicious, not a business tool |
+| Collect artefacts | Gathers files, memory and forensic data | Collect before containment changes the evidence |
+| Run script | Performs custom investigation or remediation | Restricted to approved scripts and responders |
+| Block hash or behaviour across the fleet | Prevents the same thing elsewhere | Test for impact on legitimate software |
+| Restore from isolation | Returns the device to service | Only after eradication is confirmed |
+
 **Why it is needed.** Many intrusions spread within hours. The ability to isolate a device immediately, wherever it
 is, is one of the most effective containment controls available.
 
@@ -258,6 +270,17 @@ deleting backups and staging tools.
 **What it includes.** Deletion of volume shadow copies and backup catalogues; stopping of backup and database
 services; disabling of security tools; mass changes to group policy; deployment of tools to many hosts through
 management systems; and large-scale file renaming or entropy changes.
+
+Each ransomware precursor points to a stage of the attack and a detection, as the table summarizes.
+
+| Precursor | Stage | Detection |
+| :--- | :--- | :--- |
+| Deletion of shadow copies and backup catalogues | Preventing recovery | Commands that delete shadow copies or backup catalogues |
+| Stopping backup and database services | Preparing files for encryption | Service stops on many hosts in a short period |
+| Disabling security tools | Defence evasion | Sensor tampering and policy changes |
+| Mass changes to group policy | Preparing wide deployment | Unusual group policy edits |
+| Tools deployed to many hosts through management systems | Distribution | Software deployment outside change windows |
+| Large-scale renaming or entropy changes | Encryption under way | File activity spikes on endpoints and shares |
 
 **Why it is needed.** Once encryption starts, response becomes recovery. Precursors often appear hours before.
 

@@ -350,6 +350,16 @@ to deceive employees or partners into transferring money, changing payment detai
 request changes to bank details; executive impersonation requesting urgent payments; payroll diversion requests from
 compromised employee accounts; gift card purchase requests; and invoice manipulation in existing email threads.
 
+Each business email compromise pattern has its own signal and a payment control that stops it, as the table summarizes.
+
+| Pattern | Signal | Control |
+| :--- | :--- | :--- |
+| Supplier email compromise | Request to change bank details from a real supplier mailbox | Call-back to a known contact before changing details |
+| Executive impersonation | Urgent payment request from a lookalike or compromised executive account | Approval by a second person through another channel |
+| Payroll diversion | Bank detail change from a compromised employee account | Verification through the HR system with step-up authentication |
+| Gift card requests | Request to buy gift cards and send their codes | Policy that no one pays by gift card |
+| Invoice manipulation | Changed amounts or accounts in an existing email thread | Match invoices against the purchase order and master data |
+
 **Why it is needed.** BEC involves little or no malware and often passes all technical checks. The United States
 Federal Bureau of Investigation's annual Internet Crime Report has for years ranked BEC among the costliest categories
 of cybercrime reported to it.
@@ -439,6 +449,17 @@ creation.
 **What it includes.** Credential stuffing (OAT-008) and credential cracking (OAT-007); carding and card cracking,
 testing stolen card data; token cracking, such as guessing gift card numbers; scalping and denial of inventory;
 account creation for abuse; scraping; and expediting through business processes.
+
+The automated threats most relevant to a retailer differ in target and signal, as the table summarizes using OWASP automated threat names.
+
+| Threat | Target | Signal |
+| :--- | :--- | :--- |
+| Credential stuffing and cracking | Customer accounts | High sign-in failure rates from many sources |
+| Carding and card cracking | Payment forms | Many small authorizations and declines |
+| Token cracking | Gift cards and voucher codes | Many balance checks with invalid numbers |
+| Scalping and denial of inventory | Limited stock | Baskets held or bought faster than people can |
+| Account creation | Promotions for new customers | Bursts of sign-ups with similar details |
+| Scraping | Prices and product data | High request rates across the catalogue |
 
 **Why it is needed.** These threats use the application's legitimate functions at scale. Infrastructure security
 controls do not see them as attacks.

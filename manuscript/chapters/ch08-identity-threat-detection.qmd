@@ -52,6 +52,15 @@ passwords, such as password spraying, credential stuffing and brute force.
 stuffing, in which username and password pairs leaked from other services are tried; brute force against single
 accounts; and theft of credentials from endpoints, code repositories and configuration files.
 
+The credential attacks differ in pattern and in the signal that reveals them, as the table compares.
+
+| Attack | Pattern | Signal |
+| :--- | :--- | :--- |
+| Password spraying | A few common passwords against many accounts | Failures across many accounts from shared sources |
+| Credential stuffing | Leaked username and password pairs tried at scale | High failure rates with some successes, often from proxies |
+| Brute force | Many passwords against one account | Repeated failures for one account |
+| Credential theft | Credentials taken from endpoints, repositories or configuration | Valid sign-ins from unusual sources or devices |
+
 **Why it is needed.** Despite progress in multi-factor and passwordless authentication, password-based sign-in remains
 in use for some users, legacy protocols and customer accounts, and adversaries target those gaps.
 
@@ -458,6 +467,18 @@ such as revoking sessions, disabling accounts, resetting credentials and removin
 authentication methods and devices; removal of OAuth grants and application credentials; removal from privileged
 roles; blocking of sign-in from specific sources; and confirmation of compromise to the identity provider's risk
 engine.
+
+Identity response actions differ in what they stop and in their side effects, as the table summarizes.
+
+| Action | Stops | Side effect |
+| :--- | :--- | :--- |
+| Session and token revocation | Use of stolen sessions | The user signs in again |
+| Account disablement | All use of the account | The user cannot work |
+| Password reset | Use of a stolen password | Does not end existing sessions by itself |
+| Removal of suspicious methods and devices | Persistence through added methods | The user re-registers legitimate methods |
+| Removal of OAuth grants and application credentials | Access through applications | Integrations may break |
+| Removal from privileged roles | Use of privileges | Administrative work waits |
+| Blocking sign-in from specific sources | Further attempts from those sources | Legitimate users there are blocked |
 
 **Why it is needed.** An identity compromise is not contained until every means of access the adversary obtained has
 been removed.

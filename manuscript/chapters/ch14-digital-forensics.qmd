@@ -219,6 +219,17 @@ processes, temporary file systems, disk, remote logging and monitoring data, phy
 media. In the cloud, instance memory and ephemeral storage come first, then volumes and snapshots, then logs held by the
 provider.
 
+Evidence is collected from the most volatile source first, as the table orders it for on-premises and cloud systems.
+
+| Order | On-premises source | Cloud equivalent |
+| :--- | :--- | :--- |
+| 1 | CPU state and memory | Instance memory |
+| 2 | Network connections and running processes | Ephemeral storage and running state |
+| 3 | Temporary file systems | Volumes and snapshots |
+| 4 | Disk | Logs held by the provider |
+| 5 | Remote logging and monitoring data | Organization-level log archive |
+| 6 | Physical configuration and archival media | Configuration history and backups |
+
 **Why it is needed.** Memory holds evidence that exists nowhere else — injected code, decrypted payloads, network
 connections and credentials — and is lost when a system is isolated badly, rebooted or terminated.
 
@@ -621,6 +632,16 @@ the examiner infers from it, and stating the confidence of each inference.
 
 **What it includes.** Observed facts with evidence references; inferences with the reasoning that supports them;
 alternative explanations considered; confidence levels; and explicit statements of what could not be determined.
+
+A report states each kind of content differently, as the table shows.
+
+| Content | How it is stated | Example |
+| :--- | :--- | :--- |
+| Observed fact | With an evidence reference | "Event log entry 4624 at 02:14 UTC shows a sign-in by the service account (item E-12)." |
+| Inference | With the reasoning that supports it | "The sign-in likely used a stolen password, because no multi-factor prompt was recorded." |
+| Alternative explanation | With why it was rejected or kept open | "A misconfigured script was considered; no script runs at that time." |
+| Confidence | As a stated level | "High confidence" |
+| Unknown | As an explicit statement | "Whether data left the network could not be determined." |
 
 **Why it is needed.** "The attacker exfiltrated customer data" and "1.2 GB was transferred to an external address
 from a server holding customer data" are different statements with different consequences. Reports that blur them

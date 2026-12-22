@@ -189,6 +189,14 @@ each, against which an organization can assess itself.
 **What it includes.** Domains such as business, people, process, technology and services; levels from initial to
 optimized; assessment questions; and guidance on what higher levels look like.
 
+The main maturity models suit different purposes, as the table compares.
+
+| Model | Scope | Best for |
+| :--- | :--- | :--- |
+| SOC-CMM | Security operations by domain and service, with separate maturity and capability scores | Detailed self-assessment of a SOC over time |
+| SIM3 | Incident management teams, in four categories of parameters | Team certification and peer comparison in CSIRT communities |
+| NIST CSF 2.0 profiles and tiers | Organization-wide cybersecurity outcomes | Linking detection and response to enterprise risk |
+
 **Why it is needed.** Outcome measures say how well the function performs; maturity models say why, by showing which
 capabilities are weak.
 
@@ -312,6 +320,16 @@ different needs and decisions.
 **What it includes.** The board or its risk committee, which oversees risk; the executive committee, which sets
 priorities and budgets; the chief information security officer, who manages the programme; the security operations
 team, which runs the function; and external parties such as regulators, insurers and auditors.
+
+Each audience needs different content from detection and response reporting, as the table summarizes.
+
+| Audience | Interest | Content |
+| :--- | :--- | :--- |
+| Board or risk committee | Oversight of risk | Risk position, significant incidents, trends |
+| Executive committee | Priorities and budgets | Scorecard, investment needs, decisions |
+| CISO | Programme management | Measures by service, initiatives, providers |
+| Security operations team | Running the function | Operational health, quality and backlog |
+| Regulators, insurers and auditors | Assurance | Evidence of controls and of reporting |
 
 **Why it is needed.** A single report for everyone serves nobody: too detailed for the board, too thin for the team.
 

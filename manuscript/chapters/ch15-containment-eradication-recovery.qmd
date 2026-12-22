@@ -52,6 +52,16 @@ such as segmenting networks or blocking a supplier connection until it is fixed;
 and broad actions; the expected business impact; and the evidence that must be preserved first, as Chapter 14
 described.
 
+Short-term and longer-term containment do different jobs, as the table compares.
+
+| Aspect | Short-term containment | Longer-term containment |
+| :--- | :--- | :--- |
+| Goal | Stop harm now | Hold the adversary out until eradication |
+| Examples | Isolate hosts, revoke sessions | Segment networks, block a supplier connection until fixed |
+| Speed | Minutes | Hours to days |
+| Business impact | Narrow and brief | Broader and sustained |
+| Before acting | Preserve volatile evidence | Confirm scope |
+
 **Why it is needed.** Without a strategy, responders either act too narrowly and leave the adversary room to move, or
 too broadly and cause more disruption than the attacker.
 
@@ -329,6 +339,16 @@ systems, from a single user account to full control of the directory or identity
 infrastructure, such as domain controllers, federation servers or the identity provider's administrative plane;
 theft of signing keys or certificates that allow forging tokens; and compromise of the synchronization between
 on-premises and cloud identity.
+
+The deeper the identity compromise, the wider the recovery, as the table summarizes.
+
+| Scenario | What the adversary can do | Recovery scope |
+| :--- | :--- | :--- |
+| Individual accounts | Act as those users | Reset credentials, revoke sessions, remove added methods |
+| Privileged accounts | Change systems and identities | Reset all privileged credentials and authenticators |
+| Identity infrastructure | Control any account | Rebuild directory or identity provider administration from clean sources |
+| Signing keys or certificates | Forge tokens without signing in | Rotate keys twice, revoke trust, review all federations |
+| Synchronization between on-premises and cloud | Move from one identity domain to the other | Recover both domains and rebuild synchronization |
 
 **Why it is needed.** Resetting a few passwords is enough for the first level and useless for the last. Misjudging the
 level leads to recovery that leaves the adversary in control.

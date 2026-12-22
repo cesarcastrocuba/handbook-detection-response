@@ -304,6 +304,15 @@ action.
 action and a human approves it; act and notify: automation acts and informs humans; and act silently: automation acts
 and records the action without notification, for routine low-impact actions.
 
+The four levels of autonomy differ in who acts and who knows, as the table summarizes.
+
+| Level | Who acts | Human role | Suitable for |
+| :--- | :--- | :--- | :--- |
+| Suggest | A human | Decides and acts | New playbooks and high-impact actions |
+| Approve | Automation, after approval | Approves each action | Containment of important assets |
+| Act and notify | Automation | Reviews after the fact | High-confidence, low-impact containment |
+| Act silently | Automation | Reviews records periodically | Routine enrichment and low-impact actions |
+
 **Why it is needed.** A single level for all automation is either too timid to help or too bold to be safe.
 
 The level should be set by two factors: the confidence that the trigger represents a real threat, from the detection's
@@ -491,6 +500,17 @@ from steering an agent's actions or conclusions.
 separating instructions from data in agent design; preventing agents from acting on instructions found in content;
 restricting egress so agents cannot send data to external destinations; requiring human review for conclusions that
 clear alerts on high-value entities; and testing agents with adversarial content.
+
+Each defence against manipulation of a security agent closes one path an attacker could use, as the table shows.
+
+| Defence | Path closed |
+| :--- | :--- |
+| Treat all alert, log, email, file and web content as untrusted data | Instructions hidden in evidence |
+| Separate instructions from data in the agent's design | Content mistaken for the operator's request |
+| No action on instructions found in content | Adversary-directed actions |
+| Restricted egress | Sending data to external destinations |
+| Human review before clearing alerts on high-value entities | An attacker talking the agent into closing their own alert |
+| Testing with adversarial content | Weaknesses found only in production |
 
 **Why it is needed.** Agents read adversary-controlled content constantly. An adversary who embeds instructions in a
 log entry, file name or email may influence the agent to dismiss an alert or leak information.

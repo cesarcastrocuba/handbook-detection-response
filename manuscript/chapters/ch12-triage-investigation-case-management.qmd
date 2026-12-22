@@ -418,6 +418,18 @@ point, systems, identities, data, time and adversary capabilities.
 compromised, human and non-human; data accessed, staged or exfiltrated; the time window from initial access to the
 present; persistence mechanisms; and the adversary's tools and techniques.
 
+Each dimension of scope answers its own question and draws on its own sources, as the table summarizes.
+
+| Dimension | Question | Main sources |
+| :--- | :--- | :--- |
+| Initial access | How did the adversary get in? | Email, edge devices, identity logs |
+| Systems | Where did the adversary act? | EDR telemetry, cloud audit logs |
+| Identities | Which accounts were used or compromised? | Sign-in and directory logs |
+| Data | What was accessed, staged or taken? | Data access logs, network and DNS records |
+| Time window | When did it start? | Timeline across all sources |
+| Persistence | How could the adversary come back? | EDR, directory and cloud configuration changes |
+| Tools and techniques | How does the adversary operate? | Forensic artefacts mapped to ATT&CK |
+
 **Why it is needed.** Containment and eradication that miss one dimension — an unknown persistence mechanism or a
 second compromised account — let the adversary return.
 
@@ -560,6 +572,16 @@ misreading data, missing context and being manipulated by content they process.
 **What it includes.** Fabricated details, such as invented process names or events; confident but wrong
 interpretations; incomplete reasoning over large data; sensitivity to how questions are phrased; and prompt injection
 from attacker-controlled content, such as log entries, email bodies or file names the assistant reads.
+
+Each failure mode of an AI assistant has a matching verification practice, as the table shows.
+
+| Failure mode | Example | Verification practice |
+| :--- | :--- | :--- |
+| Fabricated details | An invented process name in a summary | Citation of the underlying event for each claim |
+| Confident but wrong interpretation | A benign script described as malicious | Inspection of query results, not just the summary |
+| Incomplete reasoning over large data | Events missed in a long timeline | Peer review of conclusions for significant incidents |
+| Sensitivity to phrasing | Different answers to similar questions | Training analysts on failure modes |
+| Prompt injection from content | A log entry that tells the assistant to close the alert | Labelling AI content; no action on instructions found in data |
 
 **Why it is needed.** Investigations depend on accuracy. An assistant error accepted without verification can close a
 real incident or misdirect a response.
