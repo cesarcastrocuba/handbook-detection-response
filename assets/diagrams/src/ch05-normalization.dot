@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ src [label="Source formats\nidentity provider,\nVPN, cloud, apps"];
+ parse [label="Parsers and\nfield mapping"];
+ sch [class="focal", label="Common schema\nsuch as OCSF"];
+ enr [label="Enrichment\nasset, identity,\nnetwork context"];
+ dq [label="Data quality checks\ntime, completeness,\nlatency"];
+ det [label="Detections and\ninvestigation"];
+ src -> parse -> sch -> enr -> det; sch -> dq [style=dashed];
+}

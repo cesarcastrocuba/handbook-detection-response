@@ -427,6 +427,8 @@ Detection and response costs money: staff, platforms, telemetry, providers and e
 they get for it. Answering requires a cost model, a way to express value, measures that relate cost to outcomes, sound
 comparisons between options, and well-made investment cases. This section describes each.
 
+![Figure 22.4 — From cost and value to an investment case](../../assets/diagrams/rendered/ch22-cost-value.png){#fig-22-4 width="100%"}
+
 ### 22.4.1 The Cost Model
 
 **Definition.** The cost model is the structured breakdown of what detection and response costs, by category and by
@@ -553,7 +555,7 @@ gaps and motivate improvement, but comparisons are easily distorted by differenc
 section describes the purpose and limits of benchmarking, sources of benchmarks, comparability, internal benchmarking
 and exercises as benchmarks.
 
-![Figure 22.4 — The one-page detection and response scorecard](../../assets/diagrams/rendered/ch22-scorecard.png){#fig-22-4 width="100%"}
+![Figure 22.5 — The one-page detection and response scorecard](../../assets/diagrams/rendered/ch22-scorecard.png){#fig-22-5 width="100%"}
 
 ### 22.5.1 Purpose and Limits of Benchmarking
 

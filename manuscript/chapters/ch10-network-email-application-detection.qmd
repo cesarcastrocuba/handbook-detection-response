@@ -172,6 +172,8 @@ queries and egress traffic are therefore among the most reliable places to detec
 among the most effective ways to stop them. This section describes DNS telemetry, detections for command-and-control
 and tunnelling, protective DNS, egress control as detection, and exfiltration detection.
 
+![Figure 10.2 — DNS and egress logs as detection sources](../../assets/diagrams/rendered/ch10-dns-egress.png){#fig-10-2 width="100%"}
+
 ### 10.2.1 DNS Telemetry
 
 **Definition.** DNS telemetry is the record of domain name queries and responses made by devices and workloads.
@@ -296,7 +298,7 @@ Email is the most common delivery channel for phishing and malware, and the main
 (BEC), which causes some of the largest financial losses of any cybercrime. This section describes email security
 telemetry, phishing detection after delivery, BEC patterns, payment fraud controls as detection and user reporting.
 
-![Figure 10.2 — Business email compromise: patterns and detection points](../../assets/diagrams/rendered/ch10-bec.png){#fig-10-2 width="100%"}
+![Figure 10.3 — Business email compromise: patterns and detection points](../../assets/diagrams/rendered/ch10-bec.png){#fig-10-3 width="100%"}
 
 ### 10.3.1 Email Security Telemetry
 
@@ -424,7 +426,7 @@ is lost. Credential stuffing, account takeover, bot-driven scalping, gift card c
 are all attacks on business functions rather than on infrastructure. Detecting them requires application telemetry and
 cooperation between security and fraud teams. This section describes these threats and how to detect them.
 
-![Figure 10.3 — Application and API abuse signals shared between security and fraud](../../assets/diagrams/rendered/ch10-app-fraud.png){#fig-10-3 width="100%"}
+![Figure 10.4 — Application and API abuse signals shared between security and fraud](../../assets/diagrams/rendered/ch10-app-fraud.png){#fig-10-4 width="100%"}
 
 ### 10.4.1 Automated Threats to Applications
 
@@ -701,7 +703,7 @@ passwords reset, and customers were notified with guidance to set up a passkey. 
 and the notification decision — to report to the data protection supervisory authority because personal data in
 accounts had been accessible, and to inform affected customers — was recorded within six hours.
 
-![Figure 10.4 — The credential stuffing attack and the joint security and fraud response](../../assets/diagrams/rendered/ch10-stuffing.png){#fig-10-4 width="100%"}
+![Figure 10.5 — The credential stuffing attack and the joint security and fraud response](../../assets/diagrams/rendered/ch10-stuffing.png){#fig-10-5 width="100%"}
 
 **Costs and measures.** The response took about 15 person-days across security operations, fraud, customer service,
 legal and communications. Of 47 loyalty redemptions attempted from compromised accounts, 31 were blocked by the freeze
@@ -766,3 +768,4 @@ check for authentication endpoints to the coverage report.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
 - Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center, annual report.
 - Zeek Project. *Zeek documentation*. Current version (labelled example).
+- Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.

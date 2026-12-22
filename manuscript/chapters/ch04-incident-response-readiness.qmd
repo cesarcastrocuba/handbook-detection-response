@@ -585,6 +585,8 @@ may be read, chat may be monitored, identity systems may be compromised and docu
 need ways to communicate and work that do not depend on the systems they are investigating. This section describes
 out-of-band communication, access, tooling, evidence preservation and documentation.
 
+![Figure 4.4 — Out-of-band communication and tooling when corporate systems cannot be trusted](../../assets/diagrams/rendered/ch04-out-of-band.png){#fig-4-4 width="100%"}
+
 ### 4.5.1 Out-of-Band Communication
 
 **Definition.** Out-of-band communication is a means for responders to communicate that is independent of the
@@ -731,7 +733,7 @@ links to six initial playbooks for the priority scenarios. Each role had a one-p
 three-hour executive tabletop exercise based on ransomware spreading from a supplier's remote access to store servers
 during a weekend sale.
 
-![Figure 4.4 — From scenarios and authority to plan, playbooks and exercise](../../assets/diagrams/rendered/ch04-plan.png){#fig-4-4 width="100%"}
+![Figure 4.5 — From scenarios and authority to plan, playbooks and exercise](../../assets/diagrams/rendered/ch04-plan.png){#fig-4-5 width="100%"}
 
 **Costs and measures.** Writing the policy, plan, role cards and first playbooks took about 35 person-days over eight
 weeks, plus a day of the executive committee's time for review and the tabletop. In the tabletop, the time from first
@@ -799,3 +801,4 @@ part of tabletop exercises.
 - European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*. ENISA, 2010.
 - Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.). *Site Reliability Engineering*. O'Reilly, 2016. Chapter
   14, "Managing Incidents".
+- FIRST. *Computer Security Incident Response Team (CSIRT) Services Framework*. Version 2.1, FIRST, 2019.

@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ data [label="Alerts, logs, emails\nuntrusted data"];
+ agent [class="focal", label="SOC agent\nown identity,\nread-only by default"];
+ tools [label="Queries and\nenrichment tools"];
+ rec [label="Summary and\nrecommended disposition"];
+ hum [label="Analyst review\nbefore any action"];
+ eval [label="Evaluation on past\nalerts, false clearances"];
+ data -> agent; agent -> tools [dir=both]; agent -> rec -> hum; eval -> agent [style=dashed];
+}

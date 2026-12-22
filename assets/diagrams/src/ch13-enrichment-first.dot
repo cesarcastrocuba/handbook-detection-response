@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; al; enr; ev;}
+ {rank=same; conf; cont; an;}
+ al [label="Alert"];
+ enr [class="focal", label="Automated enrichment\nasset, owner, user,\nreputation"];
+ ev [label="Automated evidence\ncollection"];
+ conf [shape=diamond, label="High-confidence\ndetection and\npre-authorized?"];
+ cont [label="Automated\ncontainment"];
+ an [label="Analyst decides"];
+ al -> enr -> ev -> conf; conf -> cont [label=" yes"]; conf -> an [label=" no"];
+}

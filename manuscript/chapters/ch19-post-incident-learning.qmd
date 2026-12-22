@@ -417,6 +417,8 @@ Lessons that stay with the review participants help only them. Sharing lessons s
 organization and, where appropriate, beyond it. This section describes internal sharing, reporting to leadership,
 sharing with engineering teams, external sharing and protecting sensitive details.
 
+![Figure 19.4 — Where the lessons of a review are shared](../../assets/diagrams/rendered/ch19-sharing-lessons.png){#fig-19-4 width="100%"}
+
 ### 19.4.1 Internal Sharing
 
 **Definition.** Internal sharing is the communication of incident lessons to people across the organization who can
@@ -674,7 +676,7 @@ in retrieved content or unusual links in responses. Fifth, review moderation che
 hidden text. The review also recorded what went well: customer service escalated the first report within 20 minutes,
 and the product team's ability to disable a retrieval source without a release limited the incident.
 
-![Figure 19.4 — Contributing factors in the assistant prompt-injection incident](../../assets/diagrams/rendered/ch19-assistant.png){#fig-19-4 width="100%"}
+![Figure 19.5 — Contributing factors in the assistant prompt-injection incident](../../assets/diagrams/rendered/ch19-assistant.png){#fig-19-5 width="100%"}
 
 **Costs and measures.** The response took about 10 person-days and the review about 6 person-days including
 preparation. Five actions were agreed: links in assistant responses limited to an allow list of the retailer's domains;

@@ -184,6 +184,8 @@ Incomplete eradication is the main reason adversaries return. This section descr
 choosing between rebuilding and cleaning, rebuilding from trusted sources, removing persistence and remediating root
 causes.
 
+![Figure 15.2 — Deciding between rebuilding and cleaning](../../assets/diagrams/rendered/ch15-rebuild-or-clean.png){#fig-15-2 width="100%"}
+
 ### 15.2.1 Scoping Before Eradication
 
 **Definition.** Scoping before eradication means establishing the full extent of the compromise — systems,
@@ -314,7 +316,7 @@ other service depends on them. Recovering identity is therefore both the first s
 describes identity compromise scenarios, on-premises directory recovery, resetting privileged credentials, cloud
 identity provider recovery and rotating non-human credentials.
 
-![Figure 15.2 — Recovery order for identity systems after a privileged compromise](../../assets/diagrams/rendered/ch15-identity.png){#fig-15-2 width="100%"}
+![Figure 15.3 — Recovery order for identity systems after a privileged compromise](../../assets/diagrams/rendered/ch15-identity.png){#fig-15-3 width="100%"}
 
 ### 15.3.1 Identity Compromise Scenarios
 
@@ -452,7 +454,7 @@ re-established in stages. NIST SP 800-184 describes planning for recovery from c
 provides the business continuity framework. This section describes recovery priorities, clean restore points, isolated
 recovery environments, data reconciliation and staged reconnection.
 
-![Figure 15.3 — Restoring a service safely, from priority to staged reconnection](../../assets/diagrams/rendered/ch15-restore.png){#fig-15-3 width="100%"}
+![Figure 15.4 — Restoring a service safely, from priority to staged reconnection](../../assets/diagrams/rendered/ch15-restore.png){#fig-15-4 width="100%"}
 
 ### 15.4.1 Recovery Priorities
 
@@ -578,6 +580,8 @@ Choose where to restore a critical service while the main environment is not yet
 Recovery is complete only when the organization is confident that the adversary is gone and the business is
 operating normally. Verification provides that confidence. This section describes recovery criteria, heightened
 monitoring, post-recovery hunting, business validation and declaring the end of the incident.
+
+![Figure 15.5 — Verifying recovery before declaring the end of the incident](../../assets/diagrams/rendered/ch15-verify-recovery.png){#fig-15-5 width="100%"}
 
 ### 15.5.1 Recovery Criteria
 
@@ -726,7 +730,7 @@ at 18:30 and click and collect reopened nationally at 19:30, 13 hours 50 minutes
 back to the primary cloud nine days later, after the order domain accounts had been verified and a compromise
 assessment had found no further persistence.
 
-![Figure 15.4 — Timeline of the click and collect recovery from the vault](../../assets/diagrams/rendered/ch15-vault.png){#fig-15-4 width="100%"}
+![Figure 15.6 — Timeline of the click and collect recovery from the vault](../../assets/diagrams/rendered/ch15-vault.png){#fig-15-6 width="100%"}
 
 **Costs and measures.** The response took about 90 person-days over three weeks, including the move back and 30
 retainer hours. Lost click and collect sales were estimated at about 0.3 million euros. No data was lost permanently.

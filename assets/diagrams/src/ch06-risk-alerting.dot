@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ low [label="Low-fidelity\ndetections"];
+ risk [class="focal", label="Risk score per entity\nweighted by criticality\nand technique"];
+ thr [shape=diamond, label="Threshold\nreached?"];
+ alert [label="One alert\nwith context"];
+ fb [label="Analyst disposition\nand tuning"];
+ low -> risk -> thr; thr -> alert [label=" yes"]; alert -> fb; fb -> low [style=dashed];
+}

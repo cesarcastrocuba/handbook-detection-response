@@ -591,6 +591,8 @@ accuracy, structure and separation of fact from opinion. ISO/IEC 27042 describes
 digital evidence and the reporting of results. This section describes forensic report structure, separating fact from
 interpretation, writing for different audiences, legal privilege and expert testimony, and quality assurance.
 
+![Figure 14.4 — One forensic report for several audiences](../../assets/diagrams/rendered/ch14-report-audiences.png){#fig-14-4 width="100%"}
+
 ### 14.5.1 Forensic Report Structure
 
 **Definition.** A forensic report is a written account of the evidence examined, the methods used, the findings and
@@ -738,7 +740,7 @@ data volumes, copied the snapshots to the forensic account with hashes and opene
 data access and flow logs for the period were exported from the log archive. Only then were the instances isolated with
 a security group allowing traffic only to the forensic account. Collection took 26 minutes for three instances.
 
-![Figure 14.4 — Preserving evidence before containment in the cloud breach](../../assets/diagrams/rendered/ch14-breach.png){#fig-14-4 width="100%"}
+![Figure 14.5 — Preserving evidence before containment in the cloud breach](../../assets/diagrams/rendered/ch14-breach.png){#fig-14-5 width="100%"}
 
 **Costs and measures.** Analysis took about 12 person-days internally and about 20 retainer hours for independent
 review. Memory from one instance showed the web application making requests to the metadata service and an attacker's
@@ -809,3 +811,5 @@ scoping checklist.
 - NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science Challenges*. NIST IR
   8006, 2020.
 - PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.
+- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
+- Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.

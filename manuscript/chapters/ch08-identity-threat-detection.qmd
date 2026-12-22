@@ -445,6 +445,8 @@ fraud within minutes. Response must be equally fast, which often means automated
 actions available in identity systems, risk-based conditional access, automated playbooks, the user's role and the
 safeguards automation needs.
 
+![Figure 8.3 — Automated identity response with safeguards](../../assets/diagrams/rendered/ch08-identity-response.png){#fig-8-3 width="100%"}
+
 ### 8.4.1 Identity Response Actions
 
 **Definition.** Identity response actions are the containment and remediation steps taken through identity systems,
@@ -573,7 +575,7 @@ human users, often hold broad privileges and rarely have strong authentication o
 know this. This section describes the landscape of non-human identities, how they are abused, how to baseline their
 behaviour, how to detect secret leakage and how to respond.
 
-![Figure 8.3 — Non-human identities and detection by behavioural baseline](../../assets/diagrams/rendered/ch08-nhi.png){#fig-8-3 width="100%"}
+![Figure 8.4 — Non-human identities and detection by behavioural baseline](../../assets/diagrams/rendered/ch08-nhi.png){#fig-8-4 width="100%"}
 
 ### 8.5.1 The Non-Human Identity Landscape
 
@@ -728,7 +730,7 @@ provider's address range for workforce sign-ins; the on-call incident commander 
 security team removed the phishing message from all mailboxes, and the two users who had entered credentials but whose
 sessions had not been used had their passwords reset.
 
-![Figure 8.4 — Timeline of the AiTM attack on store managers and the automated response](../../assets/diagrams/rendered/ch08-aitm.png){#fig-8-4 width="100%"}
+![Figure 8.5 — Timeline of the AiTM attack on store managers and the automated response](../../assets/diagrams/rendered/ch08-aitm.png){#fig-8-5 width="100%"}
 
 **Costs and measures.** The response took about six person-days across security operations, identity, email and
 accounts payable. One fraudulent request to change a supplier's bank details had been sent from a compromised mailbox

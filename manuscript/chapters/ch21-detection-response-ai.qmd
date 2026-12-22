@@ -541,6 +541,8 @@ trained and how use is recorded. The AI Act adds obligations such as AI literacy
 Risk Management Framework's Generative AI Profile, NIST AI 600-1, offer structure. This section describes policy,
 human accountability and autonomy, AI literacy, vendor assessment, and transparency and records.
 
+![Figure 21.4 — Governing AI in detection and response](../../assets/diagrams/rendered/ch21-ai-governance.png){#fig-21-4 width="100%"}
+
 ### 21.5.1 Policy for AI in Security Operations
 
 **Definition.** The policy for AI in security operations defines which AI uses are permitted, under what conditions and
@@ -691,7 +693,7 @@ with the European retail sharing community. The retailer chose to strengthen out
 the call-back rule was extended to all executive requests involving money, access or confidential data, and the
 collaboration platform's external participant label was made prominent and could no longer be hidden by display names.
 
-![Figure 21.4 — The deepfake call and the controls that stopped it](../../assets/diagrams/rendered/ch21-deepfake.png){#fig-21-4 width="100%"}
+![Figure 21.5 — The deepfake call and the controls that stopped it](../../assets/diagrams/rendered/ch21-deepfake.png){#fig-21-5 width="100%"}
 
 **Costs and measures.** The response took about 6 person-days. A one-hour session on AI-enabled social engineering,
 built
@@ -762,3 +764,4 @@ unmanaged device was raised to high severity.
   Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
+- OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.

@@ -289,6 +289,8 @@ examiners, automation engineers. Their skills take years to develop and are in d
 retaining and renewing them is as important as any technology choice. This section describes skills frameworks, roles
 and career paths, training and practice, retention and wellbeing, and hiring pipelines.
 
+![Figure 23.3 — Hiring pipelines and career paths in detection and response](../../assets/diagrams/rendered/ch23-career-paths.png){#fig-23-3 width="100%"}
+
 ### 23.3.1 Skills Frameworks
 
 **Definition.** Skills frameworks are structured descriptions of cybersecurity work roles, tasks, knowledge and skills,
@@ -416,7 +418,7 @@ rotas and learn from failures. In many organizations they work separately, with 
 bridges. Joining them where it helps improves both. This section describes shared incident management, shared
 telemetry, joint on-call and bridges, reliability practices in security operations, and the boundaries that remain.
 
-![Figure 23.3 — What security and reliability operations share and what stays separate](../../assets/diagrams/rendered/ch23-sre.png){#fig-23-3 width="100%"}
+![Figure 23.4 — What security and reliability operations share and what stays separate](../../assets/diagrams/rendered/ch23-sre.png){#fig-23-4 width="100%"}
 
 ### 23.4.1 Shared Incident Management
 
@@ -692,7 +694,7 @@ blocks, the internal team took on hunting, intelligence and automation, and the 
 described in this book. At the end of the third year, the retailer reviewed the model again and kept it, with MDR
 contract terms tied to scorecard measures.
 
-![Figure 23.4 — The transition from a managed SOC to the hybrid model](../../assets/diagrams/rendered/ch23-hybrid.png){#fig-23-4 width="100%"}
+![Figure 23.5 — The transition from a managed SOC to the hybrid model](../../assets/diagrams/rendered/ch23-hybrid.png){#fig-23-5 width="100%"}
 
 **Costs and measures.** The MDR service costs about 0.4 million euros a year against the old provider's 0.15 million,
 and the five additional staff cost about 0.6 million euros a year; the transition itself took about 60 person-days. Over

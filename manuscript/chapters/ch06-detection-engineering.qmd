@@ -297,6 +297,8 @@ confirms that detections work when deployed; validation confirms that they keep 
 adversaries change. This section describes unit tests, adversary emulation, continuous validation, historical testing
 and the measurement of detection health.
 
+![Figure 6.3 — Testing and validating a detection through its life](../../assets/diagrams/rendered/ch06-detection-testing.png){#fig-6-3 width="100%"}
+
 ### 6.3.1 Unit Tests With Sample Events
 
 **Definition.** Detection unit tests check that a detection's logic matches known malicious sample events and does not
@@ -422,7 +424,7 @@ An honest map guides the backlog, informs risk decisions and shows progress. A d
 with a related rule is coloured green, creates false confidence. This section describes mapping to ATT&CK, mapping to
 scenarios and business abuse, coverage quality levels, visualization and the limits of coverage metrics.
 
-![Figure 6.3 — Coverage mapped to priority techniques and scenarios, by quality level](../../assets/diagrams/rendered/ch06-coverage.png){#fig-6-3 width="100%"}
+![Figure 6.4 — Coverage mapped to priority techniques and scenarios, by quality level](../../assets/diagrams/rendered/ch06-coverage.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Mapping to ATT&CK
 
@@ -546,6 +548,8 @@ Choose how detection coverage is reported to leadership.
 Detections are only useful if their alerts are acted upon. When most alerts are false positives, analysts learn to
 dismiss them, and the real one is missed. This section describes how to measure alert quality, tune detections, use
 risk-based alerting, feed analyst feedback into engineering and manage alert volume as a capacity constraint.
+
+![Figure 6.5 — Risk-based alerting from low-fidelity detections](../../assets/diagrams/rendered/ch06-risk-alerting.png){#fig-6-5 width="100%"}
 
 ### 6.5.1 Measuring Alert Quality
 
@@ -689,7 +693,7 @@ designed with the ADS template, built in the repository, unit tested, emulated i
 mode before alerting. In parallel, the weekly noise review tuned or retired existing content. Fraud analysts
 co-designed the detections for business abuse patterns, using application events newly collected under Chapter 5.
 
-![Figure 6.4 — From threat profile to a ranked, validated detection backlog](../../assets/diagrams/rendered/ch06-backlog.png){#fig-6-4 width="100%"}
+![Figure 6.6 — From threat profile to a ranked, validated detection backlog](../../assets/diagrams/rendered/ch06-backlog.png){#fig-6-6 width="100%"}
 
 **Costs and measures.** The work occupied most of the detection engineering team's time for 12 months, about 700
 person-days, with analysts contributing a quarter of their time to tuning as planned in Chapter 2. Validated coverage
@@ -753,3 +757,6 @@ an expiry date and are re-reviewed at expiry.
 - Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current version.
 - Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source project, current
   version.
+- MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
+- Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
+- MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.

@@ -169,6 +169,8 @@ paying or refusing ransoms, disclosing publicly before the facts are clear — u
 section describes the typical crisis decisions, deciding under uncertainty, preparing options, managing fatigue and the
 role of advisers and insurers.
 
+![Figure 17.2 — Preparing executive decisions under uncertainty](../../assets/diagrams/rendered/ch17-decision-options.png){#fig-17-2 width="100%"}
+
 ### 17.2.1 Typical Crisis Decisions
 
 **Definition.** Typical crisis decisions are the recurring strategic choices that cyber crises demand.
@@ -290,7 +292,7 @@ late, inconsistent or wrong causes more lasting harm than many incidents themsel
 principles of crisis communication, communicating with staff, with customers, with the media and on social channels,
 and preparing statements in advance.
 
-![Figure 17.2 — Communication sequence in a cyber crisis: staff first, then customers and partners, then the public](../../assets/diagrams/rendered/ch17-communication.png){#fig-17-2 width="100%"}
+![Figure 17.3 — Communication sequence in a cyber crisis: staff first, then customers and partners, then the public](../../assets/diagrams/rendered/ch17-communication.png){#fig-17-3 width="100%"}
 
 ### 17.3.1 Principles of Crisis Communication
 
@@ -552,7 +554,7 @@ business continuity must work together so that the organization trades while it 
 integrating cyber and continuity planning, continuity plans for cyber scenarios, the minimum viable company, supplier
 and partner continuity, and the return to normal.
 
-![Figure 17.3 — Cyber response and business continuity working in parallel](../../assets/diagrams/rendered/ch17-continuity.png){#fig-17-3 width="100%"}
+![Figure 17.4 — Cyber response and business continuity working in parallel](../../assets/diagrams/rendered/ch17-continuity.png){#fig-17-4 width="100%"}
 
 ### 17.5.1 Integrating Cyber and Continuity Planning
 
@@ -707,7 +709,7 @@ with counsel and the insurer: no payment. The timeline over 72 hours was as foll
 - Hour 70: notification to about 3,100 current and former employees in the northern region whose data was on the file
   servers.
 
-![Figure 17.4 — The first 72 hours of the ransomware crisis](../../assets/diagrams/rendered/ch17-ransomware.png){#fig-17-4 width="100%"}
+![Figure 17.5 — The first 72 hours of the ransomware crisis](../../assets/diagrams/rendered/ch17-ransomware.png){#fig-17-5 width="100%"}
 
 **Costs and measures.** Response costs, including the retainer and external counsel, were about 0.9 million euros, and
 lost sales in the northern region about 2.1 million euros, mostly in the first two days. The minimum viable company
@@ -770,3 +772,5 @@ accuracy, and departures from approved templates need the communications lead's 
   *#StopRansomware Guide*. 2023.
 - Boin, A., 't Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management: Public Leadership under
   Pressure*. Second Edition. Cambridge University Press, 2016.
+- Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis management*. Official
+  Journal of the European Union, C/2025/3445, 2025.

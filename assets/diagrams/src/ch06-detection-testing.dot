@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ rule [label="Detection\nas code"];
+ unit [label="Unit tests\nmatching and\nnon-matching events"];
+ hist [label="Run over\nhistorical data"];
+ emu [class="focal", label="Adversary emulation\nand continuous\nvalidation"];
+ health [label="Detection health\nstatus, volume,\nlast validation"];
+ rule -> unit -> hist -> emu -> health; health -> rule [style=dashed, label=" fix"];
+}

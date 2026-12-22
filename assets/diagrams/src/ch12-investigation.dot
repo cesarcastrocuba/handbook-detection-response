@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ q [label="Questions the\ninvestigation\nmust answer"];
+ hyp [label="Hypotheses"];
+ ev [label="Evidence that\nconfirms or refutes\nsaved to the case"];
+ piv [label="Pivots: host, user,\naddress, file hash"];
+ tl [class="focal", label="Timeline\none time zone,\nsource per event"];
+ q -> hyp -> ev -> tl; ev -> piv -> ev [style=dashed];
+}

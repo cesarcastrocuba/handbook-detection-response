@@ -1,0 +1,11 @@
+digraph G {
+ rankdir=LR;
+ ev [label="Evidence with\nidentifiers and hashes"];
+ rep [class="focal", label="Forensic report\nfacts, inferences,\nconfidence levels"];
+ exe [label="Executive\nsummary"];
+ reg [label="Regulatory\nnotification input"];
+ leg [label="Legal counsel\nunder privilege"];
+ tech [label="Technical\nreport"];
+ qa [label="Peer review and\nvalidated tools"];
+ ev -> rep; rep -> exe; rep -> reg; rep -> leg; rep -> tech; qa -> rep [style=dashed];
+}

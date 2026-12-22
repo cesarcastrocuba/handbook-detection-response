@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ cost [label="Cost model\nstaff, platforms,\ntelemetry, providers"];
+ val [label="Value\nexpected loss reduced,\nobligations met"];
+ cpo [class="focal", label="Cost per outcome\nper incident, per\nvalidated technique"];
+ opt [label="Options compared\nover several years"];
+ inv [label="Investment case"];
+ cost -> cpo; val -> cpo; cpo -> opt -> inv;
+}

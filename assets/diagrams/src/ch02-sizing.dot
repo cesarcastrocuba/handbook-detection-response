@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ vol [label="Alert and case\nvolumes by hour"];
+ time [label="Handling time\nper case type"];
+ eng [label="Engineering, hunting\nand improvement time"];
+ abs [label="Training, holidays\nand absence"];
+ size [class="focal", label="Team size and\nshift pattern"];
+ well [label="Workload limits\nand wellbeing"];
+ vol -> size; time -> size; eng -> size; abs -> size; size -> well; well -> size [style=dashed];
+}

@@ -454,6 +454,8 @@ launched, a decision is made. This section describes how intelligence flows into
 hunting, preventive controls, vulnerability prioritization and incident response, and how to make the handoffs
 reliable.
 
+![Figure 3.4 — Five uses of threat intelligence](../../assets/diagrams/rendered/ch03-intel-uses.png){#fig-3-4 width="100%"}
+
 ### 3.4.1 Intelligence-Driven Detection
 
 **Definition.** Intelligence-driven detection is the creation and prioritization of detections based on the techniques
@@ -722,7 +724,7 @@ revoked and all acquired stores were checked. Detection engineers wrote four beh
 techniques, tested them by emulation in a lab store and deployed them within two working days. High-confidence
 indicators were blocked at the gateways and the rest used for detection.
 
-![Figure 3.4 — From sector report to hunt, detections and control changes](../../assets/diagrams/rendered/ch03-pos-campaign.png){#fig-3-4 width="100%"}
+![Figure 3.5 — From sector report to hunt, detections and control changes](../../assets/diagrams/rendered/ch03-pos-campaign.png){#fig-3-5 width="100%"}
 
 **Costs and measures.** The response took about nine person-days across intelligence, hunting, detection engineering
 and store IT. The retailer shared anonymized findings about the unmanaged remote administration tool with the
@@ -788,3 +790,5 @@ list of the retailer's own dependencies before deployment, and automatic blocks 
 - Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*. Center for Cyber
   Intelligence Analysis and Threat Research, 2013.
 - Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
+- Mandiant. *M-Trends 2025*. Google Cloud, 2025.
+- Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.

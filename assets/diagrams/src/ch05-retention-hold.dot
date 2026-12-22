@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ tel [label="Telemetry by\ndata class"];
+ ret [label="Retention policy\nper class and tier"];
+ imm [class="focal", label="Immutable storage\nseparate from sources"];
+ hold [label="Legal hold\nexempts data\nfrom deletion"];
+ del [label="Deletion at\nend of retention"];
+ tel -> ret -> imm; imm -> del; hold -> del [style=dashed, label=" blocks"];
+}

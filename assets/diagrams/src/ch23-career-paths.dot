@@ -1,0 +1,10 @@
+digraph G {
+ rankdir=LR;
+ hire [label="Hiring pipelines\napprentices, transfers\nfrom IT and service desk"];
+ an [class="focal", label="Analyst"];
+ de [label="Detection\nengineer"];
+ th [label="Threat hunter"];
+ ir [label="Incident responder\nand forensic examiner"];
+ au [label="Automation\nengineer"];
+ hire -> an; an -> de; an -> th; an -> ir; an -> au;
+}

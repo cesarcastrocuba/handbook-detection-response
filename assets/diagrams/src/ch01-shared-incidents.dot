@@ -1,0 +1,12 @@
+digraph G {
+ rankdir=TB;
+ {rank=same; tel; dec; ic;}
+ {rank=same; mal; sec; rel;}
+ tel [label="Shared telemetry\none pipeline,\nstricter retention"];
+ dec [label="One way to\ndeclare an incident"];
+ ic [class="focal", label="Shared incident\nmanagement\ncommon severities"];
+ mal [shape=diamond, label="Malicious\ncause?"];
+ sec [label="Security response\nevidence handling"];
+ rel [label="Reliability\nresponse"];
+ tel -> dec -> ic -> mal; mal -> sec [label=" yes"]; mal -> rel [label=" no"];
+}

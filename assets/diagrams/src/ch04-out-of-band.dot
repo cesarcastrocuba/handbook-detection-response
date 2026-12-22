@@ -1,0 +1,9 @@
+digraph G {
+ rankdir=LR;
+ corp [label="Corporate email, chat\nand identity provider\npossibly compromised"];
+ oob [class="focal", label="Out-of-band channel\nseparate accounts,\nhardware keys"];
+ bg [label="Break-glass accounts\nwith use alerting"];
+ tool [label="Isolated response\nworkstations and tools"];
+ log [label="Timeline and\ndecision log"];
+ corp -> oob [style=dashed, label=" switch"]; oob -> bg; oob -> tool; oob -> log;
+}
