@@ -721,7 +721,32 @@ deconfliction channel with the test schedule, and production tests are not run o
 - [ ] Exercise findings are tracked with incident actions and closed only after re-test.
 :::
 
-## 20.7 Further Reading
+## 20.7 Chapter Review
+
+### 20.7.1 Key Takeaways
+
+- Tabletop exercises test plans, decisions and communication through discussion of a simulated
+  incident.
+- Purple teaming lets offensive specialists and defenders work together to detect and improve in
+  real time.
+- Breach and attack simulation runs safe versions of attack techniques continuously to check
+  controls.
+- Red teaming emulates a realistic adversary without the defenders' knowledge to test the whole
+  defence.
+- A programme that combines exercises over time, aligned with the threat profile, is far more
+  valuable than single exercises.
+
+### 20.7.2 Review Questions
+
+1. Who should design and facilitate tabletop exercises (Section 20.1)?
+2. Who should provide the offensive side of purple teaming (Section 20.2)?
+3. What are the trade-offs of a commercial simulation platform and open source frameworks
+   (Section 20.3)?
+4. How often should red team engagements run (Section 20.4)?
+5. In the purple-team week, how did a test isolate a production store server, and what does it teach
+   about exercise safety (Section 20.6)?
+
+## 20.8 Further Reading
 
 - European Central Bank. *TIBER-EU Framework: How to implement the European framework for Threat Intelligence-based
   Ethical Red Teaming*. Updated 2025.

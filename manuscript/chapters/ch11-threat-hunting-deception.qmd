@@ -712,7 +712,31 @@ remote tool hunt across the whole acquired estate.
 - [ ] Hunting is measured by outcomes, coverage and efficiency, not by the number of hunts.
 :::
 
-## 11.7 Further Reading
+## 11.7 Chapter Review
+
+### 11.7.1 Key Takeaways
+
+- Hunting without a hypothesis is browsing; a hypothesis makes the result interpretable whether or
+  not something is found.
+- Hunting is limited by recorded data and by tools fast enough to test hypotheses.
+- The lasting value of hunting comes from what it leaves behind: detections, telemetry fixes and
+  hardening changes.
+- Deception places decoys that legitimate users have no reason to touch, so any interaction is a
+  strong signal.
+- Most hunts find nothing, so measures should show outcomes and improvements rather than counts of
+  hunts.
+
+### 11.7.2 Review Questions
+
+1. How should hunting capacity be organized (Section 11.1)?
+2. What is the right hunting environment, and why (Section 11.2)?
+3. What should happen to a hunt query that finds real but noisy signals (Section 11.3)?
+4. What are the trade-offs of honeytokens, low-interaction decoys and a full deception platform
+   (Section 11.4)?
+5. In hunting the acquired estate, why were 11 hosts missed, and what did it show about the scope of
+   hunts (Section 11.6)?
+
+## 11.8 Further Reading
 
 - MITRE. *MITRE Engage*. Current version.
 - Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*. 2018.

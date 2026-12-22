@@ -757,7 +757,32 @@ the messages each integration would send.
 - [ ] Recovery criteria, heightened monitoring and post-recovery hunts are completed before the incident is closed.
 :::
 
-## 15.7 Further Reading
+## 15.7 Chapter Review
+
+### 15.7.1 Key Takeaways
+
+- Containment limits damage while a lasting fix is prepared, and ranges from disabling one account
+  to disconnecting every site.
+- Incomplete eradication is the main reason adversaries return, so access, tools, persistence and
+  entry weaknesses must all be removed.
+- Identity systems are the foundation of every other system, and their recovery after privileged
+  compromise needs its own plan.
+- Safe restoration follows the right order, from restore points known to be clean, into environments
+  that can be trusted.
+- Recovery is complete only when the organization is confident that the adversary is gone and the
+  business runs normally.
+
+### 15.7.2 Review Questions
+
+1. When should containment happen, and what does each choice risk (Section 15.1)?
+2. When must compromised systems be rebuilt from trusted sources, and when can they be cleaned in
+   place (Section 15.2)?
+3. How broad should identity recovery be after a privileged compromise (Section 15.3)?
+4. When should a critical service be restored into an isolated recovery environment (Section 15.4)?
+5. In restoring click and collect, why did customers receive messages for orders already collected,
+   and what does it teach about restoring integrations (Section 15.6)?
+
+## 15.8 Further Reading
 
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.

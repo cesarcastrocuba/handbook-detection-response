@@ -725,7 +725,30 @@ only one; and exports from current providers are tested once a year.
 - [ ] Emerging approaches are adopted through pilots evaluated on the organization's own data.
 :::
 
-## 23.7 Further Reading
+## 23.7 Chapter Review
+
+### 23.7.1 Key Takeaways
+
+- A roadmap sets which initiatives, in which order, will develop the capability over one to three
+  years.
+- Detection and response functions accumulate tools, and consolidation should follow a target
+  platform architecture.
+- Skills take years to grow, so the function needs a deliberate way to build them.
+- Security and reliability operations share much of their work and can share processes, scale and
+  reviews.
+- Emerging approaches should be evaluated against roadmap gaps and the organization's own data.
+
+### 23.7.2 Review Questions
+
+1. What roadmap horizon suits detection and response, and how should it be reviewed (Section 23.1)?
+2. What are the trade-offs of SIEM plus data lake, single-vendor XDR and a security data lake with
+   federated detection (Section 23.2)?
+3. How should detection and response skills be grown (Section 23.3)?
+4. How closely should security and reliability operations be joined (Section 23.4)?
+5. In moving from a managed to a hybrid SOC, why were old proxy logs missing when they were needed,
+   and what does it teach about provider exit (Section 23.6)?
+
+## 23.8 Further Reading
 
 - Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE
   Framework)*. NIST SP 800-181 Revision 1, 2020.

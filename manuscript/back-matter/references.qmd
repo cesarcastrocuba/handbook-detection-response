@@ -1,15 +1,14 @@
 # References {.unnumbered}
 
 Sources are grouped by part, in the order of the handbook. They are the works recommended in the Further Reading
-sections
-of the chapters; a source that serves several chapters is listed once, under the part where it is first used. Books are
-cited with the edition and year of the copy used for this handbook. Standards, frameworks, specifications and
-regulations
-are cited by their maintaining body and version; Appendix G indexes them by topic with the chapters that use them.
-Detection content, threat knowledge bases and regulatory guidance change often; consult the maintainer for the current
-version before relying on specific clauses. Topics that belong to the enterprise, solution and system levels are covered
-by the references of the architecture trilogy, and security architecture and secure software delivery by the references
-of the sibling security books. Products and open-source projects are named only as labelled examples.
+sections of the chapters; a source that serves several chapters is listed once, under the part where it is first used.
+Books are cited with the edition and year of the copy used for this handbook; books marked "Recommended acquisition" are
+further reading added after this handbook was written, not sources of its text. Standards, frameworks, specifications
+and regulations are cited by their maintaining body and version; Appendix G indexes them by topic with the chapters that
+use them. Detection content, threat knowledge bases and regulatory guidance change often; consult the maintainer for the
+current version before relying on specific clauses. Topics that belong to the enterprise, solution and system levels are
+covered by the references of the architecture trilogy, and security architecture and secure software delivery by the
+references of the sibling security books. Products and open-source projects are named only as labelled examples.
 
 ## Part I — Foundations and Readiness
 
@@ -166,6 +165,7 @@ of the sibling security books. Products and open-source projects are named only 
 - European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline
   Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - European Union Agency for Cybersecurity (ENISA). *European Cybersecurity Skills Framework (ECSF)*. 2022.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025. Recommended acquisition.
 - ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
 - Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*. Second Edition. Wiley, 2023.
 - National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative

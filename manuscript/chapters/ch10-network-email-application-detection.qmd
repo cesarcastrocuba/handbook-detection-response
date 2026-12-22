@@ -732,7 +732,32 @@ check for authentication endpoints to the coverage report.
 - [ ] AI applications log tool calls and retrieval, and detections cover injection, data leakage and cost abuse.
 :::
 
-## 10.7 Further Reading
+## 10.7 Chapter Review
+
+### 10.7.1 Key Takeaways
+
+- Network security monitoring remains valuable, but encryption and cloud workloads have changed
+  where and how it is done.
+- Almost every intrusion needs to communicate outward, so DNS and egress traffic are among the most
+  reliable places to detect it.
+- Email is the main channel for phishing, malware and business email compromise, which causes some
+  of the largest losses.
+- For a retailer, the shop, the loyalty app and their APIs are where customers are attacked, and
+  security and fraud teams share the problem.
+- AI applications bring new abuse, and logging their interactions must balance investigation needs
+  and privacy.
+
+### 10.7.2 Review Questions
+
+1. What is the right primary form of network telemetry, and when is full packet capture justified
+   (Section 10.1)?
+2. How restrictive should server egress be (Section 10.2)?
+3. How should reported phishing be handled (Section 10.3)?
+4. How should security and fraud teams divide application abuse (Section 10.4)?
+5. In the credential stuffing case, how did the attack continue after the website was protected, and
+   what did it show about the scope of detection (Section 10.6)?
+
+## 10.8 Further Reading
 
 - Bejtlich, R. *The Practice of Network Security Monitoring*. No Starch Press, 2013.
 - OWASP Foundation. *OWASP Automated Threats to Web Applications*. Current version.

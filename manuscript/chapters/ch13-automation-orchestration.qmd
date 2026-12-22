@@ -714,7 +714,30 @@ the register are always routed to an analyst.
 - [ ] Playbooks are tested end to end in a lab, simulated monthly in production and their decisions reviewed.
 :::
 
-## 13.7 Further Reading
+## 13.7 Chapter Review
+
+### 13.7.1 Key Takeaways
+
+- Orchestration connects the tools of security operations so that workflows run across them.
+- Enrichment is the safest and most valuable automation; response automation brings speed and new
+  risk.
+- Automation repeats mistakes at machine speed and scale, so human approval and safe defaults must
+  be designed in.
+- AI agents are entering security operations, and how far they may act must be decided and governed.
+- Playbooks change production systems at stressful moments and deserve testing at least as rigorous
+  as detections.
+
+### 13.7.2 Review Questions
+
+1. What are the trade-offs of SIEM or XDR automation, a dedicated SOAR platform and a general
+   workflow engine (Section 13.1)?
+2. What should be automated first, and why (Section 13.2)?
+3. What should happen when an approval request times out (Section 13.3)?
+4. How far may AI agents act in security operations (Section 13.4)?
+5. In automating phishing response, how did a legitimate benefits email get handled as malicious,
+   and what did it show about approval thresholds (Section 13.6)?
+
+## 13.8 Further Reading
 
 - OASIS. *CACAO Security Playbooks Version 2.0*. OASIS Committee Specification, 2023.
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for

@@ -708,7 +708,30 @@ traced across the whole estate, and scoping searches always include techniques, 
 - [ ] AI assistants cite evidence, are labelled in cases and cannot close cases or act on content they read.
 :::
 
-## 12.7 Further Reading
+## 12.7 Chapter Review
+
+### 12.7.1 Key Takeaways
+
+- Triage decides for each alert whether, how urgently and by whom it is investigated, and it drives
+  both workload and missed incidents.
+- Investigation turns a suspicious alert into an understood incident: how the adversary got in, what
+  they did and whether they are still present.
+- Case management keeps cases complete, coordinated and useful afterwards.
+- Containing before scoping often alerts the adversary, so the timing of containment is a decision
+  in its own right.
+- AI assistants can summarize, draft queries and suggest next steps, but their authority in
+  investigations must be bounded.
+
+### 12.7.2 Review Questions
+
+1. How should alerts be ordered for triage (Section 12.1)?
+2. When should outside responders join an investigation (Section 12.2)?
+3. Where should security cases be managed (Section 12.3)?
+4. When should containment happen relative to scoping (Section 12.4)?
+5. In scoping the distribution centre incident, why was a second host missed at first, and why did
+   hunting for techniques rather than tools find it (Section 12.6)?
+
+## 12.8 Further Reading
 
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.

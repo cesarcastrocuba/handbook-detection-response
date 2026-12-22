@@ -719,7 +719,29 @@ explained it, and identity containment became a focus of the following quarter's
 - [ ] Benchmarks use agreed definitions, and definition changes are disclosed with old and new values.
 :::
 
-## 22.7 Further Reading
+## 22.7 Chapter Review
+
+### 22.7.1 Key Takeaways
+
+- Time, coverage and quality measures together describe detection and response effectiveness.
+- Maturity models help set targets and plan improvement when used well, and become scores to chase
+  when used badly.
+- Executives need to know whether the organization can detect and respond to the attacks that
+  matter, in a few measures linked to risk.
+- Executives rightly ask what detection and response buys, and value can be shown through risk
+  reduction and outcomes.
+- Benchmarking reveals gaps, but comparisons are easily misleading without agreed definitions.
+
+### 22.7.2 Review Questions
+
+1. Which time measure should be primary in leadership reporting (Section 22.1)?
+2. How should maturity be assessed (Section 22.2)?
+3. How should detection and response be reported to the board (Section 22.3)?
+4. How can the value of detection and response be expressed (Section 22.4)?
+5. In the one-page scorecard, why was the time to contain misleading, and how was containment
+   redefined (Section 22.6)?
+
+## 22.8 Further Reading
 
 - van Os, R. *SOC-CMM: SOC Capability and Maturity Model*. Online self-assessment and documentation.
 - Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.

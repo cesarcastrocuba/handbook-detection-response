@@ -762,7 +762,31 @@ part of tabletop exercises.
 - [ ] Evidence collection before containment is defined per system class, and the scribe keeps a decision log.
 :::
 
-## 4.7 Further Reading
+## 4.7 Chapter Review
+
+### 4.7.1 Key Takeaways
+
+- An incident response plan is only as good as the decisions it records and the use people make of
+  it.
+- Clear roles and a sustainable on-call make sure the right people are reachable at any hour.
+- A severity scheme must be simple enough to apply in minutes and consistent across the people who
+  apply it.
+- Retainers, insurance and legal privilege bring outside responders, forensic specialists and
+  lawyers that few organizations can do without.
+- During a severe incident the organization's own systems may be unavailable or controlled by the
+  adversary, so out-of-band communication must be independent.
+
+### 4.7.2 Review Questions
+
+1. Who should hold authority for disruptive containment actions, and how can it be delegated
+   (Section 4.1)?
+2. Who should serve as incident commander for security incidents (Section 4.2)?
+3. How should security and reliability incidents be classified (Section 4.3)?
+4. Why should a retainer be aligned with the insurer's panel (Section 4.4)?
+5. In writing the plan, why did the tabletop stall when the identity provider was compromised, and
+   how was the out-of-band tenant reconfigured (Section 4.6)?
+
+## 4.8 Further Reading
 
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
   Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.

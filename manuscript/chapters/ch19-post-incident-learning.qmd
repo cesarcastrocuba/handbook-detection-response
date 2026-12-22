@@ -707,7 +707,28 @@ and the moderation tooling now renders hidden text visibly.
 - [ ] Contributing factors are tagged and analysed for trends each quarter.
 :::
 
-## 19.7 Further Reading
+## 19.7 Chapter Review
+
+### 19.7.1 Key Takeaways
+
+- A blameless review examines an incident to understand what happened and how to improve, without
+  seeking someone to blame.
+- Incidents rarely have one cause; they emerge from several conditions combining.
+- A review whose actions nobody completes changes nothing, so improvements must be tracked to
+  completion.
+- Sharing lessons spreads learning across the organization and, where appropriate, beyond it.
+- Near misses reveal the same weaknesses as incidents at much lower cost.
+
+### 19.7.2 Review Questions
+
+1. Who should facilitate post-incident reviews (Section 19.1)?
+2. How deep should causal analysis go, and why are five whys alone not enough (Section 19.2)?
+3. Where should improvement actions be tracked (Section 19.3)?
+4. How widely should post-incident reviews be shared internally (Section 19.4)?
+5. In the review of the prompt-injection incident, why did the moderation team stop contributing,
+   and how was the summary rewritten (Section 19.6)?
+
+## 19.8 Further Reading
 
 - Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.). *Site Reliability Engineering: How Google Runs Production
   Systems*. O'Reilly Media, 2016, Chapter 15 "Postmortem Culture: Learning from Failure".
