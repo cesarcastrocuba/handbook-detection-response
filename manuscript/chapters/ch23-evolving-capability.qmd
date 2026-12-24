@@ -689,7 +689,8 @@ Choose how to adopt emerging approaches.
 **Context and constraints.** At the baseline described in Chapter 1, the reference retailer's detection relied on nine
 analysts working business hours and a managed security service provider covering nights. The provider sent about 312
 email notices a year, of which 41 were high severity, took about nine hours on average from detection to action and did
-not cover identity or cloud. Its contract ended in nine months. The provider ran its own SIEM, in which it held the
+not cover identity or cloud. Its contract was due for renewal in five months and was extended by four
+to cover the transition. The provider ran its own SIEM, in which it held the
 retailer's firewall and proxy logs for 13 months, and its correlation rules were proprietary. The board's scorecard
 showed a median time to contain of four days.
 
@@ -698,7 +699,7 @@ showed a median time to contain of four days.
 | Option | Approach | Main drawback |
 | :--- | :--- | :--- |
 | Renew with the provider on better terms | Tighter service levels, identity and cloud added | Same structural limits; detection content not owned |
-| Fully internal 24/7 operations | Hire about ten more analysts for shifts | About 1.1 million euros a year more; hard to recruit and retain night staff |
+| Fully internal 24/7 operations | Hire about 11 more analysts for shifts | About 0.9 million euros a year more; hard to recruit and retain night staff |
 | Hybrid: internal team with MDR for nights | Internal team owns detection, response and platforms; MDR provider covers nights with pre-authorized containment | Two parties to coordinate; dependency on the MDR provider |
 
 **Outcome.** The retailer chose the hybrid model, as Chapter 2 described. The transition ran in three phases over nine
@@ -708,8 +709,8 @@ code in the retailer's own SIEM, because the old provider's rules could not be e
 provider was selected and onboarded, with eight weeks of parallel running in which both providers received alerts and
 their actions were compared. In months seven to nine, the old provider's contract was exited. Over the following two
 years,
-the hybrid model matured: the MDR provider gained pre-authorized containment for laptops, employee accounts and gateway
-blocks, the internal team took on hunting, intelligence and automation, and the roadmap moved through the improvements
+the hybrid model matured: the pre-authorized containment of laptops, employee accounts and gateway blocks was
+exercised and refined, the internal team took on hunting, intelligence and automation, and the roadmap moved through the improvements
 described in this book. At the end of the third year, the retailer reviewed the model again and kept it, with MDR
 contract terms tied to scorecard measures.
 

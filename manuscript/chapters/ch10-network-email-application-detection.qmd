@@ -587,8 +587,9 @@ models, as catalogued by the OWASP Top 10 for LLM Applications 2026 and MITRE AT
 **Purpose.** Understanding the threats guides what to log and detect.
 
 **What it includes.** Prompt injection, direct or through content the model reads (LLM01 in the OWASP list); sensitive
-information disclosure (LLM02); excessive agency, where a model can take harmful actions (LLM06); system prompt
-leakage (LLM07); and unbounded consumption, where attackers drive up cost or deny service (LLM10); as well as
+information disclosure (LLM02); excessive agency, where a model can take harmful actions (LLM03); unbounded
+consumption, where attackers drive up cost or deny service (LLM06); and hidden context exposure, which includes
+leakage of the system prompt (LLM08); as well as
 jailbreaking to produce harmful content and abuse of the application for purposes unrelated to the business.
 
 **Why it is needed.** AI applications accept free-form input and may have access to data and actions. Their failures

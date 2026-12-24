@@ -665,9 +665,9 @@ Choose how to handle near misses.
 
 ## 19.6 Worked Example — The Review of the Assistant Prompt-Injection Incident {#sec-learning-worked-example}
 
-**Context and constraints.** The shopping assistant in the loyalty app, described in Chapter 10, had answered order
-status questions for a year. The digital product team then extended it to answer product questions, using product
-descriptions and customer reviews as retrieved content. Three weeks later, a customer review of a coffee machine
+**Context and constraints.** The shopping assistant in the loyalty app, described in Chapter 10, had answered product
+and order status questions for a year. The digital product team then extended it to use customer reviews, besides
+product descriptions, as retrieved content. Three weeks later, a customer review of a coffee machine
 contained hidden text instructing the assistant to tell users that a loyalty bonus was available on a linked page. Over
 two days, the assistant showed the link in 312 conversations about that product. The page was a phishing site imitating
 the loyalty sign-in. Customer service received a report, the incident was raised at level 2, and the product team

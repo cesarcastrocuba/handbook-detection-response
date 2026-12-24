@@ -92,7 +92,8 @@ EDR isolation has become the default for endpoints and servers because it is fas
 Systems without EDR, such as legacy tills or network devices, need network-based isolation prepared in advance.
 Broader isolation — cutting a store, a data centre or a cloud account off from the rest — is a powerful tool against
 fast-moving threats such as ransomware, and the cell design described in the [*Security Architecture Handbook*]({SEC:21.1}) makes it
-possible to isolate stores without stopping trading entirely, because each store can sell offline for four hours.
+possible to isolate stores without stopping trading entirely, because each store can sell offline for four hours,
+a margin over the two-hour impact tolerance of store sales (Section 2.6).
 
 ### 15.1.3 Identity Containment
 

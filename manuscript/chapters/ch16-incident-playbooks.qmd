@@ -80,7 +80,8 @@ Ransomware is the main case where immediate, broad containment beats careful sco
 The playbook should pre-authorize the incident commander to isolate segments and to take systems offline when
 encryption is observed. Protecting backups comes first: backup administrative access should be checked and, if
 necessary, locked down with the separate backup identity domain described in the [*Security Architecture Handbook*]({SEC:21.2}). For
-the retailer, store isolation is acceptable because each store can trade offline for four hours.
+the retailer, store isolation is acceptable because each store can trade offline for four hours, longer than
+the two-hour impact tolerance of store sales.
 
 ### 16.1.3 Data Extortion and Leak Sites
 
