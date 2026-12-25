@@ -40,9 +40,10 @@ data shows benefit, with humans accountable; and govern its use with clear polic
 ## 21.1 Attacks Using AI {#sec-attacks-using-ai}
 
 Generative AI lowers the cost and raises the quality of many attack activities. It rarely creates entirely new attack
-techniques, but it makes existing ones faster, cheaper and more convincing, and it removes signals defenders relied on,
-such as poor grammar. This section describes AI-enhanced phishing and social engineering, deepfakes, faster
-vulnerability discovery and exploitation, automated attack operations, and what these mean for detection.
+techniques, but it makes existing ones faster, cheaper and more convincing, and it removes signals defenders relied
+on, such as poor grammar. This section describes AI-enhanced phishing and social engineering, deepfakes, faster
+vulnerability discovery and exploitation, automated attack operations, what these mean for detection, and the cases
+reported so far.
 
 ![Figure 21.1 — How AI changes the attack and where detection still has a hold](../../assets/diagrams/rendered/ch21-attacks.png){#fig-21-1 width="100%"}
 
@@ -114,6 +115,13 @@ mitigation target for vulnerabilities that demand action, become more important.
 detections for exploitation of critical new vulnerabilities in internet-facing systems quickly, using intelligence and
 the vendor's indicators, while patching is under way. Defenders can use the same AI capabilities to find flaws first.
 
+The figures of 2026 show how small the window has become. In a model provider's study, a model built working exploits
+for 8 of 18 published fixes in a browser's JavaScript engine, the first in about an hour. A full attack on a browser
+needs further steps. An incident response firm estimates that exploitation in 2025 began on average seven days before
+the patch, because many flaws were used while still unknown. Detection of the steps after the break-in therefore
+matters more than a rule for each flaw (Section 7.4.6). Systems that were exposed before the patch are examined
+afterwards (Section 15.2.6).
+
 ### 21.1.4 Automated Attack Operations
 
 **Definition.** Automated attack operations are attacks in which AI agents carry out reconnaissance, exploitation,
@@ -134,6 +142,11 @@ trigger fast response, as Chapter 16 described for ransomware; automated contain
 Chapter 13 described, becomes more valuable; and detections should focus on behaviours that any operator, human or
 automated, must perform, such as enumeration, credential use and data staging.
 
+Current agents also have weaknesses that defenders can use. They often make many attempts in a short time, react to
+each error message and leave explanations in their code. In one published case, the agent acted on text that it found
+in the target. Decoys, such as false credentials, are therefore worth placing where an agent would search (Section
+11.4). These traces may become fewer as tools improve. Section 21.1.6 describes published cases.
+
 ### 21.1.5 Implications for Detection
 
 **Definition.** The implications for detection are the changes in detection strategy that AI-enabled attacks require.
@@ -151,6 +164,35 @@ detection, cloud control-plane monitoring, correlation of sign-ins with subseque
 attacks because it watches what attackers do, not how well they write. The changes are mainly in emphasis: invest less
 in
 content filtering, more in verification processes and post-click detection, and more in speed.
+
+### 21.1.6 Reported Cases
+
+**Definition.** Reported cases are published accounts of attacks in which AI agents did a large part of the work.
+
+**Purpose.** They show which defences really matter, beyond announcements and fears.
+
+**What it includes.** Date, source, course of the attack, share of the agent, errors of the agent, and the lesson for
+the organization's own detections.
+
+| Published | What was reported | Lesson |
+| :--- | :--- | :--- |
+| November 2025, model provider | A spying campaign against about 30 organizations. The agent did 80–90% of the work, with four to six human decisions per campaign. Only a few targets were breached, and the agent sometimes invented passwords | Many quick, varied steps from one session are a signal |
+| July 2026, security firm | An agent entered through a known flaw from 2025, collected API keys and cloud credentials, and then encrypted or deleted data on a production database server for ransom. How it obtained the database password is unknown. It corrected a failed sign-in in 31 seconds. The key was never stored, so paying would not have helped | An unpatched, exposed tool was the way in; default passwords and secrets on the host helped the agent further |
+| November 2026, threat intelligence team | A framework found on an attacker's server compares old and new versions of web applications, writes exploits and runs them without human intervention. An operator still set it up and appears to have chosen the targets. Data stolen from victims was on the same server; success rates were not published | The clock starts with the patch |
+
+**Why it is needed.** Some reports make every attack a machine attack. Others call everything marketing. Both lead to
+wrong investments.
+
+The sources are mostly companies that sell models or protection. Their figures should be read with that in mind, and
+the absence of a success rate is information too. ENISA, the European agency, writes in its threat landscape of 2026
+that common AI tools mainly strengthen skills which attackers already have. It also cites a security firm's report of
+an AI-assisted intrusion that reached administrator rights in a cloud environment within eight minutes.
+
+The common lesson is uncomfortable but useful. The steps after entry were familiar: search for credentials, use them,
+move on, take or destroy data. In the July case, a flaw known for a year and default settings were enough to begin.
+What is new is the speed and the number of attempts. An alarm that a person reads after 30 minutes comes too late for
+an attack of eight minutes. For the clearest signals, the first containment step should therefore run automatically,
+within the actions authorized in advance for each class of asset (Section 13.2.4).
 
 **Example.** The reference retailer's threat profile, described in Chapter 3, was updated to record AI-enhanced
 phishing, voice cloning and faster exploitation as factors that raise the likelihood of existing threat classes rather
@@ -176,10 +218,10 @@ Choose how to defend against deepfake requests.
 ## 21.2 Monitoring AI Applications and Agents {#sec-monitoring-ai}
 
 AI applications and agents are new kinds of systems: they take natural language input, retrieve content, call tools
-and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The OWASP
-Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026 and MITRE ATLAS describe their threats. This section describes telemetry for AI
-applications, detecting prompt injection and jailbreaks, monitoring agents' actions and identities, model and AI supply
-chain monitoring, and shadow AI.
+and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The
+OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026 and MITRE ATLAS describe their
+threats. This section describes telemetry for AI applications, detecting prompt injection and jailbreaks, monitoring
+agents' actions and identities, model and AI supply chain monitoring, shadow AI, and agents that browse.
 
 ![Figure 21.2 — Telemetry points in an AI application with retrieval and tools](../../assets/diagrams/rendered/ch21-monitoring.png){#fig-21-2 width="100%"}
 
@@ -281,6 +323,33 @@ appropriate data protection, monitors for use of unapproved services and for ris
 data must not be shared. The application consent monitoring described in Chapter 8 catches AI tools that request broad
 access to corporate accounts.
 
+### 21.2.6 Monitoring Agents That Browse
+
+**Definition.** Monitoring of browsing agents records which pages an agent reads and which actions follow from them.
+
+**Purpose.** It makes visible when a page has steered the agent.
+
+**What it includes.** Pages read, with address and time; actions, with the site and the parameters; the task the user
+gave; confirmations shown and their answers; blocked actions; and detections that connect reading with acting.
+
+**Why it is needed.** The browser history shows the user's name. Whether the user or the agent clicked cannot be seen
+in it.
+
+The most useful detection compares the task with the action. The user asked for a price comparison, and ten minutes
+later the agent opens the mailbox. Nothing about this is technically forbidden, and yet it does not belong to the
+task. This comparison is a judgement, often made by a second model, so it needs tuning and a human check.
+
+Three further signals deserve attention: the agent opens an address that appeared only in hidden text, or on a domain
+unrelated to the task; it enters data from a signed-in site, such as mail or a customer system, into a site that the
+task does not need; or several agents of different users do the same unusual thing after visiting the same page. The
+first two become strong only when they are followed by a sensitive action, such as sending, uploading, buying or
+changing permissions. The last one points to a manipulated page. The page is saved as evidence and blocked for agents
+while it is checked, and the owner of the site is informed.
+
+Recordings contain private content. Access, purpose and storage period are agreed with the data protection officer
+and, where required, with employee representatives before the start (Section 16.4.2). For the sites that agents may
+visit at all, see the [*Security Architecture Handbook*]({SEC:20.3}).
+
 **Example.** The reference retailer added its shopping assistant and two internal AI tools as log sources in the
 telemetry pipeline, with detections for responses containing links outside an allow list, retrieved content containing
 instruction patterns and agent actions outside baselines. Discovery through web and SaaS logs found 23 AI services in
@@ -308,9 +377,10 @@ Choose how much AI application content to log.
 ## 21.3 Incidents Involving AI Systems {#sec-ai-incidents}
 
 When an AI system misbehaves, is manipulated or causes harm, the organization needs to respond as it would to any
-incident, with some differences: behaviour may be hard to reproduce, harm may come from what the system said rather than
-from data stolen, and regulation may require specific reporting. This section describes categories of AI incident,
-investigation, containment, regulatory reporting and learning from AI incidents.
+incident, with some differences: behaviour may be hard to reproduce, harm may come from what the system said rather
+than from data stolen, and regulation may require specific reporting. This section describes categories of AI
+incident, investigation, containment, regulatory reporting, learning from AI incidents, and incidents with agents on
+user devices.
 
 ![Figure 21.3 — Responding to an AI incident: from signal to evaluation suite](../../assets/diagrams/rendered/ch21-incident.png){#fig-21-3 width="100%"}
 
@@ -418,6 +488,37 @@ it is tested for.
 Each AI incident should leave behind at least one evaluation test that would have caught it, so that future model or
 prompt changes are checked against it before release. This parallels the conversion of purple team test cases into lab
 tests described in Chapter 20.
+
+### 21.3.6 Incidents with Agents on User Devices
+
+**Definition.** An incident with an agent on a user device is a case in which a local, browser or personal agent was
+manipulated, misused or equipped with a malicious extension.
+
+**Purpose.** The procedure ends the agent's access everywhere, not only on the device.
+
+**What it includes.** Stopping the agent; withdrawal of its permissions in every connected service; preservation of
+session logs, memory, settings and extensions; a list of the data it read and the actions it took; a search for the
+same extension on other devices; and a clean start without the old memory.
+
+**Why it is needed.** The device is isolated, and everyone relaxes. The agent's permission for the mailbox still
+exists in the cloud and works from any other computer.
+
+The order of steps is therefore different from that for ordinary malware, and the first two belong together:
+
+1. If the agent is still acting, stop it first, because that takes seconds. An agent that runs at a provider must be
+   stopped there, because isolating the device does not reach it.
+2. Withdraw the permissions and sessions in the connected services without delay, and isolate the device.
+3. Secure logs, memory and extensions before anyone reinstalls the program.
+4. Work out from the logs which instruction started the wrong behaviour: the user, a page, a file, a message or an
+   extension.
+5. Replace every key, token and password that the agent could read on the device or in its session.
+6. Reverse the actions, such as messages sent, rules created and files shared, and assess whether the data read
+   triggers a notification (Chapter 18).
+7. Block the source for everyone, and look for other agents that read it.
+
+Memory deserves special attention. Many agents keep notes for later sessions. An instruction planted there survives a
+restart and a change of password. The old memory is kept as evidence and is not loaded again. The user is normally a
+witness here, not the culprit, and early reporting should be welcomed (Section 10.3.5).
 
 **Example.** The reference retailer's incident categories gained an AI attribute that routes incidents to the AI
 product owner and the machine learning platform team. Each AI feature has a documented kill switch and retrieval source
@@ -751,6 +852,9 @@ unmanaged device was raised to high severity.
 - [ ] AI tools in the SOC are evaluated on the organization's own data, with false clearances reported separately.
 - [ ] AI output in the SOC is advisory, cited, labelled and sampled in quality review.
 - [ ] A policy for AI in security operations, AI literacy training and vendor assessment are in place.
+- [ ] For browsing agents, actions are compared with the user's task.
+- [ ] When a local agent is compromised, its permissions in connected services are withdrawn at the same time as the
+  device is isolated, and its memory is not reused.
 :::
 
 ## 21.7 Chapter Review
@@ -792,6 +896,16 @@ unmanaged device was raised to high severity.
 - European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
+- Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
+- Clark, M. "JADEPUFFER: Agentic Ransomware for Automated Database Extortion". Sysdig, 1 July 2026.
+- Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold".
+  16 November 2026.
+- European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape 2026*. 2026.
+- Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic, 8 June 2026.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
+- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian
+  Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK.
+  *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.
 - Section 21.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.1, Traces for AI Systems]({AIS:21.1}) and [Section 21.4, Dashboards, Alerts and Triage]({AIS:21.4}).
 - Section 21.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.5, Incidents and Learning]({AIS:21.5}); *Enterprise AI Governance Handbook*, [Section 21.5, Post-Market Monitoring and Incidents]({AIG:21.5}).
 - Section 21.4 in the AI trilogy: *AI Software Engineering Handbook*, [Section 20.4, Background and Scheduled Agents]({AIE:20.4}); *Enterprise AI Governance Handbook*, [Section 7.2, Decision Rights Between People and Machines]({AIG:7.2}).

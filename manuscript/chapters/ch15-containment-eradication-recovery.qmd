@@ -192,8 +192,8 @@ Choose when to contain.
 
 Eradication removes the adversary's access, tools and persistence, and fixes the weaknesses that let them in.
 Incomplete eradication is the main reason adversaries return. This section describes scoping before eradication,
-choosing between rebuilding and cleaning, rebuilding from trusted sources, removing persistence and remediating root
-causes.
+choosing between rebuilding and cleaning, rebuilding from trusted sources, removing persistence, remediating root
+causes and checking systems that were exposed before a patch.
 
 ![Figure 15.2 — Deciding between rebuilding and cleaning](../../assets/diagrams/rendered/ch15-rebuild-or-clean.png){#fig-15-2 width="100%"}
 
@@ -295,6 +295,37 @@ service. Others, such as replacing a legacy system or redesigning network segmen
 improvement actions with owners and dates. The incident should not be closed until immediate fixes are in place and
 longer-term actions are recorded, and the detection gaps the incident revealed should be filed as detection requests,
 as Chapter 6 described.
+
+### 15.2.6 Systems That Were Exposed Before the Patch
+
+**Definition.** The check of exposed systems examines whether a flaw was used between the first known attacks and the
+moment when the running service used the corrected version.
+
+**Purpose.** It finds attackers who entered before the door was closed.
+
+**What it includes.** The time window for each system; copies of logs and memory before a rebuild deletes them; a
+search for new files, jobs, accounts and outbound connections; replacement of all secrets that the affected process
+could read; and a recorded decision for each system.
+
+| Situation | Action |
+| :--- | :--- |
+| Reachable from the internet, updated after the attacks began | Search, replace secrets, rebuild if in doubt |
+| Reachable only internally, updated later | Search in central logs; go deeper after any finding |
+| Updated before the attacks began | Record the proof of the time |
+| Component present but not affected | Record the reason (VEX) |
+| Signs of use found | Open an incident, preserve evidence, rebuild, replace secrets and start the notification assessment (Chapter 18) |
+
+**Why it is needed.** The update closes the flaw. It does not remove a web shell, a scheduled job or a stolen
+password. The dashboard turns green while the attacker is still inside. Installing the package is not enough: workers
+must be restarted, and the version that answers requests must be checked.
+
+The window is often longer than expected. According to a yearly report by an incident response firm, exploitation in
+2025 began about seven days before the patch on average. For the PHP flaws of October 2026, a security firm saw
+attacks on the day of the release. The starting point is therefore not the date of the entry in a list of exploited
+vulnerabilities, but the first known attack anywhere, with a margin.
+
+A rebuild from trusted sources is often quicker than a proof of absence (Section 15.2.2). Replacing the secrets
+remains necessary all the same, because the rebuilt service would otherwise start with the stolen password.
 
 **Example.** After the distribution centre incident in Chapter 12, the retailer rebuilt all ten affected hosts from
 golden images rather than cleaning them, because the adversary had held administrative rights. The managed file
@@ -780,6 +811,7 @@ the messages each integration would send.
 - [ ] An isolated recovery environment can run critical services while the main environment is untrusted.
 - [ ] Restored outbound integrations stay disabled until data is reconciled and queues are checked.
 - [ ] Recovery criteria, heightened monitoring and post-recovery hunts are completed before the incident is closed.
+- [ ] Systems exposed before an emergency patch are searched, and secrets that the process could read are replaced.
 :::
 
 ## 15.7 Chapter Review
@@ -817,3 +849,5 @@ the messages each integration would send.
 - Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of vendor directory
   recovery guidance).
 - MITRE. *ATT&CK Enterprise Matrix: Persistence (TA0003)*. Online knowledge base.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
+- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.

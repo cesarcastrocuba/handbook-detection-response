@@ -66,6 +66,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Exercise | A planned activity, such as a tabletop or simulation, that tests people, plans and tools against a scenario. | 19.5.3 |
 | Exfiltration | Unauthorized transfer of data out of the organization. | 9.2.5 |
 | Fact sheet of record | The single, versioned statement of established facts about an incident that all notifications and statements cite. | 18.3.1 |
+| Fake shop | A site that imitates a brand or invents one to collect payments or data without delivering. | 16.2.6 |
 | False clearance | An automated or human verdict that closes a malicious alert as benign. | 13.4.5 |
 | False positive | An alert raised on benign activity. | 1.6 |
 | Flow logs | Records of network connections, without content, used to reconstruct communication in investigation. | 9.1.1 |
@@ -103,6 +104,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Memory scraping | Malware that reads payment card data from the memory of point-of-sale processes. | 7.3.4 |
 | MFA fatigue | Repeated multi-factor push requests sent until a user approves one. | 17.2.4 |
 | Minimum viable company | The smallest set of systems and data needed to keep the business operating, restored first after a destructive attack. | 17.5.3 |
+| Model extraction | Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them. | 10.5.6 |
 | MSSP | Managed security service provider: a provider that operates security monitoring and devices for customers. | 2.2.2 |
 | NDR | Network detection and response: detection based on network traffic and flow analysis. | 5.2 |
 | Near miss | An event that could have become an incident but did not, recorded for learning. | 19.5 |
@@ -154,6 +156,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Supply chain compromise | An attack through a supplier, service provider or software dependency. | 16.5 |
 | Synthetic event | A known, harmless event generated on purpose to check that telemetry flows and detections fire. | 1.6 |
 | Tabletop exercise | A discussion-based exercise in which participants talk through their response to a scenario. | 20.1 |
+| Takedown | The removal of a fraudulent site, app, advertisement or account by the party that hosts or sells it. | 16.2.6 |
 | Telemetry | Logs, events and other signals that systems produce and that detection and investigation use. | 1.4.2 |
 | Threat hunting | A proactive, hypothesis-driven search for adversary activity that detections have not found. | 11.1.1 |
 | Threat profile | The organization's prioritized set of relevant adversaries, threat classes and techniques. | 3.3 |

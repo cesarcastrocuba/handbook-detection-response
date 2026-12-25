@@ -209,6 +209,8 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Runtime detections use expected behaviour supplied by delivery teams, and findings flow back to them.
 - [ ] Signals are correlated across endpoint, identity, email and cloud, and response playbooks act across domains in
   the right order.
+- [ ] Agents on endpoints have a baseline, and an agent started by a package manager or install script raises an
+  alert.
 
 ### D.5.8 Chapter 8: Identity Threat Detection and Response
 
@@ -251,6 +253,8 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Security and fraud teams share telemetry, joint detections, cases and playbooks for account takeover and bots.
 - [ ] Every authentication endpoint — web, app, partner and API — has the same bot protection and telemetry.
 - [ ] AI applications log tool calls and retrieval, and detections cover injection, data leakage and cost abuse.
+- [ ] Customers' agents are distinguished from bots, and orders record whether an agent placed them.
+- [ ] Queries to valuable models are analysed per group of accounts.
 
 ### D.5.11 Chapter 11: Threat Hunting and Deception
 
@@ -323,6 +327,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] An isolated recovery environment can run critical services while the main environment is untrusted.
 - [ ] Restored outbound integrations stay disabled until data is reconciled and queues are checked.
 - [ ] Recovery criteria, heightened monitoring and post-recovery hunts are completed before the incident is closed.
+- [ ] Systems exposed before an emergency patch are searched, and secrets that the process could read are replaced.
 
 ### D.5.16 Chapter 16: Incident Playbooks
 
@@ -336,6 +341,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Insider cases are opened only through a case group with human resources, legal counsel and data protection.
 - [ ] Supplier access can be revoked in one action, and SBOM queries cover all software including acquired estates.
 - [ ] Each playbook is linked to its detections and automation, exercised yearly and updated after every use.
+- [ ] Fake shops and cloned apps have a playbook with contacts at payment providers, platforms, app stores and hosts.
 
 ### D.5.17 Chapter 17: Crisis Management and Communication
 
@@ -408,6 +414,9 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] AI tools in the SOC are evaluated on the organization's own data, with false clearances reported separately.
 - [ ] AI output in the SOC is advisory, cited, labelled and sampled in quality review.
 - [ ] A policy for AI in security operations, AI literacy training and vendor assessment are in place.
+- [ ] For browsing agents, actions are compared with the user's task.
+- [ ] When a local agent is compromised, its permissions in connected services are withdrawn at the same time as the
+  device is isolated, and its memory is not reused.
 
 ### D.5.22 Chapter 22: Measuring Detection and Response
 
