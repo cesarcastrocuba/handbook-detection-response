@@ -1,49 +1,81 @@
 {
   "books": {
+    "AIE": {
+      "edition": "1.1.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/",
+      "slug": "ai-software-engineering-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-software-engineering/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "511c025a758419efc2e65dbdd1d27540249d9747a722fd4006f9b15646745f1b",
+      "tag": "v1.1.0"
+    },
+    "AIG": {
+      "edition": "1.1.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/",
+      "slug": "enterprise-ai-governance-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-ai-governance/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "54472f8d2267b4d898f1d3910f3a4627dade2da41e020f75d605d53b719208cc",
+      "tag": "v1.1.0"
+    },
+    "AIS": {
+      "edition": "1.1.0",
+      "reading_url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/",
+      "slug": "ai-systems-architecture-handbook",
+      "source": "https://github.com/cesarcastrocuba/handbook-ai-systems-architecture/releases/download/v1.1.0/book-source.zip",
+      "source_sha256": "21cbbdbf54b39fd75666156f67a5418bb27c80962a66492bf67c77e1b0fb6c9f",
+      "tag": "v1.1.0"
+    },
     "EA": {
-      "edition": "1.0.6",
+      "edition": "1.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-enterprise-architecture/",
       "slug": "enterprise-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.0.6/book-source.zip",
-      "source_sha256": "f2d7948b144104131ef19fdf62b9ba0ff4ae3813de02f8a262f35fa40a98a333",
-      "tag": "v1.0.6"
+      "source": "https://github.com/cesarcastrocuba/handbook-enterprise-architecture/releases/download/v1.6.0/book-source.zip",
+      "source_sha256": "6668f1f6911aee19e97467b772aac4465478bfa57c3ae23448b75dd7b0b345d0",
+      "tag": "v1.6.0"
     },
     "SA": {
-      "edition": "6.1.5",
+      "edition": "6.9.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-solutions-architecture/",
       "slug": "solutions-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.1.5/book-source.zip",
-      "source_sha256": "19335ed4a2e532ae6c53712d08820d022f780c8ef29b81f2ec354b4b3d72481f",
-      "tag": "v6.1.5"
+      "source": "https://github.com/cesarcastrocuba/handbook-solutions-architecture/releases/download/v6.9.0/book-source.zip",
+      "source_sha256": "c43325fdbe1f6773099c86a5f357ba663cb6ee2013ea7a66e3b748cab2fa3a96",
+      "tag": "v6.9.0"
     },
     "SEC": {
-      "edition": "1.1.0",
+      "edition": "1.8.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-security-architecture/",
       "slug": "security-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.1.0/book-source.zip",
-      "source_sha256": "17640cbfbeb19e506c19c65147a835d60a4088807be6447786dd94a357ee66da",
-      "tag": "v1.1.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-security-architecture/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "9f3cd65fd9b3b82c068d3f163ea6e5e6ebf49de0bf84f2165bdcfefa0525d55b",
+      "tag": "v1.8.0"
     },
     "SSD": {
-      "edition": "1.1.0",
+      "edition": "1.8.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-secure-software-delivery/",
       "slug": "secure-software-delivery-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.1.0/book-source.zip",
-      "source_sha256": "cc69ca8e6a0d50e74bf695b631f4bf44eb7ab275ec5f7df572e54ff4420e7d65",
-      "tag": "v1.1.0"
+      "source": "https://github.com/cesarcastrocuba/handbook-secure-software-delivery/releases/download/v1.8.0/book-source.zip",
+      "source_sha256": "6eb5863e8a95624591638431c1a419e98497022b4864645d88266f5c54809d78",
+      "tag": "v1.8.0"
     },
     "SW": {
-      "edition": "1.0.5",
+      "edition": "1.6.0",
       "reading_url": "https://cesarcastrocuba.github.io/handbook-software-architecture/",
       "slug": "software-architecture-handbook",
-      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.0.5/book-source.zip",
-      "source_sha256": "28af3c03621940b768f5872a37c0caa5720ba0481aaa5cf62cd4c954bd7ece05",
-      "tag": "v1.0.5"
+      "source": "https://github.com/cesarcastrocuba/handbook-software-architecture/releases/download/v1.6.0/book-source.zip",
+      "source_sha256": "8583b1cdcbd6458ced40c6412dedc1f8c8f2f85f1a062f505762fac9192fff07",
+      "tag": "v1.6.0"
     }
   },
   "companions": [
     {
       "cases": [
+        {
+          "sections": [
+            "21.3"
+          ],
+          "slug": "agent-incident",
+          "title": "When the agent is the incident",
+          "url": "https://cesarcastrocuba.github.io/docforge-detection-response/site/agent-incident/index.html"
+        },
         {
           "sections": [
             "21.6"
@@ -94,8 +126,8 @@
         }
       ],
       "index": "https://github.com/cesarcastrocuba/docforge-detection-response/releases/latest/download/cases-index.json",
-      "index_sha256": "dd5b9857b516dd324112b43dd3a1b98a49b918d43eba859dc76dd2db77ba03c8",
-      "release_url": "https://github.com/cesarcastrocuba/docforge-detection-response/releases/download/v1.0.1/",
+      "index_sha256": "02af71cfee10949fab9a5e7fb1173e26f824383307c10d425e8c3477f10c7d0a",
+      "release_url": "https://github.com/cesarcastrocuba/docforge-detection-response/releases/download/v1.2.0/",
       "repository": "https://github.com/cesarcastrocuba/docforge-detection-response",
       "site": "https://cesarcastrocuba.github.io/docforge-detection-response/",
       "title": "Detection and incident response cases"
@@ -103,6 +135,61 @@
   ],
   "schema_version": "1.1",
   "targets": {
+    "AIE:1.1": {
+      "number": "1.1",
+      "title": "1.1 Software with Models and Software by Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch01-ai-software-engineering-foundations.html#sec-with-models-by-agents"
+    },
+    "AIE:20.4": {
+      "number": "20.4",
+      "title": "20.4 Background and Scheduled Agents",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-software-engineering/manuscript/chapters/ch20-multi-agent-development-workflows.html#sec-background-agents"
+    },
+    "AIG:1.1": {
+      "number": "1.1",
+      "title": "1.1 What Enterprise AI Governance Covers",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch01-enterprise-ai-foundations.html#sec-what-enterprise-ai-governance-covers"
+    },
+    "AIG:14.4": {
+      "number": "14.4",
+      "title": "14.4 Human Oversight That Works",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch14-responsible-ai-policies-and-controls.html#sec-human-oversight-works"
+    },
+    "AIG:19.3": {
+      "number": "19.3",
+      "title": "19.3 Mandates, Limits and Approvals",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch19-enterprise-agent-architecture.html#sec-agent-mandates"
+    },
+    "AIG:21.5": {
+      "number": "21.5",
+      "title": "21.5 Post-Market Monitoring and Incidents",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch21-assurance-audit-and-certification.html#sec-post-market-monitoring"
+    },
+    "AIG:7.2": {
+      "number": "7.2",
+      "title": "7.2 Decision Rights Between People and Machines",
+      "url": "https://cesarcastrocuba.github.io/handbook-enterprise-ai-governance/manuscript/chapters/ch07-ai-in-the-business-architecture.html#sec-decision-rights"
+    },
+    "AIS:1.1": {
+      "number": "1.1",
+      "title": "1.1 What an AI System Is Made Of",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch01-ai-systems-architecture-foundations.html#sec-what-ai-system-is-made-of"
+    },
+    "AIS:21.1": {
+      "number": "21.1",
+      "title": "21.1 Traces for AI Systems",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch21-observability-and-production-evaluation.html#sec-ai-traces"
+    },
+    "AIS:21.4": {
+      "number": "21.4",
+      "title": "21.4 Dashboards, Alerts and Triage",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch21-observability-and-production-evaluation.html#sec-dashboards-alerts-triage"
+    },
+    "AIS:21.5": {
+      "number": "21.5",
+      "title": "21.5 Incidents and Learning",
+      "url": "https://cesarcastrocuba.github.io/handbook-ai-systems-architecture/manuscript/chapters/ch21-observability-and-production-evaluation.html#sec-incidents-learning"
+    },
     "EA:13.1": {
       "number": "13.1",
       "title": "13.1 Technology Reference Model",
