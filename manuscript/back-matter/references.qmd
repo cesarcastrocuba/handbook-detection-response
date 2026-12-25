@@ -55,6 +55,7 @@ references of the sibling security books. Products and open-source projects are 
 
 ## Part II — Telemetry and Detection Engineering
 
+- Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.
 - Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and Threat
   Detection*. 2024.
 - Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and
@@ -79,7 +80,11 @@ references of the sibling security books. Products and open-source projects are 
 - Kent, K. and Souppaya, M. *Guide to Computer Security Log Management*. NIST SP 800-92, 2006.
 - Kubernetes project. *Auditing*. Kubernetes documentation, current version.
 - Lee, R. M. and Lee, R. *The Who, What, Where, When, Why and How of Effective Threat Hunting*. SANS Institute, 2016.
+- Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011". 14 July 2026.
 - Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
+- Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
+  draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
+- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October 2026.
 - MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Current version.
 - MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
 - MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
@@ -137,8 +142,11 @@ references of the sibling security books. Products and open-source projects are 
 - ISO/IEC 27043:2015. *Incident investigation principles and processes*.
 - Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques into Incident Response*.
   NIST SP 800-86, 2006.
+- Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*. Study for the
+  European Parliament, PE 772.655, July 2026.
 - Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014. Recommended acquisition.
 - Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed. McGraw-Hill, 2014.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
 - Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of vendor directory
   recovery guidance).
 - NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science Challenges*. NIST IR
@@ -151,6 +159,7 @@ references of the sibling security books. Products and open-source projects are 
   Threats*, Seventh Edition. Carnegie Mellon University, 2022.
 - U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential Sanctions Risks
   for Facilitating Ransomware Payments*. 2021.
+- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
 - Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.
 
 ## Part IV — Regulation, Learning and Exercises
@@ -180,9 +189,16 @@ references of the sibling security books. Products and open-source projects are 
 
 ## Part V — AI, Measurement and Evolution
 
+- Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
+- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian
+  Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK.
+  *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.
+- Clark, M. "JADEPUFFER: Agentic Ransomware for Automated Database Extortion". Sysdig, 1 July 2026.
 - European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline
   Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
 - European Union Agency for Cybersecurity (ENISA). *European Cybersecurity Skills Framework (ECSF)*. 2022.
+- Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold".
+  16 November 2026.
 - Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*. Second Edition. Wiley, 2023.
 - Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025. Recommended acquisition.
 - ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
@@ -194,3 +210,4 @@ references of the sibling security books. Products and open-source projects are 
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
 - Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE
   Framework)*. NIST SP 800-181 Revision 1, 2020.
+- Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic, 8 June 2026.

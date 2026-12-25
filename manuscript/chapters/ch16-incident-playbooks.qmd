@@ -171,9 +171,10 @@ Choose how broadly to contain when ransomware precursors appear on servers.
 
 Business email compromise uses compromised or impersonated email accounts to trick organizations into paying
 fraudsters, typically by changing a supplier's bank details or requesting an urgent transfer. The losses are large and
-the recovery window is short. The FBI's Internet Crime Complaint Center publishes guidance on recognizing and reporting
-it. This section describes the business email compromise playbook: patterns, detection signals, payment recall,
-mailbox investigation and supplier coordination.
+the recovery window is short. The FBI's Internet Crime Complaint Center publishes guidance on recognizing and
+reporting it. This section describes the business email compromise playbook: patterns, detection signals, payment
+recall, mailbox investigation and supplier coordination. It closes with a related fraud that targets customers instead
+of the finance team: fake shops and cloned apps.
 
 ![Figure 16.2 — Business email compromise: from suspicious request to payment recall](../../assets/diagrams/rendered/ch16-bec.png){#fig-16-2 width="100%"}
 
@@ -280,6 +281,46 @@ Suppliers are often smaller organizations with limited security capability. A br
 specific indicators — the sign-in source, the time of the fraudulent message — is more useful than a demand.
 Procurement and supplier risk teams should record the incident so that it informs the supplier's risk rating and future
 contract terms.
+
+### 16.2.6 Fake Shops and Cloned Apps
+
+**Definition.** A fake shop or cloned app imitates the organization's brand in order to collect payments, passwords or
+card data from its customers.
+
+**Purpose.** The playbook shortens the life of each copy and limits the harm to customers.
+
+**What it includes.** Monitoring of new domains and certificates, advertisements, app stores and social media; a
+simple way for customers and staff to report; evidence with date, address and screenshots; reports to several parties
+at once; a public page with the genuine addresses and apps; and measures for time to removal and for customers harmed.
+
+Whom the team contacts depends on what stops the harm fastest.
+
+| Party | What it can do |
+| :--- | :--- |
+| Payment provider or bank | Stop the payments to the operator |
+| Advertising platform | Stop the flow of new visitors |
+| Browser and email filters | Warn visitors, often within hours |
+| App store | Remove the app and the publisher's other apps |
+| Host and domain registrar | Switch off the site or the name |
+| Police and consumer organizations | Connect cases and warn the public |
+
+**Why it is needed.** The organization's own systems have usually not been attacked, so it is often unclear who is
+responsible. The playbook therefore names one owner, usually in security or fraud, with legal counsel for trademark
+and domain claims. The customers still call the organization, and its name is on the fake receipt.
+
+A study for the European Parliament of July 2026 shows how large the wider problem is. A German consumer organization
+had listed more than 60,000 fake shops in German-speaking countries by 2025, with more than 1,000 new entries each
+month. Not all of them copy a known brand. According to the study, a shop that has been taken down is often back
+within hours. Removing single addresses is therefore not enough. The team groups copies by payment account,
+advertising account and page structure, and reports the group. It also checks its web logs for copies that load images
+from the genuine shop, because they reveal new addresses early.
+
+The message to customers is short: how to recognize the genuine shop, whom to call at the bank, and that the
+organization never asks for a card number by message. The organization rarely knows who entered data on a copy. It
+asks customers to report it, and watches for sign-ins that follow the pattern of account takeover (Section 10.4.2).
+Accounts that are known or suspected to be affected get their sessions ended and their password reset (Section
+10.4.5). Customers who entered card data are told to call their bank at once. The [*Security Architecture
+Handbook*]({SEC:17.3}) explains what can and cannot be protected against copying.
 
 **Example.** The reference retailer's business email compromise playbook names the treasury manager and a deputy as
 the people who call the bank's fraud line, with the numbers printed on their role cards; a test call is made each
@@ -768,6 +809,7 @@ the playbook's first query now runs across all repositories rather than the affe
 - [ ] Insider cases are opened only through a case group with human resources, legal counsel and data protection.
 - [ ] Supplier access can be revoked in one action, and SBOM queries cover all software including acquired estates.
 - [ ] Each playbook is linked to its detections and automation, exercised yearly and updated after every use.
+- [ ] Fake shops and cloned apps have a playbook with contacts at payment providers, platforms, app stores and hosts.
 :::
 
 ## 16.7 Chapter Review
@@ -809,3 +851,5 @@ the playbook's first query now runs across all repositories rather than the affe
   Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.
 - U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential Sanctions Risks for
   Facilitating Ransomware Payments*. 2021.
+- Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*. Study for the
+  European Parliament, PE 772.655, July 2026.

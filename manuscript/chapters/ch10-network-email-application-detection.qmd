@@ -434,7 +434,8 @@ Decide how reported phishing is handled.
 For a retailer, the online shop, the loyalty app and the APIs behind them are where customers are attacked and money
 is lost. Credential stuffing, account takeover, bot-driven scalping, gift card cracking, refund fraud and API abuse
 are all attacks on business functions rather than on infrastructure. Detecting them requires application telemetry and
-cooperation between security and fraud teams. This section describes these threats and how to detect them.
+cooperation between security and fraud teams. This section describes these threats and how to detect them, and how to
+recognize the agents that shop for genuine customers.
 
 ![Figure 10.4 — Application and API abuse signals shared between security and fraud](../../assets/diagrams/rendered/ch10-app-fraud.png){#fig-10-4 width="100%"}
 
@@ -549,6 +550,36 @@ operations typically owns response to the technical attack — blocking bots, fo
 — while fraud owns response to the financial consequences — blocking redemptions, cancelling orders, recovering funds.
 Both act from the same case, and the playbook defines who does what.
 
+### 10.4.6 Customers' Agents in the Traffic
+
+**Definition.** Detection of customers' agents recognizes software that acts for real customers, and separates it from
+bots that abuse the shop.
+
+**Purpose.** It protects a new sales channel without opening the door to automated fraud.
+
+**What it includes.** Agents that identify themselves with a signature; agents that only state a name; and agents that
+look like an ordinary browser. For each order, the link between agent, customer and permission. Limits and detections
+per operator as well as per customer.
+
+| Signal | Possible meaning |
+| :--- | :--- |
+| One operator, many customers, ordinary baskets | A genuine shopping assistant |
+| One agent creates accounts and uses each welcome offer once | Abuse of promotions |
+| Known agent, new delivery address, goods that are easy to resell | A stolen account or a deceived agent |
+| Orders just below the limit, again and again | Limits are being tested |
+| The request claims a known agent's name, but the signature that this operator normally sends is missing or invalid | Someone may be imitating the agent |
+
+**Why it is needed.** If all automated traffic is blocked, the shop loses customers who shop through an assistant. If
+all of it is trusted, every bot will call itself an assistant. Signatures for agents are still a draft standard, and
+many genuine agents do not sign. A valid signature shows which published key signed the request. It does not show that
+the agent is harmless or that the customer allowed the order.
+
+The customer can be honest and the agent deceived. Text or images on a page of another site may have changed its
+choice. The order is then technically correct, and still not what the customer wanted. Such cases first appear as
+returns and complaints. Customer service therefore records whether an agent placed the order, and the fraud team looks
+for clusters by agent and by seller. The [*Security Architecture Handbook*]({SEC:8.2}) describes the evidence that an
+order should carry.
+
 **Example.** The reference retailer's fraud team used a fraud platform with its own rules, and security operations saw
 only web application firewall alerts. The two teams agreed a shared case model, fed bot management decisions and
 application sign-in and account change events into both the SIEM and the fraud platform, and wrote joint detections
@@ -576,8 +607,8 @@ Decide how security and fraud teams divide application abuse.
 Retailers increasingly deploy applications built on large language models: shopping assistants, customer service
 chatbots, internal knowledge assistants and agents that take actions. These applications introduce new forms of abuse
 that need detection. This section describes the threats, the telemetry AI applications should produce, and detection
-of prompt injection, data leakage and cost abuse. The [*Security Architecture Handbook*]({SEC:20}) covers the architecture of AI
-systems; Chapter 21 returns to AI in detection and response more broadly.
+of prompt injection, data leakage, cost abuse and model extraction. The [*Security Architecture Handbook*]({SEC:20})
+covers the architecture of AI systems; Chapter 21 returns to AI in detection and response more broadly.
 
 ### 10.5.1 Threats to AI Applications
 
@@ -676,6 +707,34 @@ session, together with classifiers that flag off-topic use, reveal abuse that ra
 alerts should reach both the product owner and security operations, because a sudden cost spike may be the first sign
 of abuse.
 
+### 10.5.6 Detecting Model Extraction
+
+**Definition.** Detection of model extraction finds customers or groups of accounts that query a model in order to
+reconstruct its abilities or decision rules.
+
+**Purpose.** It protects models whose abilities or rules are valuable to others.
+
+**What it includes.** Volume per account and per group of related accounts; the variety of the topics; systematic
+changes of single input values; accounts created at the same time or paid for in the same way; the same prompts from
+different addresses; and a rapid move of the traffic to a new model version.
+
+**Why it is needed.** Each request on its own looks harmless and is usually paid for. Only the pattern over weeks
+shows that somebody is not solving tasks but collecting answers.
+
+A provider's report of February 2026 shows the usual signs: synchronized accounts, very similar prompts, and
+concentration on a few abilities. When one account was blocked, the next one took over. A limit per account is
+therefore not enough. Accounts are grouped by payment method, network, device and time, and the limit applies to the
+group.
+
+For a model that decides about prices, credit or fraud, a different pattern matters. Someone changes one value at a
+time and notes where the answer turns. A handful of such requests may be curiosity. A systematic series across many
+values is a map of the rules. The threshold comes from the normal use of the model, not from a fixed number.
+
+The response depends on who is asking. For an identified customer or partner, limit the rate, return less detail, such
+as a decision without a score, and ask about the purpose. For groups of accounts with false details, keep the evidence
+and suspend the whole group at once, because blocking single accounts only warns the operator. Reasons that must be
+given to a person by law remain available.
+
 **Example.** The reference retailer launched a shopping assistant in its app that could answer product questions and,
 for signed-in customers, show order status. Before launch, the security and product teams agreed telemetry for
 prompts, retrieved content, tool calls and token use, with prompts pseudonymized and kept for 30 days. Detections
@@ -754,6 +813,8 @@ check for authentication endpoints to the coverage report.
 - [ ] Security and fraud teams share telemetry, joint detections, cases and playbooks for account takeover and bots.
 - [ ] Every authentication endpoint — web, app, partner and API — has the same bot protection and telemetry.
 - [ ] AI applications log tool calls and retrieval, and detections cover injection, data leakage and cost abuse.
+- [ ] Customers' agents are distinguished from bots, and orders record whether an agent placed them.
+- [ ] Queries to valuable models are analysed per group of accounts.
 :::
 
 ## 10.7 Chapter Review
@@ -791,3 +852,6 @@ check for authentication endpoints to the coverage report.
 - Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center, annual report.
 - Zeek Project. *Zeek documentation*. Current version (labelled example).
 - Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
+- Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
+  draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
+- Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.

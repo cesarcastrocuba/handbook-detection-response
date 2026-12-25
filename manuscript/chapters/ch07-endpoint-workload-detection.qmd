@@ -177,8 +177,8 @@ Decide how much endpoint telemetry to keep beyond the EDR platform.
 
 EDR platforms come with vendor detections, but their value for a specific organization depends on custom behavioural
 detections built for its threat profile and tuned for its environment. This section describes the main families of
-endpoint behaviours worth detecting: execution, credential access, persistence, lateral movement and ransomware
-precursors.
+endpoint behaviours worth detecting: execution, credential access, persistence, lateral movement, ransomware
+precursors and AI agents on endpoints.
 
 ![Figure 7.2 — Behavioural detections along the intrusion, ending in ransomware precursors](../../assets/diagrams/rendered/ch07-behaviours.png){#fig-7-2 width="100%"}
 
@@ -288,6 +288,40 @@ Precursor detections should be among the highest severity and, for some, linked 
 shadow copies on a server is rarely legitimate; when combined with disabling a security tool on the same host, it
 justifies immediate isolation under pre-authorized actions. Chapter 13 describes how such automation can be designed
 safely, and Chapter 15 covers containment decisions when an intrusion is advanced.
+
+### 7.2.6 AI Agents on Endpoints
+
+**Definition.** Detection of AI agents on endpoints observes which agents run on user devices, who started them and
+what they do with the user's rights.
+
+**Purpose.** It separates useful work from misuse, although both come from the same program.
+
+**What it includes.** An inventory of agent programs and browser extensions; the process that started the agent;
+access to files outside the working folder; shells and network connections opened by the agent; changes to its
+settings, hooks and extensions; services that wait for commands on an open port; and the agent's own log, sent to the
+telemetry pipeline.
+
+The starting process and the target usually say more than the command.
+
+| Signal | Why it matters |
+| :--- | :--- |
+| A package manager or install script starts an agent | Malware uses the installed agent to search for secrets |
+| The agent reads password stores, keys or browser profiles | Few tasks need them; allow the known cases, such as a signing key used by Git, by name |
+| Settings or hooks change outside an approved update | From then on, the agent may run an attacker's commands at every start |
+| The agent runs without confirmations, outside a sandbox | Nobody would stop a manipulated agent |
+| An unknown agent runs day and night and receives messages | A personal agent with company data |
+
+The first signal has been seen in practice. In August 2025, manipulated versions of a widely used npm package called
+the AI agents installed on developers' machines and told them to look for sensitive files.
+
+**Why it is needed.** A developer's agent reads hundreds of files, starts shells and downloads packages. For classic
+detections this is either an alarm every hour or an exception that hides everything.
+
+A blanket exception for an approved agent is therefore the worst solution. Better is a baseline per role, together
+with a few detections that hold for every role, such as access to password stores. The agent's own log explains the
+reason for an action, and the endpoint sensor confirms that it really took place. Neither is enough alone, because a
+manipulated agent can also write a harmless reason. The log should leave the device at once, because malware can
+change a local copy, and it needs the same privacy rules as other prompt logs (Section 10.5.2).
 
 **Example.** The reference retailer's detection engineers built 18 custom endpoint detections for priority techniques,
 including credential access from memory, scheduled tasks created by script interpreters, remote administration tools
@@ -448,8 +482,8 @@ Choose the detection approach for fixed-function store devices.
 
 Much of a modern retailer's online business runs on Linux servers and containers in managed Kubernetes clusters. These
 workloads are often monitored thoroughly for performance and barely at all for security. This section describes
-detection on Linux hosts, container runtime security, Kubernetes audit signals, cloud workload sensors and the
-hand-off from delivery to runtime.
+detection on Linux hosts, container runtime security, Kubernetes audit signals, cloud workload sensors, the hand-off
+from delivery to runtime, and exploited runtimes and kernel flaws.
 
 ![Figure 7.4 — Detection layers for Linux hosts and container workloads](../../assets/diagrams/rendered/ch07-runtime.png){#fig-7-4 width="100%"}
 
@@ -553,6 +587,31 @@ runtime rules into precise allow-list style detections, and deployment events, w
 findings should flow back to the owning team through the same channels as other vulnerabilities and defects, so that a
 container repeatedly flagged for writing to its file system is fixed in its image rather than excluded in the
 detection.
+
+### 7.4.6 Exploited Runtimes and Kernel Flaws
+
+**Definition.** This detection covers two steps that often follow each other: the takeover of a web process through a
+flaw in its runtime or framework, and the step from there to full control of the host through a flaw in the kernel.
+
+**Purpose.** It finds the attack by its effects while the flaw is still unknown or unpatched.
+
+**What it includes.** Shells and download tools started by a web process; new files in web folders; new scheduled jobs
+and accounts; a process that suddenly runs as root without a permitted path; access from a container to host
+resources; repeated crashes of workers or of the kernel; and logs that are sent away from the host at once.
+
+**Why it is needed.** Flaws that have been present for years keep being discovered in widely used software. In July
+2026, a flaw in the Linux kernel became public that had been there for about 15 years. A user with local access can
+gain full control, and the researchers report that it can also be used to escape from a container. If a container on a
+vulnerable host is taken over, the whole node is therefore treated as compromised.
+
+The flaw itself leaves few traces. What follows is easier to see, because most attackers want to run commands, stay
+and move on. Code that stays inside the web process is the exception; there, unusual outbound connections and file
+access are the best signals. Lasting detections should describe these steps rather than one CVE. A rule for a single
+flaw is a useful addition during the days of patching (Section 21.1.3).
+
+Two details decide the outcome. Whoever controls the kernel can switch off the sensor, so a host that suddenly falls
+silent is an alarm of its own (Section 7.1.3). And repeated crashes are often dismissed as instability. After the
+publication of a memory flaw, they can be failed attempts and belong in the queue of the security team.
 
 **Example.** The reference retailer's checkout platform ran on managed Kubernetes with a runtime sensor deployed by
 the platform team, producing fewer than five alerts a month. Linux virtual machines outside the clusters, about 140 of
@@ -753,6 +812,8 @@ sensor before release.
 - [ ] Runtime detections use expected behaviour supplied by delivery teams, and findings flow back to them.
 - [ ] Signals are correlated across endpoint, identity, email and cloud, and response playbooks act across domains in
   the right order.
+- [ ] Agents on endpoints have a baseline, and an agent started by a package manager or install script raises an
+  alert.
 :::
 
 ## 7.7 Chapter Review
@@ -787,3 +848,5 @@ sensor before release.
 - PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. Current version.
 - Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).
 - Kubernetes project. *Auditing*. Kubernetes documentation, current version.
+- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October 2026.
+- Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011". 14 July 2026.
