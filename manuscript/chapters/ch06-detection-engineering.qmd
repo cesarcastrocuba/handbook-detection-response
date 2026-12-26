@@ -212,6 +212,26 @@ log events maintained by the SigmaHQ project, with converters to many SIEM query
 version 2.0 was published in 2024; YARA for file and memory patterns; network signature formats; and the
 organization's own metadata conventions.
 
+**Market examples (as of December 2026).** Rule and query formats by kind:
+
+| Kind | Formats | Where they run |
+| :--- | :--- | :--- |
+| Portable log signatures | Sigma | Converted to many SIEM languages |
+| File and memory patterns | YARA, YARA-X | Scanners, EDR, sandboxes, forensic tools |
+| Network signatures | Snort and Suricata rules, Zeek scripts | Network sensors (Chapter 10) |
+| Native SIEM languages | ES\|QL and EQL (Elastic), KQL (Microsoft), SPL (Splunk), YARA-L (Google) | The platform that defines them |
+| Open schema queries | Queries over OCSF data, SQL on the data lake | Security data lakes |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The kinds answer different questions. Sigma describes a pattern in log events and is converted to
+the platform's language, which suits rules that the community shares. YARA describes byte and text
+patterns in files and memory; YARA-X is its newer engine, written in Rust. Network rules describe
+packets and sessions. Native languages express what portable formats cannot, such as sequences,
+joins and statistics, at the price of lock-in. Many teams keep the detection's intent and metadata in
+one portable record and store the native query beside it, so that migration means rewriting queries,
+not rediscovering why each detection exists.
+
 **Why it is needed.** Native formats tie content to one platform; portable formats allow sharing and migration but
 cannot express every feature.
 

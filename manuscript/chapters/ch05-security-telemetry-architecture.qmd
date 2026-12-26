@@ -533,6 +533,27 @@ archive that the organization uses, and the division of data among them.
 **What it includes.** The role of each platform; data classes and their routing; retention per tier; query and
 detection capabilities per tier; the skills and team needed; vendor dependence and exit; and costs over several years.
 
+**Market examples (as of December 2026).** Platforms by role:
+
+| Role | Cloud provider offerings | Independent vendors | Open source |
+| :--- | :--- | :--- | :--- |
+| SIEM | Google Security Operations, Microsoft Sentinel | CrowdStrike Falcon Next-Gen SIEM, Elastic Security, Splunk Enterprise Security, Sumo Logic | Wazuh |
+| Security data lake | Amazon Security Lake | Cribl Lake, Databricks, Snowflake | OpenSearch, ClickHouse with own pipelines |
+| Extended detection and response (XDR) | Microsoft Defender XDR | CrowdStrike Falcon, Palo Alto Networks Cortex XDR, SentinelOne Singularity, Trend Vision One | — |
+| Orchestration (SOAR) | Google Security Operations SOAR, Microsoft Sentinel playbooks | Palo Alto Networks Cortex XSOAR, Splunk SOAR, Tines, Torq | Shuffle |
+| Telemetry pipelines | Built into several SIEMs | Cribl Stream | Fluent Bit, OpenTelemetry Collector, Vector |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The roles overlap more each year. A SIEM keeps detection-relevant data hot and runs correlation
+rules. A security data lake stores large volumes cheaply in open formats such as OCSF and Parquet,
+and is queried for investigations and hunting. XDR starts from the vendor's own endpoint sensors and
+adds identity, mail and cloud signals, with response built in. SOAR runs playbooks across tools
+(Chapter 13), and many SIEMs and XDR platforms now include it. Telemetry pipelines filter and route
+data before it reaches any of them (Section 5.3). The choice turns on the data classes, where the
+data must stay, the skills of the team and the cost of leaving: open schemas and a pipeline under
+the organization's control keep the exit possible.
+
 **Why it is needed.** Platform choices are expensive to change and shape what security operations can do for years.
 
 For most mid-sized organizations, a tiered architecture works well: a SIEM for detection-relevant data with 60 to 90

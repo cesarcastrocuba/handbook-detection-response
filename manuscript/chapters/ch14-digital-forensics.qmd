@@ -100,6 +100,28 @@ evidence from any part of the estate within the time the evidence lasts.
 tools for systems without EDR; disk imaging tools and write blockers; cloud snapshot and log export procedures;
 collection scripts for common systems; secure evidence storage; and practised procedures for each.
 
+**Market examples (as of December 2026).** Forensic tools by task:
+
+| Task | Open source | Commercial |
+| :--- | :--- | :--- |
+| Remote triage collection | Velociraptor, GRR | KAPE (free for some uses), collection features of the EDR |
+| Memory analysis | Volatility 3, MemProcFS | Magnet AXIOM |
+| Disk and file system analysis | Autopsy and The Sleuth Kit | EnCase Forensic, Magnet AXIOM, X-Ways Forensics |
+| Timelines | Plaso (log2timeline), Timesketch | Timeline features of commercial suites |
+| Mobile devices | — | Cellebrite, Magnet GrayKey, MSAB XRY |
+| Cloud evidence | Snapshot and log export tools of each provider | Cloud forensic platforms of incident response firms |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The tasks follow the order of an investigation. Remote triage collects a small set of key artefacts
+from many machines quickly. Memory analysis finds processes, connections and keys that never reach the
+disk. Disk analysis recovers files and file system history. Timeline tools merge all sources into one
+sequence of events, which is how most investigations are reasoned about. Mobile tools need special
+access and legal care. Cloud evidence comes from snapshots and exported logs rather than from disks.
+Open-source tools are widely used by professional teams and suit repeatable, scripted collection.
+Commercial suites bundle parsers, reporting and support, which matters when evidence may go to court
+(Section 14.2).
+
 **Why it is needed.** Evidence that could have been collected but was not, because nobody had access or the tool was
 not deployed, is lost as surely as evidence that never existed.
 

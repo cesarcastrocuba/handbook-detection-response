@@ -10,6 +10,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Acquirer (card) | The bank that processes card payments for a merchant and must be notified of a suspected card data compromise. | 16.3.3 |
 | Adversary emulation | Executing an adversary's documented techniques, in sequence and with intent, to test whether defences prevent, detect and respond to them. | 6.3.2 |
 | Adversary-in-the-middle (AiTM) phishing | Phishing that proxies a real sign-in page to steal the session token issued after multi-factor authentication. | 8.6 |
+| Agentic offensive framework | Software that connects a language model to attack tools and lets agents plan, run and adjust the steps of an intrusion. | 21.1.7 |
 | Alert | A notification raised by a detection that something may require analyst attention. | 6.5.1 |
 | Alert fatigue | Loss of attention and accuracy among analysts exposed to a high volume of low-value alerts. | 1.4.4 |
 | Allow list (detection) | A maintained list of known-good entities excluded from a detection, with an owner and an expiry. | 10.2.4 |
@@ -32,6 +33,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Case management | The system and practice of recording, assigning and tracking investigations and incidents. | 12.3.1 |
 | Chain of custody | The record of who collected, held and transferred an item of evidence, and when. | 14.2.4 |
 | Clean room (recovery) | An isolated environment in which systems are rebuilt and verified before they return to production. | 15.3.5 |
+| ClickFix | A paste-and-run lure: a web page that persuades the user to copy a command and run it in the Run dialog or a terminal. | 7.2.7 |
 | Containment | Actions that stop an incident from spreading or causing further harm while keeping evidence and business options. | 9.5.2 |
 | Content security policy (CSP) | A browser mechanism that restricts the scripts and connections a page may use; its violation reports are a detection signal. | 16.3.5 |
 | Contributing factor | A condition that made an incident possible or worse, identified in a review instead of a single root cause. | 19.2 |
@@ -76,6 +78,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Hot, warm and cold storage | Tiers of telemetry storage trading query speed against cost and retention. | 4.5.3 |
 | Hunt hypothesis | A testable statement that a specific adversary behaviour may be present, which a threat hunt sets out to confirm or refute. | 11.1.2 |
 | Hybrid SOC | A security operations model that combines an in-house team with a managed provider for some hours or services. | 2.2.4 |
+| Hypervisor | The software layer that runs virtual machines; its compromise exposes every machine on the host. | 7.4.7 |
 | Identity threat detection and response (ITDR) | Detection and response focused on attacks against identity systems, sessions and credentials. | 8.6 |
 | IMDS | Instance metadata service: the cloud endpoint that provides credentials to workloads, a common target of server-side request forgery. | 9.2.1 |
 | Immutable storage | Storage in which objects cannot be changed or deleted until a retention period ends. | 5.5.2 |
@@ -93,6 +96,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Just-in-time (JIT) elevation | Granting privileged access only when needed, for a limited time, with approval and logging. | 9.2.3 |
 | Kill chain | A model of an intrusion as a sequence of stages, used to place detections at several points. | 1.3.2 |
 | Kill switch (AI feature) | A tested means of disabling an AI feature, or one of its capabilities, quickly during an incident. | 13.3.3 |
+| Laptop farm | A place where helpers keep company laptops issued to fraudulent remote workers, who control them remotely. | 8.1.6 |
 | Lateral movement | Moving from one compromised system or account to others. | 7.2.4 |
 | Legal hold | An instruction to preserve data relevant to a legal matter, suspending normal deletion. | 5.5 |
 | Lessons learned | Findings from an incident or exercise that are turned into owned, tracked actions. | 19.4 |
