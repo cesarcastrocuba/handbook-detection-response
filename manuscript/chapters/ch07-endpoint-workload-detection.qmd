@@ -357,7 +357,7 @@ not on the text of the lure.
 
 Prevention reduces the volume: removing the Run dialog for users who do not need it, application
 control for scripts, and warnings for multi-line pastes in the terminal. The lure also belongs in
-awareness training, as {SEC:13.5} describes. A page that asks the user to paste a command is never a
+awareness training, as the *Security Architecture Handbook* describes in {SEC:13.5}. A page that asks the user to paste a command is never a
 real security check.
 
 **Example.** The reference retailer's detection engineers added a rule for RunMRU entries with

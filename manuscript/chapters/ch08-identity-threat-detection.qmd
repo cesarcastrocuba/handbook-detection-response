@@ -198,7 +198,7 @@ discreet review with human resources and the legal team.
 Response is delicate. A worker who notices the review may copy data or demand money. The team should
 first secure evidence, then revoke all access at once, recover the hardware and check what was read or
 copied. Prevention belongs to the hiring process: a live identity check and equipment shipped only to
-the verified address ({SEC:7.3}).
+the verified address (*Security Architecture Handbook*, {SEC:7.3}).
 
 **Example.** The reference retailer added three detections for new joiners in their first 30 days:
 remote-control tools, sign-ins through anonymizing services and laptops forwarded from the delivery

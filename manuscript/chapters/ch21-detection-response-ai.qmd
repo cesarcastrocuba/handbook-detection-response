@@ -595,9 +595,11 @@ agent.
 stopped them, so that the team tests its own estate against facts rather than headlines.
 
 **What it includes.** For each case: date, what happened, the way in and the control that would have
-prevented it. The concepts are explained elsewhere: prompt injection in {SEC:20.1} and {AIS:16.2},
-extensions of the harness in {SEC:20.3}, skills and plug-ins in {SSD:10.3.6} and {AIE:13.4.4},
-malware that uses an installed agent in {SSD:10.1.6}, and poisoned memory in {AIS:12.5}. This unit
+prevented it. The concepts are explained in other handbooks of the library: prompt injection in
+*Security Architecture* {SEC:20.1} and *AI Systems Architecture* {AIS:16.2}, extensions of the harness
+in *Security Architecture* {SEC:20.3}, skills and plug-ins in *Secure Software Delivery* {SSD:10.3.6}
+and *AI Software Engineering* {AIE:13.4.4}, malware that uses an installed agent in *Secure Software
+Delivery* {SSD:10.1.6}, and poisoned memory in *AI Systems Architecture* {AIS:12.5}. This unit
 covers attacks against assistants and agents. Attacks carried out by agents are in Sections 21.1.6
 and 21.1.7.
 
