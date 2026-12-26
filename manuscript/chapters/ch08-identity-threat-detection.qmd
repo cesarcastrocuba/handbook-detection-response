@@ -168,6 +168,45 @@ scheduling portal from personal phones with a password and push approval, pendin
 The detection engineering team identified these accounts as the main target for AiTM phishing and prioritized identity
 detections for them.
 
+### 8.1.6 Fraudulent Remote Workers
+
+**Definition.** A fraudulent remote worker is a person hired under a false or borrowed identity who
+uses the legitimate access of the job to earn money for a third party, steal data or extort the
+employer.
+
+**Purpose.** Detecting such workers early limits the access they gain and the data they take.
+
+**What it includes.** Company laptops kept in "laptop farms" by paid helpers and controlled remotely;
+hardware devices for remote keyboard, video and mouse access; remote desktop tools installed in the
+first days; sign-ins through anonymizing services; several accounts on the same device or address; and
+salary paid to accounts that do not match the person.
+
+**Why it is needed.** The United States Department of Justice announced coordinated actions on 30 June
+2025 against schemes run for North Korea. Workers had obtained jobs at more than 100 companies, using
+more than 80 stolen identities. In one case a worker took controlled defence data. FBI warnings since
+2022 describe the same pattern. The worker passes the joiner process and receives normal access, so
+detection must rely on behaviour.
+
+The signals are mostly technical and appear early. The laptop's first connection comes from a
+residential network far from the stated address. Remote-control software, or a hardware device for
+remote access, is installed within days. Sign-ins come through virtual private network services
+or proxies that the organization does not use. Activity happens at hours that fit another time zone.
+Repository access is broad and fast for a new joiner. Several new accounts share a device fingerprint,
+a delivery address or a bank account. One signal alone proves little. Several together justify a
+discreet review with human resources and the legal team.
+
+Response is delicate. A worker who notices the review may copy data or demand money. The team should
+first secure evidence, then revoke all access at once, recover the hardware and check what was read or
+copied. Prevention belongs to the hiring process: a live identity check and equipment shipped only to
+the verified address (*Security Architecture Handbook*, {SEC:7.3}).
+
+**Example.** The reference retailer added three detections for new joiners in their first 30 days:
+remote-control tools, sign-ins through anonymizing services and laptops forwarded from the delivery
+address. In the first year they raised 11 alerts. Ten had innocent explanations, such as a personal
+virtual private network. One engineer's laptop was operated through a hardware remote-access device
+from a network abroad. Access was revoked the same day, and the review found no data taken outside the
+onboarding repository.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Multi-factor authentication as the finish line. The organization deploys multi-factor authentication and treats
 identity attacks as solved. Adversaries switch to AiTM phishing, push fatigue and help desk abuse, and nobody watches
@@ -815,3 +854,6 @@ reviewed quarterly.
 - Temoshok, D. and others. *Digital Identity Guidelines*. NIST SP 800-63-4, 2025.
 - FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol (CTAP)*. Current
   versions.
+- United States Department of Justice. "Justice Department Announces Coordinated, Nationwide Actions
+  to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation
+  Schemes". 30 June 2025.

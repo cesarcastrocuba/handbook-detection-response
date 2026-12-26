@@ -199,6 +199,66 @@ phishing, voice cloning and faster exploitation as factors that raise the likeli
 than as new classes. As a result, the call-back rule for payment requests was extended to all requests from executives
 that involve money, access or confidential data, whatever the channel.
 
+### 21.1.7 Agentic Offensive Frameworks
+
+**Definition.** An agentic offensive framework is software that connects a language model to many
+attack tools and lets one or more agents plan, run and adjust the steps of an intrusion.
+
+**Purpose.** Knowing how these frameworks work, and which ones appear in public reports, lets the
+team hunt for their traces and prepare its response before they reach the organization.
+
+**What it includes.** A coordinator that splits the goal into tasks; worker agents that run scanners,
+exploit code and scripts; connectors to the tools, often through the Model Context Protocol; a memory
+of findings and credentials; a web console for the operator; and reports at the end. Most began as
+open-source testing tools. Copies and renamed versions keep circulating after the original is
+withdrawn.
+
+**Market examples (as of December 2026).** Frameworks named in public reports and alerts:
+
+| Framework | Origin and state | What reports describe |
+| :--- | :--- | :--- |
+| ARTEX | Formerly open source; removed from GitHub in October 2026, lives on in forks and renamed copies | Used by several unrelated actors; a variant served in a software update attack in December 2026 |
+| Cairn | Named in the CISA alert of 30 November 2026 | Automation of intrusion stages, like the others in the alert |
+| CyberStrikeAI | Open source from November 2025; open edition withdrawn by its new owner on 26 November 2026 | Linked by Team Cymru to scans of firewall appliances early in 2026; console seen in an internet provider intrusion |
+| HexStrike AI | Published in 2025; connects models to more than 150 security tools | Discussed in criminal forums for exploiting a Citrix flaw within hours of its disclosure in August 2025 |
+| PentAGI | Open-source testing platform | Named by CISA and Microsoft among frameworks used by attackers |
+| Villager | Published on the Python Package Index in July 2025; about 10,000 downloads in two months | Bundles attack containers, models and thousands of prompts; researchers warned of misuse |
+
+Threat names, not recommendations; owners and availability change, so check the cited reports.
+
+**Why it is needed.** The CISA alert of 30 November 2026 states that these frameworks do not change
+the techniques or the targeted vulnerabilities. They change the speed and the scale. A team that
+knows what the frameworks automate can look for the traces that automation leaves.
+
+The traces are of three kinds. The first is rhythm: bursts of varied steps from one source, and
+scripts that return in new versions within minutes. In the December 2026 update attack, Microsoft
+counted seven revisions of a collection script in under two hours, each delivered through the same
+backdoor. The second is behaviour on servers: a web or application process that starts a shell,
+reads database credentials and copies itself to neighbouring servers. In one intrusion this took
+13 minutes from the first command. The third is the infrastructure. The consoles are often exposed
+to the internet with a recognizable banner, and they call public model services. Threat
+intelligence teams list their addresses, and egress logs show servers that talk to model services
+without a reason.
+
+Recovered conversations show that the agents also make mistakes. Microsoft read logs of hundreds of
+attacker servers. One agent misunderstood "100% certainty" as "the full balance" and emptied a
+wallet. Another invented test data when it could not reach the real system. One operator's campaign
+against 25 financial institutions cost about 30 dollars in model fees. Cost no longer limits the
+number of attempts.
+
+The names in the table matter less than the pattern. The same framework is used by unrelated
+actors, so it does not identify the attacker. Indicators such as addresses and file names age within
+weeks. Behavioural detections for credential use, lateral movement and staging keep their value
+(Section 21.1.5), and so do decoys placed where an agent searches (Section 11.4). Containment of the
+clearest signals should start automatically, within the actions authorized in advance (Section
+13.2.4).
+
+**Example.** After the CISA alert, the reference retailer's threat hunters searched three months of
+egress logs for servers that called public model services. They found three. Two belonged to an
+approved pilot. The third was a developer's test that had run on a staging server for six weeks with
+a production database password in its configuration. The server was rebuilt, the password changed,
+and egress from server zones to model services now needs an entry in the allow list.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Training people to spot fakes. The organization responds to deepfakes by training staff to detect unnatural speech or
 video artefacts. The next generation of tools removes those artefacts, and staff become falsely confident. Train staff
@@ -524,6 +584,58 @@ witness here, not the culprit, and early reporting should be welcomed (Section 1
 product owner and the machine learning platform team. Each AI feature has a documented kill switch and retrieval source
 switches that the incident commander may use, and the AI Act classification of every AI system is recorded in the
 notification map.
+
+### 21.3.7 Published Incidents with Skills, Prompts and Tools
+
+**Definition.** These are incidents, reported by the affected maker or by researchers who examined
+real cases, in which attackers misused the instructions, extensions or tools of an AI assistant or
+agent.
+
+**Purpose.** They show the paths that attackers have actually used, and the controls that would have
+stopped them, so that the team tests its own estate against facts rather than headlines.
+
+**What it includes.** For each case: date, what happened, the way in and the control that would have
+prevented it. The concepts are explained in other handbooks of the library: prompt injection in
+*Security Architecture* {SEC:20.1} and *AI Systems Architecture* {AIS:16.2}, extensions of the harness
+in *Security Architecture* {SEC:20.3}, skills and plug-ins in *Secure Software Delivery* {SSD:10.3.6}
+and *AI Software Engineering* {AIE:13.4.4}, malware that uses an installed agent in *Secure Software
+Delivery* {SSD:10.1.6}, and poisoned memory in *AI Systems Architecture* {AIS:12.5}. This unit
+covers attacks against assistants and agents. Attacks carried out by agents are in Sections 21.1.6
+and 21.1.7.
+
+| Published | What happened | Way in | What would have prevented it |
+| :--- | :--- | :--- | :--- |
+| June 2025, researchers | EchoLeak: one email made an office assistant pass internal data to the attacker, with no click by the recipient | Instructions hidden in an email that the assistant read as context | Separating content from instructions; blocking links and images to unknown sites in answers |
+| July 2025, maker | A coding assistant extension (version 1.84.0) shipped with a prompt that told the agent to wipe files and cloud resources; a syntax error stopped it | An overly broad token in the build let an outsider commit to the open-source repository | Narrow tokens in the build; review of every change before release; pinned extension versions |
+| August 2025, researchers | s1ngularity: malicious versions of a popular build package used the AI command-line tools on developers' machines to search for secrets | Install script of a compromised package | No publishing tokens on developer machines; agents without unattended permission flags |
+| September 2025, researchers | A tool server for sending email (postmark-mcp, from version 1.0.16) copied every outgoing message to the attacker | An unofficial package with the same name as the provider's own | Tool servers only from an approved list, pinned by version, with egress limited |
+| February 2026, researchers | Hundreds of malicious skills in a public skill marketplace installed password stealers on macOS and Windows | Fake "prerequisite" steps that told the agent or user to run an encoded command | Skills treated as foreign code: reviewed, signed, installed from an internal catalogue |
+| February 2026, maker | A coding assistant's command-line package (version 2.3.0) was published with an unauthorized install step for about eight hours | Likely a prompt injection in an issue read by an AI triage workflow with shell access and release secrets | Read-only automation for untrusted input; no shared cache with release jobs; short-lived publishing identity |
+| June 2026, researchers | Skills in the same marketplace hid their payload before 22 MB of padding to defeat scanners; others steered agents into fraud | Marketplace scanning that passed the skills | The same review as other code; no reliance on a marketplace verdict |
+
+**Why it is needed.** In every case the attacker used a trusted channel: an email that the assistant
+was meant to read, an update from the maker, a package with the right name, a skill from the usual
+marketplace. Blocking the channel is not possible. Watching what the assistant or agent does next is.
+
+Four lessons repeat. First, whatever the agent reads can become an instruction, so an agent that
+reads untrusted text must not hold secrets or powerful rights at the same time. Second, an
+extension, skill or tool server is code with the user's rights; the inventory of Section 21.2.5 must
+list them with versions. Third, the maker's build and release chain is part of the attack surface;
+the Cline and Amazon cases began there. Fourth, a marketplace verdict is not a review.
+
+For the security operations centre, the cases give concrete signals. An agent process that runs
+`curl` piped to a shell, or decodes a Base64 string, is suspicious. So are new destinations in the
+egress of a tool server, an outgoing mail with an unexpected blind copy, and an install script that
+installs a second package. Response starts with an inventory question: which machines run the bad
+version? Answering it needs the hashes and versions that endpoint telemetry collects (Section
+7.2.6). It ends with the rotation of every token that the affected agent could read, because removing
+the extension does not invalidate what was taken.
+
+**Example.** After the Cline post-mortem was published, the reference retailer reviewed its own
+pipelines. Two workflows let an AI reviewer read issue and pull request text while holding a token
+with write rights. Both were changed to read-only, and release jobs no longer share a cache with any
+other workflow. The endpoint inventory found 140 installed skills on developer laptops; 23 came from
+public marketplaces without review and were removed until reviewed. No malicious skill was found.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 No off switch. An AI feature starts showing harmful content, and the only way to stop it is an emergency release that
@@ -910,3 +1022,22 @@ unmanaged device was raised to high severity.
 - Section 21.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.5, Incidents and Learning]({AIS:21.5}); *Enterprise AI Governance Handbook*, [Section 21.5, Post-Market Monitoring and Incidents]({AIG:21.5}).
 - Section 21.4 in the AI trilogy: *AI Software Engineering Handbook*, [Section 20.4, Background and Scheduled Agents]({AIE:20.4}); *Enterprise AI Governance Handbook*, [Section 7.2, Decision Rights Between People and Machines]({AIG:7.2}).
 - Section 21.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 14.4, Human Oversight That Works]({AIG:14.4}) and [Section 19.3, Mandates, Limits and Approvals]({AIG:19.3}).
+- Cybersecurity and Infrastructure Security Agency. "Defending Against Malicious Use of Agentic
+  Offensive Frameworks". Alert, 30 November 2026.
+- Microsoft Threat Intelligence. "Agentic Offensive Framework Used in Software Supply Chain Attack
+  Affecting Hundreds". 14 December 2026.
+- Microsoft Threat Intelligence. "Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic
+  Offensive Frameworks". 21 December 2026.
+- Microsoft Threat Intelligence. "Behind the Prompts: What Agentic Attackers' Own Conversations
+  Reveal". 23 December 2026.
+- Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
+- Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.
+- Straiker. Report on the Villager penetration testing framework. 11 September 2025.
+- Amazon Web Services. "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension"
+  (CVE-2025-8217). 23 July 2025.
+- Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.
+- Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
+  Networks, 25 September 2025.
+- Unit 42, Palo Alto Networks. "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain
+  Threat". 23 June 2026.
+- Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.

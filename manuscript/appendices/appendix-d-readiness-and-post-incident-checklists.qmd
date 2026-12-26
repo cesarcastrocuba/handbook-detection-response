@@ -211,6 +211,10 @@ The following checklists repeat the review checklist at the end of each chapter,
   the right order.
 - [ ] Agents on endpoints have a baseline, and an agent started by a package manager or install script raises an
   alert.
+- [ ] Commands run from the Run dialog or a terminal with download tools, and scripts started by the Windows shell,
+  raise an alert.
+- [ ] Logs of virtualization management servers and hypervisors reach the SIEM, with detections for remote shell,
+  group changes and mass power-off.
 
 ### D.5.8 Chapter 8: Identity Threat Detection and Response
 
@@ -225,6 +229,7 @@ The following checklists repeat the review checklist at the end of each chapter,
   users.
 - [ ] Every privileged non-human identity has an owner, a documented purpose and a behavioural baseline.
 - [ ] Leaked secrets are revoked immediately and their recent use investigated.
+- [ ] New joiners' first weeks are watched for remote-control tools, anonymizing networks and forwarded laptops.
 
 ### D.5.9 Chapter 9: Cloud and SaaS Detection
 
@@ -417,6 +422,10 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] For browsing agents, actions are compared with the user's task.
 - [ ] When a local agent is compromised, its permissions in connected services are withdrawn at the same time as the
   device is isolated, and its memory is not reused.
+- [ ] Threat hunting covers the traces of agentic offensive frameworks: bursts of varied steps, scripts revised within
+  minutes and servers calling model services.
+- [ ] Skills, extensions and tool servers are inventoried with versions, and agents that read untrusted text hold no
+  release secrets.
 
 ### D.5.22 Chapter 22: Measuring Detection and Response
 

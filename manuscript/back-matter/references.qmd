@@ -55,6 +55,12 @@ references of the sibling security books. Products and open-source projects are 
 
 ## Part II — Telemetry and Detection Engineering
 
+- Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
+  Engineering Technique". 21 August 2025.
+- Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
+- United States Department of Justice. "Justice Department Announces Coordinated, Nationwide Actions
+  to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation
+  Schemes". 30 June 2025.
 - Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.
 - Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and Threat
   Detection*. 2024.
@@ -189,6 +195,25 @@ references of the sibling security books. Products and open-source projects are 
 
 ## Part V — AI, Measurement and Evolution
 
+- Cybersecurity and Infrastructure Security Agency. "Defending Against Malicious Use of Agentic
+  Offensive Frameworks". Alert, 30 November 2026.
+- Microsoft Threat Intelligence. "Agentic Offensive Framework Used in Software Supply Chain Attack
+  Affecting Hundreds". 14 December 2026.
+- Microsoft Threat Intelligence. "Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic
+  Offensive Frameworks". 21 December 2026.
+- Microsoft Threat Intelligence. "Behind the Prompts: What Agentic Attackers' Own Conversations
+  Reveal". 23 December 2026.
+- Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
+- Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.
+- Straiker. Report on the Villager penetration testing framework. 11 September 2025.
+- Amazon Web Services. "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension"
+  (CVE-2025-8217). 23 July 2025.
+- Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.
+- Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
+  Networks, 25 September 2025.
+- Unit 42, Palo Alto Networks. "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain
+  Threat". 23 June 2026.
+- Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
 - Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
 - Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian
   Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK.
@@ -211,3 +236,21 @@ references of the sibling security books. Products and open-source projects are 
 - Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE
   Framework)*. NIST SP 800-181 Revision 1, 2020.
 - Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic, 8 June 2026.
+
+## Documentation for the Market Examples
+
+The tables marked "Market examples (as of December 2026)" name products and formats as examples, not
+as recommendations. Their documentation is updated continuously and is cited without a date.
+
+- Cloud providers, from their documentation: Amazon Web Services (CloudTrail, GuardDuty, Security
+  Hub, Security Lake, IAM Identity Center), Google Cloud (Cloud Audit Logs, Security Command Center,
+  Google Security Operations and its SOAR, YARA-L), Microsoft (Activity log, Microsoft Entra logs,
+  Microsoft Defender for Cloud, Microsoft Defender XDR, Microsoft Sentinel, KQL).
+- Security vendors, from their product documentation: Cellebrite, Cribl (Stream, Lake), CrowdStrike
+  (Falcon, Next-Gen SIEM), Databricks, Elastic (Elastic Security, ES|QL, EQL), Kroll (KAPE), Magnet
+  Forensics (AXIOM, GrayKey), MSAB (XRY), OpenText (EnCase Forensic), Palo Alto Networks (Cortex XDR,
+  Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL), Sumo
+  Logic, Tines, Torq, Trend Micro (Vision One), X-Ways Forensics.
+- Open-source projects: Autopsy and The Sleuth Kit, ClickHouse, Fluent Bit, GRR, MemProcFS, OCSF,
+  OpenSearch, OpenTelemetry Collector, Plaso, Shuffle, Sigma (SigmaHQ), Snort, Suricata, Timesketch,
+  Vector, Velociraptor, Volatility 3, Wazuh, YARA and YARA-X, Zeek.

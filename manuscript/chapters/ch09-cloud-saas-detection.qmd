@@ -125,6 +125,25 @@ available to customers.
 network traffic and known malicious addresses; findings for sensitive data exposure; integration with the provider's
 security hub; and export of findings to the SIEM.
 
+**Market examples (as of December 2026).** Native logs and detection services of three large providers:
+
+| Purpose | Amazon Web Services | Google Cloud | Microsoft Azure |
+| :--- | :--- | :--- | :--- |
+| Control-plane audit log | CloudTrail | Cloud Audit Logs (Admin Activity) | Activity log |
+| Data access log | CloudTrail data events, S3 server access logs | Cloud Audit Logs (Data Access) | Diagnostic settings per resource |
+| Identity provider log | IAM Identity Center events in CloudTrail | Cloud Identity and Workspace audit logs | Microsoft Entra sign-in and audit logs |
+| Threat detection | GuardDuty | Security Command Center | Microsoft Defender for Cloud |
+| Findings hub | Security Hub | Security Command Center | Microsoft Defender for Cloud |
+
+Examples, not recommendations; names and offers change, so check the provider's current documentation.
+
+The names differ, but the layers are the same in each provider. The control-plane log records who
+changed what and is usually on by default. Data access logs record reads of data and are often off,
+because of volume and cost (Section 9.1.3). The identity log belongs to a separate service and must
+be collected as well. Threat detection services add the provider's own signals, and a findings hub
+gathers results from several services. The table helps the team check that each layer is collected
+in every provider it uses. Section 9.1.5 deals with differences in depth between providers.
+
 **Why it is needed.** Providers see signals such as internal network telemetry and global abuse patterns that
 customers cannot see.
 

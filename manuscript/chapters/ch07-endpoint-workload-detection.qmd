@@ -329,6 +329,44 @@ outside the approved list and shadow copy deletion. Baselines of normal parent a
 each device class were computed weekly from the data lake. Precursor detections on servers were configured for
 automatic isolation, with an exception list for backup servers whose own maintenance deletes snapshots.
 
+### 7.2.7 Paste-and-Run Lures
+
+**Definition.** A paste-and-run lure, often called ClickFix, persuades a user to copy a command from a
+web page and run it in the Run dialog, a terminal or PowerShell.
+
+**Purpose.** Detecting these lures on the endpoint closes a gap that mail filters and download
+controls leave open, because the user runs the command personally.
+
+**What it includes.** Fake error messages, CAPTCHA checks and "verify you are human" pages that copy a
+command to the clipboard; variants that use the file explorer's address bar or the macOS Terminal;
+the payloads that follow, mostly password stealers and remote-access tools; and the endpoint
+signals that reveal the step.
+
+**Why it is needed.** Microsoft reported in August 2025 that ClickFix had become one of the most common
+ways of first access, reaching users through phishing, advertising and compromised websites. Because
+the user starts the command, controls that look for malicious files or links see nothing unusual.
+
+The endpoint sees the step clearly. On Windows, commands typed in the Run dialog are recorded under
+the RunMRU registry key; an entry that contains PowerShell, mshta, rundll32, curl or a web address is
+rare in normal work. A PowerShell or mshta process whose parent is the Windows shell (explorer.exe),
+followed by a download and a network connection, is a strong signal. Script block logging records
+what the command did. On macOS, the signals are Terminal commands that download a script, ask for the
+user's password and remove the quarantine flag from a file. Variants change the wording and the
+target program, so detections should focus on the parent process and the download that follows,
+not on the text of the lure.
+
+Prevention reduces the volume: removing the Run dialog for users who do not need it, application
+control for scripts, and warnings for multi-line pastes in the terminal. The lure also belongs in
+awareness training, as the *Security Architecture Handbook* describes in {SEC:13.5}. A page that asks the user to paste a command is never a
+real security check.
+
+**Example.** The reference retailer's detection engineers added a rule for RunMRU entries with
+download tools and for PowerShell started from explorer.exe with a network connection within a
+minute. In the first month it raised nine alerts. Seven were attempted lures from a compromised
+recipe website visited by store staff, and all were blocked by application control on store devices.
+Two came from office laptops, where the stealer was stopped by the EDR and the users' sessions were
+revoked as a precaution.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Trusting the vendor's verdict. The EDR blocks a known malicious file and closes the alert as prevented. Nobody asks
 how the file got there or what else the adversary did. Treat prevented threats on valuable systems as indicators of an
@@ -620,6 +658,47 @@ Kubernetes audit logging at metadata level with full detail for secrets and role
 shells in production containers, execution into pods and privileged pod creation, using the expected process sets
 supplied by the delivery teams.
 
+### 7.4.7 Attacks on the Virtualization Layer
+
+**Definition.** Attacks on the virtualization layer take control of hypervisors and their management
+servers, so that the attacker can copy, switch off or encrypt many virtual machines at once.
+
+**Purpose.** Detection at this layer sees what the agents inside the virtual machines cannot see.
+
+**What it includes.** Sign-ins and changes in the virtualization management server; the remote shell
+service on hypervisors; new administrators and group changes in the directory; virtual disks that are
+detached and attached to other machines; mass power-off commands; changes to the setting that allows
+only installed software to run; and deletion of snapshots and backup jobs.
+
+**Why it is needed.** Ransomware groups have encrypted hypervisors for years, since one command can
+stop hundreds of servers. Management servers and hypervisors cannot run normal EDR agents. An attacker
+who copies the disk of a domain controller, while it is switched off, leaves no trace inside it.
+
+Google's threat intelligence group described the full chain in July 2025. The attackers called the
+help desk to reset a password, then reset a privileged account the same way. They signed in to the
+management server, gained root by rebooting it, and installed a remote access tool. They enabled the
+remote shell on the hypervisors, copied the directory database from a detached disk and deleted the
+backup jobs. They finally encrypted the virtual machines from the hypervisor itself.
+
+Each step leaves a trace outside the guest systems. Directory events show membership changes in
+groups such as "ESX Admins" or the backup administrators, and password resets of privileged accounts.
+The management server logs sign-ins, appliance reboots, virtual machine reconfigurations and the start
+of the remote shell service. The hypervisors log shell commands and authentication, if their audit
+records are forwarded. The help desk ticket that preceded the reset is the earliest signal of all
+(Section 8.1.5).
+
+Detection only works if these logs reach the SIEM from a source that the attacker cannot switch off.
+Prevention belongs with it: lockdown mode, allowing only installed software to run, a separate
+identity for the virtualization and backup administrators, and backups that cannot be deleted from
+the production identity (Section 15.4.2).
+
+**Example.** The reference retailer forwarded the logs of its management servers and 46 hypervisors to
+the SIEM and wrote five detections: shell service started, change to the installed-software setting,
+membership change in virtualization groups, appliance reboot outside a change window, and more than
+ten virtual machines powered off within five minutes. In the first quarter, the only alerts came from
+two planned maintenance windows that had not been recorded; recording became a condition of the change
+process.
+
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Watched for latency, blind to intrusion. Linux servers and clusters have rich performance monitoring, so teams assume
 they are observed. No security telemetry is collected, and a web shell runs for weeks. Add security sensors to
@@ -850,3 +929,6 @@ sensor before release.
 - Kubernetes project. *Auditing*. Kubernetes documentation, current version.
 - Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October 2026.
 - Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011". 14 July 2026.
+- Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
+  Engineering Technique". 21 August 2025.
+- Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
