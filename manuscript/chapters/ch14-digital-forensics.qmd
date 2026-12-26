@@ -104,8 +104,8 @@ collection scripts for common systems; secure evidence storage; and practised pr
 
 | Task | Open source | Commercial |
 | :--- | :--- | :--- |
-| Remote triage collection | Velociraptor, GRR | KAPE (free for some uses), collection features of the EDR |
-| Memory analysis | Volatility 3, MemProcFS | Magnet AXIOM |
+| Remote triage collection | GRR, Velociraptor | KAPE (free for some uses), collection features of the EDR |
+| Memory analysis | MemProcFS, Volatility 3 | Magnet AXIOM |
 | Disk and file system analysis | Autopsy and The Sleuth Kit | EnCase Forensic, Magnet AXIOM, X-Ways Forensics |
 | Timelines | Plaso (log2timeline), Timesketch | Timeline features of commercial suites |
 | Mobile devices | — | Cellebrite, Magnet GrayKey, MSAB XRY |

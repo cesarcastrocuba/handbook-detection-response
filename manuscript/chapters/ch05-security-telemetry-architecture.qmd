@@ -538,7 +538,7 @@ detection capabilities per tier; the skills and team needed; vendor dependence a
 | Role | Cloud provider offerings | Independent vendors | Open source |
 | :--- | :--- | :--- | :--- |
 | SIEM | Google Security Operations, Microsoft Sentinel | CrowdStrike Falcon Next-Gen SIEM, Elastic Security, Splunk Enterprise Security, Sumo Logic | Wazuh |
-| Security data lake | Amazon Security Lake | Cribl Lake, Databricks, Snowflake | OpenSearch, ClickHouse with own pipelines |
+| Security data lake | Amazon Security Lake | Cribl Lake, Databricks, Snowflake | ClickHouse with own pipelines, OpenSearch |
 | Extended detection and response (XDR) | Microsoft Defender XDR | CrowdStrike Falcon, Palo Alto Networks Cortex XDR, SentinelOne Singularity, Trend Vision One | — |
 | Orchestration (SOAR) | Google Security Operations SOAR, Microsoft Sentinel playbooks | Palo Alto Networks Cortex XSOAR, Splunk SOAR, Tines, Torq | Shuffle |
 | Telemetry pipelines | Built into several SIEM platforms | Cribl Stream | Fluent Bit, OpenTelemetry Collector, Vector |
