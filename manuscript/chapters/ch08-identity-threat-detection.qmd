@@ -168,23 +168,6 @@ scheduling portal from personal phones with a password and push approval, pendin
 The detection engineering team identified these accounts as the main target for AiTM phishing and prioritized identity
 detections for them.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Multi-factor authentication as the finish line. The organization deploys multi-factor authentication and treats
-identity attacks as solved. Adversaries switch to AiTM phishing, push fatigue and help desk abuse, and nobody watches
-for them. Know which accounts still use phishable methods, prioritize detection there, and monitor sessions and
-recovery as well as sign-in.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Decide where identity detection effort goes first.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Accounts with phishable methods | Phishing-resistant rollout incomplete | Covers the most likely attacks; gaps elsewhere |
-| Privileged and identity system changes | High-value targets; espionage or ransomware risk | Protects the keys to everything; fewer events |
-| Broad anomaly detection on all sign-ins | Mature identity telemetry and analytics | Wide coverage; risk of noise |
-:::
-
 ### 8.1.6 Fraudulent Remote Workers
 
 **Definition.** A fraudulent remote worker is a person hired under a false or borrowed identity who
@@ -223,6 +206,23 @@ address. In the first year they raised 11 alerts. Ten had innocent explanations,
 virtual private network. One engineer's laptop was operated through a hardware remote-access device
 from a network abroad. Access was revoked the same day, and the review found no data taken outside the
 onboarding repository.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Multi-factor authentication as the finish line. The organization deploys multi-factor authentication and treats
+identity attacks as solved. Adversaries switch to AiTM phishing, push fatigue and help desk abuse, and nobody watches
+for them. Know which accounts still use phishable methods, prioritize detection there, and monitor sessions and
+recovery as well as sign-in.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide where identity detection effort goes first.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Accounts with phishable methods | Phishing-resistant rollout incomplete | Covers the most likely attacks; gaps elsewhere |
+| Privileged and identity system changes | High-value targets; espionage or ransomware risk | Protects the keys to everything; fewer events |
+| Broad anomaly detection on all sign-ins | Mature identity telemetry and analytics | Wide coverage; risk of noise |
+:::
 
 ## 8.2 Directory and Identity Provider Telemetry {#sec-identity-telemetry}
 

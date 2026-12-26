@@ -199,22 +199,6 @@ phishing, voice cloning and faster exploitation as factors that raise the likeli
 than as new classes. As a result, the call-back rule for payment requests was extended to all requests from executives
 that involve money, access or confidential data, whatever the channel.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Training people to spot fakes. The organization responds to deepfakes by training staff to detect unnatural speech or
-video artefacts. The next generation of tools removes those artefacts, and staff become falsely confident. Train staff
-to verify through known channels whatever the request sounds or looks like, and build that verification into processes.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how to defend against deepfake requests.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Mandatory out-of-band verification for high-risk requests | Payments, access changes and sensitive disclosures | Robust; adds minutes to legitimate requests |
-| Technical deepfake detection tools | Supplementary signal for high-exposure staff | Some detection; unreliable and easily outpaced |
-| Awareness training only | Never alone | Low cost; little protection |
-:::
-
 ### 21.1.7 Agentic Offensive Frameworks
 
 **Definition.** An agentic offensive framework is software that connects a language model to many
@@ -274,6 +258,22 @@ egress logs for servers that called public model services. They found three. Two
 approved pilot. The third was a developer's test that had run on a staging server for six weeks with
 a production database password in its configuration. The server was rebuilt, the password changed,
 and egress from server zones to model services now needs an entry in the allow list.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Training people to spot fakes. The organization responds to deepfakes by training staff to detect unnatural speech or
+video artefacts. The next generation of tools removes those artefacts, and staff become falsely confident. Train staff
+to verify through known channels whatever the request sounds or looks like, and build that verification into processes.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to defend against deepfake requests.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Mandatory out-of-band verification for high-risk requests | Payments, access changes and sensitive disclosures | Robust; adds minutes to legitimate requests |
+| Technical deepfake detection tools | Supplementary signal for high-exposure staff | Some detection; unreliable and easily outpaced |
+| Awareness training only | Never alone | Low cost; little protection |
+:::
 
 ## 21.2 Monitoring AI Applications and Agents {#sec-monitoring-ai}
 
@@ -585,22 +585,6 @@ product owner and the machine learning platform team. Each AI feature has a docu
 switches that the incident commander may use, and the AI Act classification of every AI system is recorded in the
 notification map.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-No off switch. An AI feature starts showing harmful content, and the only way to stop it is an emergency release that
-takes hours. Harm continues in the meantime. Design kill switches and source switches into every AI feature and give the
-incident commander the right to use them.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose who leads response to AI incidents.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Security incident commander with AI product owner | Default for AI incidents with security or data impact | Consistent response; needs AI knowledge on call |
-| AI product team leads, security supports | Harmful outputs without security impact | Product expertise; security aspects may be missed |
-| Separate AI incident process | Large AI portfolios with dedicated AI safety teams | Specialized; coordination overhead with security |
-:::
-
 ### 21.3.7 Published Incidents with Skills, Prompts and Tools
 
 **Definition.** These are incidents, reported by the affected maker or by researchers who examined
@@ -650,6 +634,22 @@ pipelines. Two workflows let an AI reviewer read issue and pull request text whi
 with write rights. Both were changed to read-only, and release jobs no longer share a cache with any
 other workflow. The endpoint inventory found 140 installed skills on developer laptops; 23 came from
 public marketplaces without review and were removed until reviewed. No malicious skill was found.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+No off switch. An AI feature starts showing harmful content, and the only way to stop it is an emergency release that
+takes hours. Harm continues in the meantime. Design kill switches and source switches into every AI feature and give the
+incident commander the right to use them.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose who leads response to AI incidents.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Security incident commander with AI product owner | Default for AI incidents with security or data impact | Consistent response; needs AI knowledge on call |
+| AI product team leads, security supports | Harmful outputs without security impact | Product expertise; security aspects may be missed |
+| Separate AI incident process | Large AI portfolios with dedicated AI safety teams | Specialized; coordination overhead with security |
+:::
 
 ## 21.4 AI in the SOC {#sec-ai-in-soc}
 

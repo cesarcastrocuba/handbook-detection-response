@@ -329,22 +329,6 @@ outside the approved list and shadow copy deletion. Baselines of normal parent a
 each device class were computed weekly from the data lake. Precursor detections on servers were configured for
 automatic isolation, with an exception list for backup servers whose own maintenance deletes snapshots.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Trusting the vendor's verdict. The EDR blocks a known malicious file and closes the alert as prevented. Nobody asks
-how the file got there or what else the adversary did. Treat prevented threats on valuable systems as indicators of an
-intrusion to investigate, and write behavioural detections for what comes before and after.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Decide when endpoint detections trigger automatic containment.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Never automatic | Low confidence in detections; fragile systems | No disruption from false positives; slower containment |
-| Automatic for high-confidence precursors | Validated, precise detections; pre-authorized actions | Containment in seconds; occasional disruption |
-| Automatic for broad categories | Very high threat tempo; resilient systems | Fastest; higher risk of business disruption |
-:::
-
 ### 7.2.7 Paste-and-Run Lures
 
 **Definition.** A paste-and-run lure, often called ClickFix, persuades a user to copy a command from a
@@ -382,6 +366,22 @@ minute. In the first month it raised nine alerts. Seven were attempted lures fro
 recipe website visited by store staff, and all were blocked by application control on store devices.
 Two came from office laptops, where the stealer was stopped by the EDR and the users' sessions were
 revoked as a precaution.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Trusting the vendor's verdict. The EDR blocks a known malicious file and closes the alert as prevented. Nobody asks
+how the file got there or what else the adversary did. Treat prevented threats on valuable systems as indicators of an
+intrusion to investigate, and write behavioural detections for what comes before and after.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Decide when endpoint detections trigger automatic containment.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Never automatic | Low confidence in detections; fragile systems | No disruption from false positives; slower containment |
+| Automatic for high-confidence precursors | Validated, precise detections; pre-authorized actions | Containment in seconds; occasional disruption |
+| Automatic for broad categories | Very high threat tempo; resilient systems | Fastest; higher risk of business disruption |
+:::
 
 ## 7.3 Store and Point-of-Sale Endpoints {#sec-store-pos-endpoints}
 
@@ -658,22 +658,6 @@ Kubernetes audit logging at metadata level with full detail for secrets and role
 shells in production containers, execution into pods and privileged pod creation, using the expected process sets
 supplied by the delivery teams.
 
-::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-Watched for latency, blind to intrusion. Linux servers and clusters have rich performance monitoring, so teams assume
-they are observed. No security telemetry is collected, and a web shell runs for weeks. Add security sensors to
-standard images and cluster templates, collect Kubernetes audit logs, and measure coverage by workload hours.
-:::
-
-::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
-Choose how to monitor container workloads.
-
-| Option | Choose when | Consequences |
-| :--- | :--- | :--- |
-| Host-level EDR only | Few clusters; limited container expertise | Some visibility; little container context |
-| Dedicated runtime security sensor | Production clusters running crown jewels | Container-aware detections; another tool to operate |
-| Runtime sensor plus delivery-supplied expectations | Mature delivery practices with SBOM and provenance | Precise detections; depends on delivery data quality |
-:::
-
 ### 7.4.7 Attacks on the Virtualization Layer
 
 **Definition.** Attacks on the virtualization layer take control of hypervisors and their management
@@ -714,6 +698,22 @@ membership change in virtualization groups, appliance reboot outside a change wi
 ten virtual machines powered off within five minutes. In the first quarter, the only alerts came from
 two planned maintenance windows that had not been recorded; recording became a condition of the change
 process.
+
+::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
+Watched for latency, blind to intrusion. Linux servers and clusters have rich performance monitoring, so teams assume
+they are observed. No security telemetry is collected, and a web shell runs for weeks. Add security sensors to
+standard images and cluster templates, collect Kubernetes audit logs, and measure coverage by workload hours.
+:::
+
+::: {.callout-important appearance="simple" icon=false title="Decision & Trade-off"}
+Choose how to monitor container workloads.
+
+| Option | Choose when | Consequences |
+| :--- | :--- | :--- |
+| Host-level EDR only | Few clusters; limited container expertise | Some visibility; little container context |
+| Dedicated runtime security sensor | Production clusters running crown jewels | Container-aware detections; another tool to operate |
+| Runtime sensor plus delivery-supplied expectations | Mature delivery practices with SBOM and provenance | Precise detections; depends on delivery data quality |
+:::
 
 ## 7.5 Extended Detection and Correlation {#sec-xdr-correlation}
 
