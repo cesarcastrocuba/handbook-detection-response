@@ -7,7 +7,7 @@ subject:
 language: en
 target_seconds: 80
 voice: owner-clone
-status: draft
+status: approved
 ---
 
 # Detection and Incident Response Handbook: chapter 22, Measuring Detection and Response
