@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.720
+Network, email and application detection.
+
+00:00:05.000 --> 00:00:08.760
+Almost every intrusion needs to
+talk outward, so name lookups and
+
+00:00:08.760 --> 00:00:12.440
+egress traffic are among the most
+reliable places to detect it.
+
+00:00:12.920 --> 00:00:14.900
+Here is the chapter at a glance.
+
+00:00:15.160 --> 00:00:19.860
+At its center, a review checklist: network
+telemetry where it adds information,
+
+00:00:19.860 --> 00:00:24.040
+such as unmanaged devices and zone
+boundaries, and beaconing detected.
+
+00:00:24.520 --> 00:00:29.220
+In short, use network telemetry where
+it sees what other sources cannot.
+
+00:00:29.520 --> 00:00:33.420
+The key ideas: email is the main
+channel for phishing and payment
+
+00:00:33.420 --> 00:00:38.100
+fraud, and application abuse needs
+security and fraud teams together.
+
+00:00:38.360 --> 00:00:40.120
+Six sections cover it.
+
+00:00:40.603 --> 00:00:42.623
+A question from the
+chapter review: how should
+
+00:00:42.623 --> 00:00:45.483
+security and fraud teams
+divide application abuse?
+
+00:00:45.703 --> 00:00:46.423
+Think about it.
+
+00:00:46.423 --> 00:00:48.643
+Separate teams miss
+attacks that span both.
+
+00:00:48.643 --> 00:00:51.823
+Shared data with separate cases
+helps with moderate overlap.
+
+00:00:51.983 --> 00:00:56.203
+With frequent account takeover, use
+shared cases and joint playbooks.
+
+00:00:56.443 --> 00:01:00.003
+The chapter review has more
+questions, answered in Appendix I.
+
+00:01:00.523 --> 00:01:04.603
+To see it applied, the worked example
+detects credential stuffing by
+
+00:01:04.603 --> 00:01:10.083
+joining sign in failures with bot
+scores, and responds in a targeted way.
+
+00:01:10.323 --> 00:01:13.703
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:13.703 --> 00:01:16.803
+mind map and guided tour,
+then Study this book.
+
+00:01:17.556 --> 00:01:20.636
+The full chapter, with its
+tables and its sources,
+
+00:01:20.636 --> 00:01:23.816
+is in the Detection and
+Incident Response Handbook.

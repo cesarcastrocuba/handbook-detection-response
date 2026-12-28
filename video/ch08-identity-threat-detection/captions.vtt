@@ -1,0 +1,85 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.800
+Identity threat detection and response.
+
+00:00:04.360 --> 00:00:07.000
+Identity attacks range
+from guessing passwords to
+
+00:00:07.000 --> 00:00:10.400
+stealing session tokens and
+manipulating federation trust.
+
+00:00:11.030 --> 00:00:13.030
+Here is the chapter at a glance.
+
+00:00:13.090 --> 00:00:17.610
+At its center, identity response
+actions, what each one stops and its
+
+00:00:17.610 --> 00:00:21.910
+side effects, from revoking sessions
+and tokens to resetting credentials.
+
+00:00:22.350 --> 00:00:27.830
+In short, identity systems produce some of
+the most valuable telemetry per gigabyte.
+
+00:00:28.210 --> 00:00:31.670
+The key ideas: as phishing
+resistant sign in spreads,
+
+00:00:31.770 --> 00:00:35.690
+adversaries steal what it produces:
+session cookies and tokens.
+
+00:00:36.050 --> 00:00:37.790
+Six sections cover it.
+
+00:00:38.263 --> 00:00:42.823
+A question from the chapter review: how
+can you limit the value of stolen tokens?
+
+00:00:42.863 --> 00:00:43.563
+Think about it.
+
+00:00:43.563 --> 00:00:46.303
+Short token lifetimes, at
+the cost of more sign ins.
+
+00:00:46.303 --> 00:00:50.083
+Requiring compliant devices, so
+stolen tokens fail elsewhere.
+
+00:00:50.343 --> 00:00:54.323
+Or token binding and continuous
+evaluation, where supported.
+
+00:00:54.383 --> 00:00:57.723
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.293 --> 00:01:02.413
+To see it applied, the worked
+example detects a fake sign in page
+
+00:01:02.413 --> 00:01:06.333
+aimed at store managers, and
+revokes the stolen sessions quickly.
+
+00:01:06.673 --> 00:01:09.393
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.393 --> 00:01:12.353
+mind map and guided tour,
+then Study this book.
+
+00:01:13.093 --> 00:01:16.173
+The full chapter, with its
+tables and its sources,
+
+00:01:16.173 --> 00:01:19.353
+is in the Detection and
+Incident Response Handbook.

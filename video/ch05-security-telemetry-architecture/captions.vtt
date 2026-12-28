@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.280
+Security telemetry architecture.
+
+00:00:03.740 --> 00:00:06.520
+The first question is which
+data is needed, answered
+
+00:00:06.520 --> 00:00:09.200
+from the threat profile
+and the crown jewels.
+
+00:00:10.100 --> 00:00:12.320
+Here is the chapter at a glance.
+
+00:00:12.540 --> 00:00:15.740
+At its center, the worked
+example: halving the cost
+
+00:00:15.740 --> 00:00:18.700
+of ingesting logs without
+losing detection coverage.
+
+00:00:18.880 --> 00:00:22.180
+In short, treat telemetry as
+a product with requirements.
+
+00:00:22.600 --> 00:00:27.840
+The key ideas: normalizing to a schema
+makes detections work across sources,
+
+00:00:27.900 --> 00:00:31.860
+and a pipeline that reduces and routes
+data is one of the best investments.
+
+00:00:32.040 --> 00:00:33.540
+Six sections cover it.
+
+00:00:34.024 --> 00:00:37.484
+A question from the chapter review:
+where should normalization happen?
+
+00:00:37.684 --> 00:00:38.524
+Think about it.
+
+00:00:38.524 --> 00:00:40.564
+At ingest for valuable
+sources used by real
+
+00:00:40.564 --> 00:00:43.084
+time detections, with parsers to maintain.
+
+00:00:43.424 --> 00:00:47.864
+At query time for large, rarely
+used volumes in cheap storage.
+
+00:00:47.864 --> 00:00:49.584
+Many mix both by tier.
+
+00:00:49.744 --> 00:00:53.584
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.073 --> 00:00:57.773
+To see it applied, the worked
+example maps every detection to the
+
+00:00:57.773 --> 00:01:02.193
+fields it uses, then aggregates,
+routes and tiers the rest of the data.
+
+00:01:02.493 --> 00:01:05.233
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:05.233 --> 00:01:08.173
+mind map and guided tour,
+then Study this book.
+
+00:01:08.904 --> 00:01:11.984
+The full chapter, with its
+tables and its sources,
+
+00:01:11.984 --> 00:01:15.164
+is in the Detection and
+Incident Response Handbook.

@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.960
+Containment, eradication and recovery.
+
+00:00:04.320 --> 00:00:07.200
+Containment limits damage while
+a lasting fix is prepared,
+
+00:00:07.200 --> 00:00:10.120
+from disabling one account
+to disconnecting every site.
+
+00:00:10.720 --> 00:00:12.760
+Here is the chapter at a glance.
+
+00:00:13.000 --> 00:00:16.540
+At its center, the key takeaway
+in five parts, from choosing
+
+00:00:16.540 --> 00:00:21.240
+containment to eradication, identity
+recovery and restoring services.
+
+00:00:21.680 --> 00:00:24.080
+In short, weigh the harm
+of waiting against the
+
+00:00:24.080 --> 00:00:26.840
+cost of acting and of
+alerting the adversary.
+
+00:00:27.080 --> 00:00:30.500
+The key ideas: incomplete
+eradication is the main reason
+
+00:00:30.500 --> 00:00:34.460
+adversaries return, and identity
+systems are recovered first.
+
+00:00:34.640 --> 00:00:36.360
+Six sections cover it.
+
+00:00:36.843 --> 00:00:39.763
+A question from the chapter
+review: when must compromised
+
+00:00:39.763 --> 00:00:43.503
+systems be rebuilt, and when
+can they be cleaned in place?
+
+00:00:43.923 --> 00:00:44.863
+Think about it.
+
+00:00:44.863 --> 00:00:48.203
+Rebuild from trusted sources
+when the adversary had privilege.
+
+00:00:48.203 --> 00:00:50.643
+Clean in place only for
+commodity malware without
+
+00:00:50.643 --> 00:00:54.763
+escalation, confirmed removed,
+accepting some residual doubt.
+
+00:00:54.863 --> 00:00:58.283
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.837 --> 00:01:02.717
+To see it applied, the worked example
+restores click and collect from the
+
+00:01:02.717 --> 00:01:07.377
+recovery vault into a clean room,
+while stores serve collections by hand.
+
+00:01:07.537 --> 00:01:10.277
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:10.277 --> 00:01:13.217
+mind map and guided tour,
+then Study this book.
+
+00:01:13.957 --> 00:01:17.037
+The full chapter, with its
+tables and its sources,
+
+00:01:17.037 --> 00:01:20.217
+is in the Detection and
+Incident Response Handbook.

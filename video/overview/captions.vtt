@@ -1,0 +1,126 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:04.160
+Most organizations do
+not lack security alerts.
+
+00:00:04.240 --> 00:00:08.100
+They lack a detection and response system
+in which alerts mean something, and
+
+00:00:08.100 --> 00:00:12.600
+simple questions go unanswered: would we
+notice an adversary on our payment path?
+
+00:00:13.340 --> 00:00:16.460
+The Detection and Incident Response
+Handbook shows how to prepare
+
+00:00:16.460 --> 00:00:20.880
+an organization, see an adversary,
+and end an incident, then
+
+00:00:20.880 --> 00:00:24.880
+learn, exercise and measure, so
+that the next incident is smaller.
+
+00:00:25.650 --> 00:00:28.210
+It is the third book
+of a security trilogy.
+
+00:00:28.470 --> 00:00:31.090
+The first decides which
+controls are needed, and the
+
+00:00:31.090 --> 00:00:34.490
+second builds and ships
+software that implements them.
+
+00:00:34.670 --> 00:00:36.950
+This one detects what the
+controls did not prevent,
+
+00:00:36.950 --> 00:00:39.910
+and responds when they
+fail, in minutes to weeks.
+
+00:00:40.450 --> 00:00:41.210
+Five parts.
+
+00:00:41.210 --> 00:00:44.810
+Foundations and readiness: the
+function, its threats, its plans.
+
+00:00:44.810 --> 00:00:47.770
+Telemetry and detection engineering,
+across the whole estate.
+
+00:00:47.770 --> 00:00:50.550
+Responding to incidents,
+from triage to crisis.
+
+00:00:50.550 --> 00:00:53.570
+Regulation, learning and exercises.
+
+00:00:53.570 --> 00:00:58.530
+Then artificial intelligence, and how
+the capability is measured and evolves.
+
+00:00:59.350 --> 00:01:02.970
+Every chapter has the same
+anatomy: a decision table with its
+
+00:01:02.970 --> 00:01:07.310
+tradeoffs, a worked example with
+its costs and a failure scenario, a
+
+00:01:07.310 --> 00:01:11.130
+review checklist, and review questions,
+each answered in an appendix.
+
+00:01:11.800 --> 00:01:13.980
+Examples share one retailer.
+
+00:01:14.220 --> 00:01:18.360
+At the start, nine analysts work
+business hours, most alerts are
+
+00:01:18.360 --> 00:01:22.520
+false positives, and containing a
+serious incident takes four days.
+
+00:01:22.700 --> 00:01:25.180
+Over the book, the
+function becomes a hybrid
+
+00:01:25.180 --> 00:01:28.400
+model, with a managed
+provider covering nights.
+
+00:01:29.312 --> 00:01:33.252
+It is written for security
+operations leads, incident responders
+
+00:01:33.252 --> 00:01:36.932
+and commanders, detection
+engineers and threat hunters.
+
+00:01:37.532 --> 00:01:41.952
+Security leaders use it to staff
+and measure the function, and legal,
+
+00:01:41.952 --> 00:01:45.972
+privacy and communications teams
+to play their part in a crisis.
+
+00:01:46.874 --> 00:01:50.494
+The handbook is free to read
+online, with two siblings: the
+
+00:01:50.494 --> 00:01:54.594
+Security Architecture and the
+Secure Software Delivery Handbooks.
+
+00:01:54.774 --> 00:01:58.434
+This voice was generated with
+artificial intelligence from my own.
