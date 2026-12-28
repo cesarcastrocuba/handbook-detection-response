@@ -1,0 +1,92 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:02.680
+Cyber threat intelligence.
+
+00:00:02.680 --> 00:00:06.080
+Intelligence is a service
+to decision makers; without
+
+00:00:06.080 --> 00:00:09.660
+requirements, it collects and
+reports whatever is available.
+
+00:00:10.500 --> 00:00:12.620
+Here is the chapter at a glance.
+
+00:00:12.740 --> 00:00:15.560
+At its center, the parts of
+the chapter: intelligence
+
+00:00:15.560 --> 00:00:19.340
+requirements, sources and sharing,
+a threat profile for retail,
+
+00:00:19.340 --> 00:00:22.780
+from intelligence to detections,
+and measuring its value.
+
+00:00:22.960 --> 00:00:26.860
+In short, a short list of
+questions decides what to collect.
+
+00:00:27.100 --> 00:00:30.780
+The key ideas: each source has
+strengths and weaknesses, and a
+
+00:00:30.780 --> 00:00:34.020
+living threat profile connects
+intelligence to the organization.
+
+00:00:34.882 --> 00:00:36.762
+A question from the
+chapter review: when is
+
+00:00:36.762 --> 00:00:39.002
+automatic blocking of
+indicators acceptable?
+
+00:00:39.442 --> 00:00:40.182
+Think about it.
+
+00:00:40.182 --> 00:00:42.342
+For trusted, high confidence sources, with
+
+00:00:42.342 --> 00:00:44.922
+indicators that carry an
+expiry and a confidence.
+
+00:00:45.102 --> 00:00:47.222
+It prevents fast but may block shared
+
+00:00:47.222 --> 00:00:50.622
+infrastructure, so moderate
+confidence gets a review.
+
+00:00:50.862 --> 00:00:54.442
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.922 --> 00:00:59.062
+To see it applied, the worked example
+maps a payment malware report to
+
+00:00:59.062 --> 00:01:03.542
+the store ransomware scenario within
+four hours, finding seven techniques.
+
+00:01:03.622 --> 00:01:06.322
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:06.322 --> 00:01:09.302
+mind map and guided tour,
+then Study this book.
+
+00:01:10.053 --> 00:01:13.133
+The full chapter, with its
+tables and its sources,
+
+00:01:13.133 --> 00:01:16.313
+is in the Detection and
+Incident Response Handbook.

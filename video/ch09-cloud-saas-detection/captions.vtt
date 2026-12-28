@@ -1,0 +1,88 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.460
+Cloud and software service detection.
+
+00:00:04.020 --> 00:00:07.180
+Control plane audit logs record
+actions taken through the provider's
+
+00:00:07.180 --> 00:00:10.500
+management interface, and they
+are the basis of cloud detection.
+
+00:00:11.200 --> 00:00:13.160
+Here is the chapter at a glance.
+
+00:00:13.440 --> 00:00:17.800
+At its center, the parts of the chapter:
+control plane telemetry, cloud attack
+
+00:00:17.800 --> 00:00:22.620
+paths, cluster audit and runtime, software
+services, and response permissions.
+
+00:00:23.080 --> 00:00:24.780
+In short, collect management and data
+
+00:00:24.780 --> 00:00:27.380
+access logs from every
+account and platform.
+
+00:00:27.480 --> 00:00:30.400
+The key ideas: cloud attacks
+follow recognizable paths
+
+00:00:30.400 --> 00:00:33.600
+from credentials to discovery,
+escalation and persistence.
+
+00:00:34.583 --> 00:00:36.343
+A question from the chapter review: how
+
+00:00:36.343 --> 00:00:38.923
+widely should data access
+logging be enabled?
+
+00:00:38.983 --> 00:00:39.763
+Think about it.
+
+00:00:39.763 --> 00:00:41.943
+By data classification,
+where a current inventory
+
+00:00:41.943 --> 00:00:44.803
+exists, so evidence is
+there where it matters.
+
+00:00:45.283 --> 00:00:49.283
+Default logging alone leaves you unable
+to assess data access in an incident.
+
+00:00:49.283 --> 00:00:53.723
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:54.252 --> 00:00:58.472
+To see it applied, the worked example
+follows a cloud access key leaked
+
+00:00:58.472 --> 00:01:02.232
+in a public repository, from the
+platform's alert to the response.
+
+00:01:02.552 --> 00:01:05.292
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:05.292 --> 00:01:08.272
+mind map and guided tour,
+then Study this book.
+
+00:01:09.003 --> 00:01:12.083
+The full chapter, with its
+tables and its sources,
+
+00:01:12.083 --> 00:01:15.263
+is in the Detection and
+Incident Response Handbook.

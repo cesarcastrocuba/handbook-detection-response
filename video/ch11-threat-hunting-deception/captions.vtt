@@ -1,0 +1,89 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:02.900
+Threat hunting and deception.
+
+00:00:03.000 --> 00:00:06.040
+Hunting without a hypothesis
+is browsing; a hypothesis
+
+00:00:06.040 --> 00:00:09.160
+makes the result useful whether
+or not something is found.
+
+00:00:09.890 --> 00:00:11.950
+Here is the chapter at a glance.
+
+00:00:12.090 --> 00:00:17.010
+At its center, the key takeaway in three
+parts: hypotheses from intelligence,
+
+00:00:17.070 --> 00:00:21.830
+long history and fast tools, and
+turning findings into lasting changes.
+
+00:00:22.190 --> 00:00:25.570
+In short, hunt with purpose,
+and record every hunt.
+
+00:00:25.750 --> 00:00:29.570
+The key ideas: hunting is limited
+by recorded data, and its lasting
+
+00:00:29.570 --> 00:00:33.670
+value is what it leaves: detections,
+telemetry fixes and hardening.
+
+00:00:33.670 --> 00:00:35.430
+Six sections cover it.
+
+00:00:36.783 --> 00:00:38.823
+A question from the
+chapter review: what should
+
+00:00:38.823 --> 00:00:41.923
+happen to a noisy hunt query
+that finds real signals?
+
+00:00:42.203 --> 00:00:42.863
+Think about it.
+
+00:00:42.863 --> 00:00:45.763
+It becomes a detection if
+tuning makes it precise enough.
+
+00:00:46.063 --> 00:00:50.503
+If it is weak alone but useful
+combined, it feeds risk based alerting.
+
+00:00:50.503 --> 00:00:53.323
+If still too noisy, it
+stays a scheduled hunt.
+
+00:00:53.463 --> 00:00:56.883
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:57.432 --> 00:01:00.872
+To see it applied, the worked
+example deploys sensors to the
+
+00:01:00.872 --> 00:01:04.332
+acquired chain within two weeks,
+then hunts for persistence.
+
+00:01:04.592 --> 00:01:07.292
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:07.292 --> 00:01:10.252
+mind map and guided tour,
+then Study this book.
+
+00:01:11.003 --> 00:01:14.083
+The full chapter, with its
+tables and its sources,
+
+00:01:14.083 --> 00:01:17.263
+is in the Detection and
+Incident Response Handbook.

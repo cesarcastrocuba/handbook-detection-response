@@ -1,0 +1,727 @@
+{
+  "schema": "mediaforge.media-lock/1",
+  "videos": [
+    {
+      "id": "en/ch01-detection-and-response-foundations",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch01-detection-and-response-foundations.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 1, Detection and Response Foundations",
+      "seconds": 80.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch01-detection-and-response-foundations.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch01-detection-and-response-foundations.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch01-detection-and-response-foundations.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch01-detection-and-response-foundations.mp3"
+      },
+      "sha256": {
+        "mp4": "f36b2e8ce2f476fb4b1d711b97191d641b6bda8a2abb4b60b26afeb09e4d83e9",
+        "poster": "95bd9a81fcb6c744aa32a069f93f3d382f3dc8f95969966d7b8454e5b476044c",
+        "vtt": "8e763a76fff97526edf5e5ebdad8d1f7b2b638bc9562328e37a763d03ab1b790",
+        "mp3": "8d1f7cd7b7ea29e27f2db2c047292b3e73d21343d12df41a77de3dc79eadbeaf"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7688470,
+        "poster": 109896,
+        "vtt": 2131,
+        "mp3": 936574
+      },
+      "published": "2026-12-28T12:23:51+00:00"
+    },
+    {
+      "id": "en/ch02-security-operations-operating-model",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch02-security-operations-operating-model.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 2, The Security Operations Operating Model",
+      "seconds": 81.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch02-security-operations-operating-model.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch02-security-operations-operating-model.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch02-security-operations-operating-model.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch02-security-operations-operating-model.mp3"
+      },
+      "sha256": {
+        "mp4": "7a8acd4cf0d8049679db2feb8d8a769009f49554a92bd08b4385282a61c40f2b",
+        "poster": "1d7330bb3da6a043af65d8359689a18efd28bd22482873aeffd30370e4eb9a84",
+        "vtt": "0e47bca602cb65fe256be1e4f0bf49945692f5341122615080749b9b6f6aa486",
+        "mp3": "eb740dee7955eedbea9a92ec398b163c8d5a0514e843770d423d96606b66e58c"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7922083,
+        "poster": 120548,
+        "vtt": 2135,
+        "mp3": 943788
+      },
+      "published": "2026-12-28T12:23:58+00:00"
+    },
+    {
+      "id": "en/ch03-cyber-threat-intelligence",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch03-cyber-threat-intelligence.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 3, Cyber Threat Intelligence",
+      "seconds": 77.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch03-cyber-threat-intelligence.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch03-cyber-threat-intelligence.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch03-cyber-threat-intelligence.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch03-cyber-threat-intelligence.mp3"
+      },
+      "sha256": {
+        "mp4": "9307f2539dc8285c1e4afa2f3a68bfc350a8cd49f99e0093f72c212794bd2b59",
+        "poster": "30a3190660cb10350a934303aa8957516472c59c37f551bb4ad419091240e073",
+        "vtt": "ab5e1092b3abafbe0cf3a6ace0cc8ec34f922e31b94d9d669ebf3b7b18a2a126",
+        "mp3": "fe35d8de69e958940fa6607cb41f68d821e59f831e08283a0b2f45d0c8e335ab"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7719776,
+        "poster": 109671,
+        "vtt": 2086,
+        "mp3": 900202
+      },
+      "published": "2026-12-28T12:24:05+00:00"
+    },
+    {
+      "id": "en/ch04-incident-response-readiness",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch04-incident-response-readiness.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 4, Incident Response Readiness",
+      "seconds": 79.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch04-incident-response-readiness.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch04-incident-response-readiness.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch04-incident-response-readiness.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch04-incident-response-readiness.mp3"
+      },
+      "sha256": {
+        "mp4": "2ce255b2a00871f321f2f7aba7807b3532cf6447710fa2276b27f9435c10f4e0",
+        "poster": "2f48b3c4c68b357504ab4cdc90edf2b882fd399eddbbdea8e64cb6dfd2ffadac",
+        "vtt": "7159ae318195e00eb055581bd10e301b940b8e4a4634492192c60bb0dd06c23e",
+        "mp3": "7f86b2f91cd898bf16c7b88f88dd410b713d6afe88fe0128f006017cb65a0dd1"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7280837,
+        "poster": 108549,
+        "vtt": 2041,
+        "mp3": 924028
+      },
+      "published": "2026-12-28T12:24:12+00:00"
+    },
+    {
+      "id": "en/ch05-security-telemetry-architecture",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch05-security-telemetry-architecture.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 5, Security Telemetry Architecture",
+      "seconds": 76.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch05-security-telemetry-architecture.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch05-security-telemetry-architecture.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch05-security-telemetry-architecture.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch05-security-telemetry-architecture.mp3"
+      },
+      "sha256": {
+        "mp4": "0b2ce02e5df343bc4a8f2702f51f13a0bf33a95f632fbb38a70d00b1aafea8e2",
+        "poster": "bfbe111da1367f86b0f2523902de4451f0581688c2564cd81bffeedeb091efda",
+        "vtt": "a8012eb008af1c186bbcd630b46c698120e8bd65090e3d1cee90b497d99e17ad",
+        "mp3": "65b635c0979cb8a182687c93dd4a645ecd05b4e49f978561a48e772d61a8b8f3"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7739207,
+        "poster": 108715,
+        "vtt": 1976,
+        "mp3": 886416
+      },
+      "published": "2026-12-28T12:24:21+00:00"
+    },
+    {
+      "id": "en/ch06-detection-engineering",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch06-detection-engineering.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 6, Detection Engineering",
+      "seconds": 82.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch06-detection-engineering.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch06-detection-engineering.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch06-detection-engineering.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch06-detection-engineering.mp3"
+      },
+      "sha256": {
+        "mp4": "4bab32bbfff3dc4e3f75610df2bb45e079cd1f0f0db4fa9ad6524c15d083fb27",
+        "poster": "2bde0a337f25c96c7614ce5a60907ec17919be9319c79d7bf12cd60dc110635e",
+        "vtt": "ae5b03320002f8ef1b418275622ff06749c3f89a627a0f0b896ff5bb4737e754",
+        "mp3": "862a3b43d9a74928c8d64becdb856b5c7dd470479b2ee73c420e464629aaff2c"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7068629,
+        "poster": 96565,
+        "vtt": 2053,
+        "mp3": 958503
+      },
+      "published": "2026-12-28T12:24:41+00:00"
+    },
+    {
+      "id": "en/ch07-endpoint-workload-detection",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch07-endpoint-workload-detection.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 7, Endpoint and Workload Detection",
+      "seconds": 81.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch07-endpoint-workload-detection.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch07-endpoint-workload-detection.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch07-endpoint-workload-detection.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch07-endpoint-workload-detection.mp3"
+      },
+      "sha256": {
+        "mp4": "78fb51dc397eaf08b06ba63680a685324539c67e7e8b19c50258113dc8c16ab0",
+        "poster": "adef6d110b8e05d55cb10b62e69557fc81aaac0f3746516314a040dfb6d19d9c",
+        "vtt": "98e04b15431859c5a522c19c0fdcf0dc3639eb0f56f95e035d38054abf54c4a7",
+        "mp3": "40334d5bbb9c1f3d724761aad3169f3b94cf33d92437e7fa9c0f2c9a9cf0bd3c"
+      },
+      "script_commit": "622bb6586085981f90848e92af5c783669f2cafa",
+      "bytes": {
+        "mp4": 7461057,
+        "poster": 110464,
+        "vtt": 2080,
+        "mp3": 946915
+      },
+      "published": "2026-12-28T12:24:47+00:00"
+    },
+    {
+      "id": "en/ch08-identity-threat-detection",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch08-identity-threat-detection.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 8, Identity Threat Detection and Response",
+      "seconds": 80.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch08-identity-threat-detection.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch08-identity-threat-detection.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch08-identity-threat-detection.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch08-identity-threat-detection.mp3"
+      },
+      "sha256": {
+        "mp4": "7a0c5df9406c9ad726fb82fae288049bfdfcce16a26f2e13d24cd73bea95365b",
+        "poster": "a493cb668f4870c87532072a2bd6637b076e6ca707c749b856cf826513a54f0a",
+        "vtt": "49c2c0c3b48a3526d78838f32eaa9208c0a297ec36368fc0defeb662b0b90d60",
+        "mp3": "0bf99c3d2b853d9772b153f61cfe0f6451146b613804d06a6a6a51d75ff3f986"
+      },
+      "script_commit": "622bb6586085981f90848e92af5c783669f2cafa",
+      "bytes": {
+        "mp4": 7940834,
+        "poster": 120760,
+        "vtt": 1999,
+        "mp3": 936891
+      },
+      "published": "2026-12-28T12:24:53+00:00"
+    },
+    {
+      "id": "en/ch09-cloud-saas-detection",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch09-cloud-saas-detection.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 9, Cloud and SaaS Detection",
+      "seconds": 76.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch09-cloud-saas-detection.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch09-cloud-saas-detection.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch09-cloud-saas-detection.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch09-cloud-saas-detection.mp3"
+      },
+      "sha256": {
+        "mp4": "fe94df98f27f2e04bdf5116b9de808f827783ba9717d9c34d3796884721b8915",
+        "poster": "a75152895f20abd0ae2812bb5c3eefd319b835696a26ee115453a9075c4fc5ff",
+        "vtt": "83a40124c92c3fc5113fefd8866bdd230f3ec3e6fcc3e2a22302f6d2c7d0dd1c",
+        "mp3": "58f1b14b69830f1795b9ec3188531a2b83edbd91669d83ce0910e06eb5286d3e"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7340136,
+        "poster": 101760,
+        "vtt": 2051,
+        "mp3": 887662
+      },
+      "published": "2026-12-28T12:25:00+00:00"
+    },
+    {
+      "id": "en/ch10-network-email-application-detection",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch10-network-email-application-detection.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 10, Network, Email and Application Detection",
+      "seconds": 85.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch10-network-email-application-detection.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch10-network-email-application-detection.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch10-network-email-application-detection.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch10-network-email-application-detection.mp3"
+      },
+      "sha256": {
+        "mp4": "8c1c4541291dffe0eb52dc4ceb7f6c530621c00537efa832ef50ea5d8cff24f3",
+        "poster": "c96869b58d8e934cfb2995f479c0df9a016f4622614070b80208454b48d0b066",
+        "vtt": "a8340dc85343e9e3602ec78a6fcd7ec1a17f5aa087b23d050ef90efcdcddd463",
+        "mp3": "8985e062c267332aa899322e282bb2f5766aa4a8e282c33014f337e9fa27d2ef"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 8397078,
+        "poster": 120805,
+        "vtt": 2096,
+        "mp3": 990497
+      },
+      "published": "2026-12-28T12:25:08+00:00"
+    },
+    {
+      "id": "en/ch11-threat-hunting-deception",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch11-threat-hunting-deception.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 11, Threat Hunting and Deception",
+      "seconds": 78.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch11-threat-hunting-deception.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch11-threat-hunting-deception.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch11-threat-hunting-deception.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch11-threat-hunting-deception.mp3"
+      },
+      "sha256": {
+        "mp4": "872f8c8aa856569e9f8698212fe37aaf411c468df6763eff065793cc05ca4f91",
+        "poster": "40fc46673ac7f08cb77e264b5fc7de2d8315cb1a068f70933a81581c7f794774",
+        "vtt": "253c80106c525050dc423645e4796e8ab73a43aedd7adf4c47963c7b1f38b0ab",
+        "mp3": "d2a3015baabfcacc4ad5420a4ba353e6ff9545f7eb74f5308f55687e1fab228d"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7411129,
+        "poster": 97421,
+        "vtt": 2030,
+        "mp3": 911805
+      },
+      "published": "2026-12-28T12:25:14+00:00"
+    },
+    {
+      "id": "en/ch12-triage-investigation-case-management",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch12-triage-investigation-case-management.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 12, Triage, Investigation and Case Management",
+      "seconds": 77.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch12-triage-investigation-case-management.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch12-triage-investigation-case-management.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch12-triage-investigation-case-management.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch12-triage-investigation-case-management.mp3"
+      },
+      "sha256": {
+        "mp4": "82e35bee3050a4b10eff0507204aa9d74174c41b5e042498b2f2f725b6762d10",
+        "poster": "97ba02000723017752c0a3addad00794ba8a77ffadfa436070d847c7192d7ce7",
+        "vtt": "27ce8de0eb6df8ce0664d65606475b3bbba816157a897577f39d1336df4c8b30",
+        "mp3": "be02aed0f04e9e29dc6f6a6ee30f51228e00a4f2a23a93cf5e2ea366f9f5b072"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 8350183,
+        "poster": 124863,
+        "vtt": 2007,
+        "mp3": 898025
+      },
+      "published": "2026-12-28T12:25:32+00:00"
+    },
+    {
+      "id": "en/ch13-automation-orchestration",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch13-automation-orchestration.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 13, Automation and Orchestration",
+      "seconds": 79.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch13-automation-orchestration.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch13-automation-orchestration.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch13-automation-orchestration.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch13-automation-orchestration.mp3"
+      },
+      "sha256": {
+        "mp4": "94df9643a31fd8ce48622b9d1f1e2b6113a4391b5e6846243fbcf64796d4f40d",
+        "poster": "5cd0944a024edec734aa64ca24a72c1674f07125aff26da7464410a86bd42216",
+        "vtt": "d800188f59eb4af2d0a6e45325c114f5b0306a3f62f138dfaf2d244e9030d2b2",
+        "mp3": "8bf44dc086b067fd80cfe32000790c8d7ee3fa75f73b81d1dd89862d1d832c05"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7529906,
+        "poster": 105176,
+        "vtt": 2022,
+        "mp3": 922149
+      },
+      "published": "2026-12-28T12:25:38+00:00"
+    },
+    {
+      "id": "en/ch14-digital-forensics",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch14-digital-forensics.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 14, Digital Forensics",
+      "seconds": 82.3,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch14-digital-forensics.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch14-digital-forensics.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch14-digital-forensics.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch14-digital-forensics.mp3"
+      },
+      "sha256": {
+        "mp4": "557d0cc840c3145feff4d34aeed6b14f7019452df2b2de2417c265cb3619fc01",
+        "poster": "cd6e2f6a41eb745399b6f9052edd938c25ac0e362708c5ff35e40e465811f202",
+        "vtt": "d17ecdca70d236a14a8b67bb4abfcd3fe7457194bbf389dc3422761816120c9e",
+        "mp3": "381a0568a1798697a8ed9acb94277dd90ad91285181d5ec824672af96562fafc"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7415156,
+        "poster": 98453,
+        "vtt": 2027,
+        "mp3": 956306
+      },
+      "published": "2026-12-28T12:25:45+00:00"
+    },
+    {
+      "id": "en/ch15-containment-eradication-recovery",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch15-containment-eradication-recovery.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 15, Containment, Eradication and Recovery",
+      "seconds": 81.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch15-containment-eradication-recovery.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch15-containment-eradication-recovery.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch15-containment-eradication-recovery.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch15-containment-eradication-recovery.mp3"
+      },
+      "sha256": {
+        "mp4": "17b566b3899bbff27b4415291569dfa678deef4d8cf5ab69968e9bffee160c9a",
+        "poster": "cd109d002f229c99b68c91e983854ff987076cc2c52535454f722a26c4bb1074",
+        "vtt": "58bf3c368bb989604c6591b7fc93b2cbd481664c61d821a0f2e554e08178a8ff",
+        "mp3": "8de882edd3ef313fca6903314a5b8696ed1a2d51c5ac40b8bca1de31ae38562d"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 8055432,
+        "poster": 122883,
+        "vtt": 2121,
+        "mp3": 947236
+      },
+      "published": "2026-12-28T12:25:53+00:00"
+    },
+    {
+      "id": "en/ch16-incident-playbooks",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch16-incident-playbooks.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 16, Incident Playbooks",
+      "seconds": 80.4,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch16-incident-playbooks.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch16-incident-playbooks.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch16-incident-playbooks.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch16-incident-playbooks.mp3"
+      },
+      "sha256": {
+        "mp4": "1493a2ac7db6905dfe2060278f1bcbd16400874b63eadfecb5c19ef9cca428c2",
+        "poster": "8cc0e59f40a48839b4eedf4bdfed72ca64f3a707e7d8a39d727d410f0e3bcdf0",
+        "vtt": "49d392250be57369fded2e3e11b97a35c158563dee2fa49803398a6b40ca0b23",
+        "mp3": "c94d09cdcf8155525cd23bf9d6074b3e7f3d1d6ba06124fd9af73f3f70a46a73"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7534118,
+        "poster": 97940,
+        "vtt": 1987,
+        "mp3": 933737
+      },
+      "published": "2026-12-28T12:25:59+00:00"
+    },
+    {
+      "id": "en/ch17-crisis-management-communication",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch17-crisis-management-communication.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 17, Crisis Management and Communication",
+      "seconds": 79.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch17-crisis-management-communication.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch17-crisis-management-communication.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch17-crisis-management-communication.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch17-crisis-management-communication.mp3"
+      },
+      "sha256": {
+        "mp4": "38f85d38bc4a4c5aa5f3ccd49d17049327b5d7935c4e8ddda73d696b0667c212",
+        "poster": "cfb5e7b12dfc2f23c81ee71f27f875e2d1f9326079dbc2edff69cbc58ae663b5",
+        "vtt": "65f387bd0ecbd8fc7a3942018e60105de9b641815b7f74de64f0340d771eef8f",
+        "mp3": "89c54fed3e54ee861d4d4871ce77fd1352ae6059ac40141e7866058c0bac383b"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 6639832,
+        "poster": 116505,
+        "vtt": 1965,
+        "mp3": 923723
+      },
+      "published": "2026-12-28T12:26:07+00:00"
+    },
+    {
+      "id": "en/ch18-regulatory-notification",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch18-regulatory-notification.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 18, Regulatory Notification and Reporting",
+      "seconds": 80.6,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch18-regulatory-notification.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch18-regulatory-notification.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch18-regulatory-notification.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch18-regulatory-notification.mp3"
+      },
+      "sha256": {
+        "mp4": "b84ef8836c846f1d237e1fbde243bc785d9fe0170e73ea9c86913d2f10fba0c9",
+        "poster": "d37604e348a3143966e3343d1536faf0a27553eba3fc1868248b29059e4d96ed",
+        "vtt": "a2d1affcf0d22e65a6e8f8c3c5fc7325a8245bc93450f5462cca132d0f8afbf1",
+        "mp3": "93ec4b378b9ffdbef82544d3a59ae820a8eeee044faada8a0194b56dfa0e8690"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 8149144,
+        "poster": 116438,
+        "vtt": 1966,
+        "mp3": 935637
+      },
+      "published": "2026-12-28T12:26:21+00:00"
+    },
+    {
+      "id": "en/ch19-post-incident-learning",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch19-post-incident-learning.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 19, Post-Incident Learning",
+      "seconds": 77.1,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch19-post-incident-learning.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch19-post-incident-learning.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch19-post-incident-learning.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch19-post-incident-learning.mp3"
+      },
+      "sha256": {
+        "mp4": "7706ad555a6720056410197eaab171586efa6323215c0a514077711e9d3c499f",
+        "poster": "db52bf00e25c736f27087cdaad65d150a31d6447534e3160ec4cb81de73644ee",
+        "vtt": "0007ade7fa900e9706ad2a69d884fb47852adb45526d0afdd4aa680fe1258516",
+        "mp3": "edea6078027bfd103fce78475abb712d16e2ac2d47513ff34e4f4096d40e3a12"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7849296,
+        "poster": 99375,
+        "vtt": 1972,
+        "mp3": 893931
+      },
+      "published": "2026-12-28T12:26:29+00:00"
+    },
+    {
+      "id": "en/ch20-exercises-adversary-emulation",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch20-exercises-adversary-emulation.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 20, Exercises and Adversary Emulation",
+      "seconds": 73.2,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch20-exercises-adversary-emulation.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch20-exercises-adversary-emulation.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch20-exercises-adversary-emulation.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch20-exercises-adversary-emulation.mp3"
+      },
+      "sha256": {
+        "mp4": "25a830486da0324ae0d652f642942c0cd0afb5e593ffa592f51cc427a1b9f4b8",
+        "poster": "d12fafb3036387cd1478c9fee2487c0f20e5dde04db46191b56de9d7d41ae05f",
+        "vtt": "8555496874c4d2a64f4906fc76742f912a845a08a35a0e4b3d48057a5a21780a",
+        "mp3": "0b9cbb2b07c1d7c8b68fe80f393bbc234686f5531354618c429c515d458ab7db"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7770481,
+        "poster": 116117,
+        "vtt": 1861,
+        "mp3": 846921
+      },
+      "published": "2026-12-28T12:26:39+00:00"
+    },
+    {
+      "id": "en/ch21-detection-response-ai",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch21-detection-response-ai.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 21, Detection and Response in the Age of AI",
+      "seconds": 80.5,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch21-detection-response-ai.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch21-detection-response-ai.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch21-detection-response-ai.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch21-detection-response-ai.mp3"
+      },
+      "sha256": {
+        "mp4": "878178977b4225c092835eb4111204d768fa9c3f39ad13588d63834643501b5b",
+        "poster": "0a91e839f5162d1bcbe6b714dc58389cf7f9d5fb8259cc320025c496eff24a50",
+        "vtt": "dd431d3a57e67578c66a12a34bab559ba0851186ba4981f3d415161d48f4c5e5",
+        "mp3": "0e1aa23f4c88baa99d3f8f0abd504a9eb8ed9e8e48da6f1031bf33a747261fc8"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7432017,
+        "poster": 113811,
+        "vtt": 2093,
+        "mp3": 934699
+      },
+      "published": "2026-12-28T12:26:56+00:00"
+    },
+    {
+      "id": "en/ch22-measuring-detection-response",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch22-measuring-detection-response.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 22, Measuring Detection and Response",
+      "seconds": 73.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch22-measuring-detection-response.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch22-measuring-detection-response.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch22-measuring-detection-response.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch22-measuring-detection-response.mp3"
+      },
+      "sha256": {
+        "mp4": "2ea0cc37f923ea156805a4a38baa4d7a4ea49fc22117b6e4521093a909c507d3",
+        "poster": "00cf0edce24652b99ab547ff487695c884dd43e0a103f630f6b7128cfc225a16",
+        "vtt": "46364d9e552ed52db5c2eea93549c28f5f3d7055c592d74d98b46149490b26be",
+        "mp3": "9e756ac8f02e470a9d0a6688d61efc46b2185727af56a15fabc2ea6547a831d9"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 7495338,
+        "poster": 109751,
+        "vtt": 2025,
+        "mp3": 854444
+      },
+      "published": "2026-12-28T12:27:04+00:00"
+    },
+    {
+      "id": "en/ch23-evolving-capability",
+      "subject": {
+        "kind": "chapter",
+        "source": "manuscript/chapters/ch23-evolving-capability.qmd"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: chapter 23, Evolving the Detection and Response Capability",
+      "seconds": 79.7,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch23-evolving-capability.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch23-evolving-capability.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch23-evolving-capability.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-ch23-evolving-capability.mp3"
+      },
+      "sha256": {
+        "mp4": "a5c3a1f31d62fe7b4618ebc1145bf9cb0d32da38f0acbd9fb639dfade79824fc",
+        "poster": "bd1b181f6a414c56aa5b874158b4b605f0fdbcea93a4771e712c0f28463cd768",
+        "vtt": "c7847e2084d92daa36b84cc23080b80ab8561e4cda26113c18d9b9203927791f",
+        "mp3": "7dea2a62b4fdc7074af9fca637e733c7e82022bc5b4b4c79914f1d5031d0619f"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 8719635,
+        "poster": 130371,
+        "vtt": 2063,
+        "mp3": 925302
+      },
+      "published": "2026-12-28T12:27:12+00:00"
+    },
+    {
+      "id": "en/overview",
+      "subject": {
+        "kind": "overview"
+      },
+      "language": "en",
+      "title": "Detection and Incident Response Handbook: overview",
+      "seconds": 119.8,
+      "files": {
+        "mp4": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-overview.mp4",
+        "poster": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-overview.jpg",
+        "vtt": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-overview.vtt",
+        "mp3": "https://github.com/cesarcastrocuba/handbook-detection-response/releases/download/v1.13.0/en-overview.mp3"
+      },
+      "sha256": {
+        "mp4": "78cbb3528cc767ed7a32ab3564ec65e9634d61aa0aba21cf362af30eb58cab58",
+        "poster": "ba2fc11c49920092b5cedbe6eefb794380e758927c1549d6e8f80a23754f0c5e",
+        "vtt": "0de2614171ea610a180c6461a6ad2f9f6fbb12aa173a15316fd884a11f2ff752",
+        "mp3": "8c95f5fe4852e422c16a6ad2e637ed24cee0c2d18d171c63360fc04fdd6b09a6"
+      },
+      "script_commit": "ff242b4f7d4f5cec712d47351b58f1ff709fbfe1",
+      "bytes": {
+        "mp4": 5531548,
+        "poster": 168707,
+        "vtt": 2987,
+        "mp3": 1406741
+      },
+      "published": "2026-12-28T12:23:45+00:00"
+    }
+  ],
+  "links": {
+    "feed": "https://raw.githubusercontent.com/cesarcastrocuba/handbook-detection-response/HEAD/podcast/en.xml"
+  }
+}

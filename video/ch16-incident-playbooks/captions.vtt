@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:02.760
+Incident playbooks.
+
+00:00:03.300 --> 00:00:06.940
+Modern ransomware groups steal data
+before encrypting it and extort
+
+00:00:06.940 --> 00:00:10.980
+victims twice, which makes ransomware
+the most disruptive threat.
+
+00:00:11.540 --> 00:00:13.700
+Here is the chapter at a glance.
+
+00:00:14.020 --> 00:00:18.080
+At its center, the parts of the chapter:
+ransomware and extortion, business
+
+00:00:18.080 --> 00:00:23.300
+email compromise, payment card data,
+insider threat, and supplier incidents.
+
+00:00:23.740 --> 00:00:26.680
+In short, short playbooks
+focused on decisions,
+
+00:00:26.760 --> 00:00:29.600
+for the incidents the
+threat profile makes likely.
+
+00:00:29.840 --> 00:00:34.700
+The key ideas: verifying payment changes
+is the key control against email fraud.
+
+00:00:35.463 --> 00:00:38.103
+A question from the
+chapter review: how should
+
+00:00:38.103 --> 00:00:41.163
+changes to a supplier's
+bank details be verified?
+
+00:00:41.603 --> 00:00:42.803
+Think about it.
+
+00:00:42.803 --> 00:00:46.243
+By a call back to a known number
+for every change, the default
+
+00:00:46.243 --> 00:00:50.703
+for all organizations: it stops
+most fraud for a small delay.
+
+00:00:50.843 --> 00:00:53.183
+Large supplier bases can
+add a verified portal.
+
+00:00:53.183 --> 00:00:57.803
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.325 --> 00:01:02.105
+To see it applied, the worked example
+rolls back a malicious dependency
+
+00:01:02.105 --> 00:01:06.065
+in the storefront, and runs the
+supply chain playbook in parallel.
+
+00:01:06.425 --> 00:01:09.125
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.125 --> 00:01:12.085
+mind map and guided tour,
+then Study this book.
+
+00:01:12.826 --> 00:01:15.906
+The full chapter, with its
+tables and its sources,
+
+00:01:15.906 --> 00:01:19.086
+is in the Detection and
+Incident Response Handbook.

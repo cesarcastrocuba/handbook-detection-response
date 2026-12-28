@@ -1,0 +1,86 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.560
+Triage, investigation and case management.
+
+00:00:03.560 --> 00:00:08.360
+Triage decides whether, how urgently
+and by whom each alert is investigated.
+
+00:00:09.060 --> 00:00:11.040
+Here is the chapter at a glance.
+
+00:00:11.320 --> 00:00:14.520
+At its center, the worked
+example: from one alert at night
+
+00:00:14.520 --> 00:00:17.600
+on a distribution center
+server to a scoped incident.
+
+00:00:17.760 --> 00:00:20.860
+In short, make triage
+consistent, investigate
+
+00:00:20.860 --> 00:00:23.600
+with hypotheses and a shared timeline.
+
+00:00:23.920 --> 00:00:28.640
+The key ideas: investigation explains
+how the adversary got in and whether
+
+00:00:28.640 --> 00:00:32.720
+they are still present, and cases keep
+every decision and piece of evidence.
+
+00:00:32.920 --> 00:00:34.360
+Six sections cover it.
+
+00:00:34.843 --> 00:00:38.683
+A question from the chapter review: how
+should alerts be ordered for triage?
+
+00:00:38.683 --> 00:00:39.523
+Think about it.
+
+00:00:39.523 --> 00:00:41.583
+Arrival order lets critical alerts wait.
+
+00:00:42.003 --> 00:00:44.903
+Static severity ignores how
+important the entity is.
+
+00:00:45.323 --> 00:00:48.163
+Dynamic priority by severity, entity and
+
+00:00:48.163 --> 00:00:50.403
+precision orders best,
+with good enrichment.
+
+00:00:50.403 --> 00:00:55.063
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:55.553 --> 00:00:59.393
+To see it applied, the worked
+example follows a credential alert to
+
+00:00:59.393 --> 00:01:03.193
+a second server minutes later, and
+scopes the incident from there.
+
+00:01:03.413 --> 00:01:06.153
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:06.153 --> 00:01:09.113
+mind map and guided tour,
+then Study this book.
+
+00:01:09.853 --> 00:01:12.933
+The full chapter, with its
+tables and its sources,
+
+00:01:12.933 --> 00:01:16.113
+is in the Detection and
+Incident Response Handbook.

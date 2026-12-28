@@ -1,0 +1,93 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.460
+Detection and response foundations.
+
+00:00:03.680 --> 00:00:06.960
+Prevention is essential, but
+intrusions still happen, so
+
+00:00:06.960 --> 00:00:10.880
+detection, response and recovery
+decide how much damage they cause.
+
+00:00:11.410 --> 00:00:13.650
+Here is the chapter at a glance.
+
+00:00:13.890 --> 00:00:17.470
+At its center, where the next
+investment goes for a major risk:
+
+00:00:17.470 --> 00:00:21.150
+more prevention, better detection,
+or better response and recovery.
+
+00:00:21.570 --> 00:00:25.210
+In short, a capability that
+assumes prevention will fail.
+
+00:00:25.390 --> 00:00:29.150
+The key ideas: the lifecycle starts
+long before an incident and continues
+
+00:00:29.150 --> 00:00:33.930
+after it closes, and priorities rest
+on adversary behavior, not indicators.
+
+00:00:34.290 --> 00:00:36.050
+Six sections cover it.
+
+00:00:36.533 --> 00:00:38.573
+A question from the
+chapter review: how should
+
+00:00:38.573 --> 00:00:41.333
+security and reliability
+incident management relate?
+
+00:00:41.373 --> 00:00:42.033
+Think about it.
+
+00:00:42.033 --> 00:00:44.233
+Fully separate processes
+suit very different teams
+
+00:00:44.233 --> 00:00:47.333
+with strict confidentiality,
+but duplicate effort.
+
+00:00:47.453 --> 00:00:50.193
+A shared process with
+security escalation gives one
+
+00:00:50.193 --> 00:00:53.313
+declaration and one timeline,
+if handovers are clear.
+
+00:00:53.313 --> 00:00:57.653
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:58.143 --> 00:01:02.003
+To see it applied, the worked example
+checks telemetry and detections
+
+00:01:02.003 --> 00:01:06.263
+for nineteen crown jewels against
+the retailer's priority scenarios.
+
+00:01:06.683 --> 00:01:09.123
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:09.123 --> 00:01:12.343
+mind map and guided tour,
+then Study this book.
+
+00:01:13.063 --> 00:01:16.143
+The full chapter, with its
+tables and its sources,
+
+00:01:16.143 --> 00:01:19.323
+is in the Detection and
+Incident Response Handbook.

@@ -1,0 +1,87 @@
+WEBVTT
+
+00:00:01.200 --> 00:00:03.020
+Automation and orchestration.
+
+00:00:03.280 --> 00:00:05.460
+Orchestration connects
+the tools of security
+
+00:00:05.460 --> 00:00:08.560
+operations, so that
+workflows run across them.
+
+00:00:09.170 --> 00:00:11.230
+Here is the chapter at a glance.
+
+00:00:11.410 --> 00:00:16.290
+At its center, the orchestration platform:
+the automation features of the detection
+
+00:00:16.290 --> 00:00:21.550
+platform, a dedicated orchestration
+platform, or a general workflow engine.
+
+00:00:21.810 --> 00:00:24.530
+In short, automate enrichment, evidence
+
+00:00:24.530 --> 00:00:27.010
+collection and well
+understood containment.
+
+00:00:27.450 --> 00:00:30.750
+The key ideas: automation
+repeats mistakes at machine
+
+00:00:30.750 --> 00:00:34.570
+speed, so human approval and
+safe defaults are designed in.
+
+00:00:34.670 --> 00:00:36.250
+Six sections cover it.
+
+00:00:36.762 --> 00:00:39.942
+A question from the chapter review:
+what should be automated first?
+
+00:00:39.942 --> 00:00:40.982
+Think about it.
+
+00:00:41.102 --> 00:00:45.442
+Enrichment and evidence collection,
+because it is safe and saves analyst time.
+
+00:00:45.782 --> 00:00:49.782
+Low impact containment follows once
+detections are validated and precise.
+
+00:00:50.222 --> 00:00:51.882
+Broad containment keeps approval.
+
+00:00:52.022 --> 00:00:55.222
+The chapter review has more
+questions, answered in Appendix I.
+
+00:00:55.792 --> 00:00:59.692
+To see it applied, the worked example
+builds an orchestrated playbook
+
+00:00:59.692 --> 00:01:04.412
+that analyzes each reported email
+automatically, in a private sandbox.
+
+00:01:04.692 --> 00:01:08.032
+Then practice the chapter
+with its flashcards, quiz,
+
+00:01:08.032 --> 00:01:11.112
+mind map and guided tour,
+then Study this book.
+
+00:01:11.875 --> 00:01:14.955
+The full chapter, with its
+tables and its sources,
+
+00:01:14.955 --> 00:01:18.135
+is in the Detection and
+Incident Response Handbook.
