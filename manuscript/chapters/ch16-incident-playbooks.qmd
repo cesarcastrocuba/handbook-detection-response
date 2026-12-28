@@ -853,3 +853,4 @@ the playbook's first query now runs across all repositories rather than the affe
   Facilitating Ransomware Payments*. 2021.
 - Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*. Study for the
   European Parliament, PE 772.655, July 2026.
+- Section 16.3 in the data trilogy: *Data Architecture Handbook*, [Section 16.4, Auditing Data Access]({DA:16.4}).

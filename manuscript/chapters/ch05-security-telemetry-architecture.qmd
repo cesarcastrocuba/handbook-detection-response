@@ -16,6 +16,11 @@ make telemetry trustworthy as evidence. It builds on the general telemetry archi
 instrumentation practices in {SW:20.1} and the technology reference model in {EA:13.1}, and focuses on what security
 adds to them.
 
+The data trilogy develops the subject of this chapter in three books. The *Data Governance Handbook*
+covers policy, privacy and the data lifecycle from {DG:1.1}. The *Data Architecture Handbook* covers
+stores, platforms and resilience from {DA:1.1}. The *Data Engineering Handbook* covers pipelines,
+data products and their operation from {DE:1.1}.
+
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
 - Nobody can say which systems send security telemetry, or whether it is parsed correctly.
 - SIEM licensing or storage costs are forcing decisions about which logs to drop.
@@ -825,3 +830,7 @@ before deployment.
 - MITRE. *ATT&CK Data Sources*. Current version.
 - Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and
   SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.
+- Section 5.2 in the data trilogy: *Data Engineering Handbook*, [Section 2.5, Schemas and Registries]({DE:2.5}).
+- Section 5.3 in the data trilogy: *Data Engineering Handbook*, [Section 19.5, Cost Control in Code]({DE:19.5}).
+- Section 5.4 in the data trilogy: *Data Architecture Handbook*, [Section 12.1, The Data Lake Idea]({DA:12.1}) and [Section 13.1, Lakehouse Architecture]({DA:13.1}).
+- Section 5.5 in the data trilogy: *Data Governance Handbook*, [Section 16.3, Legal Hold and eDiscovery]({DG:16.3}) and [Section 16.4, Retention in Backups, Logs and Indexes]({DG:16.4}).
