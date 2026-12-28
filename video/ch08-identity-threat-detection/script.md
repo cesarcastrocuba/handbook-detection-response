@@ -66,9 +66,9 @@ more questions, answered in Appendix I.
 - screen: Worked example: a phishing attack on store managers @example | Practice: flashcards, quiz,
   mind map, guided tour @practice | *Study this book @study
 
-To see it applied, the worked example detects a phishing kit that captured four managers' sessions,
-and revokes them within minutes. Then practice the chapter with its flashcards, quiz, mind map and
-guided tour, then Study this book.
+To see it applied, the worked example detects a fake sign in page aimed at store managers, and
+revokes the stolen sessions quickly. Then practice the chapter with its flashcards, quiz, mind map
+and guided tour, then Study this book.
 
 ## 5. Closing
 
@@ -76,4 +76,5 @@ guided tour, then Study this book.
 - visual: the book's name and address
 - source: the chapter
 
-The full chapter, with its tables and its sources, is in the Detection and Incident Response Handbook.
+The full chapter, with its tables and its sources, is in the Detection and Incident Response
+Handbook.

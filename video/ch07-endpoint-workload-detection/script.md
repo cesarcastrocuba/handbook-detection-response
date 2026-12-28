@@ -24,8 +24,8 @@ layout of MediaForge and the edition's site (`book-html.zip`) unpacked into `_si
 - source: the chapter card's header and the first Key Takeaway
 - caption: Sensors wherever adversary code can run.
 
-Endpoint and workload detection. Endpoint platforms combine a sensor on each device with a back end
-that stores telemetry, runs detections and allows remote response.
+Endpoint and workload detection. Endpoint platforms combine a sensor on each device with a central
+service that stores telemetry, runs detections and allows remote response.
 
 ## 2. The chapter at a glance
 
@@ -76,4 +76,5 @@ mind map and guided tour, then Study this book.
 - visual: the book's name and address
 - source: the chapter
 
-The full chapter, with its tables and its sources, is in the Detection and Incident Response Handbook.
+The full chapter, with its tables and its sources, is in the Detection and Incident Response
+Handbook.
