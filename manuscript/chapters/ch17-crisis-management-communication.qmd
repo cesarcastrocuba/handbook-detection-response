@@ -544,7 +544,7 @@ coordinate responses and communication, and organizations need to work within th
 
 For most organizations, government crisis mechanisms are relevant only in large-scale events affecting many entities.
 It is enough to know the national guidance, to have contacts with the competent authority and CSIRT, and to follow the
-instructions issued during such events. Organizations in sectors with critical roles, such as food distribution, may
+instructions issued during such events. Organizations in sectors with critical roles, such as food wholesale and logistics, may
 be asked for information about their operations during national crises.
 
 **Example.** The reference retailer's crisis plan lists, for each of its countries of operation, the competent

@@ -26,9 +26,9 @@
       "styled_source_sha256": "9047f6dbbf513afc7d0fefbe5294c1f08eaddd1cedbbb9c07f2b524101cef5c6"
     },
     "ch01-time-measures": {
-      "png_sha256": "a16cf8231edf42a5c0084491ebbd26f9fde4de8acb32b29514a3db99cdf45aca",
-      "source_sha256": "0aab323b99e76adfed51d064a55aa7a55d4e6a221508e1b47c060c17df2a26f5",
-      "styled_source_sha256": "92288637063933168adbb8e81f4dbb786d904a892a323159699cc8193c6ccc8a"
+      "png_sha256": "f1fcc94f72720c683a60e0b68097ba96126a3d2bf7903c0ccd0a2fce479d305a",
+      "source_sha256": "01ecdf4dc58a52c8e8f5c2f147de45ecfe71e0d455ae068aec8235d93f08ec2b",
+      "styled_source_sha256": "8f77b0960ada8d49de90f6ee3952dba25610481546b3110906d76bc4865e39ed"
     },
     "ch02-hybrid": {
       "png_sha256": "72281ad200408d31723a5da5f7ef37066e617c1afa4db0852c1892cdab64c1a6",
@@ -301,9 +301,9 @@
       "styled_source_sha256": "1b9af791340c4e550c2c5cb51c4afda83d570f51ba0f499b2adc6e23a215bdcf"
     },
     "ch12-case": {
-      "png_sha256": "e2dfbeb5bb6016f87c7e5fc2b07a15c83ff3997c93047878ad0d394c3eacf541",
-      "source_sha256": "ec0b9a1ef835d7343cb5efa55e3b9f059ac86d77449b484c8e8ad4d5ed6cd58f",
-      "styled_source_sha256": "530babd7f3bae9277853aafd02e32c7ad2d778abfae65fb0fa56073842fdc754"
+      "png_sha256": "0ca8f580b35935fad96f1a1dc3089e3330cae06471c8074d05be38a6ef6629f5",
+      "source_sha256": "6c3f31875441e8d124935628c6f16fbfa7d50fb542b87412cd863bfb3ccbffb0",
+      "styled_source_sha256": "0f236ee5cd1f0195c4d2111e8ffb82b1d39206f2c90cb16d9db2d9ec8faf48d0"
     },
     "ch12-investigation": {
       "png_sha256": "82a8830bec448a69c0b5036394f477d0d4cce521d8d85b52065e2feaa3821b7b",
@@ -311,9 +311,9 @@
       "styled_source_sha256": "b87ca346e6df2de8aa86fa9fa73db66125c1f7e24667c1901f281bb20435918c"
     },
     "ch12-scope": {
-      "png_sha256": "d75fafe4d2e811dd16a6c7e4c960f7f3b01539717f1713a39f35a53ea133d0e2",
-      "source_sha256": "70c9e089b53623c6dcdf935b33134fc37bf6fd3244bf29b8065728f91d62dda2",
-      "styled_source_sha256": "cfc3838aefec3e2d955881fcc135cf2b11146e25a8bae7448677f395c9549285"
+      "png_sha256": "5c0b3de7b125383e986ae143236b6cd6598e6225499a8110e1fbfc37331311a6",
+      "source_sha256": "2ec8e2c761c84c9629c22cd929f5bc937e138b8a1b9c299cfb67e216d7767d7d",
+      "styled_source_sha256": "76ffc248eade7a4518244df47485c5f78998b7187bcaac3f492c6556f5c68773"
     },
     "ch12-scoped": {
       "png_sha256": "877aa31405ba69c54e392f27fe561765d37ad99ff8582a818665cf9c69bf82f3",
@@ -576,19 +576,19 @@
       "styled_source_sha256": "5517c26bad9fd8aa8c77823ea3096eda7a311c531613eabfa56a48d040c9849e"
     },
     "ch22-maturity": {
-      "png_sha256": "80568008c997babc3502f01e2c6735c826a8a3a87d8abd0dd9e135076a4d7ddb",
-      "source_sha256": "23a86a7e51a389f37dae01ca68eff6d80bfad7c669c5a013196ef2a273132a61",
-      "styled_source_sha256": "8c17368925c6228489a574d6dc2949ea13f5271639a9277733bda9b64ed526b1"
+      "png_sha256": "01ce9d9f012c4a99ae00359b6e8d022621a68aef958d07c76aef0d54f560e570",
+      "source_sha256": "24a01e83419f87d73496784191ce5f06dd553859ff47621a08ed0b6f4fba6ea3",
+      "styled_source_sha256": "45515107a184dee5a4c9a86fcef3f7d4f3bd3c9a42c7b7b9a2083f45917bd1c9"
     },
     "ch22-scorecard": {
-      "png_sha256": "8021047f27a8a81aa257a278b2f5e045c14371fe162664e9068aeacb0ccc2420",
-      "source_sha256": "36a4ca4cb96aea654283b00037023449660d352013bc4f4e9565d4214a27e504",
-      "styled_source_sha256": "e7b9943172d26c1dd47c351b0f9a81babbf94a84dbf5f918c7cab90ab0c8ff26"
+      "png_sha256": "08f574778356f79018d05e0345c261bbbdd1174198435ef37cc74ef2224867bb",
+      "source_sha256": "c2cba0204f44c9ec43a65530c7f5e56b3d40fe7adbf9c14b019c9187f9ce2f98",
+      "styled_source_sha256": "35c25612d9a576152a2441671fcc8fc8ec3613f0eb297b0654d8e01f8471cd58"
     },
     "ch22-time": {
-      "png_sha256": "0b5820defd22e884187646a436804c8c24626d2cf6859c1bbc0877f589992ddf",
-      "source_sha256": "b737ee14dfaf03e07ab2a98233556c6d7de4c8dfcc312c327e6866d72fd827a6",
-      "styled_source_sha256": "f82692f31687b2c0b6ebc53d393e2f2c534fc293485c8e8c355b93655d5dbdea"
+      "png_sha256": "e8c2c507cd8f609a83deb78ae47b7af318f5a0cd71f8a36c88e7df12a8d32056",
+      "source_sha256": "22a255acd9e3a0e0b606f6a5bd098db55ee0434bd04346a4276cbc4d954a4d75",
+      "styled_source_sha256": "69c8e069d32c7d7dad28935791a48dd4ffa800d5107e5e2af73cab1b099ae690"
     },
     "ch23-career-paths": {
       "png_sha256": "cb16d3136a8f4dc8ef5fcdc7145ab0f3a2c2d4db114af483dd1847f3eae3c598",

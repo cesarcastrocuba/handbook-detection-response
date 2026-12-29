@@ -49,7 +49,7 @@ detection, triage, escalation, containment and recovery.
 **Purpose.** They show how quickly threats are found and stopped, which largely determines impact.
 
 **What it includes.** Dwell time from first adversary activity to detection; time from alert to triage; time from triage
-to escalation; time from detection to containment; time from containment to recovery; and, for exercises, time from
+to escalation; time from incident declaration to containment of all known access paths; time from containment to recovery; and, for exercises, time from
 technique execution to alert.
 
 **Why it is needed.** The longer an adversary operates undetected and uncontained, the greater the harm. Time measures
@@ -152,7 +152,10 @@ containment flattered a measure.
 
 **Example.** The reference retailer keeps a measure register in its detection repository with 24 measures, each with a
 definition tied to case states, a query, an owner and a note on how it could be gamed. Time measures are reported as
-medians and 90th percentiles by severity; coverage is reported against the threat profile with quality levels.
+medians and 90th percentiles by severity, with the start and end events of the table in Chapter 1: time to contain
+runs from incident declaration to containment of all known access paths. Coverage is reported against the threat
+profile with quality levels. For entities under [NIS2]{source=eu-directive-2022-2555}, the measure register also supports Article 21(2)(f), which
+requires procedures to assess the effectiveness of cybersecurity risk-management measures.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Counting activity. Reports show alerts processed, tickets closed and rules deployed. The numbers rise every quarter,
@@ -282,9 +285,9 @@ raising the maturity of automation should reduce time to contain. If no outcome 
 may not be worth doing.
 
 **Example.** The reference retailer's first [SOC-CMM]{source=soc-cmm} assessment showed low maturity in threat intelligence, detection
-engineering and automation, and moderate maturity elsewhere. Its target profile set level three in most domains and
-level four in detection engineering and incident response, the two domains most connected to its threat profile. After
-two years, it had reached its targets in seven of nine domains.
+engineering and automation, and moderate maturity elsewhere. Its target profile set level three for most aspects and
+level four for the detection engineering and incident management services, the two most connected to its threat
+profile. After two years, it had reached its targets in seven of nine prioritized aspects.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Chasing the score. The team sets a goal of raising its overall maturity score by one level and focuses on the
@@ -482,9 +485,8 @@ without deliberate effort.
 
 Quantified risk scenarios give the most rigorous expression of value: if better detection and containment reduce the
 expected loss of the store ransomware scenario, the reduction is the value. Case examples complement this: the
-distribution centre incident in Chapter 12, contained in three and a half hours, can be compared with the four-day
-median
-time to contain at the baseline, and the likely difference in data exfiltrated and disruption described.
+distribution centre incident in Chapter 12, contained 2 hours 45 minutes after it was declared, can be compared with the
+four-day median time to contain at the baseline, and the likely difference in data exfiltrated and disruption described.
 
 ### 22.4.3 Cost per Outcome
 
@@ -526,7 +528,8 @@ versus open source tools have large and long-lasting consequences.
 
 The retailer's choice to raise its MDR spending from 0.15 to about 0.4 million euros a year, in exchange for night-time
 containment and better integration, is an example: night containment time fell from 9 hours to 40 minutes. The
-comparison of options in Chapter 23's worked example shows a full analysis of moving from a managed to a hybrid model.
+comparison of options in Chapter 2's worked example shows a full analysis of moving from a managed to a hybrid model;
+Chapter 23's worked example follows the transition itself.
 
 ### 22.4.5 Investment Cases
 
@@ -572,8 +575,6 @@ Benchmarking compares the organization's detection and response with others or w
 gaps and motivate improvement, but comparisons are easily distorted by differences in definition and context. This
 section describes the purpose and limits of benchmarking, sources of benchmarks, comparability, internal benchmarking
 and exercises as benchmarks.
-
-![Figure 22.5 — The one-page detection and response scorecard](../../assets/diagrams/rendered/ch22-scorecard.png){#fig-22-5 width="100%"}
 
 ### 22.5.1 Purpose and Limits of Benchmarking
 
@@ -639,7 +640,7 @@ shared measures; comparisons between business units or regions; and before-and-a
 **Why it is needed.** The organization's own history is the most comparable benchmark available.
 
 The retailer compares its internal team and its MDR provider on the same triage and escalation service levels and
-escalation quality measures, using the sample review of ten alerts from each every month described in Chapter 2. It also
+escalation quality measures, using the joint monthly review of ten escalations and ten closed alerts described in Chapter 2. It also
 compares coverage and incident measures between its own stores and the acquired estate, which showed the acquired estate
 lagging and supported its prioritization.
 
@@ -709,6 +710,8 @@ MDR;
 justified escalations; and analyst attrition over twelve months. Each measure showed a target, a status against
 thresholds agreed in advance and a twelve-month trend line. A short narrative of no more than 150 words accompanied it.
 The board's five measures were drawn from the same page.
+
+![Figure 22.5 — The one-page detection and response scorecard](../../assets/diagrams/rendered/ch22-scorecard.png){#fig-22-5 width="100%"}
 
 **Costs and measures.** Building the scorecard took about 20 person-days, mostly agreeing definitions and writing the
 queries in the measure register; producing it each month takes about two hours. At the end of the second year, the

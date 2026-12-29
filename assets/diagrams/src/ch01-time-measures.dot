@@ -1,12 +1,17 @@
 digraph G {
  rankdir=LR;
- start [label="Intrusion begins"];
- detected [label="Detected"];
- ack [label="Acknowledged\nand triaged"];
- contained [class="focal", label="Contained"];
- recovered [label="Recovered"];
- start -> detected [label=" time to detect"];
- detected -> ack [label=" time to respond"];
- ack -> contained [label=" time to contain"];
+ start [label="Initial\ncompromise"];
+ obs [label="First observable\nactivity"];
+ alert [label="Alert\n(detection)"];
+ triage [label="Triage\ndecision"];
+ declared [label="Incident\ndeclared"];
+ contained [class="focal", label="All known access\npaths contained"];
+ recovered [label="Service\nrestored"];
+ start -> obs;
+ obs -> alert [label=" time to detect"];
+ alert -> triage [label=" time to triage"];
+ triage -> declared;
+ declared -> contained [label=" time to contain"];
  contained -> recovered [label=" time to recover"];
+ start -> alert [style=dashed, constraint=false, label=" dwell time"];
 }

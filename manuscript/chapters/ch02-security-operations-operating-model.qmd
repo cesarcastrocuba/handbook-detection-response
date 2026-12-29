@@ -291,12 +291,12 @@ and records in usable formats, keeps options open. The provider's access should 
 of the [*Security Architecture Handbook*]({SEC:7.4}): named accounts, strong authentication, least privilege, logging and periodic
 review.
 
-**Example.** The reference retailer's managed provider had monitored endpoint alerts at night since before the
+**Example.** The reference retailer's managed provider had monitored firewall and proxy logs at night since before the
 baseline. Its contract defined service levels only for notification, not for investigation or containment, and
 notifications went by email. Over the previous year, the provider had sent 312 overnight notifications, of which 41
 were rated high; the median time from notification to action by the internal team was about nine hours, because nobody
 read the mailbox until the morning. The provider had no access to identity or cloud telemetry and could not
-investigate beyond the endpoint.
+investigate beyond the network logs it held.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Coverage on paper. A contract promises round-the-clock monitoring, and leadership believes the organization is covered

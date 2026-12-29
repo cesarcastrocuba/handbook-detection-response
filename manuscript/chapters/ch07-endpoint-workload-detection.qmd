@@ -494,8 +494,8 @@ stores or by accounts that have been dormant — complement endpoint detections 
 remote access tools, such as the one found in Chapter 3's hunt, should be detected on store devices and the network.
 
 **Example.** The reference retailer's own stores ran tills with validated [P2PE]{source=pci-p2pe} terminals and EDR sensors certified by
-the till vendor. The acquired chain's 40 stores were being migrated in three tranches; the first two had moved to the
-retailer's store template, but the last tranche of 14 stores still ran the acquired chain's older tills, which
+the till vendor. The acquired chain's 40 stores were being migrated in waves; the first waves had moved to the
+retailer's store template, but the last 14 stores, with about 230 tills, still ran the older tills, which
 processed card data in memory and had no EDR, until their planned migration five months later. These stores became the
 subject of the worked example in section 7.6.
 
@@ -839,7 +839,7 @@ Choose how to achieve cross-domain correlation.
 
 ## 7.6 Worked Example — Detecting Memory Scraping on Tills {#sec-endpoint-worked-example}
 
-**Context and constraints.** The last tranche of 14 acquired stores, with about 230 tills, would not move to validated
+**Context and constraints.** The last 14 acquired stores, with about 230 tills, would not move to validated
 [P2PE]{source=pci-p2pe} terminals and the retailer's till platform for another five months. Their tills ran an older operating system
 build certified by the acquired chain's till vendor, processed card data in memory and had no EDR sensor. The campaign
 reported in Chapter 3 had targeted exactly this kind of till, and the peak trading season fell within the five months.

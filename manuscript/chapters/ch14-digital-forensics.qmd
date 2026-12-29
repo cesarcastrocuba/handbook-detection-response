@@ -548,7 +548,7 @@ the questions they raise — which cards, when, where — have direct financial 
 
 Where card data is encrypted at the terminal and tokenized, as with point-to-point encryption, tills never see
 cleartext card data and the scope of a point-of-sale compromise is greatly reduced. Legacy tills that hold card data in
-memory, like those in the retailer's last acquired tranche in Chapter 7, remain in full scope. Collection from tills
+memory, like those in the retailer's last acquired stores in Chapter 7, remain in full scope. Collection from tills
 must respect vendor support terms and avoid disrupting trading, so procedures are agreed with the point-of-sale vendor
 and store operations in advance.
 

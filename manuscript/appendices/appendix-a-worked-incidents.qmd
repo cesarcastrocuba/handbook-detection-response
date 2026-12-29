@@ -18,13 +18,13 @@ learning sits. Numbers are internally consistent within the book, not benchmarks
 
 **Context.** The reference retailer is the fictitious, mid-size omnichannel retailer of the architecture trilogy. It
 sells
-through about 180 own stores, a web shop and a mobile app with a loyalty programme of about 7.2 million accounts, and it
+through about 180 own stores, a web shop and a mobile app with about 7.2 million customer accounts (4.6 million loyalty members), and it
 replenishes the stores from distribution centres. Card data is encrypted at the terminal in its own stores and
 tokenized at
-the payment provider. During the period the book describes, it acquires a regional competitor with 40 stores in three
-tranches.
+the payment provider. During the period the book describes, it acquires a regional competitor with 40 stores, which move to its store
+template in waves.
 
-**Obligations.** The retailer is an important entity under [NIS2]{source=eu-directive-2022-2555}, a controller of customer and employee personal data
+**Obligations.** The retailer is an important entity under [NIS2]{source=eu-directive-2022-2555}, as provider of an online marketplace, a controller of customer and employee personal data
 under
 the [GDPR]{source=eu-regulation-2016-679}, a merchant under [PCI DSS]{source=pci-dss-4-0-1} and a manufacturer of products with digital elements under the [Cyber Resilience Act]{source=eu-regulation-2024-2847},
 through its own-brand smart kitchen scales and its loyalty app. It is not a financial entity under [DORA]{source=eu-regulation-2022-2554} and is not
@@ -253,8 +253,8 @@ moves money, grants access or releases confidential data.
 
 | Fact | Value | Section |
 | :--- | :--- | :--- |
-| Stores | About 180 own stores; 40 acquired in three tranches | 1.6, 11.6 |
-| Loyalty accounts | About 7.2 million; about a third with passkeys | 10.6 |
+| Stores | About 180 own stores; about 220 with the 40 acquired stores, moved in waves | 1.6, 11.6 |
+| Customer accounts | About 7.2 million (4.6 million loyalty members); about a third with passkeys | 10.6 |
 | Cloud | 42 accounts in the primary cloud; analytics on a second provider | 9.1 |
 | Crown jewels | 19; log source coverage 54 percent at baseline, 96 percent after two years | 1.6, 22.6 |
 | Threat profile | Six threat classes, 42 techniques and nine business abuse patterns | 3.3 |

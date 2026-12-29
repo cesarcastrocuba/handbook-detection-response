@@ -324,8 +324,9 @@ objectives, each of which the defender can try to detect or disrupt.
 
 **Purpose.** Kill chains show that an intrusion is a sequence of steps, each offering a chance to detect and stop it.
 
-**What it includes.** Stages such as reconnaissance, initial access, execution, persistence, privilege escalation,
-lateral movement, collection, exfiltration and impact; the observation that defenders need to break only one link; and
+**What it includes.** Stages such as reconnaissance, weaponization, delivery, exploitation, installation, command and
+control and actions on objectives in the original model; tactics in later models, such as lateral movement and
+exfiltration; the observation that defenders need to break only one link; and
 the idea of measuring how far attackers get before detection.
 
 **Why it is needed.** Treating an intrusion as a single event leads to detection focused only on initial access, where
@@ -559,7 +560,7 @@ measures used throughout the book; Chapter 22 develops them into a full measurem
 ### 1.5.1 Time Measures
 
 **Definition.** Time measures express how long each part of the detection and response lifecycle takes, such as time to
-detect, time to respond and dwell time.
+detect, time to contain and dwell time.
 
 **Purpose.** Time measures show how long attackers have to act and where the capability is slow.
 
@@ -573,7 +574,7 @@ Each time measure spans a different part of an incident, as the table summarizes
 | Dwell time | Initial compromise | Detection |
 | Time to detect | First observable activity | Alert |
 | Time to triage | Alert | Triage decision |
-| Time to contain | Triage decision or incident declaration | Containment confirmed |
+| Time to contain | Incident declaration | All known access paths contained |
 | Time to recover | Containment | Service restored |
 
 **Why it is needed.** Attackers' impact grows with time; shortening the time from compromise to containment is the most
@@ -649,13 +650,14 @@ that case.
 
 The impact tolerances of the important business services — four hours for online ordering, two hours for store sales —
 provide a natural yardstick. An incident that kept online ordering down for six hours breached its tolerance; one that was
-contained in 40 minutes did not. Reporting incidents against tolerances links the capability to operational resilience
-obligations, as Chapter 22 describes.
+contained in 40 minutes did not. Reporting incidents against tolerances links the capability to the board's
+resilience goals and to NIS2 continuity duties, as Chapter 22 describes.
 
 **Example.** The reference retailer had reported monthly numbers of alerts and blocked emails. The new programme
 replaced them with five measures: median and 90th percentile time to contain by severity, share of significant incidents
-found internally, validated coverage of priority techniques, alert precision for the top 50 rules, and incidents
-breaching impact tolerances. The first report showed that only two of the previous year's eight significant incidents had
+found internally, validated coverage of priority techniques, alert precision for the top 50 rules, and parsed,
+searchable and validated telemetry for crown jewels. Incidents breaching impact tolerances are reported with each
+significant incident. The first report showed that only two of the previous year's eight significant incidents had
 been found internally.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -671,15 +673,15 @@ Choose the headline measure for detection and response.
 | :--- | :--- | :--- |
 | Mean time to detect and respond | Simple reporting demanded | Familiar; distorted by trivial incidents |
 | Percentile times by severity plus source of discovery | Enough incidents for statistics | Robust and explainable; needs good case records |
-| Business impact against tolerances | Operational resilience obligations | Meaningful to leadership; lagging and infrequent |
+| Business impact against tolerances | Board impact tolerances in place | Meaningful to leadership; lagging and infrequent |
 :::
 
 ## 1.6 Worked Example — The Retailer's Detection and Response Baseline {#sec-dr-worked-example}
 
-**Context and constraints.** After the three externally discovered incidents described in section 1.1, the reference
-retailer's CISO commissioned a baseline of its detection and response capability. The security operations team had nine
+**Context and constraints.** Most significant incidents had been discovered externally; section 1.1 describes three of
+them. The reference retailer's CISO then commissioned a baseline of its detection and response capability. The security operations team had nine
 analysts working business hours on weekdays, with a security information and event management (SIEM) platform ingesting
-about 600 GB a day and a managed service provider monitoring endpoint alerts at night. The board wanted a clear view of
+about 600 GB a day. A managed security service provider monitored firewall and proxy logs at night. The board wanted a clear view of
 the capability and a plan within two months, under the [NIS2 Directive]{source=eu-directive-2022-2555}'s expectations for incident handling and the
 retailer's own impact tolerances.
 
@@ -703,8 +705,8 @@ incident response plan had never been exercised.
 
 **Costs and measures.** The baseline took six weeks and about 45 person-days, plus the facilitator's fees. It led to a
 12-month plan of about 1.3 million euros covering telemetry, detection engineering, a 24-hour hybrid operating model,
-incident response readiness and exercises. Five baseline measures were set as targets for the board scorecard: parsed
-telemetry for crown jewels, validated coverage of priority techniques, median time to contain significant incidents, share
+incident response readiness and exercises. Five baseline measures were set as targets for the board scorecard: crown-jewel
+log sources connected to the SIEM, validated coverage of priority techniques, median time to contain significant incidents, share
 of significant incidents found internally, and alert precision for the top 50 rules.
 
 **Failure scenario.** Three months later, the telemetry measure showed 88 percent of crown jewel log sources connected.
