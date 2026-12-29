@@ -37,7 +37,7 @@ references of the sibling security books. Products and open-source projects are 
   response*. ISO, 2023.
 - Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations
   Center*. MITRE, 2022.
-- Mandiant. *M-Trends 2025*. Google Cloud, 2025.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
 - Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and
   Maintaining Your SOC*. Cisco Press, 2015. Recommended acquisition.
@@ -54,7 +54,7 @@ references of the sibling security books. Products and open-source projects are 
   Recommended acquisition.
 - Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
 - van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
-- Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.
+- Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
 
 <!-- /library -->
 

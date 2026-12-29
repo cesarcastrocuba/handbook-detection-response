@@ -1,5 +1,5 @@
 {
-  "commit": "126ff47172f4d54038a1202ff660b03cb46562dc",
+  "commit": "f95c37a6c4843965ddd3fe6c40062b52c17594dc",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -924,12 +924,6 @@
       "title": "Defending vSphere from UNC3944",
       "year": 2025
     },
-    "mandiant-2025-m-trends-2025": {
-      "citation": "Mandiant. *M-Trends 2025*. Google Cloud, 2025.",
-      "kind": "report",
-      "title": "M-Trends 2025",
-      "year": 2025
-    },
     "mandiant-2026-m-trends-2026": {
       "citation": "Mandiant. *M-Trends 2026*. Google Cloud, 2026.",
       "kind": "web",
@@ -1430,11 +1424,11 @@
       "title": "Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes",
       "year": 2025
     },
-    "verizon-2025-dbir": {
-      "citation": "Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.",
+    "verizon-2026-dbir": {
+      "citation": "Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.",
       "kind": "report",
-      "title": "2025 Data Breach Investigations Report",
-      "year": 2025
+      "title": "2026 Data Breach Investigations Report",
+      "year": 2026
     },
     "watchtowr-2026-php2shell-php-remote": {
       "citation": "watchTowr. \"PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)\". 2026.",

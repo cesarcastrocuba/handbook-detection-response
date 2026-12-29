@@ -723,8 +723,8 @@ two
 were covered by preventive controls verified in the same week. The median time from execution to alert across alerting
 test cases was 6 minutes. All 24 test cases became daily lab tests or weekly simulation scenarios.
 
-**Failure scenario.** On Thursday, a test case for till telemetry tampering was meant to run against the lab replica
-store, but the operator's target list included a production store server from an earlier pilot. The automatic isolation
+**Failure scenario.** A test case for till telemetry tampering, moved from Thursday to the following Saturday, was meant
+to run against the lab replica store, but the operator's target list included a production store server from an earlier pilot. The automatic isolation
 for precursors described in Chapter 7 isolated the real store server at 10:20 on a Saturday trading day, and the MDR
 provider, which had not been told of the test, paged the incident commander, who opened a real incident. The store's
 tills traded offline as designed, but receipts and loyalty lookups were unavailable for 35 minutes, and queues formed.

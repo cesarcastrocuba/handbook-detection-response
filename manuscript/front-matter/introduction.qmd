@@ -84,6 +84,12 @@ product incidents that delivery hands to operations — and links to them rather
 
 : The three books of the security trilogy
 
+The security trilogy is ordered by stage, not by level. The architecture and AI trilogies descend from the enterprise
+to the code, one level per book; the security books follow the life of a control instead: it is designed, then built and
+delivered, then operated while it is detected against and responded to. This book covers the third stage, from the
+telemetry a system produces to the recovery after an incident; the *Security Architecture Handbook* spans all three
+levels of architecture.
+
 Where a topic appears in the architecture trilogy, this handbook treats it in more depth, from the operations
 perspective first, and then points to the section of the companion book that covers it at enterprise, solution or
 system level. Where a topic belongs to a sibling security book, this handbook describes what operations needs from it

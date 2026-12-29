@@ -17,7 +17,7 @@ references:
     - iso-iec-27035-1
     - iso-iec-27035-2
     - knerler-2022-11-strategies-soc
-    - mandiant-2025-m-trends-2025
+    - mandiant-2026-m-trends-2026
     - mitre-attack
     - muniz-2015-security-operations-center
     - nist-csf-2
@@ -28,7 +28,7 @@ references:
     - schnepp-2017-incident-management-operations
     - skelton-2019-team-topologies
     - soc-cmm
-    - verizon-2025-dbir
+    - verizon-2026-dbir
     part-ii-telemetry-and-detection-engineering:
     - microsoft-threat-intelligence-2025-think-before-you
     - mandiant-2025-defending-vsphere-unc3944
@@ -368,8 +368,8 @@ further_reading:
     - enisa-threat-landscape
     - caltagirone-2013-diamond-model-intrusion
     - bianco-2013-pyramid-pain
-    - mandiant-2025-m-trends-2025
-    - verizon-2025-dbir
+    - mandiant-2026-m-trends-2026
+    - verizon-2026-dbir
     ch04:
     - nist-sp-800-61r3
     - iso-iec-27035-1

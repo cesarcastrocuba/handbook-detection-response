@@ -809,7 +809,7 @@ list of the retailer's own dependencies before deployment, and automatic blocks 
 - Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*. Center for
   Cyber Intelligence Analysis and Threat Research, 2013.
 - Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
-- Mandiant. *M-Trends 2025*. Google Cloud, 2025.
-- Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
+- Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
 
 <!-- /library -->
