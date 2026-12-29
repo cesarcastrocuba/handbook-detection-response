@@ -347,7 +347,7 @@ Choose how to verify supplier bank detail changes.
 ## 16.3 Payment Card Data Compromise {#sec-playbook-card-data}
 
 For a retailer, a payment card compromise is among the most consequential incidents. It involves the acquiring bank,
-the card brands, possibly an accredited forensic investigator, and strict obligations under PCI DSS. Requirement 12.10
+the card brands, possibly an accredited forensic investigator, and strict obligations under [PCI DSS]{source=pci-dss-4-0-1}. Requirement 12.10
 of PCI DSS version 4.0.1 requires an incident response plan that covers card data compromise, including the card
 brands' specific procedures. This section describes the card data compromise playbook: indicators, immediate actions,
 working with the acquirer and card brands, establishing scope and window, and e-commerce skimming.
@@ -440,7 +440,7 @@ malicious scripts injected into the page or its dependencies.
 **Purpose.** A specific playbook addresses the most common way card data is stolen online.
 
 **What it includes.** Inventory and authorization of payment page scripts and monitoring of changes and of HTTP headers,
-as PCI DSS 4.0.1 requirements 6.4.3 and 11.6.1 require; content security policy and its violation reports; synthetic
+as [PCI DSS 4.0.1]{source=pci-dss-4-0-1} requirements 6.4.3 and 11.6.1 require; content security policy and its violation reports; synthetic
 browser checks; identification of the injected code and its source; rollback; analysis of exfiltration destinations; and
 determination of affected sessions.
 
@@ -725,7 +725,7 @@ participation in sector sharing communities.
 **Why it is needed.** Without contractual duties, a supplier may notify late or not at all and may refuse to share
 information.
 
-NIS2 requires essential and important entities to address supply chain security, including security aspects of
+[NIS2]{source=eu-directive-2022-2555} requires essential and important entities to address supply chain security, including security aspects of
 relationships with direct suppliers, and the retailer, as an important entity, includes incident notification and
 cooperation clauses in contracts with critical suppliers. Security contacts at suppliers should be verified yearly,
 because, as the product security response in the [*Secure Software Delivery Handbook*]({SSD:21.2}) found with a partner, contacts
@@ -840,17 +840,23 @@ the playbook's first query now runs across all repositories rather than the affe
 
 ## 16.8 Further Reading
 
-- Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center.
-  *#StopRansomware Guide*. 2023.
-- Federal Bureau of Investigation, Internet Crime Complaint Center. *Business Email Compromise* public service
-  announcements and guidance. Online.
-- PCI Security Standards Council. *Payment Card Industry Data Security Standard*, version 4.0.1, 2024.
-- Software Engineering Institute, CERT National Insider Threat Center. *Common Sense Guide to Mitigating Insider
-  Threats*, Seventh Edition. Carnegie Mellon University, 2022.
-- Boyens, J., Smith, A., Bartol, N., Winkler, K., Holbrook, A. and Fallon, M. *Cybersecurity Supply Chain Risk
-  Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.
-- U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential Sanctions Risks for
-  Facilitating Ransomware Payments*. 2021.
-- Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*. Study for the
-  European Parliament, PE 772.655, July 2026.
-- Section 16.3 in the data trilogy: *Data Architecture Handbook*, [Section 16.4, Auditing Data Access]({DA:16.4}).
+<!-- library:further-reading ch16 -->
+- Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis
+  Center. *#StopRansomware Guide*. 2023.
+- Federal Bureau of Investigation, Internet Crime Complaint Center. *Business Email Compromise*
+  public service announcements and guidance. Online.
+- PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and
+  Testing Procedures, Version 4.0.1*. PCI SSC, 2024.
+- Software Engineering Institute, CERT National Insider Threat Center. *Common Sense Guide to
+  Mitigating Insider Threats*, Seventh Edition. Carnegie Mellon University, 2022.
+- Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
+  Organizations*. NIST SP 800-161 Revision 1, 2022.
+- U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential
+  Sanctions Risks for Facilitating Ransomware Payments*. 2021.
+- Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*.
+  Study for the European Parliament, PE 772.655, July 2026.
+
+<!-- /library -->
+
+- Section 16.3 in the data trilogy: *Data Architecture Handbook*, [Section 16.4, Auditing Data
+  Access]({DA:16.4}).

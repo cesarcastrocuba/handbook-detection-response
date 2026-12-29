@@ -4,6 +4,7 @@ The glossary is **Table H.1**. Terms are listed alphabetically; the last column 
 
 Where a framework, standard or regulation is named, the definition gives its role in this book, not a full summary; the edition used is listed in Appendix G and the References.
 
+<!-- library:glossary terms -->
 | Term | Meaning | Defined in |
 | :--- | :--- | :--- |
 | Acquired estate | The systems, accounts and sites of an acquired company before they are brought onto the acquirer's standards, a recurring blind spot for detection and response. | 11.6 |
@@ -35,14 +36,14 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | Clean room (recovery) | An isolated environment in which systems are rebuilt and verified before they return to production. | 15.3.5 |
 | ClickFix | A paste-and-run lure: a web page that persuades the user to copy a command and run it in the Run dialog or a terminal. | 7.2.7 |
 | Containment | Actions that stop an incident from spreading or causing further harm while keeping evidence and business options. | 9.5.2 |
-| Content security policy (CSP) | A browser mechanism that restricts the scripts and connections a page may use; its violation reports are a detection signal. | 16.3.5 |
+| CSP | A browser mechanism that restricts the scripts and connections a page may use; its violation reports are a detection signal. | 16.3.5 |
 | Contributing factor | A condition that made an incident possible or worse, identified in a review instead of a single root cause. | 19.2 |
 | Coverage (detection) | The share of relevant techniques or scenarios for which a validated detection exists. | 6.4.3 |
 | Credential stuffing | Automated sign-in attempts with credentials leaked from other services. | 10.6 |
 | Crisis management team | The executive team that manages the business consequences of a severe incident, separate from technical response. | 17.1.2 |
 | Crown jewel | An asset whose compromise would cause the greatest harm to the organization. | 1.5.2 |
 | CSIRT | Computer security incident response team: a team that responds to incidents; also a national body that receives notifications under NIS2. | 2.1.2 |
-| Cyber Resilience Act (CRA) | EU Regulation 2024/2847, which requires manufacturers to report actively exploited vulnerabilities and severe incidents in products with digital elements. | 18.1.1 |
+| CRA | EU Regulation 2024/2847, which requires manufacturers to report actively exploited vulnerabilities and severe incidents in products with digital elements. | 18.1.1 |
 | Cyber threat intelligence (CTI) | Analysed information about adversaries, their intent, capability and techniques, produced to support decisions. | 2.1.1 |
 | Data lake (security) | Low-cost storage of security telemetry for long retention, hunting and investigation, queried less often than the SIEM. | 5.4 |
 | Deception | Planting decoys, such as honeytokens or fake systems, that legitimate users never touch, so that any use signals an intruder. | 11.4.1 |
@@ -154,7 +155,7 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | SOAR | Security orchestration, automation and response: tooling that runs playbooks across security and IT systems. | 13.1.1 |
 | SOC | Security operations centre: the function that monitors, detects, investigates and responds to security events. | 2.1 |
 | SOC-CMM | A capability and maturity model for security operations centres, used for self-assessment. | 2.1.2 |
-| Software bill of materials (SBOM) | A list of the components in a piece of software, used during incidents to find what is affected. | 7.4.5 |
+| SBOM | A list of the components in a piece of software, used during incidents to find what is affected. | 7.4.5 |
 | SSRF | Server-side request forgery: making a server send requests to destinations the attacker chooses, such as a metadata service. | 14.6 |
 | STIX and TAXII | OASIS standards for representing threat intelligence (STIX) and exchanging it (TAXII). | 3.2.4 |
 | Supply chain compromise | An attack through a supplier, service provider or software dependency. | 16.5 |
@@ -179,3 +180,5 @@ Where a framework, standard or regulation is named, the definition gives its rol
 | XDR | Extended detection and response: a platform that combines telemetry and response across endpoint, identity, email, cloud and network. | 7.5 |
 
 : Glossary of terms and acronyms
+
+<!-- /library -->

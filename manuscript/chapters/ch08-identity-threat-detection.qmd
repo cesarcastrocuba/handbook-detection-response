@@ -87,7 +87,7 @@ authorizing an adversary's device.
 **Why it is needed.** AiTM phishing kits are widely available as services. Against password plus push or one-time
 code, they succeed whenever the user is deceived.
 
-Phishing-resistant methods, such as passkeys and security keys based on the FIDO2 and WebAuthn standards, bind
+Phishing-resistant methods, such as passkeys and security keys based on the FIDO2 and [WebAuthn]{source=webauthn-ctap} standards, bind
 authentication to the legitimate site and defeat AiTM proxies. The [*Security Architecture Handbook*]({SEC:6.2}) describes their
 rollout. Detection remains necessary for the accounts and situations not yet covered, and for the session tokens that
 even phishing-resistant sign-in produces, which can still be stolen from a compromised device. The characteristic
@@ -846,14 +846,19 @@ reviewed quarterly.
 
 ## 8.8 Further Reading
 
-- MITRE. *ATT&CK*, Credential Access, Lateral Movement and Persistence tactics. Current version.
-- OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk Incident Sharing and
-  Coordination Profile*. Current versions.
-- Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and Access Management
-  Recommended Best Practices for Administrators*. 2023.
-- Temoshok, D. and others. *Digital Identity Guidelines*. NIST SP 800-63-4, 2025.
-- FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol (CTAP)*. Current
-  versions.
+<!-- library:further-reading ch08 -->
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+  Credential Access, Lateral Movement and Persistence tactics.
+- OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk
+  Incident Sharing and Coordination Profile*. Current versions.
+- Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and
+  Access Management Recommended Best Practices for Administrators*. 2023.
+- National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special
+  Publication 800-63-4, 2025.
+- FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol
+  (CTAP)*. Current versions.
 - United States Department of Justice. "Justice Department Announces Coordinated, Nationwide Actions
-  to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation
-  Schemes". 30 June 2025.
+  to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes".
+  30 June 2025.
+
+<!-- /library -->

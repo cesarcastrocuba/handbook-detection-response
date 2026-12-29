@@ -65,7 +65,7 @@ Short-term and longer-term containment do different jobs, as the table compares.
 **Why it is needed.** Without a strategy, responders either act too narrowly and leave the adversary room to move, or
 too broadly and cause more disruption than the attacker.
 
-NIST SP 800-61 Revision 3 lists criteria for choosing a strategy: potential damage and theft of resources, the need
+NIST [SP 800-61 Revision 3]{source=nist-sp-800-61r3} lists criteria for choosing a strategy: potential damage and theft of resources, the need
 for evidence preservation, service availability, the time and resources needed, the effectiveness of the strategy and
 its duration. Most incidents need a combination: immediate narrow actions to stop the known harm, followed by broader
 measures once the scope is understood. Playbooks, as Chapter 16 describes, should give default containment options for
@@ -273,7 +273,7 @@ created account or a federated trust lets them return.
 Identity and cloud persistence are often missed because they are configuration rather than malware: an extra
 application registration with credentials, a new federation trust, an access key on a forgotten user, a role binding in
 a cluster or an inbox forwarding rule. Comparing the current configuration with infrastructure as code and with
-snapshots from before the incident window reveals these changes. The ATT&CK persistence tactic provides a useful
+snapshots from before the incident window reveals these changes. The [ATT&CK]{source=mitre-attack} persistence tactic provides a useful
 checklist for sweeps.
 
 ### 15.2.5 Remediating the Root Cause
@@ -502,7 +502,7 @@ Choose the scope of identity recovery after a privileged compromise.
 
 Recovery returns business services to operation. Doing it safely means restoring in the right order, from restore
 points that are known to be clean, into environments the adversary cannot reach, with data reconciled and connections
-re-established in stages. NIST SP 800-184 describes planning for recovery from cybersecurity events, and ISO 22301
+re-established in stages. [NIST SP 800-184]{source=nist-sp-800-184} describes planning for recovery from cybersecurity events, and [ISO 22301]{source=iso-22301}
 provides the business continuity framework. This section describes recovery priorities, clean restore points, isolated
 recovery environments, data reconciliation and staged reconnection.
 
@@ -517,7 +517,7 @@ derived from business impact.
 
 **What it includes.** The minimum viable company — the smallest set of services the business needs to keep trading —
 described in the [*Security Architecture Handbook*]({SEC:21.4}); recovery time and recovery point objectives from business impact
-analysis under ISO 22301; dependency maps, especially on identity, PKI and secrets; and decision authority for changing
+analysis under [ISO 22301]{source=iso-22301}; dependency maps, especially on identity, PKI and secrets; and decision authority for changing
 priorities during an incident.
 
 **Why it is needed.** In a large incident, everything cannot be restored at once. Without agreed priorities, teams
@@ -841,14 +841,22 @@ the messages each integration would send.
 
 ## 15.8 Further Reading
 
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- Bartock, M., Cichonski, J., Souppaya, M., Smith, M., Witte, G. and Scarfone, K. *Guide for Cybersecurity Event
-  Recovery*. NIST SP 800-184, 2016.
-- ISO 22301:2019. *Security and resilience — Business continuity management systems — Requirements*.
-- Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of vendor directory
-  recovery guidance).
-- MITRE. *ATT&CK Enterprise Matrix: Persistence (TA0003)*. Online knowledge base.
+<!-- library:further-reading ch15 -->
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184,
+  2016.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of
+  vendor directory recovery guidance).
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+  Enterprise matrix, Persistence (TA0003).
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
 - watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
-- Section 15.5 in the data trilogy: *Data Architecture Handbook*, [Section 18.4, Consistent Recovery and Point-in-Time Restore]({DA:18.4}); *Data Engineering Handbook*, [Section 18.4, Restore Drills]({DE:18.4}).
+
+<!-- /library -->
+
+- Section 15.5 in the data trilogy: *Data Architecture Handbook*, [Section 18.4, Consistent Recovery
+  and Point-in-Time Restore]({DA:18.4}); *Data Engineering Handbook*, [Section 18.4, Restore
+  Drills]({DE:18.4}).

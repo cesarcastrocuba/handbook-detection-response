@@ -26,7 +26,7 @@ software and the work with coding agents from {AIE:1.1}.
 - The organization runs AI assistants or agents in production with little security monitoring.
 - Nobody knows what an incident involving an AI system would look like or who would respond.
 - Security vendors offer AI features and agents, and the team needs a way to evaluate them.
-- The AI Act's obligations raise questions about incident reporting and staff literacy.
+- The [AI Act]{source=eu-regulation-2024-1689}'s obligations raise questions about incident reporting and staff literacy.
 :::
 
 ::: {.callout-tip appearance="simple" icon=false title="Key Takeaway"}
@@ -279,7 +279,7 @@ Choose how to defend against deepfake requests.
 
 AI applications and agents are new kinds of systems: they take natural language input, retrieve content, call tools
 and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The
-OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026 and MITRE ATLAS describe their
+[OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026, the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} 2026 and [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} describe their
 threats. This section describes telemetry for AI applications, detecting prompt injection and jailbreaks, monitoring
 agents' actions and identities, model and AI supply chain monitoring, shadow AI, and agents that browse.
 
@@ -356,7 +356,7 @@ services on which AI applications depend.
 which can contain malicious code in some serialization formats; monitoring of AI libraries as software dependencies;
 monitoring of changes to training and retrieval data; and awareness of incidents at AI service providers.
 
-**Why it is needed.** AI applications have supply chains like other software, with some new elements. MITRE ATLAS
+**Why it is needed.** AI applications have supply chains like other software, with some new elements. [MITRE ATLAS]{source=mitre-atlas-adversarial-threat}
 describes techniques such as poisoning training data and publishing malicious models.
 
 The software supply chain practices described in the [*Secure Software Delivery Handbook*]({SSD:10.5}) — inventories, provenance,
@@ -518,9 +518,9 @@ regulations when AI systems are involved in incidents.
 
 **Purpose.** It meets legal obligations.
 
-**What it includes.** Serious incident reporting by providers of high-risk AI systems under AI Act Article 73, to
+**What it includes.** Serious incident reporting by providers of high-risk AI systems under [AI Act]{source=eu-regulation-2024-1689} Article 73, to
 market surveillance authorities within deadlines that depend on the incident; reporting under other regimes, such as
-GDPR for personal data breaches, regardless of AI involvement; and the notification map described in Chapter 18.
+[GDPR]{source=eu-regulation-2016-679} for personal data breaches, regardless of AI involvement; and the notification map described in Chapter 18.
 
 **Why it is needed.** AI-specific obligations are new and apply to specific roles and systems. Misjudging whether they
 apply can cause missed deadlines.
@@ -582,7 +582,7 @@ witness here, not the culprit, and early reporting should be welcomed (Section 1
 
 **Example.** The reference retailer's incident categories gained an AI attribute that routes incidents to the AI
 product owner and the machine learning platform team. Each AI feature has a documented kill switch and retrieval source
-switches that the incident commander may use, and the AI Act classification of every AI system is recorded in the
+switches that the incident commander may use, and the [AI Act]{source=eu-regulation-2024-1689} classification of every AI system is recorded in the
 notification map.
 
 ### 21.3.7 Published Incidents with Skills, Prompts and Tools
@@ -777,8 +777,8 @@ Choose the role of AI in alert triage.
 ## 21.5 Governing AI in Response {#sec-governing-ai}
 
 AI in detection and response needs governance: rules on what may be used for what, who is accountable, how staff are
-trained and how use is recorded. The AI Act adds obligations such as AI literacy, and frameworks such as the NIST AI
-Risk Management Framework's Generative AI Profile, NIST AI 600-1, offer structure. This section describes policy,
+trained and how use is recorded. The [AI Act]{source=eu-regulation-2024-1689} adds obligations such as AI literacy, and frameworks such as the NIST AI
+Risk Management Framework's [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk}, NIST AI 600-1, offer structure. This section describes policy,
 human accountability and autonomy, AI literacy, vendor assessment, and transparency and records.
 
 ![Figure 21.4 — Governing AI in detection and response](../../assets/diagrams/rendered/ch21-ai-governance.png){#fig-21-4 width="100%"}
@@ -802,8 +802,8 @@ described in Chapter 13. It should be reviewed at least yearly, because both AI 
 experience change quickly.
 
 Three frameworks help structure that policy. The NIST Cyber AI Profile (NIST IR 8596), published as a preliminary draft
-in December 2025, maps CSF 2.0 outcomes to three focus areas, two of which are this chapter's subject: using AI for
-cyber defence and thwarting AI-enabled attacks. ISO/IEC 42001, for organizations that run an AI management system,
+in December 2025, maps [CSF 2.0]{source=nist-csf-2} outcomes to three focus areas, two of which are this chapter's subject: using AI for
+cyber defence and thwarting AI-enabled attacks. [ISO/IEC 42001]{source=iso-iec-42001}, for organizations that run an AI management system,
 expects AI incidents and nonconformities to be handled and learned from within that system; aligning its records with
 the incident process of Chapter 4, instead of keeping a second register, keeps one account of what happened. ETSI EN 304
 223, published in December 2025, makes monitoring the behaviour of AI systems one of its baseline principles, which the
@@ -825,14 +825,14 @@ decision was made.
 
 The principle is simple: AI advises, people decide, unless a specific use case has been evaluated and approved for a
 higher autonomy level with safeguards. Even then, a named person owns the use case and its outcomes. This mirrors the
-approach to automation in Chapter 13 and the AI Act's emphasis on human oversight for high-risk systems.
+approach to automation in Chapter 13 and the [AI Act]{source=eu-regulation-2024-1689}'s emphasis on human oversight for high-risk systems.
 
 ### 21.5.3 AI Literacy
 
 **Definition.** AI literacy is the knowledge and skill staff need to use AI tools appropriately, understand their
 limitations and recognize their risks.
 
-**Purpose.** It enables safe, effective use and meets the AI Act's literacy obligation.
+**Purpose.** It enables safe, effective use and meets the [AI Act]{source=eu-regulation-2024-1689}'s literacy obligation.
 
 **What it includes.** Training on how the tools work and fail; recognizing fabricated or manipulated output; data rules;
 the organization's policy; and, for detection engineers, understanding of AI-specific threats such as prompt injection.
@@ -959,7 +959,7 @@ unmanaged device was raised to high severity.
   telemetry pipeline.
 - [ ] Detections cover indirect injection in retrieved content and policy-violating outputs.
 - [ ] AI agents have dedicated least-privilege identities, baselines and rate limits.
-- [ ] Every AI feature has a kill switch the incident commander may use, and AI Act classification is recorded.
+- [ ] Every AI feature has a kill switch the incident commander may use, and [AI Act]{source=eu-regulation-2024-1689} classification is recorded.
 - [ ] AI incidents are recorded once, in the incident process, and feed the AI management system where one exists.
 - [ ] AI tools in the SOC are evaluated on the organization's own data, with false clearances reported separately.
 - [ ] AI output in the SOC is advisory, cited, labelled and sampled in quality review.
@@ -994,34 +994,37 @@ unmanaged device was raised to high severity.
 
 ## 21.8 Further Reading
 
-- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Online knowledge base.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
-- OWASP Foundation. *OWASP Top 10 for Agentic Applications 2026*. OWASP GenAI Security Project, 2025.
-- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI
-  Profile)*. NIST IR 8596, preliminary draft, 2025.
-- ISO/IEC 42001:2023. *Information technology — Artificial intelligence — Management system*.
-- European Telecommunications Standards Institute. *ETSI EN 304 223: Securing Artificial Intelligence (SAI); Baseline
-  Cyber Security Requirements for AI Models and Systems*. V2.1.1, 2025.
-- Regulation (EU) 2024/1689, Artificial Intelligence Act, Articles 4 and 73.
-- National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative
-  Artificial Intelligence Profile*. NIST AI 600-1, 2024.
+<!-- library:further-reading ch21 -->
+- MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*. Online knowledge
+  base.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.
+- National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial
+  Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.
+- ISO/IEC 42001:2023. *Information Technology — Artificial Intelligence — Management System*.
+- ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
+  Requirements for AI Models and Systems*. 2025.
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI). Articles 4 and
+  73.
+- National Institute of Standards and Technology. *Artificial Intelligence Risk Management
+  Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.
 - European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
-- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly, 2025.
+- Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.
 - OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.
 - Anthropic. "Disrupting an AI-Orchestrated Cyber Espionage Campaign". 13 November 2025.
 - Clark, M. "JADEPUFFER: Agentic Ransomware for Automated Database Extortion". Sysdig, 1 July 2026.
-- Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold".
-  16 November 2026.
-- European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape 2026*. 2026.
-- Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic, 8 June 2026.
+- Google Threat Intelligence Group. "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a
+  Significant Threshold". 16 November 2026.
+- European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report. 2026
+  edition.
+- Xiao, W., Abbott, T., Carlini, N. et al. "Measuring LLMs' Impact on N-Day Exploits". Anthropic, 8
+  June 2026.
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
-- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian
-  Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK.
-  *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.
-- Section 21.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.1, Traces for AI Systems]({AIS:21.1}) and [Section 21.4, Dashboards, Alerts and Triage]({AIS:21.4}).
-- Section 21.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.5, Incidents and Learning]({AIS:21.5}); *Enterprise AI Governance Handbook*, [Section 21.5, Post-Market Monitoring and Incidents]({AIG:21.5}).
-- Section 21.4 in the AI trilogy: *AI Software Engineering Handbook*, [Section 20.4, Background and Scheduled Agents]({AIE:20.4}); *Enterprise AI Governance Handbook*, [Section 7.2, Decision Rights Between People and Machines]({AIG:7.2}).
-- Section 21.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 14.4, Human Oversight That Works]({AIG:14.4}) and [Section 19.3, Mandates, Limits and Approvals]({AIG:19.3}).
+- Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
+  Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
+  and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
+  updated December 2026.
 - Cybersecurity and Infrastructure Security Agency. "Defending Against Malicious Use of Agentic
   Offensive Frameworks". Alert, 30 November 2026.
 - Microsoft Threat Intelligence. "Agentic Offensive Framework Used in Software Supply Chain Attack
@@ -1041,3 +1044,16 @@ unmanaged device was raised to high severity.
 - Unit 42, Palo Alto Networks. "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain
   Threat". 23 June 2026.
 - Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
+
+<!-- /library -->
+
+- Section 21.2 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.1, Traces for AI
+  Systems]({AIS:21.1}) and [Section 21.4, Dashboards, Alerts and Triage]({AIS:21.4}).
+- Section 21.3 in the AI trilogy: *AI Systems Architecture Handbook*, [Section 21.5, Incidents and
+  Learning]({AIS:21.5}); *Enterprise AI Governance Handbook*, [Section 21.5, Post-Market Monitoring
+  and Incidents]({AIG:21.5}).
+- Section 21.4 in the AI trilogy: *AI Software Engineering Handbook*, [Section 20.4, Background and
+  Scheduled Agents]({AIE:20.4}); *Enterprise AI Governance Handbook*, [Section 7.2, Decision Rights
+  Between People and Machines]({AIG:7.2}).
+- Section 21.5 in the AI trilogy: *Enterprise AI Governance Handbook*, [Section 14.4, Human
+  Oversight That Works]({AIG:14.4}) and [Section 19.3, Mandates, Limits and Approvals]({AIG:19.3}).

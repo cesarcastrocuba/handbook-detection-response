@@ -5,11 +5,11 @@ profile: standard
 
 # 18. Regulatory Notification and Reporting {#sec-regulatory-notification}
 
-A significant incident starts several clocks at once. In the European Union, a NIS2 entity must send an early warning
+A significant incident starts several clocks at once. In the European Union, a [NIS2]{source=eu-directive-2022-2555} entity must send an early warning
 to its national CSIRT or competent authority within 24 hours; a controller of personal data must notify the
 supervisory authority within 72 hours; a manufacturer of products with digital elements must report actively exploited
-vulnerabilities and severe incidents under the Cyber Resilience Act; financial entities follow the Digital Operational
-Resilience Act; and providers of high-risk AI systems report serious incidents under the AI Act. Outside the EU, other
+vulnerabilities and severe incidents under the [Cyber Resilience Act]{source=eu-regulation-2024-2847}; financial entities follow the Digital Operational
+Resilience Act; and providers of high-risk AI systems report serious incidents under the [AI Act]{source=eu-regulation-2024-1689}. Outside the EU, other
 regimes apply, such as the United States Securities and Exchange Commission's disclosure rule for listed companies.
 Contracts and insurance policies add their own deadlines. Each regime has its own trigger, threshold, content and
 recipient. Missing a deadline, notifying inconsistently or notifying wrongly can create penalties and lasting
@@ -49,9 +49,9 @@ organization to report incidents to an authority or another party.
 
 **Purpose.** Listing them all ensures none is overlooked when an incident occurs.
 
-**What it includes.** NIS2 (Directive (EU) 2022/2555) as transposed in each member state; GDPR Articles 33 and 34;
-the Cyber Resilience Act's reporting obligations in Article 14 for manufacturers; DORA for financial entities;
-the AI Act's serious incident reporting in Article 73 for providers of high-risk AI systems; securities disclosure rules
+**What it includes.** NIS2 ([Directive (EU) 2022/2555]{source=eu-directive-2022-2555}) as transposed in each member state; [GDPR]{source=eu-regulation-2016-679} Articles 33 and 34;
+the [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s reporting obligations in Article 14 for manufacturers; [DORA]{source=eu-regulation-2022-2554} for financial entities;
+the [AI Act]{source=eu-regulation-2024-1689}'s serious incident reporting in Article 73 for providers of high-risk AI systems; securities disclosure rules
 such as Form 8-K Item 1.05 for companies listed in the United States; sector rules; card brand rules; contractual
 notification duties to customers, partners and suppliers; and insurance policy conditions.
 
@@ -72,16 +72,16 @@ event and the level of impact or risk.
 
 **Purpose.** They tell responders which incidents start which clocks.
 
-**What it includes.** For NIS2, a significant incident that causes or can cause severe operational disruption or
-financial loss, or considerable damage to others; for GDPR, a personal data breach, notified to the authority unless it
-is unlikely to result in a risk and to individuals when the risk is high; for the Cyber Resilience Act, an actively
-exploited vulnerability or a severe incident affecting the security of a product; for the AI Act, a serious incident
+**What it includes.** For [NIS2]{source=eu-directive-2022-2555}, a significant incident that causes or can cause severe operational disruption or
+financial loss, or considerable damage to others; for [GDPR]{source=eu-regulation-2016-679}, a personal data breach, notified to the authority unless it
+is unlikely to result in a risk and to individuals when the risk is high; for the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, an actively
+exploited vulnerability or a severe incident affecting the security of a product; for the [AI Act]{source=eu-regulation-2024-1689}, a serious incident
 involving a high-risk AI system; and for contracts, the definitions they contain.
 
 **Why it is needed.** Triggers differ: a ransomware attack with no personal data may trigger NIS2 but not GDPR, while a
 misdirected email with personal data may trigger GDPR but not NIS2.
 
-For some digital entities, Commission Implementing Regulation (EU) 2024/2690 sets out when an incident is significant
+For some digital entities, Commission [Implementing Regulation (EU) 2024/2690]{source=eu-implementing-regulation-2024-2690} sets out when an incident is significant
 under NIS2; for other entities, the directive's general criteria and national guidance apply. The map should quote the
 exact definition for each regime and add the organization's own interpretation, such as thresholds of customers
 affected or hours of disruption, agreed with legal counsel in advance. That interpretation is what responders apply at
@@ -94,10 +94,10 @@ are the successive reports some regimes require.
 
 **Purpose.** They tell responders what must be sent when.
 
-**What it includes.** For NIS2, an early warning within 24 hours of becoming aware of a significant incident, an
-incident notification within 72 hours, intermediate reports on request and a final report within one month; for GDPR,
+**What it includes.** For [NIS2]{source=eu-directive-2022-2555}, an early warning within 24 hours of becoming aware of a significant incident, an
+incident notification within 72 hours, intermediate reports on request and a final report within one month; for [GDPR]{source=eu-regulation-2016-679},
 notification to the supervisory authority without undue delay and where feasible within 72 hours of becoming aware, with
-information provided in phases if necessary, and to individuals without undue delay; for the Cyber Resilience Act, an
+information provided in phases if necessary, and to individuals without undue delay; for the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, an
 early warning within 24 hours, a notification within 72 hours and a final report; for Form 8-K Item 1.05, four business
 days after the incident is determined to be material; and the deadlines in contracts and policies.
 
@@ -127,9 +127,9 @@ drafts it, who approves it and who submits it.
 
 **Purpose.** They ensure that notification decisions are made by the right people with the right information.
 
-**What it includes.** The incident commander, who provides the facts; the data protection officer for GDPR; legal
-counsel for statutory and contractual duties; the compliance or risk function for NIS2 and sector rules; the product
-security incident response team for the Cyber Resilience Act; communications for consistency; an executive approver;
+**What it includes.** The incident commander, who provides the facts; the data protection officer for [GDPR]{source=eu-regulation-2016-679}; legal
+counsel for statutory and contractual duties; the compliance or risk function for [NIS2]{source=eu-directive-2022-2555} and sector rules; the product
+security incident response team for the [Cyber Resilience Act]{source=eu-regulation-2024-2847}; communications for consistency; an executive approver;
 and named submitters with access to each authority's portal.
 
 **Why it is needed.** Security teams know the facts but not always the law; legal teams know the law but not always the
@@ -148,14 +148,14 @@ guidance, the organization and its contracts change.
 
 **Purpose.** It keeps the map accurate when it is needed.
 
-**What it includes.** Annual review by legal and compliance; review on new laws or guidance, such as national NIS2
+**What it includes.** Annual review by legal and compliance; review on new laws or guidance, such as national [NIS2]{source=eu-directive-2022-2555}
 transpositions or implementing acts; review when the organization enters a new country, launches a product or signs a
 critical contract; and updates to playbooks and templates.
 
 **Why it is needed.** The regulatory landscape is changing quickly, with new reporting obligations taking effect in
 stages. A map that was accurate last year may be wrong now.
 
-Several regimes have staged application dates; the Cyber Resilience Act's reporting obligations, for example, apply
+Several regimes have staged application dates; the [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s reporting obligations, for example, apply
 from September 2026, before its other obligations. The map should record the application date for each obligation. New
 critical contracts should be reviewed for notification clauses before signature, and procurement should send them to the
 map's owner.
@@ -166,7 +166,7 @@ reason. It lives in the control framework repository and is linked from every in
 verifies access to each authority's portal.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
-GDPR is the only clock. The team knows the 72-hour rule for personal data and starts its notification process when
+[GDPR]{source=eu-regulation-2016-679} is the only clock. The team knows the 72-hour rule for personal data and starts its notification process when
 personal data is confirmed. Meanwhile, the incident has disrupted a critical service for a day, and the 24-hour NIS2
 early warning has passed. Map every regime, start each clock independently and assess them all at the first crisis
 meeting.
@@ -186,14 +186,14 @@ Choose who owns the notification map.
 
 Whether a notification is required usually depends on an assessment: is the incident significant, is the risk to
 individuals high, is it material to investors? These assessments must be made early, with incomplete facts, and
-revisited as facts emerge. This section describes NIS2 significance, GDPR risk assessment, materiality, product and
+revisited as facts emerge. This section describes [NIS2]{source=eu-directive-2022-2555} significance, [GDPR]{source=eu-regulation-2016-679} risk assessment, materiality, product and
 AI incidents, and deciding with incomplete information.
 
 ![Figure 18.2 — The reporting decision tree: from incident facts to applicable regimes](../../assets/diagrams/rendered/ch18-decision.png){#fig-18-2 width="100%"}
 
 ### 18.2.1 NIS2 Significance
 
-**Definition.** NIS2 significance is the assessment of whether an incident meets the directive's definition of a
+**Definition.** [NIS2]{source=eu-directive-2022-2555} significance is the assessment of whether an incident meets the directive's definition of a
 significant incident for an essential or important entity.
 
 **Purpose.** It determines whether the NIS2 reporting stages apply.
@@ -214,7 +214,7 @@ little.
 
 ### 18.2.2 GDPR Risk Assessment
 
-**Definition.** GDPR risk assessment is the evaluation of the likelihood and severity of risk to individuals' rights and
+**Definition.** [GDPR]{source=eu-regulation-2016-679} risk assessment is the evaluation of the likelihood and severity of risk to individuals' rights and
 freedoms from a personal data breach.
 
 **Purpose.** It determines whether the supervisory authority and the affected individuals must be notified.
@@ -255,12 +255,12 @@ investor relations team assesses market disclosure duties under European rules f
 ### 18.2.4 Product and AI Incidents
 
 **Definition.** Product and AI incidents are those that trigger reporting under product regulations: the Cyber
-Resilience Act for products with digital elements and the AI Act for high-risk AI systems.
+Resilience Act for products with digital elements and the [AI Act]{source=eu-regulation-2024-1689} for high-risk AI systems.
 
 **Purpose.** It ensures that incidents affecting the organization's own products and AI systems are reported to the
 right bodies.
 
-**What it includes.** For the Cyber Resilience Act, actively exploited vulnerabilities and severe incidents affecting
+**What it includes.** For the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, actively exploited vulnerabilities and severe incidents affecting
 the security of a product with digital elements, reported through the single reporting platform to the CSIRT designated
 as coordinator and to ENISA, with a stated sequence of early warning, notification and final report, and information to
 users; for the AI Act, serious incidents involving high-risk AI systems reported to market surveillance authorities
@@ -296,7 +296,7 @@ and revisiting decisions as facts change.
 **Why it is needed.** Deadlines are short and facts take time. Waiting for certainty can miss deadlines; guessing can
 cause wrong notifications.
 
-GDPR and NIS2 both allow information to be provided in stages, and authorities generally prefer a timely notification
+[GDPR]{source=eu-regulation-2016-679} and [NIS2]{source=eu-directive-2022-2555} both allow information to be provided in stages, and authorities generally prefer a timely notification
 with acknowledged gaps over a late complete one. A decision not to notify should be documented as carefully as a
 decision
 to notify, with the facts and assessment, because authorities may later ask why. The decision log of the crisis team,
@@ -355,10 +355,10 @@ change is noted, which supports updated notifications. The worked example in thi
 
 **Purpose.** Preparing it in templates speeds notification and ensures completeness.
 
-**What it includes.** For NIS2, in the early warning, whether the incident is suspected to be caused by unlawful or
+**What it includes.** For [NIS2]{source=eu-directive-2022-2555}, in the early warning, whether the incident is suspected to be caused by unlawful or
 malicious acts and whether it could have a cross-border impact; in the notification, an initial assessment including
 severity, impact and indicators of compromise; in the final report, a detailed description, the threat type or root
-cause, mitigation measures and cross-border impact. For GDPR, the nature of the breach, categories and approximate
+cause, mitigation measures and cross-border impact. For [GDPR]{source=eu-regulation-2016-679}, the nature of the breach, categories and approximate
 numbers of individuals and records, contact details of the data protection officer, likely consequences and measures
 taken or proposed.
 
@@ -376,8 +376,8 @@ they were notified.
 
 **Purpose.** It fulfils record-keeping obligations and supports oversight, trend analysis and audits.
 
-**What it includes.** For GDPR, under Article 33(5), documentation of every personal data breach, its facts, effects and
-remedial action; for NIS2 and other regimes, records of significant incidents and notifications; links to cases,
+**What it includes.** For [GDPR]{source=eu-regulation-2016-679}, under Article 33(5), documentation of every personal data breach, its facts, effects and
+remedial action; for [NIS2]{source=eu-directive-2022-2555} and other regimes, records of significant incidents and notifications; links to cases,
 assessments and notifications; and outcomes.
 
 **Why it is needed.** Authorities can request the register to verify compliance, and it shows patterns that individual
@@ -424,7 +424,7 @@ which is longer than the retention of routine operational logs. The immutable ev
 Architecture Handbook* holds the final versions of notifications and assessments.
 
 **Example.** The reference retailer's case management system holds a fact sheet template, a notification log and the
-register fields required by GDPR and NIS2. After the failure scenario in this chapter, every notification template
+register fields required by [GDPR]{source=eu-regulation-2016-679} and [NIS2]{source=eu-directive-2022-2555}. After the failure scenario in this chapter, every notification template
 requires the fact sheet version number it was drafted from, and the case shows a warning if a notification cites an
 older version than the current one.
 
@@ -448,14 +448,14 @@ Choose where notification records are kept.
 
 Many organizations operate in several countries, and incidents affect people and services across borders. Determining
 which authorities are responsible, coordinating notifications in different languages and handling regimes outside the
-EU add complexity. This section describes the GDPR one-stop-shop, NIS2 jurisdiction, regimes outside the EU, language
+EU add complexity. This section describes the [GDPR]{source=eu-regulation-2016-679} one-stop-shop, [NIS2]{source=eu-directive-2022-2555} jurisdiction, regimes outside the EU, language
 and coordination, and groups and subsidiaries.
 
 ![Figure 18.3 — Cross-border notification: lead authority, national authorities and affected countries](../../assets/diagrams/rendered/ch18-crossborder.png){#fig-18-3 width="100%"}
 
 ### 18.4.1 The GDPR One-Stop-Shop
 
-**Definition.** The GDPR one-stop-shop is the mechanism by which a controller with establishments in several member
+**Definition.** The [GDPR]{source=eu-regulation-2016-679} one-stop-shop is the mechanism by which a controller with establishments in several member
 states deals with a lead supervisory authority for cross-border processing.
 
 **Purpose.** It simplifies notification for cross-border breaches.
@@ -474,7 +474,7 @@ right recipient. Legal counsel confirms the route for each case.
 
 ### 18.4.2 NIS2 Jurisdiction
 
-**Definition.** NIS2 jurisdiction is the rule that determines which member state's authority and CSIRT an entity
+**Definition.** [NIS2]{source=eu-directive-2022-2555} jurisdiction is the rule that determines which member state's authority and CSIRT an entity
 reports to.
 
 **Purpose.** It tells the organization where to send NIS2 notifications.
@@ -537,7 +537,7 @@ security operations but have separate legal obligations.
 **Purpose.** Clarity on which entity is affected and responsible ensures the right entity notifies.
 
 **What it includes.** Mapping of legal entities to systems and data; identification of the controller for each data set;
-NIS2 status of each entity; agreements on who notifies on behalf of whom; and processor relationships within the group.
+[NIS2]{source=eu-directive-2022-2555} status of each entity; agreements on who notifies on behalf of whom; and processor relationships within the group.
 
 **Why it is needed.** A shared security team may detect an incident affecting several group entities, each with its own
 obligations.
@@ -579,7 +579,7 @@ the content of notifications, channels and timing, notifications to and from par
 ### 18.5.1 When Individual Notification Is Required
 
 **Definition.** Individual notification is the communication of a personal data breach to the people affected, required
-under GDPR Article 34 when the breach is likely to result in a high risk to them.
+under [GDPR]{source=eu-regulation-2016-679} Article 34 when the breach is likely to result in a high risk to them.
 
 **Purpose.** It lets people take steps to protect themselves.
 
@@ -602,7 +602,7 @@ what they should do.
 
 **Purpose.** It informs and helps people, in language they can understand.
 
-**What it includes.** Under GDPR, a description in clear and plain language of the nature of the breach, the contact
+**What it includes.** Under [GDPR]{source=eu-regulation-2016-679}, a description in clear and plain language of the nature of the breach, the contact
 details of the data protection officer, the likely consequences and the measures taken or proposed; practical advice,
 such as vigilance against phishing that uses the stolen data; how to get more information; and an apology.
 
@@ -639,7 +639,7 @@ that contracts or law require when an incident affects them.
 
 **Purpose.** They fulfil contractual and legal duties and allow partners to protect themselves.
 
-**What it includes.** Notifications by processors to controllers without undue delay under GDPR Article 33(2);
+**What it includes.** Notifications by processors to controllers without undue delay under [GDPR]{source=eu-regulation-2016-679} Article 33(2);
 contractual notification duties to business customers and partners; notifications received from suppliers and service
 providers, handled as described in Chapter 16; and coordination of messages to shared customers.
 
@@ -697,7 +697,7 @@ alert at 23:40 and was raised to level 1 at 03:10, when scoping showed that 1.2 
 to
 a hosting provider and that the manifests contained customers' names and delivery addresses. Shipping had moved to a
 backup route, so replenishment and home delivery had been disrupted for several hours. The incident commander recorded
-03:10 as the moment of awareness for both NIS2 and GDPR. Five clocks applied: the NIS2 early warning within 24 hours,
+03:10 as the moment of awareness for both [NIS2]{source=eu-directive-2022-2555} and [GDPR]{source=eu-regulation-2016-679}. Five clocks applied: the NIS2 early warning within 24 hours,
 the
 NIS2 incident notification within 72 hours and final report within one month, the GDPR notification to the supervisory
 authority within 72 hours, notification of affected customers without undue delay, and notification to the cyber insurer
@@ -768,7 +768,7 @@ the fact sheet version it was drafted from.
 ### 18.7.2 Review Questions
 
 1. Who should own the notification map (Section 18.1)?
-2. How should borderline significance under NIS2 be handled (Section 18.2)?
+2. How should borderline significance under [NIS2]{source=eu-directive-2022-2555} be handled (Section 18.2)?
 3. Where should notification records be kept (Section 18.3)?
 4. How should cross-border notifications be coordinated (Section 18.4)?
 5. In the incident with five notification clocks, why did two notifications give different figures,
@@ -776,18 +776,25 @@ the fact sheet version it was drafted from.
 
 ## 18.8 Further Reading
 
-- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2 Directive),
-  2022.
-- Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of Directive (EU) 2022/2555,
-  2024.
-- Regulation (EU) 2016/679, General Data Protection Regulation, Articles 33 and 34.
-- European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*. Version 2.0,
-  2023.
-- Regulation (EU) 2024/2847, Cyber Resilience Act, Article 14.
-- Regulation (EU) 2022/2554, Digital Operational Resilience Act, and its regulatory technical standards on incident
-  reporting.
-- Regulation (EU) 2024/1689, Artificial Intelligence Act, Article 73.
-- U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance, and Incident
-  Disclosure*. Final rule, 2023 (Form 8-K Item 1.05).
-- European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA, 2025.
-- Section 18.3 in the data trilogy: *Data Governance Handbook*, [Section 21.4, Breach Readiness and Notification]({DG:21.4}).
+<!-- library:further-reading ch18 -->
+- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
+  (NIS2).
+- Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of
+  Directive (EU) 2022/2555, 2024.
+- Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.
+- European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under
+  GDPR*. Version 2.0, 2023.
+- Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital
+  elements (Cyber Resilience Act).
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
+- Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial
+  Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).
+- U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance, and
+  Incident Disclosure*. Final rule, 2023 (Form 8-K Item 1.05).
+- European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA,
+  2025.
+
+<!-- /library -->
+
+- Section 18.3 in the data trilogy: *Data Governance Handbook*, [Section 21.4, Breach Readiness and
+  Notification]({DG:21.4}).

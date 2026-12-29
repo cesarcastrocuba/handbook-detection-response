@@ -88,7 +88,7 @@ definitions rather than only in a graphical editor.
 
 **What it includes.** Playbook definitions in version control; peer review of changes; automated tests; staged
 deployment; links between playbooks and the detections that trigger them; and standard formats where available, such
-as the OASIS Collaborative Automated Course of Action Operations (CACAO) Security Playbooks specification, version
+as the OASIS Collaborative Automated Course of Action Operations ([CACAO]{source=cacao-2-0}) Security Playbooks specification, version
 2.0, which defines a vendor-neutral representation of security playbooks.
 
 **Why it is needed.** Playbooks edited in a console without history or review drift, break and are hard to audit.
@@ -763,9 +763,14 @@ the register are always routed to an analyst.
 
 ## 13.8 Further Reading
 
+<!-- library:further-reading ch13 -->
 - OASIS. *CACAO Security Playbooks Version 2.0*. OASIS Committee Specification, 2023.
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- Bainbridge, L. "Ironies of Automation". *Automatica* 19(6), 1983.
-- Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human Factors* 39(2), 1997.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- Bainbridge, L. "Ironies of Automation". *Automatica*, 19(6), 1983.
+- Parasuraman, R. and Riley, V. "Humans and Automation: Use, Misuse, Disuse, Abuse". *Human
+  Factors*, 39(2), 1997.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+
+<!-- /library -->

@@ -167,8 +167,8 @@ Choose where the next unit of security investment goes for a major risk scenario
 ## 1.2 The Detection and Response Lifecycle {#sec-dr-lifecycle}
 
 Detection and response follow a lifecycle that starts long before an incident and continues after it is closed. This
-section describes the lifecycle used throughout the book, its relationship to the NIST Cybersecurity Framework and to
-the incident response guidance of NIST SP 800-61 Revision 3, and the activities in each phase.
+section describes the lifecycle used throughout the book, its relationship to the [NIST Cybersecurity Framework]{source=nist-csf-2} and to
+the incident response guidance of NIST [SP 800-61 Revision 3]{source=nist-sp-800-61r3}, and the activities in each phase.
 
 ![Figure 1.2 — The detection and response lifecycle aligned with CSF 2.0 functions](../../assets/diagrams/rendered/ch01-lifecycle.png){#fig-1-2 width="100%"}
 
@@ -194,8 +194,8 @@ cycle across incidents, with each one improving the next.
 
 ### 1.2.2 NIST SP 800-61 Revision 3 and CSF 2.0
 
-**Definition.** NIST SP 800-61 Revision 3, published in 2025, presents incident response recommendations as a community
-profile of the NIST Cybersecurity Framework 2.0, mapping incident response activities to the framework's functions.
+**Definition.** NIST [SP 800-61 Revision 3]{source=nist-sp-800-61r3}, published in 2025, presents incident response recommendations as a community
+profile of the [NIST Cybersecurity Framework 2.0]{source=nist-csf-2}, mapping incident response activities to the framework's functions.
 
 **Purpose.** Aligning with this guidance connects detection and response to the organization's broader cybersecurity risk
 management and reporting.
@@ -271,7 +271,7 @@ depth.
 **Example.** The reference retailer's incident response plan, written years earlier, described a linear four-phase
 process owned by the IT service desk, with security consulted when needed. It did not mention telemetry, external
 retainers or regulatory notification, and no exercise had tested it. The new programme adopted the CSF 2.0-aligned
-lifecycle of NIST SP 800-61 Revision 3, assigned ownership of each activity, and reported detection and response
+lifecycle of NIST [SP 800-61 Revision 3]{source=nist-sp-800-61r3}, assigned ownership of each activity, and reported detection and response
 measures alongside the other CSF outcomes on the board scorecard.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -286,7 +286,7 @@ Choose the reference model for the detection and response lifecycle.
 | Option | Choose when | Consequences |
 | :--- | :--- | :--- |
 | Linear incident phases | Small organization; occasional incidents | Simple; neglects preparation and parallel work |
-| NIST SP 800-61 Rev. 3 aligned with CSF 2.0 | CSF used for risk reporting | Integrated with governance and reporting; broader scope to manage |
+| NIST SP 800-61 Rev. 3 aligned with [CSF 2.0]{source=nist-csf-2} | CSF used for risk reporting | Integrated with governance and reporting; broader scope to manage |
 | ISO/IEC 27035 | ISO-based management system | Fits certification; less tied to CSF reporting |
 :::
 
@@ -338,7 +338,7 @@ attacker must perform distinctive actions, such as credential access and lateral
 
 ### 1.3.3 MITRE ATT&CK
 
-**Definition.** MITRE ATT&CK is a publicly available knowledge base of adversary tactics, techniques and procedures
+**Definition.** [MITRE ATT&CK]{source=mitre-attack} is a publicly available knowledge base of adversary tactics, techniques and procedures
 observed in real intrusions, organized in matrices for enterprise, mobile and industrial control systems.
 
 **Purpose.** ATT&CK gives defenders a common vocabulary for describing attacker behaviour and for mapping detection
@@ -354,7 +354,7 @@ compared or combined.
 ATT&CK is often misused as a checklist to be filled: an organization counts the techniques it has a rule for and reports a
 coverage percentage. Coverage of a technique is not binary, techniques differ greatly in relevance and many cannot be
 detected reliably by a single rule. Used well, ATT&CK helps prioritize the techniques most relevant to the organization's
-threat profile and test whether detections for them work, as Chapters 6 and 20 describe. MITRE D3FEND and Engage
+threat profile and test whether detections for them work, as Chapters 6 and 20 describe. [MITRE D3FEND]{source=mitre-d3fend} and Engage
 complement it with defensive techniques and adversary engagement.
 
 ### 1.3.4 The Pyramid of Pain
@@ -408,7 +408,7 @@ less.
 **Example.** The reference retailer's security team had tracked threats as lists of malware families and indicators from
 its vendors. The new detection programme built an adversary model around three priority scenarios from the security
 architecture's risk analysis: ransomware spreading from supplier access into stores, card skimming on payment pages and
-account takeover fraud. For each, the team mapped the likely ATT&CK techniques and the business abuse patterns, which
+account takeover fraud. For each, the team mapped the likely [ATT&CK]{source=mitre-attack} techniques and the business abuse patterns, which
 became the basis of detection priorities.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -680,7 +680,7 @@ Choose the headline measure for detection and response.
 retailer's CISO commissioned a baseline of its detection and response capability. The security operations team had nine
 analysts working business hours on weekdays, with a security information and event management (SIEM) platform ingesting
 about 600 GB a day and a managed service provider monitoring endpoint alerts at night. The board wanted a clear view of
-the capability and a plan within two months, under the NIS2 Directive's expectations for incident handling and the
+the capability and a plan within two months, under the [NIS2 Directive]{source=eu-directive-2022-2555}'s expectations for incident handling and the
 retailer's own impact tolerances.
 
 **Alternatives considered.** Three approaches were compared.
@@ -716,9 +716,9 @@ synthetic event per source type and an alert when it does not arrive.
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Detection and Response Foundations"}
 - [ ] Detection and response are funded and planned as a capability that assumes prevention will fail.
 - [ ] Priority risk scenarios define where detection and response must be strongest.
-- [ ] The lifecycle, aligned with NIST SP 800-61 Rev. 3 or ISO/IEC 27035, has owners for every activity.
+- [ ] The lifecycle, aligned with [NIST SP 800-61]{source=nist-sp-800-61r3} Rev. 3 or ISO/IEC 27035, has owners for every activity.
 - [ ] Preparation — telemetry, access, authority, retainers, exercises — is assessed before tooling purchases.
-- [ ] Detection priorities are based on how attackers operate, mapped to ATT&CK and to business abuse patterns.
+- [ ] Detection priorities are based on how attackers operate, mapped to [ATT&CK]{source=mitre-attack} and to business abuse patterns.
 - [ ] Most detection engineering effort targets behaviour rather than easily changed indicators.
 - [ ] Security and reliability incidents share one declaration process, severity scale and timeline.
 - [ ] On-call arrangements for security responders are sustainable and measured.
@@ -745,9 +745,9 @@ synthetic event per source type and an alert when it does not arrive.
 
 1. When should the next unit of investment go to detection or to response and recovery rather than
    to more prevention (Section 1.1)?
-2. What does a reference model such as NIST SP 800-61 Rev. 3 aligned with CSF 2.0 add to linear
+2. What does a reference model such as [NIST SP 800-61]{source=nist-sp-800-61r3} Rev. 3 aligned with [CSF 2.0]{source=nist-csf-2} add to linear
    incident phases (Section 1.2)?
-3. What are the trade-offs of indicator feeds, broad ATT&CK coverage and priority scenarios mapped
+3. What are the trade-offs of indicator feeds, broad [ATT&CK]{source=mitre-attack} coverage and priority scenarios mapped
    to techniques as a basis for detection priorities (Section 1.3)?
 4. How should security and reliability incident management relate (Section 1.4)?
 5. In the retailer's baseline, why was a telemetry measure of 88 percent misleading, and how was it
@@ -755,12 +755,19 @@ synthetic event per source type and an alert when it does not arrive.
 
 ## 1.8 Further Reading
 
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.
+<!-- library:further-reading ch01 -->
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
+  CSWP 29, 2024.
 - Bejtlich, R. *The Practice of Network Security Monitoring*. No Starch Press, 2013.
-- Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.). *Site Reliability Engineering*. O'Reilly, 2016.
-- Hutchins, E. M., Cloppert, M. J. and Amin, R. M. "Intelligence-Driven Computer Network Defense Informed by Analysis of
-  Adversary Campaigns and Intrusion Kill Chains". Lockheed Martin, 2011.
-- MITRE. *ATT&CK*. Current version.
+- Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
+  Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.
+- Hutchins, E. M., Cloppert, M. J. and Amin, R. M. "Intelligence-Driven Computer Network Defense
+  Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains". Lockheed Martin, 2011.
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
 - Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
+  Recommended acquisition.
+
+<!-- /library -->

@@ -70,7 +70,7 @@ recovers from and learns from incidents, and who does what at each stage.
 **Purpose.** The plan coordinates people across security, IT, the business, legal and communications so that they act
 together rather than separately.
 
-**What it includes.** The response lifecycle aligned with NIST SP 800-61 Revision 3 or ISO/IEC 27035; roles and
+**What it includes.** The response lifecycle aligned with NIST [SP 800-61 Revision 3]{source=nist-sp-800-61r3} or ISO/IEC 27035; roles and
 responsibilities; the severity and classification scheme; declaration and escalation procedures; communication
 channels and cadence; criteria for engaging outside help; notification decision points; evidence handling; recovery
 coordination with business continuity; and post-incident review.
@@ -82,7 +82,7 @@ The plan should be written for people under stress. That means short sections, c
 possible, decision tables, contact details and diagrams of the response structure. A good test is whether a newly
 appointed incident commander could use it at night without help. ISO/IEC 27035-2:2023 provides guidelines for planning
 and preparing for incident response and is a useful reference for content; NIST SP 800-61 Revision 3 places the plan
-within the CSF 2.0 functions, linking it to governance and recovery.
+within the [CSF 2.0]{source=nist-csf-2} functions, linking it to governance and recovery.
 
 ### 4.1.3 Playbooks and Runbooks
 
@@ -249,7 +249,7 @@ whether to pay a ransom, whether to involve police — are not technical.
 These roles should be named in the plan with deputies, and the people should know they hold them. Legal and privacy
 contacts, in particular, need to understand the regulatory clocks: personal data breaches under the General Data
 Protection Regulation must normally be reported to the supervisory authority within 72 hours of the organization
-becoming aware of them, and significant incidents under NIS2 require an early warning within 24 hours. Chapter 18
+becoming aware of them, and significant incidents under [NIS2]{source=eu-directive-2022-2555} require an early warning within 24 hours. Chapter 18
 covers these obligations in detail.
 
 ### 4.2.4 Staffing the Rota
@@ -369,7 +369,7 @@ categories instead of new categories: a data breach through an assistant is stil
 routes the case to the AI product owner and the machine learning platform team, records which model, prompt version
 and tools were involved, and lets incident data show how often AI is part of an incident (Chapter 21). The same
 attribute reminds the incident commander that the feature's kill switch is a containment option, and that a serious
-incident report under the AI Act must be considered if the system is high-risk (Chapter 18).
+incident report under the [AI Act]{source=eu-regulation-2024-1689} must be considered if the system is high-risk (Chapter 18).
 
 ### 4.3.3 One Scale With Reliability Operations
 
@@ -399,7 +399,7 @@ notify an authority, a customer or a partner.
 **Purpose.** Linking these thresholds to classification ensures that notification decisions are considered early
 rather than discovered late.
 
-**What it includes.** Personal data breach criteria under GDPR; significant incident criteria under NIS2 and national
+**What it includes.** Personal data breach criteria under [GDPR]{source=eu-regulation-2016-679}; significant incident criteria under [NIS2]{source=eu-directive-2022-2555} and national
 implementing laws; payment card industry obligations to the acquirer and card brands; contractual notification duties
 to business customers and partners, as described in {SA:13.7.3}; and the people responsible for each decision.
 
@@ -552,7 +552,7 @@ keys from disrupted operations or the ability to seize infrastructure.
 
 Decisions about involving law enforcement belong to legal counsel and executives, guided by the plan. In ransomware
 cases, early contact with authorities can provide information about the group involved and sanctions risks: paying a
-ransom to a sanctioned entity may itself be unlawful. The national CSIRT, designated under NIS2 in each European Union
+ransom to a sanctioned entity may itself be unlawful. The national CSIRT, designated under [NIS2]{source=eu-directive-2022-2555} in each European Union
 member state, can also provide assistance and is often the recipient of mandatory notifications.
 
 ### 4.4.5 Aligning Outside Help
@@ -735,7 +735,7 @@ Choose the out-of-band communication arrangement.
 **Context and constraints.** The Chapter 1 baseline had found that the reference retailer's incident response plan had
 never been exercised, and Chapter 2's operating model had introduced a hybrid service with an MDR provider and an
 internal on-call. The plan had to work for the internal rota, the provider, roles beyond security and outside parties,
-and had to meet the retailer's NIS2 obligations as an important entity in its member state, GDPR and its payment card
+and had to meet the retailer's [NIS2]{source=eu-directive-2022-2555} obligations as an important entity in its member state, [GDPR]{source=eu-regulation-2016-679} and its payment card
 industry obligations. The CISO wanted it in place and exercised within three months, before the peak trading season.
 
 **Alternatives considered.** Three approaches were compared.
@@ -743,8 +743,8 @@ industry obligations. The CISO wanted it in place and exercised within three mon
 | Option | Approach | Main drawback |
 | :--- | :--- | :--- |
 | Update the 2019 plan | Correct names, systems and severity scale | Fast; keeps a long, generic structure nobody used |
-| Adopt a public template | Base the plan on a published template and NIST SP 800-61 Rev. 3 | Good structure; generic, not tied to the retailer's services |
-| Write from scenarios | Build the plan from the priority scenarios, authority model and impact tolerances, using ISO/IEC 27035-2 and NIST SP 800-61 Rev. 3 for structure | More effort; needs input from executives and many teams |
+| Adopt a public template | Base the plan on a published template and [NIST SP 800-61]{source=nist-sp-800-61r3} Rev. 3 | Good structure; generic, not tied to the retailer's services |
+| Write from scenarios | Build the plan from the priority scenarios, authority model and impact tolerances, using [ISO/IEC 27035-2]{source=iso-iec-27035-2} and NIST SP 800-61 Rev. 3 for structure | More effort; needs input from executives and many teams |
 
 **Outcome.** The retailer wrote the plan from its scenarios. A two-page policy, approved by the executive committee,
 delegated containment authority to incident commanders by asset class, matching the pre-authorized actions agreed with
@@ -811,15 +811,23 @@ part of tabletop exercises.
 
 ## 4.8 Further Reading
 
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- International Organization for Standardization. *ISO/IEC 27035-1:2023 Information technology — Information security
-  incident management — Part 1: Principles and process*. ISO, 2023.
-- International Organization for Standardization. *ISO/IEC 27035-2:2023 Information technology — Information security
-  incident management — Part 2: Guidelines to plan and prepare for incident response*. ISO, 2023.
-- Cybersecurity and Infrastructure Security Agency. *Federal Government Cybersecurity Incident and Vulnerability
-  Response Playbooks*. CISA, 2021.
-- European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*. ENISA, 2010.
-- Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.). *Site Reliability Engineering*. O'Reilly, 2016. Chapter
-  14, "Managing Incidents".
-- FIRST. *Computer Security Incident Response Team (CSIRT) Services Framework*. Version 2.1, FIRST, 2019.
+<!-- library:further-reading ch04 -->
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- International Organization for Standardization. *ISO/IEC 27035-1:2023 Information technology —
+  Information security incident management — Part 1: Principles and process*. ISO, 2023.
+- International Organization for Standardization. *ISO/IEC 27035-2:2023 Information technology —
+  Information security incident management — Part 2: Guidelines to plan and prepare for incident
+  response*. ISO, 2023.
+- Cybersecurity and Infrastructure Security Agency. *Federal Government Cybersecurity Incident and
+  Vulnerability Response Playbooks*. CISA, 2021.
+- European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*.
+  ENISA, 2010.
+- Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
+  Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016. Chapter 14, "Managing
+  Incidents".
+- Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT)
+  Services Framework*. Version 2.1, 2019.
+
+<!-- /library -->

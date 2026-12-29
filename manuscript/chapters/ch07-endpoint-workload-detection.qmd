@@ -143,7 +143,7 @@ sensor; detection of attempts to stop or unload the sensor; detection of vulnera
 tools; monitoring of sensor silence; and protection of the management console.
 
 **Why it is needed.** Ransomware operators and other adversaries routinely try to disable endpoint security before
-acting, a behaviour ATT&CK describes under impairing defences.
+acting, a behaviour [ATT&CK]{source=mitre-attack} describes under impairing defences.
 
 Bring-your-own-vulnerable-driver attacks, in which adversaries load a legitimately signed but vulnerable driver to
 gain kernel access and terminate security processes, have become common in ransomware operations. Defences include
@@ -448,7 +448,7 @@ vendor; and forwarding of violation events to the SIEM.
 **Why it is needed.** Tills run a small, stable set of software. Anything else running on them is suspicious, which
 makes violations an unusually precise signal.
 
-NIST SP 800-167 describes application allow-listing in detail. On fixed-function devices, allow-listing violations
+[NIST SP 800-167]{source=nist-sp-800-167} describes application allow-listing in detail. On fixed-function devices, allow-listing violations
 have high precision: after the initial tuning in audit mode, almost every violation is either an unannounced vendor
 change or an attack. Moving from audit to enforcement mode should follow the same waves as other store changes, with
 the till vendor's update process integrated so that legitimate updates are approved before they arrive.
@@ -461,7 +461,7 @@ processed, before encryption.
 **Purpose.** Understanding memory scraping clarifies when it is a threat and which detections matter.
 
 **What it includes.** Malware that reads the memory of till processes and searches for card data patterns;
-exfiltration through store servers or direct connections; point-to-point encryption (P2PE) validated under the PCI
+exfiltration through store servers or direct connections; point-to-point encryption ([P2PE]{source=pci-p2pe}) validated under the PCI
 Security Standards Council's standard, which encrypts card data in the terminal so that tills never see it; and
 detections for processes reading till process memory and for unusual outbound connections.
 
@@ -493,7 +493,7 @@ sessions can be logged and analysed. Detections there — sessions at unusual ho
 stores or by accounts that have been dormant — complement endpoint detections on the devices themselves. Unapproved
 remote access tools, such as the one found in Chapter 3's hunt, should be detected on store devices and the network.
 
-**Example.** The reference retailer's own stores ran tills with validated P2PE terminals and EDR sensors certified by
+**Example.** The reference retailer's own stores ran tills with validated [P2PE]{source=pci-p2pe} terminals and EDR sensors certified by
 the till vendor. The acquired chain's 40 stores were being migrated in three tranches; the first two had moved to the
 retailer's store template, but the last tranche of 14 stores still ran the acquired chain's older tills, which
 processed card data in memory and had no EDR, until their planned migration five months later. These stores became the
@@ -840,7 +840,7 @@ Choose how to achieve cross-domain correlation.
 ## 7.6 Worked Example — Detecting Memory Scraping on Tills {#sec-endpoint-worked-example}
 
 **Context and constraints.** The last tranche of 14 acquired stores, with about 230 tills, would not move to validated
-P2PE terminals and the retailer's till platform for another five months. Their tills ran an older operating system
+[P2PE]{source=pci-p2pe} terminals and the retailer's till platform for another five months. Their tills ran an older operating system
 build certified by the acquired chain's till vendor, processed card data in memory and had no EDR sensor. The campaign
 reported in Chapter 3 had targeted exactly this kind of till, and the peak trading season fell within the five months.
 Any change had to keep the vendor's certification and could not slow transactions.
@@ -921,14 +921,23 @@ sensor before release.
 
 ## 7.8 Further Reading
 
-- MITRE. *ATT&CK for Enterprise and Containers*. Current version.
-- Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP 800-167, 2015.
-- Souppaya, M., Morello, J. and Scarfone, K. *Application Container Security Guide*. NIST SP 800-190, 2017.
-- PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. Current version.
+<!-- library:further-reading ch07 -->
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+  Enterprise and Containers matrices.
+- Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP 800-167,
+  2015.
+- NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
+  Technology, 2017.
+- PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current
+  version.
 - Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).
 - Kubernetes project. *Auditing*. Kubernetes documentation, current version.
-- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29 October 2026.
-- Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011". 14 July 2026.
+- Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29
+  October 2026.
+- Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011". 14
+  July 2026.
 - Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
   Engineering Technique". 21 August 2025.
 - Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
+
+<!-- /library -->

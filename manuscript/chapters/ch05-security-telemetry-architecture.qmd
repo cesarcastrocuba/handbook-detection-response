@@ -60,7 +60,7 @@ evidence.
 **Why it is needed.** Default logging captures much that has no security value and misses much that does. Without
 requirements, cost cuts remove valuable data as readily as noise.
 
-MITRE ATT&CK lists data sources and data components for each technique, which gives a structured way to derive
+[MITRE ATT&CK]{source=mitre-attack} lists data sources and data components for each technique, which gives a structured way to derive
 requirements from the threat profile: if credential dumping from memory is a priority technique, process access events
 on servers are a requirement. The investigation questions add a second view: responders need to know who signed in
 where, which processes ran, which network connections were made and which data was accessed. Public guidance, such as
@@ -194,7 +194,7 @@ Decide how telemetry sources are prioritized.
 
 Telemetry arrives in hundreds of formats. A sign-in looks different in the identity provider, the VPN, the cloud
 console and the organization's own application. Detection and investigation need to treat them as the same kind of
-event. This section describes parsing and normalization, common schemas such as OCSF, enrichment, data quality and how
+event. This section describes parsing and normalization, common schemas such as [OCSF]{source=ocsf}, enrichment, data quality and how
 schemas are governed.
 
 ![Figure 5.2 — From source formats to a common, enriched schema](../../assets/diagrams/rendered/ch05-normalization.png){#fig-5-2 width="100%"}
@@ -227,7 +227,7 @@ that sources are mapped to.
 
 **Purpose.** A common schema lets tools, detections and teams exchange and reuse content.
 
-**What it includes.** Open schemas such as the Open Cybersecurity Schema Framework (OCSF), an open-source project
+**What it includes.** Open schemas such as the [Open Cybersecurity Schema Framework]{source=ocsf} (OCSF), an open-source project
 started in 2022 by a group of security vendors and now hosted by the Linux Foundation; vendor schemas used by specific
 SIEM platforms; the OpenTelemetry semantic conventions, into which the Elastic Common Schema was contributed in 2023;
 and the organization's own extensions.
@@ -300,7 +300,7 @@ version control with tests that run sample events through them, in the same way 
 6. When a source changes format, the failing test should be the first warning, not a missed detection weeks later.
 
 **Example.** The reference retailer's SIEM used its vendor's schema for some sources and raw fields for others, so
-detection engineers wrote source-specific rules. The telemetry platform team adopted OCSF as the common schema for new
+detection engineers wrote source-specific rules. The telemetry platform team adopted [OCSF]{source=ocsf} as the common schema for new
 sources and for the data lake, mapped the 20 highest-value existing sources to it, and added enrichment from the asset
 inventory and the identity provider at ingest. Parsers were moved into version control with sample events for each
 source and tests in the pipeline's build.
@@ -417,7 +417,7 @@ such as sales events.
 pipeline that drops data under load fails exactly when needed.
 
 Silence detection is the most important reliability control: an alert when a source that normally sends data stops. It
-catches both technical failures and adversaries who disable logging, a technique ATT&CK describes under impairing
+catches both technical failures and adversaries who disable logging, a technique [ATT&CK]{source=mitre-attack} describes under impairing
 defences. Peak planning matters for retailers, whose telemetry volumes during seasonal sales can be several times
 normal. The pipeline should be load tested for those peaks, as reliability teams test their services.
 
@@ -505,7 +505,7 @@ detections and investigations.
 use. Keeping that data in the SIEM is unaffordable for many organizations.
 
 The data lake trades speed and convenience for cost and scale. Queries are slower and analysts need skills in the
-query language. Some cloud providers offer security data lake services that store data in OCSF and open formats. A
+query language. Some cloud providers offer security data lake services that store data in [OCSF]{source=ocsf} and open formats. A
 data lake also supports detections that need large-scale analysis, such as baselines of normal behaviour over months,
 which are expensive in a SIEM. The *Enterprise Architecture Handbook*'s technology reference model in {EA:13.1} is a
 useful place to record which platform serves which purpose, so that security does not build a parallel data estate.
@@ -542,16 +542,16 @@ detection capabilities per tier; the skills and team needed; vendor dependence a
 
 | Role | Cloud provider offerings | Independent vendors | Open source |
 | :--- | :--- | :--- | :--- |
-| SIEM | Google Security Operations, Microsoft Sentinel | CrowdStrike Falcon Next-Gen SIEM, Elastic Security, Splunk Enterprise Security, Sumo Logic | Wazuh |
-| Security data lake | Amazon Security Lake | Cribl Lake, Databricks, Snowflake | ClickHouse with own pipelines, OpenSearch |
-| Extended detection and response (XDR) | Microsoft Defender XDR | CrowdStrike Falcon, Palo Alto Networks Cortex XDR, SentinelOne Singularity, Trend Vision One | — |
-| Orchestration (SOAR) | Google Security Operations SOAR, Microsoft Sentinel playbooks | Palo Alto Networks Cortex XSOAR, Splunk SOAR, Tines, Torq | Shuffle |
-| Telemetry pipelines | Built into several SIEM platforms | Cribl Stream | Fluent Bit, OpenTelemetry Collector, Vector |
+| SIEM | [Google Security Operations]{product=google-security-operations}, [Microsoft Sentinel]{product=microsoft-sentinel} | [CrowdStrike Falcon Next-Gen SIEM]{product=crowdstrike-falcon-next-gen-siem}, [Elastic Security]{product=elastic-security}, [Splunk Enterprise Security]{product=splunk-enterprise-security}, [Sumo Logic]{product=sumo-logic} | [Wazuh]{product=wazuh} |
+| Security data lake | [Amazon Security Lake]{product=amazon-security-lake} | [Cribl Lake]{product=cribl-lake}, [Databricks]{product=databricks}, [Snowflake]{product=snowflake} | [ClickHouse]{product=clickhouse} with own pipelines, [OpenSearch]{product=opensearch} |
+| Extended detection and response (XDR) | [Microsoft Defender XDR]{product=microsoft-defender-xdr} | [CrowdStrike Falcon]{product=crowdstrike-falcon}, [Palo Alto Networks Cortex XDR]{product=cortex-xdr}, [SentinelOne Singularity]{product=sentinelone-singularity}, [Trend Vision One]{product=trend-vision-one} | — |
+| Orchestration (SOAR) | [Google Security Operations SOAR]{product=google-security-operations}, [Microsoft Sentinel playbooks]{product=microsoft-sentinel-playbooks} | [Palo Alto Networks Cortex XSOAR]{product=cortex-xsoar}, [Splunk SOAR]{product=splunk-soar}, [Tines]{product=tines}, [Torq]{product=torq} | [Shuffle]{product=shuffle} |
+| Telemetry pipelines | Built into several SIEM platforms | [Cribl Stream]{product=cribl-stream} | [Fluent Bit]{product=fluent-bit}, [OpenTelemetry Collector]{product=opentelemetry-collector}, [Vector]{product=vector} |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
 The roles overlap more each year. A SIEM keeps detection-relevant data hot and runs correlation
-rules. A security data lake stores large volumes cheaply in open formats such as OCSF and Parquet,
+rules. A security data lake stores large volumes cheaply in open formats such as [OCSF]{source=ocsf} and Parquet,
 and is queried for investigations and hunting. XDR starts from the vendor's own endpoint sensors and
 adds identity, mail and cloud signals, with response built in. SOAR runs playbooks across tools
 (Chapter 13), and many SIEM and XDR platforms now include it. Telemetry pipelines filter and route
@@ -588,7 +588,7 @@ Team Topologies sense described in Chapter 2, with service levels for availabili
 **Example.** The reference retailer's SIEM kept 30 days of data at a licence cost of about 0.9 million euros a year,
 and anything older was deleted. Investigations into the externally discovered incidents in Chapter 1 had found that
 the relevant logs were already gone. The retailer decided on a tiered architecture: the SIEM for detection-relevant
-data with 90 days of hot retention, a security data lake in its primary cloud using OCSF and open formats with 13
+data with 90 days of hot retention, a security data lake in its primary cloud using [OCSF]{source=ocsf} and open formats with 13
 months of retention, and archive storage for audit logs with longer legal requirements. Federated search covered the
 cloud provider and the two largest SaaS platforms.
 
@@ -667,7 +667,7 @@ compliance and investigation.
 configurations; actions of service accounts and automation; and actions on the telemetry platforms themselves.
 
 **Why it is needed.** Investigations depend on knowing which account performed an action. Regulations and standards
-such as PCI DSS require audit trails for systems in their scope.
+such as [PCI DSS]{source=pci-dss-4-0-1} require audit trails for systems in their scope.
 
 The audit trail design in {SA:13.7.2} covers what applications should record. For security operations, two points
 matter. First, audit trails of the telemetry platforms themselves — who searched what, who changed rules, who deleted
@@ -702,7 +702,7 @@ limitation, minimization and proportionality, to the collection and use of secur
 **Purpose.** Privacy safeguards ensure that security monitoring is lawful, proportionate and trusted by employees and
 customers.
 
-**What it includes.** A lawful basis for processing, often legitimate interests or legal obligation under GDPR; data
+**What it includes.** A lawful basis for processing, often legitimate interests or legal obligation under [GDPR]{source=eu-regulation-2016-679}; data
 protection impact assessments for monitoring; minimization and pseudonymization where possible; access controls and
 audit for sensitive data; retention limits; transparency to employees; and works council or employee representative
 consultation where required.
@@ -718,7 +718,7 @@ are added, provides a record of these decisions.
 
 **Example.** The reference retailer had deleted all security telemetry after 30 days by default. The new retention
 policy sets 90 days in the SIEM, 13 months in the security data lake, and longer periods in immutable archive storage
-only for audit logs where PCI DSS or other obligations require them. Telemetry is written to a separate cloud account
+only for audit logs where [PCI DSS]{source=pci-dss-4-0-1} or other obligations require them. Telemetry is written to a separate cloud account
 with its own administrators and retention locks. Legal hold is triggered by counsel through a documented procedure,
 and a data protection impact assessment, agreed with the data protection officer and discussed with employee
 representatives, covers employee monitoring.
@@ -818,19 +818,28 @@ before deployment.
 
 ## 5.8 Further Reading
 
+<!-- library:further-reading ch05 -->
 - Kent, K. and Souppaya, M. *Guide to Computer Security Log Management*. NIST SP 800-92, 2006.
-- Scarfone, K. and Souppaya, M. *Cybersecurity Log Management Planning Guide*. NIST SP 800-92 Revision 1, initial
-  public draft, 2023.
-- Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and Threat
-  Detection*. 2024.
-- Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation Capabilities
-  Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
+- Scarfone, K. and Souppaya, M. *Cybersecurity Log Management Planning Guide*. NIST SP 800-92
+  Revision 1, initial public draft, 2023.
+- Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and
+  Threat Detection*. 2024.
+- Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation
+  Capabilities Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
 - Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
-- MITRE. *ATT&CK Data Sources*. Current version.
-- Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and
-  SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.
-- Section 5.2 in the data trilogy: *Data Engineering Handbook*, [Section 2.5, Schemas and Registries]({DE:2.5}).
-- Section 5.3 in the data trilogy: *Data Engineering Handbook*, [Section 19.5, Cost Control in Code]({DE:19.5}).
-- Section 5.4 in the data trilogy: *Data Architecture Handbook*, [Section 12.1, The Data Lake Idea]({DA:12.1}) and [Section 13.1, Lakehouse Architecture]({DA:13.1}).
-- Section 5.5 in the data trilogy: *Data Governance Handbook*, [Section 16.3, Legal Hold and eDiscovery]({DG:16.3}) and [Section 16.4, Retention in Backups, Logs and Indexes]({DG:16.4}).
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+  Data sources.
+- Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies.
+  *Implementing SIEM and SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.
+
+<!-- /library -->
+
+- Section 5.2 in the data trilogy: *Data Engineering Handbook*, [Section 2.5, Schemas and
+  Registries]({DE:2.5}).
+- Section 5.3 in the data trilogy: *Data Engineering Handbook*, [Section 19.5, Cost Control in
+  Code]({DE:19.5}).
+- Section 5.4 in the data trilogy: *Data Architecture Handbook*, [Section 12.1, The Data Lake
+  Idea]({DA:12.1}) and [Section 13.1, Lakehouse Architecture]({DA:13.1}).
+- Section 5.5 in the data trilogy: *Data Governance Handbook*, [Section 16.3, Legal Hold and
+  eDiscovery]({DG:16.3}) and [Section 16.4, Retention in Backups, Logs and Indexes]({DG:16.4}).

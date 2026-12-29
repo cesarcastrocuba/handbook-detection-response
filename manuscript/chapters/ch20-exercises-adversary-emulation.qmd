@@ -205,7 +205,7 @@ execution.
 **Purpose.** It focuses the exercise on the techniques and systems that matter most.
 
 **What it includes.** Scope, such as a business process, an asset class or a threat actor; techniques selected from the
-threat profile and mapped to ATT&CK; test cases describing exactly how each technique will be executed, with which tools
+threat profile and mapped to [ATT&CK]{source=mitre-attack}; test cases describing exactly how each technique will be executed, with which tools
 and on which systems; expected telemetry and detections; safety measures and rollback; and a schedule.
 
 **Why it is needed.** Unplanned purple teaming drifts to techniques the operators find interesting rather than those
@@ -243,7 +243,7 @@ results into coverage measures.
 **Purpose.** It shows the state of detection and the improvement achieved.
 
 **What it includes.** Outcome levels such as not seen, telemetry only, detected but not alerted, alerted, and responded
-to; results before and after improvement; time from execution to alert; mapping to ATT&CK coverage, as Chapter 6
+to; results before and after improvement; time from execution to alert; mapping to [ATT&CK]{source=mitre-attack} coverage, as Chapter 6
 described; and trends across exercises.
 
 Each test case ends at one outcome level, and the level points to the improvement needed, as the table shows.
@@ -316,7 +316,7 @@ endpoints and simulated traffic, to test whether preventive and detective contro
 
 **Purpose.** It provides frequent, repeatable evidence that controls work.
 
-**What it includes.** Agents on representative systems; libraries of simulated techniques mapped to ATT&CK; scheduled or
+**What it includes.** Agents on representative systems; libraries of simulated techniques mapped to [ATT&CK]{source=mitre-attack}; scheduled or
 continuous runs; checks against prevention tools and detection platforms; reports of what was blocked, detected or
 missed;
 and trend tracking.
@@ -428,7 +428,7 @@ Choose the breach and attack simulation approach.
 
 A red team engagement emulates a realistic adversary trying to reach defined objectives, without the defenders'
 knowledge, to test the whole defence: prevention, detection, response and people. Threat-led testing frameworks such as
-TIBER-EU, updated in 2025 to align with DORA's threat-led penetration testing requirements, structure such engagements
+[TIBER-EU]{source=tiber-eu}, updated in 2025 to align with [DORA]{source=eu-regulation-2022-2554}'s threat-led penetration testing requirements, structure such engagements
 around current threat intelligence. This section describes red teaming, threat-led frameworks, rules of engagement,
 scenarios and targeted intelligence, and replay after the engagement.
 
@@ -457,7 +457,7 @@ can be efficient but reduces independence.
 ### 20.4.2 Threat-Led Testing Frameworks
 
 **Definition.** Threat-led testing frameworks are structured methods for intelligence-led red teaming, such as
-TIBER-EU and DORA threat-led penetration testing.
+[TIBER-EU]{source=tiber-eu} and [DORA]{source=eu-regulation-2022-2554} threat-led penetration testing.
 
 **Purpose.** They make engagements realistic, comparable and acceptable to regulators.
 
@@ -534,7 +534,7 @@ the tools and information they had. The question is what would have let them not
 which the team went unseen for two days because of a broad detection exclusion, led directly to the narrowing of 37
 exclusions described in Chapter 6.
 
-**Example.** The reference retailer commissions a red team engagement every two years using the TIBER-EU structure,
+**Example.** The reference retailer commissions a red team engagement every two years using the [TIBER-EU]{source=tiber-eu} structure,
 with separate threat intelligence and red team providers, a control group of four and rules that exclude production
 payment processing and denial of service. The yearly purple team from a supplier laptop described in the *Security
 Architecture Handbook* fills the year between.
@@ -772,11 +772,15 @@ deconfliction channel with the test schedule, and production tests are not run o
 
 ## 20.8 Further Reading
 
-- European Central Bank. *TIBER-EU Framework: How to implement the European framework for Threat Intelligence-based
-  Ethical Red Teaming*. Updated 2025.
-- Regulation (EU) 2022/2554, Digital Operational Resilience Act, Articles 26 and 27, and the regulatory technical
-  standards on threat-led penetration testing, 2025.
+<!-- library:further-reading ch20 -->
+- European Central Bank. *TIBER-EU Framework: How to implement the European framework for Threat
+  Intelligence-based Ethical Red Teaming*. Updated 2025.
+- Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).
+  Articles 26 and 27, and the regulatory technical standards on threat-led penetration testing,
+  2025.
 - MITRE. *ATT&CK Evaluations* methodology. Online.
 - Cybersecurity and Infrastructure Security Agency. *CISA Tabletop Exercise Packages*. Online.
-- Strom, B. E., Applebaum, A., Miller, D. P., Nickels, K. C., Pennington, A. G. and Thomas, C. B. *MITRE ATT&CK: Design
-  and Philosophy*. The MITRE Corporation, 2018.
+- Strom, B. E., Applebaum, A., Miller, D. P., Nickels, K. C., Pennington, A. G. and Thomas, C. B.
+  *MITRE ATT&CK: Design and Philosophy*. The MITRE Corporation, 2018.
+
+<!-- /library -->
