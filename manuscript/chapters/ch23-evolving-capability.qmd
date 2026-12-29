@@ -222,8 +222,8 @@ platform to another without losing coverage.
 
 **Purpose.** It preserves the detection engineering investment through platform change.
 
-**What it includes.** Detections stored as code in a vendor-neutral format such as Sigma where possible, with native
-translations; playbooks in exportable formats such as CACAO, described in Chapter 13; automated tests that can run
+**What it includes.** Detections stored as code in a vendor-neutral format such as [Sigma]{source=sigma-specification-2} where possible, with native
+translations; playbooks in exportable formats such as [CACAO]{source=cacao-2-0}, described in Chapter 13; automated tests that can run
 against the new platform; a coverage comparison before and after; and parallel running.
 
 **Why it is needed.** Detection content is the result of years of work. Platforms that hold it in proprietary formats
@@ -237,7 +237,7 @@ compared, catches detections that behave differently after translation.
 ### 23.2.4 Data Portability and Open Schemas
 
 **Definition.** Data portability is the ability to move security telemetry and case data between platforms; open
-schemas are vendor-neutral data models, such as the Open Cybersecurity Schema Framework (OCSF), that make this easier.
+schemas are vendor-neutral data models, such as the [Open Cybersecurity Schema Framework]{source=ocsf} (OCSF), that make this easier.
 
 **Purpose.** They prevent data from being locked into a platform and allow tools to share data.
 
@@ -304,7 +304,7 @@ and career paths, training and practice, retention and wellbeing, and hiring pip
 ### 23.3.1 Skills Frameworks
 
 **Definition.** Skills frameworks are structured descriptions of cybersecurity work roles, tasks, knowledge and skills,
-such as the NICE Framework in NIST SP 800-181 Revision 1 and the European Cybersecurity Skills Framework published by
+such as the NICE Framework in [NIST SP 800-181]{source=nist-sp-800-181r1} Revision 1 and the [European Cybersecurity Skills Framework]{source=enisa-ecsf} published by
 ENISA.
 
 **Purpose.** They provide a common language for roles, hiring, training and career development.
@@ -409,7 +409,7 @@ included two transfers from IT operations, and its telemetry platform team came 
 every possible certification deter capable candidates; describing the work and the support offered attracts a broader
 pool.
 
-**Example.** The reference retailer mapped its roles to the European Cybersecurity Skills Framework, created technical
+**Example.** The reference retailer mapped its roles to the [European Cybersecurity Skills Framework]{source=enisa-ecsf}, created technical
 and management tracks to principal level, and started an apprenticeship programme with two places a year. Each person
 has a training budget and two days a month for learning or lab work, and analyst attrition stayed at one of fourteen in
 the second year.
@@ -590,7 +590,7 @@ able to adopt agents safely as they improve.
 ### 23.5.2 Open Standards and Data Portability
 
 **Definition.** Open standards and data portability are the growing use of vendor-neutral formats for telemetry,
-detections and playbooks, such as OCSF, Sigma and CACAO.
+detections and playbooks, such as [OCSF]{source=ocsf}, [Sigma]{source=sigma-specification-2} and [CACAO]{source=cacao-2-0}.
 
 **Purpose.** They reduce lock-in and make tools interoperable.
 
@@ -651,8 +651,8 @@ report and recover from incidents, and to demonstrate that they can.
 **Purpose.** Understanding it helps organizations plan capability that meets obligations without becoming a compliance
 exercise.
 
-**What it includes.** NIS2 incident handling and reporting; the Cyber Resilience Act's vulnerability and incident
-reporting for products; DORA's resilience testing for financial entities; the AI Act's serious incident reporting; and
+**What it includes.** [NIS2]{source=eu-directive-2022-2555} incident handling and reporting; the [Cyber Resilience Act]{source=eu-regulation-2024-2847}'s vulnerability and incident
+reporting for products; [DORA]{source=eu-regulation-2022-2554}'s resilience testing for financial entities; the [AI Act]{source=eu-regulation-2024-1689}'s serious incident reporting; and
 supervisory expectations for evidence of capability.
 
 **Why it is needed.** Regulation now sets minimum expectations for detection and response and requires evidence, which
@@ -665,7 +665,7 @@ by-product.
 
 **Example.** The reference retailer's third-year roadmap includes an evaluation of investigation agents on a set of
 2,000
-labelled past alerts, the extension of its data lake to two more SaaS applications in OCSF, and a joint project with the
+labelled past alerts, the extension of its data lake to two more SaaS applications in [OCSF]{source=ocsf}, and a joint project with the
 security architecture team to feed attack path analysis into detection priorities.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -772,10 +772,14 @@ only one; and exports from current providers are tested once a year.
 
 ## 23.8 Further Reading
 
-- Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE
-  Framework)*. NIST SP 800-181 Revision 1, 2020.
-- European Union Agency for Cybersecurity (ENISA). *European Cybersecurity Skills Framework (ECSF)*. 2022.
-- Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.). *Site Reliability Engineering: How Google Runs Production
-  Systems*. O'Reilly Media, 2016.
-- van Os, R. *SOC-CMM: SOC Capability and Maturity Model*. Online self-assessment and documentation.
-- Open Cybersecurity Schema Framework project. *OCSF Schema*. Online.
+<!-- library:further-reading ch23 -->
+- Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for
+  Cybersecurity (NICE Framework)*. NIST SP 800-181 Revision 1, 2020.
+- European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA,
+  2022.
+- Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
+  Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.
+- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
+- Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
+
+<!-- /library -->

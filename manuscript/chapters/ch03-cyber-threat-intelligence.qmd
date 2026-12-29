@@ -215,7 +215,7 @@ encountered.
 
 **What it includes.** Commercial intelligence platforms and reports; vendor research published by security companies;
 open-source feeds of indicators; reports from national cybersecurity agencies and ENISA; public catalogues such as
-MITRE ATT&CK and the CISA Known Exploited Vulnerabilities catalogue; and researchers' publications.
+[MITRE ATT&CK]{source=mitre-attack} and the CISA Known Exploited Vulnerabilities catalogue; and researchers' publications.
 
 **Why it is needed.** No organization sees enough attacks to understand the landscape alone.
 
@@ -233,7 +233,7 @@ such as sector information sharing and analysis centres (ISACs), national CSIRT 
 **Purpose.** Communities provide early, relevant warnings from organizations that face similar adversaries.
 
 **What it includes.** Sector ISACs, such as those serving retail and hospitality; national CSIRTs and the
-information-sharing arrangements encouraged by NIS2; supplier and customer communities; informal peer groups of
+information-sharing arrangements encouraged by [NIS2]{source=eu-directive-2022-2555}; supplier and customer communities; informal peer groups of
 security leaders; and community platforms for exchanging indicators and reports.
 
 **Why it is needed.** Adversaries often target sectors in campaigns. A warning from a peer attacked yesterday can be
@@ -249,7 +249,7 @@ incident.
 ### 3.2.4 Exchange Standards and Sharing Rules
 
 **Definition.** Exchange standards and sharing rules are the formats, protocols and markings that let intelligence be
-shared consistently and safely, such as STIX, TAXII and the Traffic Light Protocol (TLP).
+shared consistently and safely, such as [STIX]{source=stix-2-1}, [TAXII]{source=taxii-2-1} and the [Traffic Light Protocol]{source=tlp-2-0} (TLP).
 
 **Purpose.** Standards make intelligence machine-readable and portable; markings tell recipients how widely they may
 pass it on.
@@ -286,7 +286,7 @@ intelligence from many sources.
 **Purpose.** The platform turns scattered sources into a managed knowledge base and feeds detection and response tools.
 
 **What it includes.** Ingestion from feeds, communities and internal sources; normalization to a common model such as
-STIX; deduplication, scoring and expiry of indicators; links between indicators, techniques, campaigns and actors;
+[STIX]{source=stix-2-1}; deduplication, scoring and expiry of indicators; links between indicators, techniques, campaigns and actors;
 distribution to the SIEM, endpoint, email and network controls; and analyst workspaces for reports.
 
 **Why it is needed.** Without a platform, indicators are copied into tools by hand, never expire and lose their context.
@@ -326,7 +326,7 @@ Choose the main sources of external intelligence.
 A threat profile describes the adversaries most likely to target an organization, what they want, how they operate and
 which of their techniques matter most. It connects intelligence to the risk scenarios of security architecture and to
 the detection priorities of Part II. This section describes the adversaries that typically target retailers, how to
-model them with ATT&CK and complementary models, and how to keep the profile current.
+model them with [ATT&CK]{source=mitre-attack} and complementary models, and how to keep the profile current.
 
 ![Figure 3.3 — The retailer's threat profile: adversary classes, goals and priority techniques](../../assets/diagrams/rendered/ch03-profile.png){#fig-3-3 width="100%"}
 
@@ -357,13 +357,13 @@ AI changes these classes less than headlines suggest, and the profile should say
 AI raises the likelihood and lowers the cost of attacks it already faces, through more convincing phishing in more
 languages, faster reconnaissance and exploitation, and voice and video impersonation for payment fraud, rather than
 creating a new class of adversary (Chapter 21). Intelligence about AI use is recorded against the existing classes as
-a capability, and MITRE ATLAS is used alongside ATT&CK for techniques aimed at the retailer's own AI systems, such as
+a capability, and [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} is used alongside [ATT&CK]{source=mitre-attack} for techniques aimed at the retailer's own AI systems, such as
 prompt injection against the shopping assistant. Reports that claim AI-enabled attacks deserve the same scrutiny of
 evidence as any other: many describe what is possible, few describe operations that were observed.
 
 ### 3.3.2 Modelling Techniques With ATT&CK
 
-**Definition.** Technique modelling with ATT&CK is the description of adversary behaviour using the tactics,
+**Definition.** Technique modelling with [ATT&CK]{source=mitre-attack} is the description of adversary behaviour using the tactics,
 techniques and sub-techniques of the MITRE ATT&CK knowledge base.
 
 **Purpose.** ATT&CK gives a common language for describing what adversaries do and for measuring which behaviours the
@@ -384,8 +384,8 @@ its own catalogue of business abuse patterns, as Chapter 1 noted.
 
 ### 3.3.3 Complementary Models
 
-**Definition.** Complementary models are analytical frameworks used alongside ATT&CK to reason about adversaries, such
-as the Diamond Model of Intrusion Analysis and the Pyramid of Pain.
+**Definition.** Complementary models are analytical frameworks used alongside [ATT&CK]{source=mitre-attack} to reason about adversaries, such
+as the [Diamond Model]{source=caltagirone-2013-diamond-model-intrusion} of Intrusion Analysis and the Pyramid of Pain.
 
 **Purpose.** These models help analysts link events into campaigns and decide which kinds of intelligence are worth
 acting on.
@@ -431,7 +431,7 @@ technology change.
 **Purpose.** A current profile keeps detection priorities aligned with the threats that matter now.
 
 **What it includes.** A scheduled review, at least quarterly; updates after significant incidents or sector campaigns;
-changes in the business such as acquisitions or new channels; updates to ATT&CK and other models; and a version
+changes in the business such as acquisitions or new channels; updates to [ATT&CK]{source=mitre-attack} and other models; and a version
 history so that changes in coverage can be explained.
 
 **Why it is needed.** Adversaries adapt. A profile written once becomes a historical document within a year.
@@ -762,7 +762,7 @@ list of the retailer's own dependencies before deployment, and automatic blocks 
 - [ ] Each stakeholder group has an agreed intelligence product, format and channel.
 - [ ] Internal sources — incidents, fraud cases, blocked attacks — are analysed together as intelligence.
 - [ ] External feeds are evaluated against requirements and measured for true and false positives.
-- [ ] The organization shares as well as receives intelligence, under a policy approved by legal and TLP 2.0 labels.
+- [ ] The organization shares as well as receives intelligence, under a policy approved by legal and [TLP 2.0]{source=tlp-2-0} labels.
 - [ ] Every indicator has a source, a confidence and an expiry.
 - [ ] A threat profile of adversary classes and priority techniques is mapped to risk scenarios and crown jewels.
 - [ ] Actionable intelligence is routed to a detection request, hunt, control change or vulnerability alert.
@@ -798,15 +798,18 @@ list of the retailer's own dependencies before deployment, and automatic blocks 
 
 ## 3.8 Further Reading
 
-- Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*. 2nd ed. O'Reilly,
-  2023.
+<!-- library:further-reading ch03 -->
+- Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*.
+  2nd ed. O'Reilly, 2023.
 - OASIS. *STIX Version 2.1*. OASIS Standard, 2021.
 - OASIS. *TAXII Version 2.1*. OASIS Standard, 2021.
 - Forum of Incident Response and Security Teams. *Traffic Light Protocol (TLP)*. Version 2.0, 2022.
-- MITRE. *ATT&CK*. Current version.
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
 - European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.
-- Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*. Center for Cyber
-  Intelligence Analysis and Threat Research, 2013.
+- Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*. Center for
+  Cyber Intelligence Analysis and Threat Research, 2013.
 - Bianco, D. J. "The Pyramid of Pain". Blog post, 2013.
-- Mandiant. *M-Trends 2025*. Google Cloud, 2025.
-- Verizon. *2025 Data Breach Investigations Report*. Verizon, 2025.
+- Mandiant. *M-Trends 2026*. Google Cloud, 2026.
+- Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
+
+<!-- /library -->

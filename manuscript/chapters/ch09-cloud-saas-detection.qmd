@@ -129,11 +129,11 @@ security hub; and export of findings to the SIEM.
 
 | Purpose | Amazon Web Services | Google Cloud | Microsoft Azure |
 | :--- | :--- | :--- | :--- |
-| Control-plane audit log | CloudTrail | Cloud Audit Logs (Admin Activity) | Activity log |
-| Data access log | CloudTrail data events, S3 server access logs | Cloud Audit Logs (Data Access) | Diagnostic settings per resource |
+| Control-plane audit log | [CloudTrail]{product=aws-cloudtrail} | [Cloud Audit Logs]{product=google-cloud-audit-logs} (Admin Activity) | [Activity log]{product=azure-activity-log} |
+| Data access log | CloudTrail data events, S3 server access logs | [Cloud Audit Logs]{product=google-cloud-audit-logs} (Data Access) | Diagnostic settings per resource |
 | Identity provider log | IAM Identity Center events in CloudTrail | Cloud Identity and Workspace audit logs | Microsoft Entra sign-in and audit logs |
-| Threat detection | GuardDuty | Security Command Center | Microsoft Defender for Cloud |
-| Findings hub | Security Hub | Security Command Center | Microsoft Defender for Cloud |
+| Threat detection | [GuardDuty]{product=amazon-guardduty} | [Security Command Center]{product=google-security-command-center} | [Microsoft Defender for Cloud]{product=microsoft-defender-for-cloud} |
+| Findings hub | [Security Hub]{product=aws-security-hub} | [Security Command Center]{product=google-security-command-center} | [Microsoft Defender for Cloud]{product=microsoft-defender-for-cloud} |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -197,7 +197,7 @@ Decide how widely to enable data access logging.
 
 Cloud attacks follow recognizable paths: obtain credentials, discover the environment, escalate privileges, establish
 persistence and act on objectives such as data theft, destruction or resource abuse. Each step leaves traces in the
-control plane. This section describes detection at each stage, using the cloud techniques in MITRE ATT&CK as a
+control plane. This section describes detection at each stage, using the cloud techniques in [MITRE ATT&CK]{source=mitre-attack} as a
 reference.
 
 ![Figure 9.2 — A typical cloud attack path and its detection points](../../assets/diagrams/rendered/ch09-attack-path.png){#fig-9-2 width="100%"}
@@ -393,7 +393,7 @@ replacement cycle described in the [*Security Architecture Handbook*]({SEC:13.6}
 ### 9.3.4 Cluster Configuration Benchmarks
 
 **Definition.** Cluster configuration benchmarks are published baselines of secure configuration for Kubernetes and
-managed Kubernetes services, such as the CIS Kubernetes Benchmark and its provider-specific variants.
+managed Kubernetes services, such as the [CIS Kubernetes Benchmark]{source=cis-kubernetes-benchmark} and its provider-specific variants.
 
 **Purpose.** Benchmarks give a reference for detecting configuration drift that weakens the cluster.
 
@@ -804,9 +804,16 @@ logging to the parity report.
 
 ## 9.8 Further Reading
 
-- MITRE. *ATT&CK Cloud Matrix* and *Containers Matrix*. Current version.
-- Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes benchmarks.
-  Current versions.
-- Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing*. Version 5, 2024.
-- Cloud providers' audit logging and threat detection documentation. Current versions (labelled examples).
-- Kubernetes project. *Auditing* and *Securing a Cluster*. Kubernetes documentation, current version.
+<!-- library:further-reading ch09 -->
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+  Cloud and Containers matrices.
+- Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes
+  benchmarks. Current versions.
+- Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
+  Version 5*. CSA, 2024.
+- Cloud providers' audit logging and threat detection documentation. Current versions (labelled
+  examples).
+- Kubernetes project. *Auditing*. Kubernetes documentation, current version. And *Securing a
+  Cluster*.
+
+<!-- /library -->

@@ -24,10 +24,10 @@ tokenized at
 the payment provider. During the period the book describes, it acquires a regional competitor with 40 stores in three
 tranches.
 
-**Obligations.** The retailer is an important entity under NIS2, a controller of customer and employee personal data
+**Obligations.** The retailer is an important entity under [NIS2]{source=eu-directive-2022-2555}, a controller of customer and employee personal data
 under
-the GDPR, a merchant under PCI DSS and a manufacturer of products with digital elements under the Cyber Resilience Act,
-through its own-brand smart kitchen scales and its loyalty app. It is not a financial entity under DORA and is not
+the [GDPR]{source=eu-regulation-2016-679}, a merchant under [PCI DSS]{source=pci-dss-4-0-1} and a manufacturer of products with digital elements under the [Cyber Resilience Act]{source=eu-regulation-2024-2847},
+through its own-brand smart kitchen scales and its loyalty app. It is not a financial entity under [DORA]{source=eu-regulation-2022-2554} and is not
 listed
 in the United States (Section 18.1).
 
@@ -71,7 +71,7 @@ engineering, an incident response retainer of 200 pre-paid hours and an annual c
 | 15 | Restoring click and collect from the recovery vault | Rebuild in a clean room from the vault | A notification queue replay sent about 4,000 duplicate SMS |
 | 16 | A compromised dependency in the storefront | Roll back the canary on CSP signals | An acquired microsite off the paved road was skimmed for three days |
 | 17 | Seventy-two hours of a ransomware crisis | No ransom; recover from the vault | "No customer data affected" had to be publicly corrected |
-| 18 | One incident, five notification clocks | Notify when in doubt, phased notifications | NIS2 report counted records, not people |
+| 18 | One incident, five notification clocks | Notify when in doubt, phased notifications | [NIS2]{source=eu-directive-2022-2555} report counted records, not people |
 | 19 | Review of the assistant prompt-injection incident | Five contributing factors, five actions | The draft review named the moderator |
 | 20 | A purple-team week on the payment path | 24 test cases with operators and engineers | A production store server was on the target list |
 | 21 | A deepfake call to the finance team | Second approval by call-back | A cloned voice and face passed a service desk video check |
@@ -101,7 +101,7 @@ together. Eradication rebuilds the affected hosts and moves the file transfer se
 sweep
 finds a scheduled task and a second remote tool (Section 15.2). The legal and data protection teams start five
 notification clocks: the insurer, the
-NIS2 early warning within 24 hours, the GDPR notification to the data protection authority, the full NIS2 notification
+[NIS2]{source=eu-directive-2022-2555} early warning within 24 hours, the [GDPR]{source=eu-regulation-2016-679} notification to the data protection authority, the full NIS2 notification
 and
 the customer letters (Section 18.6).
 
@@ -126,7 +126,7 @@ shared to the forensic account, log export and network isolation. The script com
 
 **Findings.** One instance was abused. The adversary listed and read 214 objects holding contact details of about 1,300
 supplier staff over a nine-day window. The data protection authority and the suppliers are notified; the incident does
-not meet the retailer's NIS2 significance thresholds (Section 18.2).
+not meet the retailer's [NIS2]{source=eu-directive-2022-2555} significance thresholds (Section 18.2).
 
 **What went wrong.** A fourth instance had been terminated by autoscaling six days earlier, and whether it was abused
 could not be determined. Flow logs kept for 13 months narrowed the question but did not close it.

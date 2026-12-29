@@ -1,0 +1,557 @@
+hub: https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library
+book: DIR
+references:
+  groups:
+    part-i-foundations-and-readiness:
+    - bejtlich-2013-practice-network-security
+    - beyer-2016-site-reliability-engineering
+    - bianco-2013-pyramid-pain
+    - caltagirone-2013-diamond-model-intrusion
+    - cisa-2021-incident-vulnerability-playbooks
+    - enisa-threat-landscape
+    - enisa-2010-incident-management-guide
+    - enisa-2020-csirt-soc
+    - first-csirt-services-framework
+    - tlp-2-0
+    - hutchins-2011-intelligence-driven-computer
+    - iso-iec-27035-1
+    - iso-iec-27035-2
+    - knerler-2022-11-strategies-soc
+    - mandiant-2026-m-trends-2026
+    - mitre-attack
+    - muniz-2015-security-operations-center
+    - nist-csf-2
+    - nist-sp-800-61r3
+    - stix-2-1
+    - taxii-2-1
+    - roberts-2023-intelligence-driven-incident
+    - schnepp-2017-incident-management-operations
+    - skelton-2019-team-topologies
+    - soc-cmm
+    - verizon-2026-dbir
+    part-ii-telemetry-and-detection-engineering:
+    - microsoft-threat-intelligence-2025-think-before-you
+    - mandiant-2025-defending-vsphere-unc3944
+    - usdj-2025-justice-department-announces
+    - anthropic-2026-detecting-preventing-distillation
+    - asd-2024-best-practices-event
+    - asdacsc-2025-implementing-siem-soar
+    - dettect
+    - peak-threat-hunting
+    - bollinger-2015-crafting-infosec-playbook
+    - cis-kubernetes-benchmark
+    - ctid-adversary-emulation-library
+    - falco-documentation
+    - cloud-audit-logging-docs
+    - csa-security-guidance-5
+    - collins-2017-network-security-through
+    - cisansa-2023-identity-access-management
+    - tahiti
+    - fbi-internet-crime-report
+    - webauthn-ctap
+    - nist-sp-800-92
+    - kubernetes-auditing
+    - lee-2016-who-what-where
+    - linux-journal-2026-ai-uncovers-15
+    - majors-2022-observability-engineering
+    - meunier-2026-http-message-signatures
+    - meyer-2026-when-malware-borrows
+    - mitre-atlas-adversarial-threat
+    - summiting-the-pyramid
+    - mitre-d3fend
+    - mitre-engage
+    - omb-m-21-31
+    - ocsf
+    - openid-shared-signals
+    - owasp-api-security-top-10-2023
+    - owasp-automated-threats
+    - ogsp-2025-owasp-top-10
+    - ogsp-2026-owasp-top-10
+    - palantir-ads-framework
+    - pci-p2pe
+    - atomic-red-team
+    - roddie-2023-practical-threat-detection
+    - threathunter-playbook
+    - nist-sp-800-92r1
+    - nist-sp-800-167
+    - sigma-specification-2
+    - nist-sp-800-190
+    - nist-sp-800-63-4
+    - zeek-documentation
+    part-iii-responding-to-incidents:
+    - nist-sp-800-101r1
+    - bainbridge-1983-ironies-automation
+    - nist-sp-800-184
+    - boin-2016-politics-crisis-management
+    - boyens-2022-cybersecurity-supply-chain
+    - rfc-3227
+    - carvey-2018-investigating-windows-systems
+    - eu-2025-cyber-blueprint
+    - cisa-2023-stopransomware-guide
+    - eu-directive-2022-2555
+    - fbi-business-email-compromise
+    - heuer-1999-psychology-intelligence-analysis
+    - iso-22301
+    - iso-22361
+    - iso-iec-27037
+    - iso-iec-27041
+    - iso-iec-27042
+    - iso-iec-27043
+    - nist-sp-800-86
+    - kravchyk-2026-online-fraud-fake
+    - ligh-2014-art-memory-forensics
+    - luttgens-2014-incident-response-computer
+    - mandiant-2026-m-trends-2026
+    - microsoft-ad-forest-recovery
+    - nist-ir-8006
+    - cacao-2-0
+    - parasuraman-1997-humans-automation-use
+    - pci-dss-4-0-1
+    - pci-pfi-program-guide
+    - cert-2022-insider-threat-guide
+    - ofac-2021-ransomware-advisory
+    - watchtowr-2026-php2shell-php-remote
+    - yahia-2023-effective-threat-investigation
+    part-iv-regulation-learning-and-exercises:
+    - allspaw-2016-debriefing-facilitation
+    - eu-implementing-regulation-2024-2690
+    - cisa-tabletop-exercise-packages
+    - tiber-eu
+    - edpb-guidelines-9-2022
+    - enisa-2025-nis2-implementation-guidance
+    - hollnagel-2014-safety-i-safety
+    - leveson-2019-cast-handbook-how
+    - mitre-attack-evaluations
+    - eu-regulation-2016-679
+    - eu-regulation-2022-2554
+    - eu-regulation-2024-1689
+    - eu-regulation-2024-2847
+    - strom-2018-mitre-att-ck
+    - sec-2023-cybersecurity-disclosure-rule
+    - woods-2010-behind-human-error
+    part-v-ai-measurement-and-evolution:
+    - cisa-2026-defending-against-malicious
+    - microsoft-threat-intelligence-2026-agentic-offensive-framework
+    - microsoft-threat-intelligence-2026-beyond-artex-what
+    - microsoft-threat-intelligence-2026-behind-prompts-what
+    - team-cymru-2026-tracking-cyberstrikeai-usage
+    - check-point-2025-hexstrike-ai-when
+    - straiker-2025
+    - amazon-web-services-2025-security-bulletin-aws
+    - cline-2026-post-mortem-unauthorized
+    - koi-security-2025
+    - unit-42-2026-openclaw-s-skill
+    - aim-security-2025-echoleak
+    - anthropic-2025-disrupting-ai-orchestrated
+    - australian-signals-directorate-2026-careful-adoption-agentic
+    - clark-2026-jadepuffer-agentic-ransomware
+    - etsi-en-304-223
+    - enisa-ecsf
+    - gtig-2026-gtig-ai-threat
+    - hubbard-2023-how-measure-anything
+    - huyen-2025-ai-engineering-building
+    - iso-iec-42001
+    - nist-2024-artificial-intelligence-risk
+    - nist-2025-cybersecurity-framework-profile
+    - sim3
+    - owasp-foundation-2025-agentic-ai-threats
+    - nist-sp-800-181r1
+    - xiao-2026-measuring-llms-impact
+    documentation-for-the-market-examples:
+    - market-cloud-providers-dir
+    - market-security-vendors-dir
+    - market-open-source-dir
+glossary:
+  groups:
+    terms:
+      columns:
+      - Term
+      - Meaning
+      - Defined in
+      terms:
+        acquired-estate: '11.6'
+        acquirer-card: 16.3.3
+        adversary-emulation: 6.3.2
+        adversary-in-the-middle-aitm-phishing: '8.6'
+        agentic-offensive-framework: 21.1.7
+        alert: 6.5.1
+        alert-fatigue: 1.4.4
+        allow-list-detection: 10.2.4
+        anomaly-detection: 6.1.3
+        atlas: 10.5.1
+        att-ck: 1.3.3
+        attack-surface: 5.1.4
+        autonomy-level: 13.3.5
+        backlog-detection: 6.1.2
+        baseline-behaviour: '1.6'
+        beaconing: '5.6'
+        blameless-review: '19.1'
+        bot-management: 10.4.1
+        breach-and-attack-simulation-bas: '20.3'
+        business-email-compromise-bec: '10.3'
+        call-back: '8.6'
+        canary-deployment: '6.7'
+        canary-token: 8.5.4
+        investigation-case: 12.3.2
+        case-management: 12.3.1
+        chain-of-custody: 14.2.4
+        clean-recovery-room: 15.3.5
+        clickfix: 7.2.7
+        containment: 9.5.2
+        content-security-policy: 16.3.5
+        contributing-factor: '19.2'
+        coverage-detection: 6.4.3
+        credential-stuffing: '10.6'
+        crisis-management-team: 17.1.2
+        crown-jewel: 1.5.2
+        csirt: 2.1.2
+        cyber-resilience-act: 18.1.1
+        cyber-threat-intelligence-cti: 2.1.1
+        data-lake-security: '5.4'
+        deception: 11.4.1
+        decision-paper: 17.2.5
+        deconfliction: 20.5.3
+        deepfake: 21.1.2
+        detection-as-code: 6.2.1
+        detection-engineering: 11.3.5
+        detection-specification: 6.1.4
+        diamond-model: 3.3.3
+        digital-forensics: 9.5.3
+        dmarc: 10.3.1
+        dora-acronym: 18.1.1
+        dwell-time: 1.1.5
+        early-warning-nis2: 3.1.4
+        ecsf: '23.7'
+        edr: '7.1'
+        egress-control: '10.2'
+        enrichment: 12.1.3
+        eradication: '15.2'
+        escalation: 9.2.3
+        evidence-register: 14.2.5
+        exercise: 19.5.3
+        exfiltration: 9.2.5
+        fact-sheet-of-record: 18.3.1
+        fake-shop: 16.2.6
+        false-clearance: 13.4.5
+        false-positive: '1.6'
+        flow-logs: 9.1.1
+        gift-card-fraud: 3.3.1
+        hash-evidence: 14.2.3
+        honeytoken: 11.4.2
+        hot-warm-and-cold-storage: 4.5.3
+        hunt-hypothesis: 11.1.2
+        hybrid-soc: 2.2.4
+        hypervisor: 7.4.7
+        identity-threat-detection-and-response-itdr: '8.6'
+        imds: 9.2.1
+        immutable-storage: 5.5.2
+        impossible-travel: 8.2.4
+        incident: 1.4.3
+        incident-commander: 4.2.1
+        incident-report: 18.1.1
+        incident-response-plan: 4.1.2
+        indicator-of-compromise-ioc: 16.3.1
+        indirect-prompt-injection: 10.5.3
+        insider-threat: 1.3.5
+        intelligence-requirement: '3.1'
+        isolation-host: 15.1.2
+        jump-server: '17.6'
+        just-in-time-jit-elevation: 9.2.3
+        kill-chain: 1.3.2
+        kill-switch-ai-feature: 13.3.3
+        laptop-farm: 8.1.6
+        lateral-movement: 7.2.4
+        legal-hold: '5.5'
+        lessons-learned: '19.4'
+        living-off-the-land: 7.2.1
+        log-source: '5.1'
+        managed-detection-and-response-mdr: 2.2.3
+        mean-time-to-contain: 1.4.5
+        memory-acquisition: 14.3.2
+        memory-scraping: 7.3.4
+        mfa-fatigue: 17.2.4
+        minimum-viable-company: 17.5.3
+        model-extraction: 10.5.6
+        mssp: 2.2.2
+        ndr: '5.2'
+        near-miss: '19.5'
+        nis2: 18.2.1
+        normalization: '5.2'
+        notification-clock: 18.1.3
+        ocsf: '5.2'
+        on-call: 2.4.3
+        out-of-band-communication: 4.5.1
+        packet-capture: 10.1.2
+        paging: 2.4.3
+        parsing: 5.2.1
+        payment-card-industry-forensic-investigator-pfi: '14.7'
+        persistence: 7.2.3
+        phishing-resistant-authentication: 1.1.5
+        playbook: 4.1.3
+        point-of-sale-pos: 14.4.3
+        post-incident-review: 1.2.5
+        precision-detection: 6.5.1
+        preservation: 4.5.4
+        purple-team: '20.2'
+        pyramid-of-pain: 1.3.4
+        ransomware: 7.2.5
+        readiness-forensic: 14.1.1
+        recovery: 8.1.5
+        recovery-vault: '15.6'
+        red-team: 19.5.3
+        retainer-incident-response: 4.4.1
+        retention: 2.4.5
+        root-cause: 15.2.5
+        runbook: 4.1.3
+        scorecard: 22.3.2
+        sector-sharing-community: 3.2.5
+        security-data-pipeline: '5.3'
+        service-account: 2.2.3
+        service-level-soc: 2.5.2
+        session-token-theft: '8.3'
+        severity: 4.3.1
+        shared-signals-framework: 8.3.5
+        siem: '5.4'
+        sigma: 6.2.2
+        snapshot: 4.5.3
+        soar: 13.1.1
+        soc: '2.1'
+        soc-cmm: 2.1.2
+        sbom: 7.4.5
+        ssrf: '14.6'
+        stix-and-taxii: 3.2.4
+        supply-chain-compromise: '16.5'
+        synthetic-event: '1.6'
+        tabletop-exercise: '20.1'
+        takedown: 16.2.6
+        telemetry: 1.4.2
+        threat-hunting: 11.1.1
+        threat-profile: '3.3'
+        tiber-eu: '20.4'
+        timeline: 12.2.2
+        tlp: 3.2.4
+        tokenization: 1.1.5
+        alert-triage: 12.1.1
+        true-positive: 1.5.3
+        detection-tuning: 6.5.2
+        ueba: 5.4.1
+        use-case-detection: 6.4.2
+        validation-detection: 6.3.3
+        web-shell: 7.2.3
+        worked-example: '1.6'
+        xdr: '7.5'
+      caption: Glossary of terms and acronyms
+further_reading:
+  groups:
+    ch01:
+    - nist-sp-800-61r3
+    - nist-csf-2
+    - bejtlich-2013-practice-network-security
+    - beyer-2016-site-reliability-engineering
+    - hutchins-2011-intelligence-driven-computer
+    - mitre-attack
+    - schnepp-2017-incident-management-operations
+    ch02:
+    - first-csirt-services-framework
+    - soc-cmm
+    - knerler-2022-11-strategies-soc
+    - skelton-2019-team-topologies
+    - enisa-2020-csirt-soc
+    - nist-sp-800-61r3
+    - muniz-2015-security-operations-center
+    ch03:
+    - roberts-2023-intelligence-driven-incident
+    - stix-2-1
+    - taxii-2-1
+    - tlp-2-0
+    - mitre-attack
+    - enisa-threat-landscape
+    - caltagirone-2013-diamond-model-intrusion
+    - bianco-2013-pyramid-pain
+    - mandiant-2026-m-trends-2026
+    - verizon-2026-dbir
+    ch04:
+    - nist-sp-800-61r3
+    - iso-iec-27035-1
+    - iso-iec-27035-2
+    - cisa-2021-incident-vulnerability-playbooks
+    - enisa-2010-incident-management-guide
+    - beyer-2016-site-reliability-engineering: Chapter 14, "Managing Incidents".
+    - first-csirt-services-framework
+    ch05:
+    - nist-sp-800-92
+    - nist-sp-800-92r1
+    - asd-2024-best-practices-event
+    - omb-m-21-31
+    - ocsf
+    - majors-2022-observability-engineering
+    - mitre-attack: Data sources.
+    - asdacsc-2025-implementing-siem-soar
+    ch06:
+    - roddie-2023-practical-threat-detection
+    - sigma-specification-2
+    - palantir-ads-framework
+    - mitre-attack: Data sources and detection strategies.
+    - atomic-red-team
+    - ctid-adversary-emulation-library
+    - dettect
+    - mitre-d3fend
+    - bollinger-2015-crafting-infosec-playbook
+    - summiting-the-pyramid
+    ch07:
+    - mitre-attack: Enterprise and Containers matrices.
+    - nist-sp-800-167
+    - nist-sp-800-190
+    - pci-p2pe
+    - falco-documentation
+    - kubernetes-auditing
+    - meyer-2026-when-malware-borrows
+    - linux-journal-2026-ai-uncovers-15
+    - microsoft-threat-intelligence-2025-think-before-you
+    - mandiant-2025-defending-vsphere-unc3944
+    ch08:
+    - mitre-attack: Credential Access, Lateral Movement and Persistence tactics.
+    - openid-shared-signals
+    - cisansa-2023-identity-access-management
+    - nist-sp-800-63-4
+    - webauthn-ctap
+    - usdj-2025-justice-department-announces
+    ch09:
+    - mitre-attack: Cloud and Containers matrices.
+    - cis-kubernetes-benchmark
+    - csa-security-guidance-5
+    - cloud-audit-logging-docs
+    - kubernetes-auditing: And *Securing a Cluster*.
+    ch10:
+    - bejtlich-2013-practice-network-security
+    - owasp-automated-threats
+    - owasp-api-security-top-10-2023
+    - ogsp-2026-owasp-top-10
+    - mitre-atlas-adversarial-threat
+    - fbi-internet-crime-report
+    - zeek-documentation
+    - collins-2017-network-security-through
+    - meunier-2026-http-message-signatures
+    - anthropic-2026-detecting-preventing-distillation
+    ch11:
+    - mitre-engage
+    - tahiti
+    - peak-threat-hunting
+    - threathunter-playbook
+    - lee-2016-who-what-where
+    ch12:
+    - nist-sp-800-61r3
+    - iso-iec-27035-2
+    - luttgens-2014-incident-response-computer
+    - heuer-1999-psychology-intelligence-analysis
+    - ogsp-2026-owasp-top-10
+    - yahia-2023-effective-threat-investigation
+    ch13:
+    - cacao-2-0
+    - nist-sp-800-61r3
+    - bainbridge-1983-ironies-automation
+    - parasuraman-1997-humans-automation-use
+    - ogsp-2026-owasp-top-10
+    ch14:
+    - iso-iec-27037
+    - iso-iec-27041
+    - iso-iec-27042
+    - iso-iec-27043
+    - nist-sp-800-86
+    - nist-sp-800-101r1
+    - rfc-3227
+    - nist-ir-8006
+    - pci-pfi-program-guide
+    - carvey-2018-investigating-windows-systems
+    - ligh-2014-art-memory-forensics
+    ch15:
+    - nist-sp-800-61r3
+    - nist-sp-800-184
+    - iso-22301
+    - microsoft-ad-forest-recovery
+    - mitre-attack: Enterprise matrix, Persistence (TA0003).
+    - mandiant-2026-m-trends-2026
+    - watchtowr-2026-php2shell-php-remote
+    ch16:
+    - cisa-2023-stopransomware-guide
+    - fbi-business-email-compromise
+    - pci-dss-4-0-1
+    - cert-2022-insider-threat-guide
+    - boyens-2022-cybersecurity-supply-chain
+    - ofac-2021-ransomware-advisory
+    - kravchyk-2026-online-fraud-fake
+    ch17:
+    - iso-22361
+    - iso-22301
+    - eu-directive-2022-2555
+    - cisa-2023-stopransomware-guide
+    - boin-2016-politics-crisis-management
+    - eu-2025-cyber-blueprint
+    ch18:
+    - eu-directive-2022-2555
+    - eu-implementing-regulation-2024-2690
+    - eu-regulation-2016-679
+    - edpb-guidelines-9-2022
+    - eu-regulation-2024-2847
+    - eu-regulation-2022-2554
+    - eu-regulation-2024-1689
+    - sec-2023-cybersecurity-disclosure-rule
+    - enisa-2025-nis2-implementation-guidance
+    ch19:
+    - beyer-2016-site-reliability-engineering: 'Chapter 15, "Postmortem Culture: Learning from Failure".'
+    - allspaw-2016-debriefing-facilitation
+    - woods-2010-behind-human-error
+    - leveson-2019-cast-handbook-how
+    - hollnagel-2014-safety-i-safety
+    - nist-sp-800-61r3
+    ch20:
+    - tiber-eu
+    - eu-regulation-2022-2554: Articles 26 and 27, and the regulatory technical standards on threat-led
+        penetration testing, 2025.
+    - mitre-attack-evaluations
+    - cisa-tabletop-exercise-packages
+    - strom-2018-mitre-att-ck
+    ch21:
+    - mitre-atlas-adversarial-threat: Online knowledge base.
+    - ogsp-2026-owasp-top-10
+    - ogsp-2025-owasp-top-10
+    - nist-2025-cybersecurity-framework-profile
+    - iso-iec-42001
+    - etsi-en-304-223
+    - eu-regulation-2024-1689: Articles 4 and 73.
+    - nist-2024-artificial-intelligence-risk
+    - enisa-threat-landscape
+    - huyen-2025-ai-engineering-building
+    - owasp-foundation-2025-agentic-ai-threats
+    - anthropic-2025-disrupting-ai-orchestrated
+    - clark-2026-jadepuffer-agentic-ransomware
+    - gtig-2026-gtig-ai-threat
+    - enisa-threat-landscape: 2026 edition.
+    - xiao-2026-measuring-llms-impact
+    - mandiant-2026-m-trends-2026
+    - australian-signals-directorate-2026-careful-adoption-agentic
+    - cisa-2026-defending-against-malicious
+    - microsoft-threat-intelligence-2026-agentic-offensive-framework
+    - microsoft-threat-intelligence-2026-beyond-artex-what
+    - microsoft-threat-intelligence-2026-behind-prompts-what
+    - team-cymru-2026-tracking-cyberstrikeai-usage
+    - check-point-2025-hexstrike-ai-when
+    - straiker-2025
+    - amazon-web-services-2025-security-bulletin-aws
+    - cline-2026-post-mortem-unauthorized
+    - koi-security-2025
+    - unit-42-2026-openclaw-s-skill
+    - aim-security-2025-echoleak
+    ch22:
+    - soc-cmm
+    - sim3
+    - first-csirt-services-framework
+    - nist-csf-2
+    - nist-sp-800-61r3
+    - hubbard-2023-how-measure-anything
+    ch23:
+    - nist-sp-800-181r1
+    - enisa-ecsf
+    - beyer-2016-site-reliability-engineering
+    - soc-cmm
+    - ocsf

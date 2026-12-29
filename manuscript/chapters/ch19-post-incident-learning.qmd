@@ -218,7 +218,7 @@ defence did not stop, detect or contain it sooner.
 
 **Purpose.** It keeps attention on what the organization can change.
 
-**What it includes.** The adversary's techniques mapped to ATT&CK; for each technique, whether a preventive control,
+**What it includes.** The adversary's techniques mapped to [ATT&CK]{source=mitre-attack}; for each technique, whether a preventive control,
 detection or response action existed and why it did not work; the timing of each stage; and comparison with the threat
 profile described in Chapter 3.
 
@@ -486,7 +486,7 @@ cooldown became part of the standard pipeline for all teams, not only the storef
 
 **Purpose.** It helps others defend themselves and builds trust and reputation.
 
-**What it includes.** Indicators and techniques shared through sector communities under the Traffic Light Protocol;
+**What it includes.** Indicators and techniques shared through sector communities under the [Traffic Light Protocol]{source=tlp-2-0};
 anonymized case studies shared with peers; conference talks and publications; and public post-incident reports where
 appropriate.
 
@@ -705,7 +705,7 @@ detections for links outside the allow list and for instruction patterns in retr
 tests added to the assistant's evaluation suite. All five were completed within ten weeks and verified by a red team
 exercise in which none of 50 indirect injection attempts produced an external link. The data protection officer
 assessed the four account takeovers and notified the affected customers; the assistant was confirmed as not a high-risk
-AI system, so AI Act incident reporting did not apply.
+AI system, so [AI Act]{source=eu-regulation-2024-1689} incident reporting did not apply.
 
 **Failure scenario.** The first draft of the review summary, circulated to the product team's leadership, named the
 moderator who had approved the review and recommended "additional training for moderation staff". The moderation team
@@ -751,11 +751,17 @@ and the moderation tooling now renders hidden text visibly.
 
 ## 19.8 Further Reading
 
-- Beyer, B., Jones, C., Petoff, J. and Murphy, N. R. (eds.). *Site Reliability Engineering: How Google Runs Production
-  Systems*. O'Reilly Media, 2016, Chapter 15 "Postmortem Culture: Learning from Failure".
+<!-- library:further-reading ch19 -->
+- Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
+  Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016. Chapter 15, "Postmortem
+  Culture: Learning from Failure".
 - Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.
-- Woods, D. D., Dekker, S., Cook, R., Johannesen, L. and Sarter, N. *Behind Human Error*. Second Edition. Ashgate, 2010.
+- Woods, D. D., Dekker, S., Cook, R., Johannesen, L. and Sarter, N. *Behind Human Error*. Second
+  Edition. Ashgate, 2010.
 - Leveson, N. *CAST Handbook: How to Learn More from Incidents and Accidents*. 2019.
 - Hollnagel, E. *Safety-I and Safety-II: The Past and Future of Safety Management*. Ashgate, 2014.
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+
+<!-- /library -->

@@ -120,9 +120,9 @@ The following checklists repeat the review checklist at the end of each chapter,
 
 - [ ] Detection and response are funded and planned as a capability that assumes prevention will fail.
 - [ ] Priority risk scenarios define where detection and response must be strongest.
-- [ ] The lifecycle, aligned with NIST SP 800-61 Rev. 3 or ISO/IEC 27035, has owners for every activity.
+- [ ] The lifecycle, aligned with [NIST SP 800-61]{source=nist-sp-800-61r3} Rev. 3 or ISO/IEC 27035, has owners for every activity.
 - [ ] Preparation — telemetry, access, authority, retainers, exercises — is assessed before tooling purchases.
-- [ ] Detection priorities are based on how attackers operate, mapped to ATT&CK and to business abuse patterns.
+- [ ] Detection priorities are based on how attackers operate, mapped to [ATT&CK]{source=mitre-attack} and to business abuse patterns.
 - [ ] Most detection engineering effort targets behaviour rather than easily changed indicators.
 - [ ] Security and reliability incidents share one declaration process, severity scale and timeline.
 - [ ] On-call arrangements for security responders are sustainable and measured.
@@ -148,7 +148,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] Each stakeholder group has an agreed intelligence product, format and channel.
 - [ ] Internal sources — incidents, fraud cases, blocked attacks — are analysed together as intelligence.
 - [ ] External feeds are evaluated against requirements and measured for true and false positives.
-- [ ] The organization shares as well as receives intelligence, under a policy approved by legal and TLP 2.0 labels.
+- [ ] The organization shares as well as receives intelligence, under a policy approved by legal and [TLP 2.0]{source=tlp-2-0} labels.
 - [ ] Every indicator has a source, a confidence and an expiry.
 - [ ] A threat profile of adversary classes and priority techniques is mapped to risk scenarios and crown jewels.
 - [ ] Actionable intelligence is routed to a detection request, hunt, control change or vulnerability alert.
@@ -204,7 +204,7 @@ The following checklists repeat the review checklist at the end of each chapter,
   precursors.
 - [ ] High-confidence precursor detections trigger automatic containment with documented exceptions.
 - [ ] Store devices have tailored controls: certified sensors, allow-listing or network monitoring.
-- [ ] Tills without P2PE are identified, with detections for memory access and unexpected connections until migration.
+- [ ] Tills without [P2PE]{source=pci-p2pe} are identified, with detections for memory access and unexpected connections until migration.
 - [ ] Linux hosts and containers have security sensors in standard images, and Kubernetes audit logs are collected.
 - [ ] Runtime detections use expected behaviour supplied by delivery teams, and findings flow back to them.
 - [ ] Signals are correlated across endpoint, identity, email and cloud, and response playbooks act across domains in
@@ -366,7 +366,7 @@ The following checklists repeat the review checklist at the end of each chapter,
 - [ ] A notification map lists every regime, trigger, threshold, clock, recipient, owner and template, including
   contracts and insurance.
 - [ ] Regimes that do not apply are recorded with the reason.
-- [ ] The organization's interpretation of NIS2 significance and GDPR risk is agreed with counsel in advance.
+- [ ] The organization's interpretation of [NIS2]{source=eu-directive-2022-2555} significance and [GDPR]{source=eu-regulation-2016-679} risk is agreed with counsel in advance.
 - [ ] One reporting decision tree, jointly owned by security operations and the data protection officer, routes
   incidents to regimes.
 - [ ] The moment of awareness for each regime is recorded in the case with its reasoning.
@@ -412,7 +412,7 @@ The following checklists repeat the review checklist at the end of each chapter,
   telemetry pipeline.
 - [ ] Detections cover indirect injection in retrieved content and policy-violating outputs.
 - [ ] AI agents have dedicated least-privilege identities, baselines and rate limits.
-- [ ] Every AI feature has a kill switch the incident commander may use, and AI Act classification is recorded.
+- [ ] Every AI feature has a kill switch the incident commander may use, and [AI Act]{source=eu-regulation-2024-1689} classification is recorded.
 - [ ] AI incidents are recorded once, in the incident process, and feed the AI management system where one exists.
 - [ ] Exercises include a synthetic voice or video request and an AI agent manipulated through injected content.
 - [ ] Forensic readiness names AI evidence sources (prompts, retrieval, tool calls, model and prompt versions, memory) and their retention.

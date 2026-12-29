@@ -46,8 +46,8 @@ identity, cloud, SaaS, network, email and application detection. Threat hunting 
 and case management; automation and orchestration, including agentic automation; digital forensics across endpoints,
 memory, cloud, mobile and point-of-sale systems; containment, eradication and recovery, including identity recovery and
 recovery from isolated environments; playbooks for ransomware, business email compromise, payment card compromise,
-insider threat and supplier incidents. Crisis management and communication; regulatory notification under NIS2, GDPR,
-the Cyber Resilience Act, DORA and the AI Act; post-incident learning; tabletop exercises, purple teaming, breach and
+insider threat and supplier incidents. Crisis management and communication; regulatory notification under [NIS2]{source=eu-directive-2022-2555}, [GDPR]{source=eu-regulation-2016-679},
+the [Cyber Resilience Act]{source=eu-regulation-2024-2847}, [DORA]{source=eu-regulation-2022-2554} and the [AI Act]{source=eu-regulation-2024-1689}; post-incident learning; tabletop exercises, purple teaming, breach and
 attack simulation and red teaming; detection and response for and with AI; measurement and benchmarking; roadmaps,
 platforms, skills and the joining of security and reliability operations.
 
@@ -83,6 +83,12 @@ product incidents that delivery hands to operations — and links to them rather
 | Primary readers | Security, enterprise and solutions architects | Engineers, product security and platform teams | Security operations and incident responders |
 
 : The three books of the security trilogy
+
+The security trilogy is ordered by stage, not by level. The architecture and AI trilogies descend from the enterprise
+to the code, one level per book; the security books follow the life of a control instead: it is designed, then built and
+delivered, then operated while it is detected against and responded to. This book covers the third stage, from the
+telemetry a system produces to the recovery after an incident; the *Security Architecture Handbook* spans all three
+levels of architecture.
 
 Where a topic appears in the architecture trilogy, this handbook treats it in more depth, from the operations
 perspective first, and then points to the section of the companion book that covers it at enterprise, solution or
@@ -202,7 +208,7 @@ cited to show their consequences for detection and response, with the version in
 confirm current requirements with their legal and compliance functions.
 
 **Attack techniques.** Attacks are described at the level needed to detect, emulate and respond to them, usually by
-reference to MITRE ATT&CK techniques. The handbook contains no exploit instructions.
+reference to [MITRE ATT&CK]{source=mitre-attack} techniques. The handbook contains no exploit instructions.
 
 **Severity.** Examples use the four-level severity scale described in Chapter 4, shared with site reliability
 engineering: level 1 is the most severe.
@@ -224,8 +230,8 @@ trilogy and focuses on its security operations and incident response. Its assump
   million accounts, and replenishes its stores from distribution centres. Card data is encrypted at the terminal in its
   own stores and tokenized at the payment provider. During the period the book describes, it acquires a regional
   competitor with 40 stores in three tranches.
-- It is an important entity under NIS2, a controller of customer and employee personal data under the GDPR, and a
-  manufacturer of products with digital elements under the Cyber Resilience Act through its own-brand smart kitchen
+- It is an important entity under [NIS2]{source=eu-directive-2022-2555}, a controller of customer and employee personal data under the [GDPR]{source=eu-regulation-2016-679}, and a
+  manufacturer of products with digital elements under the [Cyber Resilience Act]{source=eu-regulation-2024-2847} through its own-brand smart kitchen
   scales and loyalty app.
 - Its estate spans a primary cloud with 42 accounts, a second cloud provider for analytics, managed Kubernetes, a
   remaining on-premises data centre, a collaboration suite and other major SaaS applications behind a central identity

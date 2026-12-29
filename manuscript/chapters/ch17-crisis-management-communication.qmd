@@ -473,7 +473,7 @@ legal counsel, with evidence handled as Chapter 14 described.
 ### 17.4.2 National CSIRTs and Competent Authorities
 
 **Definition.** National CSIRTs and competent authorities are the public bodies to which significant incidents must be
-reported under laws such as NIS2, and which may offer support.
+reported under laws such as [NIS2]{source=eu-directive-2022-2555}, and which may offer support.
 
 **Purpose.** Reporting meets legal obligations, and engagement can bring technical help and warnings for others.
 
@@ -496,7 +496,7 @@ organizations through communities such as information sharing and analysis centr
 **Purpose.** It helps others defend themselves and brings the organization intelligence from peers who may have faced
 the same adversary.
 
-**What it includes.** Sharing indicators and techniques under the Traffic Light Protocol, described in Chapter 3; timing
+**What it includes.** Sharing indicators and techniques under the [Traffic Light Protocol]{source=tlp-2-0}, described in Chapter 3; timing
 that does not interfere with the investigation; legal review of what is shared; and receiving intelligence from peers.
 
 **Why it is needed.** Adversaries often target several organizations in the same sector. Sharing early can prevent
@@ -522,7 +522,7 @@ all interactions.
 **Why it is needed.** Requests made during a crisis can conflict with other obligations, such as notifying customers.
 Mishandling them can harm the investigation or breach the law.
 
-Under GDPR, notification to individuals may be delayed in some cases where law enforcement requests it, but the
+Under [GDPR]{source=eu-regulation-2016-679}, notification to individuals may be delayed in some cases where law enforcement requests it, but the
 supervisory authority must still be notified. Any request to delay should be in writing and assessed by counsel.
 Evidence
 provided to law enforcement should be a copy, with custody records, so that the organization retains its own.
@@ -537,7 +537,7 @@ network.
 critical services.
 
 **What it includes.** National cyber crisis guidance and plans; the European Cyber Crisis Liaison Organisation Network
-(EU-CyCLONe) established under NIS2; sector regulators' crisis roles; and the organization's points of contact.
+(EU-CyCLONe) established under [NIS2]{source=eu-directive-2022-2555}; sector regulators' crisis roles; and the organization's points of contact.
 
 **Why it is needed.** In a large-scale incident — a widespread supply chain compromise, for example — governments may
 coordinate responses and communication, and organizations need to work within that.
@@ -572,7 +572,7 @@ Choose when to involve law enforcement.
 ## 17.5 Coordination with Business Continuity {#sec-business-continuity-coordination}
 
 Cyber crises are business continuity events: they disrupt services the business depends on. Business continuity
-management, described in ISO 22301, prepares the organization to keep operating through disruption. Cyber response and
+management, described in [ISO 22301]{source=iso-22301}, prepares the organization to keep operating through disruption. Cyber response and
 business continuity must work together so that the organization trades while it recovers. This section describes
 integrating cyber and continuity planning, continuity plans for cyber scenarios, the minimum viable company, supplier
 and partner continuity, and the return to normal.
@@ -594,7 +594,7 @@ chief information security officer and the business continuity manager.
 will handle operations, while continuity plans assume systems will be back within hours.
 
 The retailer's choice to make the business continuity manager the crisis coordinator reflects this integration. Joint
-exercises, described in Chapter 20, test the boundaries. Business impact analysis under ISO 22301 provides the recovery
+exercises, described in Chapter 20, test the boundaries. Business impact analysis under [ISO 22301]{source=iso-22301} provides the recovery
 priorities that Chapter 15 described, and the incident response plan uses them.
 
 ### 17.5.2 Continuity Plans for Cyber Scenarios
@@ -723,7 +723,7 @@ with counsel and the insurer: no payment. The timeline over 72 hours was as foll
 - Hour 3: staff message to all employees; scripts to northern store managers on their managed phones.
 - Hour 8: report to the national cybercrime unit.
 - Hour 10: public holding statement on the website and social channels.
-- Hour 20: early warning to the national CSIRT under NIS2.
+- Hour 20: early warning to the national CSIRT under [NIS2]{source=eu-directive-2022-2555}.
 - Hour 20: label printing restored in the clean room.
 - Hour 31: warehouse management system restored for the northern centre from the vault.
 - Hour 36: the adversary posted samples on a leak site; prepared statement issued.
@@ -787,13 +787,16 @@ accuracy, and departures from approved templates need the communications lead's 
 
 ## 17.8 Further Reading
 
-- ISO 22361:2022. *Security and resilience — Crisis management — Guidelines*.
-- ISO 22301:2019. *Security and resilience — Business continuity management systems — Requirements*.
-- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2 Directive),
-  2022.
-- Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center.
-  *#StopRansomware Guide*. 2023.
-- Boin, A., 't Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management: Public Leadership under
-  Pressure*. Second Edition. Cambridge University Press, 2016.
-- Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis management*. Official
-  Journal of the European Union, C/2025/3445, 2025.
+<!-- library:further-reading ch17 -->
+- ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
+  (NIS2).
+- Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis
+  Center. *#StopRansomware Guide*. 2023.
+- Boin, A., 't Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management: Public
+  Leadership under Pressure*. Second Edition. Cambridge University Press, 2016.
+- Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis
+  management*. Official Journal of the European Union, C/2025/3445, 2025.
+
+<!-- /library -->

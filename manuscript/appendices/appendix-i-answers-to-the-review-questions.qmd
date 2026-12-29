@@ -14,14 +14,14 @@ reasoning, the decision table and the worked example. Try each question before r
    each risk scenario the question is which layer reduces loss most for the next unit of investment
    (Section 1.1).
 2. Linear phases are simple but neglect preparation and the parallel work of real incidents. NIST SP
-   800-61 Rev. 3 presents incident response as a community profile of CSF 2.0, mapping its
+   800-61 Rev. 3 presents incident response as a community profile of [CSF 2.0]{source=nist-csf-2}, mapping its
    activities to Govern, Identify, Protect, Detect, Respond and Recover, with preparation spread
    across Govern, Identify and Protect and continuous improvement across all functions. It
    integrates detection and response with governance and risk reporting, so its measures appear in
    the same structure as other cybersecurity outcomes, at the cost of a broader scope to manage
    (Section 1.2).
 3. Indicator feeds suit an early stage with little engineering capacity: quick to deploy, but easily
-   evaded and noisy. Broad ATT&CK coverage suits mature tooling and wide threat exposure: a common
+   evaded and noisy. Broad [ATT&CK]{source=mitre-attack} coverage suits mature tooling and wide threat exposure: a common
    language, but a risk of chasing coverage numbers. Priority scenarios mapped to techniques suit
    known risk scenarios and limited capacity: focused on what matters, but they may miss unexpected
    actors (Section 1.3).
@@ -167,7 +167,7 @@ reasoning, the decision table and the worked example. Try each question before r
    engineering team builds its own content and uses the defaults as reference, which fits the
    environment at the highest effort (Section 6.1).
 2. Native platform queries suit one platform and complex correlations: full features, but tied to
-   the platform. A portable format such as Sigma suits several platforms, migration or sharing:
+   the platform. A portable format such as [Sigma]{source=sigma-specification-2} suits several platforms, migration or sharing:
    portable and shareable, but with limited expressiveness. Most organizations use portable where
    possible and native otherwise, which balances the two with two formats sharing metadata
    (Section 6.2).
@@ -538,8 +538,8 @@ reasoning, the decision table and the worked example. Try each question before r
    country suits a highly decentralized group: local accuracy with an inconsistency risk. A central
    team with no local review suits few countries with similar laws and languages: fast, with
    translation and local law errors (Section 18.4).
-5. The GDPR notification gave about 85,000 unique customers after removing duplicates, while the
-   NIS2 notification, drafted five hours later by the compliance team from the forensic interim
+5. The [GDPR]{source=eu-regulation-2016-679} notification gave about 85,000 unique customers after removing duplicates, while the
+   [NIS2]{source=eu-directive-2022-2555} notification, drafted five hours later by the compliance team from the forensic interim
    report, gave about 92,000 "records affected" without saying that this counted duplicates. The
    coordinating authorities noticed and the retailer had to clarify to both. Every figure needs a
    single stated derivation: a fact sheet of record is now required for every level 1 and level 2

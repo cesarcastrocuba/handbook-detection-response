@@ -21,8 +21,8 @@ Appendix J; security architecture and secure delivery decisions are catalogued i
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose where the next unit of security investment goes for a major risk scenario. | More prevention; Better detection; Better response and recovery | 1.1 |
-| Choose the reference model for the detection and response lifecycle. | Linear incident phases; NIST SP 800-61 Rev. 3 aligned with CSF 2.0; ISO/IEC 27035 | 1.2 |
-| Choose the primary basis for detection priorities. | Indicator feeds; ATT&CK techniques, broadly; Priority scenarios mapped to techniques | 1.3 |
+| Choose the reference model for the detection and response lifecycle. | Linear incident phases; [NIST SP 800-61]{source=nist-sp-800-61r3} Rev. 3 aligned with [CSF 2.0]{source=nist-csf-2}; ISO/IEC 27035 | 1.2 |
+| Choose the primary basis for detection priorities. | Indicator feeds; [ATT&CK]{source=mitre-attack} techniques, broadly; Priority scenarios mapped to techniques | 1.3 |
 | Choose how security and reliability incident management relate. | Fully separate processes; Shared process with security escalation; Merged operations team | 1.4 |
 | Choose the headline measure for detection and response. | Mean time to detect and respond; Percentile times by severity plus source of discovery; Business impact against tolerances | 1.5 |
 
@@ -81,9 +81,9 @@ Appendix J; security architecture and secure delivery decisions are catalogued i
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Decide how vendor default detection content is used. | Enable all defaults; Enable selectively after review; Build own content, use defaults as reference | 6.1 |
-| Choose the primary format for detection content. | Native platform queries; Portable format such as Sigma; Portable where possible, native otherwise | 6.2 |
+| Choose the primary format for detection content. | Native platform queries; Portable format such as [Sigma]{source=sigma-specification-2}; Portable where possible, native otherwise | 6.2 |
 | Choose how detections are validated. | Unit tests only; Emulation at creation; Continuous automated validation | 6.3 |
-| Choose how detection coverage is reported to leadership. | Percentage of ATT&CK techniques; Priority techniques by quality level; Scenario diagrams with detection points | 6.4 |
+| Choose how detection coverage is reported to leadership. | Percentage of [ATT&CK]{source=mitre-attack} techniques; Priority techniques by quality level; Scenario diagrams with detection points | 6.4 |
 | Decide how low-fidelity signals are handled. | Alert on each signal; Risk-based alerting; Hunt-only use | 6.5 |
 
 : Decisions from Chapter 6
@@ -225,7 +225,7 @@ Appendix J; security architecture and secure delivery decisions are catalogued i
 | Decision | Options compared | Section |
 | :--- | :--- | :--- |
 | Choose who owns the notification map. | Joint ownership by security operations and the data protection officer, with legal; Legal or compliance function; Security team alone | 18.1 |
-| Choose how to handle borderline significance under NIS2. | Notify when in doubt; Assess fully before notifying; Notify only clear cases | 18.2 |
+| Choose how to handle borderline significance under [NIS2]{source=eu-directive-2022-2555}. | Notify when in doubt; Assess fully before notifying; Notify only clear cases | 18.2 |
 | Choose where notification records are kept. | In the case management system with register fields; Separate privacy and compliance tool; Documents and spreadsheets | 18.3 |
 | Choose how to coordinate cross-border notifications. | Central coordinator with local counsel review; Each country notifies independently; Central team only, no local review | 18.4 |
 | Choose whether to notify individuals when the high-risk threshold is uncertain. | Notify as a precaution; Notify only when high risk is clear; Public notice instead of individual messages | 18.5 |

@@ -177,7 +177,7 @@ Decide how vendor default detection content is used.
 
 Detection as code applies software engineering practices to detections: they live in version control, are written in
 structured formats, are reviewed by peers and are deployed automatically after tests. This section describes the
-practice, rule formats including Sigma, review, deployment pipelines and the management of the detection repository.
+practice, rule formats including [Sigma]{source=sigma-specification-2}, review, deployment pipelines and the management of the detection repository.
 
 ![Figure 6.2 — The detection-as-code pipeline](../../assets/diagrams/rendered/ch06-pipeline.png){#fig-6-2 width="100%"}
 
@@ -203,7 +203,7 @@ and a fast pipeline are the best encouragement.
 ### 6.2.2 Rule Formats and Sigma
 
 **Definition.** Rule formats are the languages in which detections are written, from the native query languages of
-SIEM platforms to portable formats such as Sigma.
+SIEM platforms to portable formats such as [Sigma]{source=sigma-specification-2}.
 
 **Purpose.** A suitable format makes detections readable, testable and, where needed, portable across platforms.
 
@@ -217,10 +217,10 @@ organization's own metadata conventions.
 | Kind | Formats | Where they run |
 | :--- | :--- | :--- |
 | Portable log signatures | Sigma | Converted to many SIEM languages |
-| File and memory patterns | YARA, YARA-X | Scanners, EDR, sandboxes, forensic tools |
-| Network signatures | Snort and Suricata rules, Zeek scripts | Network sensors (Chapter 10) |
-| Native SIEM languages | ES\|QL and EQL (Elastic), KQL (Microsoft), SPL (Splunk), YARA-L (Google) | The platform that defines them |
-| Open schema queries | Queries over OCSF data, SQL on the data lake | Security data lakes |
+| File and memory patterns | [YARA]{product=yara}, [YARA-X]{product=yara-x} | Scanners, EDR, sandboxes, forensic tools |
+| Network signatures | [Snort]{product=snort} and Suricata rules, Zeek scripts | Network sensors (Chapter 10) |
+| Native SIEM languages | ES\ | QL and EQL (Elastic), KQL (Microsoft), SPL (Splunk), YARA-L (Google) | The platform that defines them |
+| Open schema queries | Queries over [OCSF]{source=ocsf} data, SQL on the data lake | Security data lakes |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -236,7 +236,7 @@ not rediscovering why each detection exists.
 cannot express every feature.
 
 Sigma is valuable for common, single-event detections and for sharing with communities: the SigmaHQ repository holds
-thousands of community rules mapped to ATT&CK. Complex correlations, statistical detections and detections that depend
+thousands of community rules mapped to [ATT&CK]{source=mitre-attack}. Complex correlations, statistical detections and detections that depend
 on platform-specific features are often better written natively. A pragmatic approach writes detections in Sigma where
 it can express them and natively where it cannot, with the same metadata conventions for both, so that coverage and
 documentation tools work across formats.
@@ -301,7 +301,7 @@ described in Chapter 2 can enter through the same pull request process, which ke
 consistent and visible.
 
 **Example.** The reference retailer's detection engineers moved all remaining rules into a repository. New detections
-are written in Sigma where possible, with native queries for correlations and statistical rules. Each pull request
+are written in [Sigma]{source=sigma-specification-2} where possible, with native queries for correlations and statistical rules. Each pull request
 runs syntax checks, unit tests with sample events, data source checks and conversion to the SIEM's query language;
 merged detections deploy first in monitoring mode for seven days and then to alerting. Console edits are detected
 nightly and reverted, with a notification to the editor.
@@ -454,14 +454,14 @@ Choose how detections are validated.
 
 Coverage mapping answers the question leadership most often asks of detection: what can we see, and what can we not?
 An honest map guides the backlog, informs risk decisions and shows progress. A dishonest one, in which every technique
-with a related rule is coloured green, creates false confidence. This section describes mapping to ATT&CK, mapping to
+with a related rule is coloured green, creates false confidence. This section describes mapping to [ATT&CK]{source=mitre-attack}, mapping to
 scenarios and business abuse, coverage quality levels, visualization and the limits of coverage metrics.
 
 ![Figure 6.4 — Coverage mapped to priority techniques and scenarios, by quality level](../../assets/diagrams/rendered/ch06-coverage.png){#fig-6-4 width="100%"}
 
 ### 6.4.1 Mapping to ATT&CK
 
-**Definition.** ATT&CK coverage mapping links each detection to the techniques and sub-techniques it is designed to
+**Definition.** [ATT&CK]{source=mitre-attack} coverage mapping links each detection to the techniques and sub-techniques it is designed to
 detect.
 
 **Purpose.** The mapping shows which adversary behaviours the organization can detect and which it cannot.
@@ -481,7 +481,7 @@ coverage is.
 ### 6.4.2 Mapping to Scenarios and Business Abuse
 
 **Definition.** Scenario mapping links detections to the organization's risk scenarios and business abuse patterns,
-alongside ATT&CK.
+alongside [ATT&CK]{source=mitre-attack}.
 
 **Purpose.** Scenario mapping shows coverage in terms leadership understands and includes threats ATT&CK does not
 describe.
@@ -536,7 +536,7 @@ technique matrices for engineers to scenario summaries for leadership.
 
 **Purpose.** Visualization makes coverage understandable and supports prioritization.
 
-**What it includes.** Technique heat maps such as ATT&CK Navigator layers; scenario diagrams with detection points;
+**What it includes.** Technique heat maps such as [ATT&CK]{source=mitre-attack} Navigator layers; scenario diagrams with detection points;
 trend charts of priority techniques by quality level; and gap lists linked to the backlog.
 
 **Why it is needed.** A coverage map that only engineers can read does not inform risk decisions.
@@ -567,7 +567,7 @@ show whether coverage on paper becomes detection in practice.
 **Example.** The reference retailer's first coverage map, based on the emulation in Chapter 1, showed 9 of 30 tested
 techniques producing an alert. The detection engineering team extended the map to all 42 priority techniques and 9
 business abuse patterns, with five quality levels, and linked every gap to the backlog. The risk forum receives a
-one-page view of the three priority scenarios showing detection points and their quality, rather than an ATT&CK
+one-page view of the three priority scenarios showing detection points and their quality, rather than an [ATT&CK]{source=mitre-attack}
 matrix.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
@@ -782,24 +782,30 @@ an expiry date and are re-reviewed at expiry.
 ### 6.7.2 Review Questions
 
 1. How should vendor default detection content be used (Section 6.1)?
-2. What are the trade-offs of native queries and a portable format such as Sigma (Section 6.2)?
+2. What are the trade-offs of native queries and a portable format such as [Sigma]{source=sigma-specification-2} (Section 6.2)?
 3. What does continuous automated validation add to unit tests and emulation at creation
    (Section 6.3)?
-4. Why is a percentage of ATT&CK techniques a weak way to report coverage to leadership
+4. Why is a percentage of [ATT&CK]{source=mitre-attack} techniques a weak way to report coverage to leadership
    (Section 6.4)?
 5. In the threat-driven detection backlog, how did an old exclusion let the red team go undetected
    for two days, and how was it replaced (Section 6.6)?
 
 ## 6.8 Further Reading
 
+<!-- library:further-reading ch06 -->
 - Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt, 2023.
 - SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
 - Palantir. *Alerting and Detection Strategy Framework*. 2017.
-- MITRE. *ATT&CK*, including data sources and detection strategies. Current version.
+- MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
+  Data sources and detection strategies.
 - Red Canary. *Atomic Red Team*. Open-source project, current version.
-- Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current version.
-- Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source project, current
+- Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current
   version.
+- Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source
+  project, current version.
 - MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
 - Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
+  Recommended acquisition.
 - MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
+
+<!-- /library -->

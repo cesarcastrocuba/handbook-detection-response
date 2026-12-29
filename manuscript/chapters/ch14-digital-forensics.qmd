@@ -104,11 +104,11 @@ collection scripts for common systems; secure evidence storage; and practised pr
 
 | Task | Open source | Commercial |
 | :--- | :--- | :--- |
-| Remote triage collection | GRR, Velociraptor | KAPE (free for some uses), collection features of the EDR |
-| Memory analysis | MemProcFS, Volatility 3 | Magnet AXIOM |
-| Disk and file system analysis | Autopsy and The Sleuth Kit | EnCase Forensic, Magnet AXIOM, X-Ways Forensics |
-| Timelines | Plaso (log2timeline), Timesketch | Timeline features of commercial suites |
-| Mobile devices | — | Cellebrite, Magnet GrayKey, MSAB XRY |
+| Remote triage collection | [GRR]{product=grr}, [Velociraptor]{product=velociraptor} | [KAPE]{product=kape} (free for some uses), collection features of the EDR |
+| Memory analysis | [MemProcFS]{product=memprocfs}, [Volatility 3]{product=volatility-3} | [Magnet AXIOM]{product=magnet-axiom} |
+| Disk and file system analysis | [Autopsy]{product=autopsy} and [The Sleuth Kit]{product=the-sleuth-kit} | [EnCase Forensic]{product=encase-forensic}, [Magnet AXIOM]{product=magnet-axiom}, [X-Ways Forensics]{product=x-ways-forensics} |
+| Timelines | [Plaso]{product=plaso} (log2timeline), [Timesketch]{product=timesketch} | Timeline features of commercial suites |
+| Mobile devices | — | [Cellebrite]{product=cellebrite}, [Magnet GrayKey]{product=magnet-graykey}, [MSAB XRY]{product=msab-xry} |
 | Cloud evidence | Snapshot and log export tools of each provider | Cloud forensic platforms of incident response firms |
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
@@ -201,8 +201,8 @@ Choose how to source forensic capability.
 ## 14.2 Evidence Handling and Chain of Custody {#sec-evidence-handling}
 
 Evidence is only useful if its integrity can be shown. Evidence handling covers how evidence is identified, collected,
-acquired, preserved and recorded so that a third party can trust it. ISO/IEC 27037 sets out guidelines for these steps,
-and NIST SP 800-86 describes how to integrate forensic techniques into incident response. This section describes the
+acquired, preserved and recorded so that a third party can trust it. [ISO/IEC 27037]{source=iso-iec-27037} sets out guidelines for these steps,
+and [NIST SP 800-86]{source=nist-sp-800-86} describes how to integrate forensic techniques into incident response. This section describes the
 principles of evidence handling, the order of volatility, integrity verification, chain of custody and evidence
 storage.
 
@@ -217,7 +217,7 @@ sufficient: minimal change, documented actions, competent handlers and repeatabl
 
 **What it includes.** Identifying potential evidence; collecting or acquiring it with methods that change it as little
 as possible; documenting every action; using competent and authorized staff; preserving originals and analysing
-copies; and, as ISO/IEC 27041 and 27042 describe, using methods whose suitability has been assured and interpreting
+copies; and, as [ISO/IEC 27041]{source=iso-iec-27041} and 27042 describe, using methods whose suitability has been assured and interpreting
 results carefully.
 
 **Why it is needed.** Every action on a live system changes it. Without discipline, responders destroy or contaminate
@@ -236,7 +236,7 @@ most durable, because short-lived evidence disappears first.
 
 **Purpose.** It guides responders on what to capture first when time and access are limited.
 
-**What it includes.** As RFC 3227 describes, roughly: CPU state and memory, network connections and running
+**What it includes.** As [RFC 3227]{source=rfc-3227} describes, roughly: CPU state and memory, network connections and running
 processes, temporary file systems, disk, remote logging and monitoring data, physical configuration and archival
 media. In the cloud, instance memory and ephemeral storage come first, then volumes and snapshots, then logs held by the
 provider.
@@ -347,8 +347,8 @@ Choose the level of evidence handling formality.
 ## 14.3 Endpoint, Memory and Cloud Forensics {#sec-endpoint-memory-cloud-forensics}
 
 Most forensic work in a modern organization involves endpoints, servers and cloud services. Each has its own evidence,
-tools and pitfalls. NIST SP 800-86 describes the general process of collection, examination, analysis and reporting;
-ISO/IEC 27043 describes incident investigation principles and processes. This section applies them to endpoint and
+tools and pitfalls. [NIST SP 800-86]{source=nist-sp-800-86} describes the general process of collection, examination, analysis and reporting;
+[ISO/IEC 27043]{source=iso-iec-27043} describes incident investigation principles and processes. This section applies them to endpoint and
 disk forensics, memory forensics, cloud infrastructure forensics, container and serverless forensics, and SaaS
 forensics.
 
@@ -413,7 +413,7 @@ The cloud changes both the opportunities and the risks of forensics. Snapshots c
 isolated account without touching the running instance; audit logs record every API call; and infrastructure as code
 records what the environment should look like. But ephemeral resources disappear, autoscaling groups replace unhealthy
 instances automatically, and evidence held by the provider is available only as far as logging was enabled and
-retained. NIST IR 8006 describes these challenges. Collection procedures should be scripted, run with the read-only and
+retained. [NIST IR 8006]{source=nist-ir-8006} describes these challenges. Collection procedures should be scripted, run with the read-only and
 forensic roles described in Chapter 9, and write directly to the forensic account.
 
 ### 14.3.4 Container and Serverless Forensics
@@ -485,7 +485,7 @@ Choose the default collection depth for affected systems.
 
 Some devices need specialist methods, tools and sometimes accredited examiners. For a retailer, the most important
 are mobile phones, which carry authentication and business communication, and point-of-sale systems, which handle
-payment card data. NIST SP 800-101 Revision 1 gives guidelines on mobile device forensics, and the PCI Forensic
+payment card data. NIST [SP 800-101]{source=nist-sp-800-101r1} Revision 1 gives guidelines on mobile device forensics, and the PCI Forensic
 Investigator programme governs investigations of payment card breaches. This section describes mobile device forensics,
 managed versus personal devices, point-of-sale forensics, payment card breach investigations and store and other
 specialized systems.
@@ -500,7 +500,7 @@ held.
 
 **What it includes.** Logical, file system and, where possible, physical acquisition with specialist tools; mobile
 device management records; application logs and cloud backups; analysis for indicators of compromise, such as
-malicious profiles or spyware; and the procedures described in NIST SP 800-101.
+malicious profiles or spyware; and the procedures described in NIST [SP 800-101]{source=nist-sp-800-101r1}.
 
 **Why it is needed.** Phones are authenticators, email clients and messaging platforms. Phishing, session theft and
 targeted spyware increasingly involve them, and their evidence differs from that of a laptop.
@@ -620,7 +620,7 @@ Choose how to handle evidence from mobile devices.
 
 Forensic findings have value only if they are communicated clearly to the people who must act on them: executives,
 regulators, insurers, card brands, lawyers and sometimes courts. Forensic reports have particular requirements for
-accuracy, structure and separation of fact from opinion. ISO/IEC 27042 describes the analysis and interpretation of
+accuracy, structure and separation of fact from opinion. [ISO/IEC 27042]{source=iso-iec-27042} describes the analysis and interpretation of
 digital evidence and the reporting of results. This section describes forensic report structure, separating fact from
 interpretation, writing for different audiences, legal privilege and expert testimony, and quality assurance.
 
@@ -723,7 +723,7 @@ validated and findings are reviewed before release.
 
 **Purpose.** It reduces errors and increases confidence in findings.
 
-**What it includes.** Validated tools and methods, as ISO/IEC 27041 describes; peer review of findings and reports;
+**What it includes.** Validated tools and methods, as [ISO/IEC 27041]{source=iso-iec-27041} describes; peer review of findings and reports;
 documented procedures; examiner training and proficiency testing; and records of tool versions and settings.
 
 **Why it is needed.** Forensic tools can misparse artefacts and examiners can draw wrong conclusions. Errors in a
@@ -842,17 +842,23 @@ scoping checklist.
 
 ## 14.8 Further Reading
 
-- ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification, collection,
-  acquisition and preservation of digital evidence*.
-- ISO/IEC 27041:2015. *Guidance on assuring suitability and adequacy of incident investigative method*.
+<!-- library:further-reading ch14 -->
+- ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification,
+  collection, acquisition and preservation of digital evidence*.
+- ISO/IEC 27041:2015. *Guidance on assuring suitability and adequacy of incident investigative
+  method*.
 - ISO/IEC 27042:2015. *Guidelines for the analysis and interpretation of digital evidence*.
 - ISO/IEC 27043:2015. *Incident investigation principles and processes*.
-- Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques into Incident Response*.
-  NIST SP 800-86, 2006.
-- Ayers, R., Brothers, S. and Jansen, W. *Guidelines on Mobile Device Forensics*. NIST SP 800-101 Revision 1, 2014.
+- Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques into
+  Incident Response*. NIST SP 800-86, 2006.
+- Ayers, R., Brothers, S. and Jansen, W. *Guidelines on Mobile Device Forensics*. NIST SP 800-101
+  Revision 1, 2014.
 - Brezinski, D. and Killalea, T. *Guidelines for Evidence Collection and Archiving*. RFC 3227, 2002.
-- NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science Challenges*. NIST IR
-  8006, 2020.
+- NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science
+  Challenges*. NIST IR 8006, 2020.
 - PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.
-- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
+- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
 - Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.
+  Recommended acquisition.
+
+<!-- /library -->

@@ -18,11 +18,11 @@ that tools can read, so that coverage reports, analyst guidance and dependency c
 | :--- | :--- | :--- | :--- |
 | Identifier and name | Stable identifier; short name stating the behaviour detected | Yes | 6.1 |
 | Goal | The adversary behaviour or abuse the detection is meant to find, in one sentence | Yes | 6.1 |
-| Mapping | ATT&CK technique or sub-technique; threat profile scenario or business abuse pattern | Yes | 6.4 |
+| Mapping | [ATT&CK]{source=mitre-attack} technique or sub-technique; threat profile scenario or business abuse pattern | Yes | 6.4 |
 | Requirement source | Threat profile, intelligence report, incident, hunt or exercise that asked for it | Yes | 6.1 |
 | Data sources | Log sources and fields used, with the schema; minimum retention the detection assumes | Yes | 5.1, 5.2 |
 | Strategy | How the logic identifies the behaviour, in prose | Yes | 6.1 |
-| Logic | The rule, in Sigma where possible or the platform's native language | Yes | 6.2 |
+| Logic | The rule, in [Sigma]{source=sigma-specification-2} where possible or the platform's native language | Yes | 6.2 |
 | Blind spots and assumptions | What the detection will not catch, and what must be true for it to work | Yes | 6.1 |
 | Expected benign activity | Known benign causes and the exclusions applied, each with an owner and expiry | Yes | 6.5 |
 | Severity and priority | Alert severity and its basis; risk contribution if it feeds risk-based alerting | Yes | 6.5 |

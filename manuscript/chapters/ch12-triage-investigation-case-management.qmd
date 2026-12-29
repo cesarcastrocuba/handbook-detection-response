@@ -428,7 +428,7 @@ Each dimension of scope answers its own question and draws on its own sources, a
 | Data | What was accessed, staged or taken? | Data access logs, network and DNS records |
 | Time window | When did it start? | Timeline across all sources |
 | Persistence | How could the adversary come back? | EDR, directory and cloud configuration changes |
-| Tools and techniques | How does the adversary operate? | Forensic artefacts mapped to ATT&CK |
+| Tools and techniques | How does the adversary operate? | Forensic artefacts mapped to [ATT&CK]{source=mitre-attack} |
 
 **Why it is needed.** Containment and eradication that miss one dimension — an unknown persistence mechanism or a
 second compromised account — let the adversary return.
@@ -486,7 +486,7 @@ and whose data it was.
 such as archive creation; outbound transfers; classification of affected data, such as personal, payment or
 confidential business data; the number of affected individuals; and the confidence of each conclusion.
 
-**Why it is needed.** Notification obligations under regulations such as GDPR and NIS2 depend on what data was
+**Why it is needed.** Notification obligations under regulations such as [GDPR]{source=eu-regulation-2016-679} and [NIS2]{source=eu-directive-2022-2555} depend on what data was
 affected and how many people.
 
 Data impact is often the hardest dimension to establish with confidence. Without data access logs, investigators may
@@ -757,12 +757,18 @@ traced across the whole estate, and scoping searches always include techniques, 
 
 ## 12.8 Further Reading
 
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- International Organization for Standardization. *ISO/IEC 27035-2:2023 Information technology — Information security
-  incident management — Part 2: Guidelines to plan and prepare for incident response*. ISO, 2023.
-- Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed. McGraw-Hill, 2014.
-- Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central Intelligence
-  Agency, 1999.
-- OWASP Foundation. *OWASP Top 10 for LLM Applications 2026*. OWASP GenAI Security Project, 2026.
-- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
+<!-- library:further-reading ch12 -->
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- International Organization for Standardization. *ISO/IEC 27035-2:2023 Information technology —
+  Information security incident management — Part 2: Guidelines to plan and prepare for incident
+  response*. ISO, 2023.
+- Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed.
+  McGraw-Hill, 2014.
+- Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central
+  Intelligence Agency, 1999.
+- OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
+- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.
+
+<!-- /library -->

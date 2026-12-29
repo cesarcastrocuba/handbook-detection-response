@@ -33,7 +33,7 @@ govern internal teams and providers with the same small set of service levels an
 
 Before deciding who does the work, an organization needs to know what the work is. Security operations is not a single
 activity but a portfolio of services, from monitoring events and handling incidents to sharing intelligence and
-training others. This section describes how to define that portfolio, using the FIRST CSIRT Services Framework as a
+training others. This section describes how to define that portfolio, using the [FIRST CSIRT Services Framework]{source=first-csirt-services-framework} as a
 reference, and how to decide which services matter most.
 
 ![Figure 2.1 — The security operations service catalogue grouped by service area](../../assets/diagrams/rendered/ch02-services.png){#fig-2-1 width="100%"}
@@ -62,7 +62,7 @@ depends on platform and application teams who own the systems that produce logs.
 
 ### 2.1.2 The FIRST CSIRT Services Framework
 
-**Definition.** The FIRST CSIRT Services Framework is a reference model, published by the Forum of Incident Response
+**Definition.** The [FIRST CSIRT Services Framework]{source=first-csirt-services-framework} is a reference model, published by the Forum of Incident Response
 and Security Teams, that describes the services a computer security incident response team may provide, grouped into
 service areas.
 
@@ -78,7 +78,7 @@ intelligence, to mean very different things. A reference model makes a scope com
 time.
 
 The framework is descriptive, not prescriptive: it lists what a team could offer, not what every team must offer. Its
-value lies in forcing a deliberate choice for each service. Used with a maturity model such as SOC-CMM, which assesses
+value lies in forcing a deliberate choice for each service. Used with a maturity model such as [SOC-CMM]{source=soc-cmm}, which assesses
 the business, people, process, technology and service dimensions of a security operations centre, it supports both
 scoping and improvement. National guidance, such as ENISA's material on setting up CSIRT and SOC capabilities, uses
 compatible categories.
@@ -279,8 +279,8 @@ if the relationship ends.
 **What it includes.** The service scope mapped to the catalogue; service levels for detection, triage, escalation and
 containment; pre-authorized actions; data residency, retention and access by provider staff; the ownership of
 detection content and case records; the provider's own security and its incident notification obligations; audit
-rights; regulatory obligations such as those under the Digital Operational Resilience Act for financial entities or
-NIS2 for essential and important entities; and exit terms including data return.
+rights; regulatory obligations such as those under the [Digital Operational Resilience Act]{source=eu-regulation-2022-2554} for financial entities or
+[NIS2]{source=eu-directive-2022-2555} for essential and important entities; and exit terms including data return.
 
 **Why it is needed.** A security provider is itself a privileged supplier with access to sensitive telemetry and,
 under MDR, the ability to act on systems. Its compromise or failure is a risk the organization must manage.
@@ -650,7 +650,7 @@ such as improvement time and on-call load; and people measures such as attrition
 
 Chapter 22 develops measurement in depth. For the operating model, the important point is balance: outcome measures
 show effectiveness, capacity measures show whether the effectiveness is sustainable, and people measures show whether
-it will last. Maturity models such as SOC-CMM complement these measures by assessing capability across business,
+it will last. Maturity models such as [SOC-CMM]{source=soc-cmm} complement these measures by assessing capability across business,
 people, process, technology and service dimensions, and are useful for annual planning rather than monthly reporting.
 
 ### 2.5.4 Managing Providers
@@ -683,7 +683,7 @@ risk acceptance.
 **What it includes.** A short scorecard of outcome measures with trends; significant incidents and lessons; accepted
 coverage gaps; progress on the improvement plan; and requests for decisions.
 
-**Why it is needed.** Boards are increasingly accountable for cyber risk under regulations such as NIS2, and need
+**Why it is needed.** Boards are increasingly accountable for cyber risk under regulations such as [NIS2]{source=eu-directive-2022-2555}, and need
 evidence beyond assurances.
 
 Reports should use the language of risk and business impact, not of alerts and tools. A statement that the function
@@ -794,15 +794,18 @@ monthly test page. A joint night-time exercise was added every quarter.
 
 ## 2.8 Further Reading
 
-- Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT) Services
-  Framework*. Version 2.1, 2019.
+<!-- library:further-reading ch02 -->
+- Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT)
+  Services Framework*. Version 2.1, 2019.
 - van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
-- Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations Center*. MITRE,
-  2022.
-- Skelton, M. and Pais, M. *Team Topologies: Organizing Business and Technology Teams for Fast Flow*. IT Revolution,
-  2019.
+- Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations
+  Center*. MITRE, 2022.
+- Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
 - European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and Maintaining Your
-  SOC*. Cisco Press, 2015.
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and
+  Maintaining Your SOC*. Cisco Press, 2015. Recommended acquisition.
+
+<!-- /library -->

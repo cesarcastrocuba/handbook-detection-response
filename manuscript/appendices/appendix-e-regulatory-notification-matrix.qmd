@@ -7,7 +7,7 @@ notifications ask for, which the fact sheet of record should hold from the first
 
 **A reference, not legal advice.** The matrix summarizes the main European and selected other regimes as they stood in
 December 2026, when this edition was written. Each regime has implementing acts, national transpositions, guidance from
-authorities and sector rules that change thresholds and procedures; Member States transpose NIS2 differently, and
+authorities and sector rules that change thresholds and procedures; Member States transpose [NIS2]{source=eu-directive-2022-2555} differently, and
 national data protection authorities publish their own forms. Each organization maintains its own notification map,
 owned jointly by security operations and the data protection officer with legal counsel, verified against the current
 texts and its own contracts, and reviewed at least yearly (Section 18.1). Where a regime is uncertain, the book's
@@ -17,14 +17,14 @@ default applies: notify when in doubt, early, and correct later (Section 18.2).
 
 | Regime | Trigger | Clock starts | Deadlines | Recipient |
 | :--- | :--- | :--- | :--- | :--- |
-| NIS2 Directive, Article 23 | Significant incident affecting the provision of services of an essential or important entity | Becoming aware of the significant incident | Early warning within 24 hours; incident notification within 72 hours; intermediate reports on request; final report within one month of the notification | National CSIRT or competent authority; recipients of services where the incident is likely to affect them |
-| GDPR, Article 33 | Personal data breach, unless unlikely to result in a risk to individuals | Controller becoming aware of the breach | Without undue delay and, where feasible, within 72 hours; information may be provided in phases | Lead or competent supervisory authority |
+| [NIS2 Directive]{source=eu-directive-2022-2555}, Article 23 | Significant incident affecting the provision of services of an essential or important entity | Becoming aware of the significant incident | Early warning within 24 hours; incident notification within 72 hours; intermediate reports on request; final report within one month of the notification | National CSIRT or competent authority; recipients of services where the incident is likely to affect them |
+| [GDPR]{source=eu-regulation-2016-679}, Article 33 | Personal data breach, unless unlikely to result in a risk to individuals | Controller becoming aware of the breach | Without undue delay and, where feasible, within 72 hours; information may be provided in phases | Lead or competent supervisory authority |
 | GDPR, Article 34 | Personal data breach likely to result in a high risk to individuals | Assessment of high risk | Without undue delay | Affected individuals |
 | GDPR, Article 33(2) | Personal data breach at a processor | Processor becoming aware | Without undue delay | The controller |
-| Cyber Resilience Act, Article 14 | Actively exploited vulnerability in a product with digital elements | Manufacturer becoming aware | Early warning within 24 hours; vulnerability notification within 72 hours; final report within 14 days after a corrective measure is available | CSIRT designated as coordinator and ENISA, through the single reporting platform |
+| [Cyber Resilience Act]{source=eu-regulation-2024-2847}, Article 14 | Actively exploited vulnerability in a product with digital elements | Manufacturer becoming aware | Early warning within 24 hours; vulnerability notification within 72 hours; final report within 14 days after a corrective measure is available | CSIRT designated as coordinator and ENISA, through the single reporting platform |
 | Cyber Resilience Act, Article 14 | Severe incident having an impact on the security of a product with digital elements | Manufacturer becoming aware | Early warning within 24 hours; incident notification within 72 hours; final report within one month | CSIRT designated as coordinator and ENISA; impacted users without undue delay |
-| DORA, Article 19 | Major ICT-related incident at a financial entity | Classification as major, and awareness | Initial notification, intermediate and final reports, with deadlines set in the implementing standards | Competent financial authority |
-| AI Act, Article 73 | Serious incident involving a high-risk AI system | Provider establishing a causal link, or its reasonable likelihood | Immediately and no later than 15 days; shorter limits for widespread infringements, critical infrastructure and deaths | Market surveillance authority of the Member State where it occurred |
+| [DORA]{source=eu-regulation-2022-2554}, Article 19 | Major ICT-related incident at a financial entity | Classification as major, and awareness | Initial notification, intermediate and final reports, with deadlines set in the implementing standards | Competent financial authority |
+| [AI Act]{source=eu-regulation-2024-1689}, Article 73 | Serious incident involving a high-risk AI system | Provider establishing a causal link, or its reasonable likelihood | Immediately and no later than 15 days; shorter limits for widespread infringements, critical infrastructure and deaths | Market surveillance authority of the Member State where it occurred |
 
 : Notification obligations under European Union law
 
@@ -66,13 +66,13 @@ The retailer's map lists 11 regimes across its countries of operation and record
 
 | Regime | Applies | Threshold or interpretation | Owner | Template |
 | :--- | :--- | :--- | :--- | :--- |
-| NIS2 (three national transpositions) | Yes, important entity | More than ten stores down for more than four hours; online orders stopped for more than two hours; distribution centre replenishment stopped for more than eight hours; a financial threshold; more than 10,000 people affected | Security operations, with legal | Early warning, notification, final report |
-| GDPR | Yes, controller | Any breach not unlikely to result in risk; high risk assessed by the data protection officer | Data protection officer | Authority notification; customer letter |
-| Cyber Resilience Act | Yes, manufacturer of scales and loyalty app | Actively exploited vulnerability or severe incident in a product | Product security incident response team | Early warning, notification, final report |
-| PCI DSS and acquirer agreement | Yes, merchant | Suspected compromise of cardholder data | Payments owner | Acquirer notice |
+| [NIS2]{source=eu-directive-2022-2555} (three national transpositions) | Yes, important entity | More than ten stores down for more than four hours; online orders stopped for more than two hours; distribution centre replenishment stopped for more than eight hours; a financial threshold; more than 10,000 people affected | Security operations, with legal | Early warning, notification, final report |
+| [GDPR]{source=eu-regulation-2016-679} | Yes, controller | Any breach not unlikely to result in risk; high risk assessed by the data protection officer | Data protection officer | Authority notification; customer letter |
+| [Cyber Resilience Act]{source=eu-regulation-2024-2847} | Yes, manufacturer of scales and loyalty app | Actively exploited vulnerability or severe incident in a product | Product security incident response team | Early warning, notification, final report |
+| [PCI DSS]{source=pci-dss-4-0-1} and acquirer agreement | Yes, merchant | Suspected compromise of cardholder data | Payments owner | Acquirer notice |
 | Cyber insurance | Yes | Any L1 or L2 incident | Incident commander | Insurer notice |
-| DORA | No | Not a financial entity | — | — |
-| AI Act serious incidents | No, at present | AI systems assessed as not high-risk; reassessed on change | AI product owner | — |
+| [DORA]{source=eu-regulation-2022-2554} | No | Not a financial entity | — | — |
+| [AI Act]{source=eu-regulation-2024-1689} serious incidents | No, at present | AI systems assessed as not high-risk; reassessed on change | AI product owner | — |
 | SEC Form 8-K | No | Not listed in the United States | — | — |
 
 : Extract of the reference retailer's notification map
@@ -83,7 +83,7 @@ merger (Section 18.4).
 
 ## E.5 Facts Most Notifications Ask For
 
-| Fact | NIS2 | GDPR | CRA | Acquirer |
+| Fact | [NIS2]{source=eu-directive-2022-2555} | [GDPR]{source=eu-regulation-2016-679} | CRA | Acquirer |
 | :--- | :--- | :--- | :--- | :--- |
 | Time of awareness and of the incident, if known | Yes | Yes | Yes | Yes |
 | Nature of the incident and suspected cause, including whether unlawful or malicious | Yes | Yes | Yes | Yes |

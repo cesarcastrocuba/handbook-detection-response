@@ -80,7 +80,7 @@ not be found at all.
 
 Coverage should always be qualified by quality: a technique "covered" by a detection that was never validated is not the
 same as one validated daily in the lab. The coverage quality levels defined in Chapter 6 make the distinction explicit.
-Coverage measures should be based on the threat profile rather than on the whole ATT&CK matrix, because full matrix
+Coverage measures should be based on the threat profile rather than on the whole [ATT&CK]{source=mitre-attack} matrix, because full matrix
 coverage is neither achievable nor meaningful. The retailer measures coverage of its 42 profiled techniques and 9
 business abuse patterns.
 
@@ -175,7 +175,7 @@ Choose the primary time measure for leadership reporting.
 Maturity models describe the capabilities of a detection and response function at increasing levels of development.
 Used well, they help set targets and plan improvement; used badly, they become a score to chase. This section describes
 the purpose of maturity models, the SOC Capability and Maturity Model, the Security Incident Management Maturity Model,
-NIST Cybersecurity Framework 2.0 profiles, and using maturity models well.
+[NIST Cybersecurity Framework 2.0]{source=nist-csf-2} profiles, and using maturity models well.
 
 ![Figure 22.2 — From current profile to target profile: maturity as a planning tool](../../assets/diagrams/rendered/ch22-maturity.png){#fig-22-2 width="100%"}
 
@@ -193,9 +193,9 @@ The main maturity models suit different purposes, as the table compares.
 
 | Model | Scope | Best for |
 | :--- | :--- | :--- |
-| SOC-CMM | Security operations by domain and service, with separate maturity and capability scores | Detailed self-assessment of a SOC over time |
-| SIM3 | Incident management teams, in four categories of parameters | Team certification and peer comparison in CSIRT communities |
-| NIST CSF 2.0 profiles and tiers | Organization-wide cybersecurity outcomes | Linking detection and response to enterprise risk |
+| [SOC-CMM]{source=soc-cmm} | Security operations by domain and service, with separate maturity and capability scores | Detailed self-assessment of a SOC over time |
+| [SIM3]{source=sim3} | Incident management teams, in four categories of parameters | Team certification and peer comparison in CSIRT communities |
+| [NIST CSF 2.0]{source=nist-csf-2} profiles and tiers | Organization-wide cybersecurity outcomes | Linking detection and response to enterprise risk |
 
 **Why it is needed.** Outcome measures say how well the function performs; maturity models say why, by showing which
 capabilities are weak.
@@ -206,7 +206,7 @@ have mature processes and still perform poorly, or immature processes and perfor
 
 ### 22.2.2 The SOC Capability and Maturity Model
 
-**Definition.** The SOC Capability and Maturity Model (SOC-CMM) is a self-assessment model for security operations
+**Definition.** The SOC Capability and Maturity Model ([SOC-CMM]{source=soc-cmm}) is a self-assessment model for security operations
 centres covering business, people, process, technology and services domains.
 
 **Purpose.** It helps SOCs assess their maturity and capability in detail and plan improvement.
@@ -224,7 +224,7 @@ results to choose the two or three domains to improve next.
 
 ### 22.2.3 The Security Incident Management Maturity Model
 
-**Definition.** The Security Incident Management Maturity Model (SIM3) is a maturity model for incident response teams
+**Definition.** The Security Incident Management Maturity Model ([SIM3]{source=sim3}) is a maturity model for incident response teams
 covering organization, human, tools and processes parameters.
 
 **Purpose.** It assesses the maturity of incident response capability specifically, and is used in CSIRT communities
@@ -243,14 +243,14 @@ mature each part is.
 
 ### 22.2.4 NIST Cybersecurity Framework 2.0 Profiles
 
-**Definition.** NIST Cybersecurity Framework 2.0 profiles describe an organization's current and target cybersecurity
+**Definition.** [NIST Cybersecurity Framework 2.0]{source=nist-csf-2} profiles describe an organization's current and target cybersecurity
 outcomes using the framework's functions, categories and subcategories, including Detect, Respond and Recover.
 
 **Purpose.** They align detection and response with the organization's overall cybersecurity programme and with
 external expectations.
 
 **What it includes.** Current and target profiles; tiers describing the rigour of risk governance and management; the
-Detect, Respond and Recover functions and their categories; community profiles such as NIST SP 800-61 Revision 3 for
+Detect, Respond and Recover functions and their categories; community profiles such as NIST [SP 800-61 Revision 3]{source=nist-sp-800-61r3} for
 incident response; and mappings to other frameworks.
 
 **Why it is needed.** Boards, regulators and insurers often think in framework terms. Profiles let detection and
@@ -258,7 +258,7 @@ response
 report in the same terms as the rest of security.
 
 The retailer's security programme uses CSF 2.0 profiles, assessed independently every second year, as the *Security
-Architecture Handbook* describes. The detection and response function contributes its part of the profile, with SOC-CMM
+Architecture Handbook* describes. The detection and response function contributes its part of the profile, with [SOC-CMM]{source=soc-cmm}
 providing the detailed view underneath. NIST SP 800-61 Revision 3, organized around CSF 2.0, connects the incident
 response practices in this book to the framework.
 
@@ -281,7 +281,7 @@ maturity of threat hunting should increase coverage of techniques without detect
 raising the maturity of automation should reduce time to contain. If no outcome is expected to change, the improvement
 may not be worth doing.
 
-**Example.** The reference retailer's first SOC-CMM assessment showed low maturity in threat intelligence, detection
+**Example.** The reference retailer's first [SOC-CMM]{source=soc-cmm} assessment showed low maturity in threat intelligence, detection
 engineering and automation, and moderate maturity elsewhere. Its target profile set level three in most domains and
 level four in detection engineering and incident response, the two domains most connected to its threat profile. After
 two years, it had reached its targets in seven of nine domains.
@@ -695,7 +695,7 @@ indicators and fit on one page.
 
 | Option | Approach | Main drawback |
 | :--- | :--- | :--- |
-| Maturity score summary | Show SOC-CMM scores by domain | Changes yearly; says little about monthly performance |
+| Maturity score summary | Show [SOC-CMM]{source=soc-cmm} scores by domain | Changes yearly; says little about monthly performance |
 | Vendor dashboard export | Use the SIEM and SOAR platforms' built-in dashboards | Activity counts; no coverage or quality context |
 | Custom scorecard of outcome, capability and health measures | Ten measures in three rows with targets, status and twelve-month trends | Requires agreed definitions and data from several systems |
 
@@ -763,10 +763,17 @@ explained it, and identity containment became a focus of the following quarter's
 
 ## 22.8 Further Reading
 
-- van Os, R. *SOC-CMM: SOC Capability and Maturity Model*. Online self-assessment and documentation.
+<!-- library:further-reading ch22 -->
+- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
 - Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.
-- FIRST. *Computer Security Incident Response Team (CSIRT) Services Framework*, Version 2.1.
-- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.
-- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for
-  Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.
-- Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*. Second Edition. Wiley, 2023.
+- Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT)
+  Services Framework*. Version 2.1, 2019.
+- National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
+  CSWP 29, 2024.
+- Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
+  Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
+  Revision 3, 2025.
+- Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley,
+  2023.
+
+<!-- /library -->

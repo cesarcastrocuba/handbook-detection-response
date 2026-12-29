@@ -56,7 +56,7 @@ be detected with acceptable precision by automated rules.
 Hunting is distinct from alert triage, which responds to detections, and from incident investigation, which follows a
 known incident. It is also distinct from vulnerability scanning or posture assessment, which look for weaknesses
 rather than adversaries. A hunt can lead to an incident if it finds one, and an incident can lead to hunts for related
-activity elsewhere. Methodologies such as TaHiTI, developed by the Dutch financial sector, and PEAK, published in
+activity elsewhere. Methodologies such as [TaHiTI]{source=tahiti}, developed by the Dutch financial sector, and [PEAK]{source=peak-threat-hunting}, published in
 2023, describe the process in detail.
 
 ### 11.1.2 Sources of Hypotheses
@@ -127,7 +127,7 @@ The four hunt types start from different places and suit different questions, as
 **Why it is needed.** Each type finds different things. Intelligence-driven hunts are fast and focused; baseline hunts
 find the unexpected.
 
-The PEAK framework groups hunts into hypothesis-driven, baseline and model-assisted categories. A balanced programme
+The [PEAK]{source=peak-threat-hunting} framework groups hunts into hypothesis-driven, baseline and model-assisted categories. A balanced programme
 does all three: intelligence-driven hunts when relevant warnings arrive, hypothesis-driven hunts working through
 coverage gaps, and periodic baseline hunts that look for outliers in process execution, network destinations or
 identity behaviour. Baseline hunts are especially valuable after acquisitions or major changes, when nobody knows what
@@ -153,7 +153,7 @@ example in section 11.6 shows.
 
 **Example.** The reference retailer had no hunting function; analysts occasionally searched for indicators from
 intelligence reports. The new programme assigned one experienced analyst as a dedicated hunter, joined by one analyst
-per week on rotation, and adopted a lightweight process based on PEAK. Hypotheses came from intelligence, from
+per week on rotation, and adopted a lightweight process based on [PEAK]{source=peak-threat-hunting}. Hypotheses came from intelligence, from
 priority techniques without validated detection and from the acquisition of the regional chain. In the first quarter,
 the programme ran nine hunts: four intelligence-driven, three on coverage gaps and two baseline hunts of process
 execution on servers.
@@ -434,7 +434,7 @@ or study adversaries.
 
 **What it includes.** Honeytokens such as fake credentials, keys and documents; decoy systems and services; fake data
 records; misleading network information; and, for advanced programmes, adversary engagement to study adversaries in
-controlled environments, as described by MITRE Engage.
+controlled environments, as described by [MITRE Engage]{source=mitre-engage}.
 
 **Why it is needed.** Adversaries must explore the environment to find what they want. Decoys placed along that
 exploration path catch them with very few false positives.
@@ -759,9 +759,13 @@ remote tool hunt across the whole acquired estate.
 
 ## 11.8 Further Reading
 
+<!-- library:further-reading ch11 -->
 - MITRE. *MITRE Engage*. Current version.
 - Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*. 2018.
 - Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.
-- Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project, current version
-  (labelled example).
-- Lee, R. M. and Lee, R. *The Who, What, Where, When, Why and How of Effective Threat Hunting*. SANS Institute, 2016.
+- Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project,
+  current version (labelled example).
+- Lee, R. M. and Lee, R. *The Who, What, Where, When, Why and How of Effective Threat Hunting*. SANS
+  Institute, 2016.
+
+<!-- /library -->
