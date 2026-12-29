@@ -40,7 +40,7 @@ references of the sibling security books. Products and open-source projects are 
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
 - Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and
-  Maintaining Your SOC*. Cisco Press, 2015. Recommended acquisition.
+  Maintaining Your SOC*. Cisco Press, 2015.
 - National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST
   CSWP 29, 2024.
 - Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and
@@ -51,7 +51,6 @@ references of the sibling security books. Products and open-source projects are 
 - Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*.
   2nd ed. O'Reilly, 2023.
 - Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
-  Recommended acquisition.
 - Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
 - van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
 - Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
@@ -76,7 +75,6 @@ references of the sibling security books. Products and open-source projects are 
   project, current version.
 - Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.
 - Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
-  Recommended acquisition.
 - Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes
   benchmarks. Current versions.
 - Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current
@@ -86,8 +84,7 @@ references of the sibling security books. Products and open-source projects are 
   examples).
 - Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
   Version 5*. CSA, 2024.
-- Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017. Recommended
-  acquisition.
+- Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
 - Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and
   Access Management Recommended Best Practices for Administrators*. 2023.
 - Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*. 2018.
@@ -152,7 +149,7 @@ references of the sibling security books. Products and open-source projects are 
 - Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and
   Organizations*. NIST SP 800-161 Revision 1, 2022.
 - Brezinski, D. and Killalea, T. *Guidelines for Evidence Collection and Archiving*. RFC 3227, 2002.
-- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
+- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
 - Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis
   management*. Official Journal of the European Union, C/2025/3445, 2025.
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis
@@ -176,7 +173,6 @@ references of the sibling security books. Products and open-source projects are 
 - Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*.
   Study for the European Parliament, PE 772.655, July 2026.
 - Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.
-  Recommended acquisition.
 - Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed.
   McGraw-Hill, 2014.
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
@@ -195,7 +191,7 @@ references of the sibling security books. Products and open-source projects are 
 - U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential
   Sanctions Risks for Facilitating Ransomware Payments*. 2021.
 - watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
-- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.
+- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
 
 <!-- /library -->
 

@@ -770,6 +770,5 @@ synthetic event per source type and an alert when it does not arrive.
   Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains". Lockheed Martin, 2011.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
 - Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
-  Recommended acquisition.
 
 <!-- /library -->

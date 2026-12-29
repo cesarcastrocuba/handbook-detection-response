@@ -853,8 +853,7 @@ check for authentication endpoints to the coverage report.
 - Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center, annual
   report.
 - Zeek Project. *Zeek documentation*. Current version (labelled example).
-- Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017. Recommended
-  acquisition.
+- Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
 - Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
   draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
 - Anthropic. "Detecting and Preventing Distillation Attacks". 23 February 2026.

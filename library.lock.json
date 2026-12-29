@@ -1,5 +1,5 @@
 {
-  "commit": "39812144b99086e3b345fb664cf4b456c5907fda",
+  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -486,7 +486,7 @@
       "year": 2016
     },
     "bollinger-2015-crafting-infosec-playbook": {
-      "citation": "Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015. Recommended acquisition.",
+      "citation": "Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.",
       "kind": "web",
       "title": "Crafting the InfoSec Playbook",
       "year": 2015
@@ -515,7 +515,7 @@
       "year": 2013
     },
     "carvey-2018-investigating-windows-systems": {
-      "citation": "Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.",
+      "citation": "Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.",
       "kind": "book",
       "title": "Investigating Windows Systems",
       "year": 2018
@@ -584,7 +584,7 @@
       "kind": "documentation"
     },
     "collins-2017-network-security-through": {
-      "citation": "Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017. Recommended acquisition.",
+      "citation": "Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.",
       "kind": "web",
       "title": "Network Security Through Data Analysis",
       "year": 2017
@@ -895,7 +895,7 @@
       "year": 2019
     },
     "ligh-2014-art-memory-forensics": {
-      "citation": "Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014. Recommended acquisition.",
+      "citation": "Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.",
       "kind": "book",
       "title": "The Art of Memory Forensics",
       "year": 2014
@@ -1023,7 +1023,7 @@
       "title": "MITRE Engage"
     },
     "muniz-2015-security-operations-center": {
-      "citation": "Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and Maintaining Your SOC*. Cisco Press, 2015. Recommended acquisition.",
+      "citation": "Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and Maintaining Your SOC*. Cisco Press, 2015.",
       "kind": "book",
       "title": "Security Operations Center: Building, Operating, and Maintaining Your SOC",
       "year": 2015
@@ -1299,7 +1299,7 @@
       "year": 2023
     },
     "schnepp-2017-incident-management-operations": {
-      "citation": "Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017. Recommended acquisition.",
+      "citation": "Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.",
       "kind": "web",
       "title": "Incident Management for Operations",
       "year": 2017
@@ -1459,7 +1459,7 @@
       "year": 2026
     },
     "yahia-2023-effective-threat-investigation": {
-      "citation": "Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.",
+      "citation": "Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.",
       "kind": "web",
       "title": "Effective Threat Investigation for SOC Analysts",
       "year": 2023
@@ -1601,6 +1601,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DE": "Automatic detection of values, volumes or distributions that depart from a baseline."
+      },
       "definition": "Detection of deviations from a learned baseline of normal behaviour, rather than of a known pattern.",
       "not_confused_with": [
         "ueba"
@@ -2174,7 +2177,9 @@
       ],
       "book_definitions": {
         "AIE": "A research programme on software delivery at Google Cloud",
-        "DIR": "EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable to the reference retailer."
+        "DG": "Digital Operational Resilience Act",
+        "DIR": "EU Regulation 2022/2554 on digital operational resilience for financial entities; not applicable to the reference retailer.",
+        "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
       "source": "book:AIG:3.1.5",
@@ -2747,6 +2752,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DG": "A legal hold is an instruction to preserve data that may be relevant to litigation, an investigation or an audit, suspending normal deletion."
+      },
       "definition": "An instruction to preserve data relevant to a legal matter, suspending normal deletion.",
       "example": {
         "source": "book:DIR:5.5",
@@ -2929,6 +2937,10 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "DG": "Directive (EU) 2022/2555 on network and information security",
+        "SA": "Directive (EU) 2022/2555: the EU directive on a high common level of cybersecurity across the Union."
+      },
       "definition": "EU Directive 2022/2555 on a high common level of cybersecurity, including incident notification for essential and important entities.",
       "example": {
         "source": "book:DIR:18.2.1",
@@ -2984,6 +2996,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "The rotation of engineers who are paged and able to act on alerts."
+      },
       "definition": "A rota of people who can be paged to respond outside normal hours.",
       "note": "Needs paging with acknowledgement and a second escalation.",
       "reviewed": "2026-12-29",
@@ -3213,6 +3228,7 @@
         "security"
       ],
       "book_definitions": {
+        "DA": "An isolated store of immutable backup copies, with separate identities and keys.",
         "DIR": "An isolated, immutable store of backups that an attacker in the production environment cannot alter or delete."
       },
       "definition": "An isolated environment, with its own identity, that holds immutable copies of the data and configuration needed for recovery.",
@@ -3286,7 +3302,8 @@
         "architecture"
       ],
       "book_definitions": {
-        "DIR": "Step-by-step technical instructions for one task, such as isolating a host, used within playbooks."
+        "DIR": "Step-by-step technical instructions for one task, such as isolating a host, used within playbooks.",
+        "SW": "A documented procedure for diagnosing and responding to a specific alert or operational situation."
       },
       "definition": "A documented procedure for an operational task or failure, with steps, decisions and commands.",
       "source": "book:CNA:22.4.1",
@@ -3298,7 +3315,9 @@
       ],
       "book_definitions": {
         "DIR": "A list of the components in a piece of software, used during incidents to find what is affected.",
-        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software."
+        "SA": "Software bill of materials: the inventory of components and dependencies in a build.",
+        "SSD": "Software bill of materials: a formal inventory of the components of a piece of software.",
+        "SW": "Software bill of materials: an inventory of the components and dependencies in a software artifact."
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
@@ -3439,6 +3458,9 @@
         "security",
         "cloud-infrastructure"
       ],
+      "book_definitions": {
+        "DA": "A point-in-time state of a volume, table or file system."
+      },
       "definition": "A point-in-time copy of a disk or volume, used to preserve cloud workload evidence.",
       "note": "The cloud equivalent of a disk image; taken before an instance is terminated.",
       "reviewed": "2026-12-29",
@@ -3485,6 +3507,9 @@
       "areas": [
         "security"
       ],
+      "book_definitions": {
+        "SA": "Server-side request forgery: the server is induced to fetch a location chosen by the attacker."
+      },
       "definition": "Server-side request forgery: making a server send requests to destinations the attacker chooses, such as a metadata service.",
       "note": "Lets an application be used to reach internal endpoints such as the metadata service.",
       "reviewed": "2026-12-29",
@@ -3629,6 +3654,9 @@
         "data"
       ],
       "book_definitions": {
+        "DA": "Replacing a value with a token, with the original held in a vault.",
+        "DE": "Replacing a value with a token and keeping the mapping in a vault.",
+        "DG": "Tokenization replaces a sensitive value with a token that has no meaning outside a protected mapping service.",
         "DIR": "Replacing payment card numbers with tokens so that systems outside the payment provider never hold card data."
       },
       "definition": "Replacing a sensitive value with a token that has no exploitable meaning, with a controlled service to recover the value.",
