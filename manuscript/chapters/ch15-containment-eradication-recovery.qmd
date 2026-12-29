@@ -851,3 +851,4 @@ the messages each integration would send.
 - MITRE. *ATT&CK Enterprise Matrix: Persistence (TA0003)*. Online knowledge base.
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
 - watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Section 15.5 in the data trilogy: *Data Architecture Handbook*, [Section 18.4, Consistent Recovery and Point-in-Time Restore]({DA:18.4}); *Data Engineering Handbook*, [Section 18.4, Restore Drills]({DE:18.4}).

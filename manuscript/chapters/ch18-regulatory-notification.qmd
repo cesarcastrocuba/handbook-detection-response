@@ -790,3 +790,4 @@ the fact sheet version it was drafted from.
 - U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance, and Incident
   Disclosure*. Final rule, 2023 (Form 8-K Item 1.05).
 - European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA, 2025.
+- Section 18.3 in the data trilogy: *Data Governance Handbook*, [Section 21.4, Breach Readiness and Notification]({DG:21.4}).
