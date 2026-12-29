@@ -631,6 +631,10 @@ analysts are a greater risk; the organization should provide an approved assista
 case data into unapproved services. The [*Secure Software Delivery Handbook*]({SSD:10.3})'s approach of approving a small number of
 assistants applies equally to security operations.
 
+Some assistants now run queries and enrichment themselves through tools. Give them read-only access scoped to the
+analyst's case and log every tool call to the case. Require approval for any action that changes a system. Treat a
+tool call triggered by content the assistant read as a possible injection.
+
 ### 12.5.5 Measuring AI Assistance
 
 **Definition.** Measuring AI assistance is the assessment of its effect on speed, quality and analyst experience.
@@ -700,14 +704,15 @@ provider before the first alert. At 03:10, all nine hosts were isolated, both ac
 server taken offline and carriers switched to a backup exchange route. The incident was raised to level 1 when the
 exfiltration of personal data was confirmed.
 
-![Figure 12.5 — From one alert to a scoped incident: the first five hours](../../assets/diagrams/rendered/ch12-scoped.png){#fig-12-5 width="100%"}
+![Figure 12.5 — From one alert to a scoped incident: the first three and a half hours](../../assets/diagrams/rendered/ch12-scoped.png){#fig-12-5 width="100%"}
 
 **Costs and measures.** Outbound shipping continued throughout, using the backup route from 03:10. The response,
 including the retainer firm's forensic support on the file transfer server, took about 70 person-days over three
 weeks. The manifests contained names and delivery addresses of about 85,000 customers; legal counsel and the data
-protection officer notified the supervisory authority within 72 hours and the affected customers within a week, and
-the national CSIRT received an early warning within 24 hours, as Chapter 18 describes. Time from first alert to
-coordinated containment was 3 hours 30 minutes.
+protection officer notified the supervisory authority within 72 hours. The national CSIRT received an early warning
+within 24 hours, as Chapter 18 describes. The data protection officer judged the risk to customers high, because of
+the volume and the risk of targeted phishing. Customers were therefore told within a week. Time from declaration to
+coordinated containment was 2 hours 45 minutes; from first alert, 3 hours 30 minutes.
 
 **Failure scenario.** Two days after containment, a hunt for the adversary's techniques across all distribution
 centres, rather than for their tools, found one more host at a different distribution centre with a different remote

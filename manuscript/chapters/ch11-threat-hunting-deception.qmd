@@ -680,7 +680,7 @@ Decide how to judge the hunting programme.
 **Context and constraints.** The reference retailer's acquisition of a regional chain with 40 stores, about 46
 applications and a security team of three was being integrated over 24 months in three tranches. The
 intelligence-driven hunt in Chapter 3 had already found an unapproved remote administration tool on a point-of-sale
-server in one of the first-tranche stores. Before connecting the acquired chain's directory to the retailer's identity
+server in one of the acquired stores. Before connecting the acquired chain's directory to the retailer's identity
 provider and opening wider network paths between the estates, planned for the second tranche, the CISO wanted
 assurance that no adversary was present in the rest of the acquired estate. The acquired chain had used a different
 managed service provider for IT support, kept logs for about 30 days and had no EDR on most servers. The integration
