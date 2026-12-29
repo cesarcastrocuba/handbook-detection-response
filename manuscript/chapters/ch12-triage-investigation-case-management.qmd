@@ -774,6 +774,6 @@ traced across the whole estate, and scoping searches always include techniques, 
 - Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central
   Intelligence Agency, 1999.
 - OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.
-- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023. Recommended acquisition.
+- Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
 
 <!-- /library -->

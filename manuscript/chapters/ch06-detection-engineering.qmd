@@ -805,7 +805,6 @@ an expiry date and are re-reviewed at expiry.
   project, current version.
 - MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
 - Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.
-  Recommended acquisition.
 - MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
 
 <!-- /library -->

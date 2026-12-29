@@ -5,7 +5,7 @@
 | Title | Detection and Incident Response Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.14.1 |
+| Version | 1.14.2 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.14.2 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, at least one in every chapter, such as the uses of threat intelligence (Chapter 3), risk-based alerting (Chapter 6), automated identity response (Chapter 8), rebuild or clean (Chapter 15) and payment card compromise handling (Chapter 16), for 123 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 16 sources, among them the 2025 SIEM and SOAR guidance, *Summiting the Pyramid*, MITRE D3FEND, the EU Blueprint for cyber crisis management, ENISA's NIS2 technical implementation guidance and books on SOC operations, investigation and memory forensics; Appendix G lists the new standards and guides; toolkit 0.44.0: on a phone, the table of contents opens on the left |
 | 1.14.1 | December 2026 | Corrections after an independent review: one definition of time to contain and one list of the board's five measures in Chapters 1, 12 and 22, with Figures 1.5, 12.3, 12.4, 22.1, 22.2 and 22.5 redrawn; SOC-CMM aspects, the original kill chain phases, NIS2 Article 21(2)(f) and tool-using assistants are added, and shared retailer facts are aligned with the library (customer accounts, store waves, two-hour offline trading, the NIS2 basis). |
 | 1.14.0 | December 2026 | Shared library: the references, the further reading and the glossary are generated from the shared records of the handbook library, and the standards, laws and market products named in the text are linked to those records. Every chapter was reviewed: in Section 20.6 the till telemetry test runs on the Saturday, and Chapter 3 cites M-Trends 2026 and the 2026 DBIR. The Introduction notes that the security trilogy goes by stage (design, build and deliver, detect and respond), not one level per book (toolkit 0.53.0). |

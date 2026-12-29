@@ -857,8 +857,7 @@ scoping checklist.
 - NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science
   Challenges*. NIST IR 8006, 2020.
 - PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.
-- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018. Recommended acquisition.
+- Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.
 - Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.
-  Recommended acquisition.
 
 <!-- /library -->

@@ -806,6 +806,6 @@ monthly test page. A joint night-time exercise was added every quarter.
   Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61
   Revision 3, 2025.
 - Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and
-  Maintaining Your SOC*. Cisco Press, 2015. Recommended acquisition.
+  Maintaining Your SOC*. Cisco Press, 2015.
 
 <!-- /library -->
