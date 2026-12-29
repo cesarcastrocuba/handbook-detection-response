@@ -5,7 +5,7 @@
 | Title | Detection and Incident Response Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.13.2 |
+| Version | 1.14.0 |
 | Status | Released |
 | Date | December 2026 |
 | Language | English |
@@ -21,6 +21,7 @@
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, at least one in every chapter, such as the uses of threat intelligence (Chapter 3), risk-based alerting (Chapter 6), automated identity response (Chapter 8), rebuild or clean (Chapter 15) and payment card compromise handling (Chapter 16), for 123 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 16 sources, among them the 2025 SIEM and SOAR guidance, *Summiting the Pyramid*, MITRE D3FEND, the EU Blueprint for cyber crisis management, ENISA's NIS2 technical implementation guidance and books on SOC operations, investigation and memory forensics; Appendix G lists the new standards and guides; toolkit 0.44.0: on a phone, the table of contents opens on the left |
+| 1.14.0 | December 2026 | Shared library: the references, the further reading and the glossary are generated from the shared records of the handbook library, and the standards, laws and market products named in the text are linked to those records. Every chapter was reviewed: in Section 20.6 the till telemetry test runs on the Saturday, and Chapter 3 cites M-Trends 2026 and the 2026 DBIR. The Introduction notes that the security trilogy goes by stage (design, build and deliver, detect and respond), not one level per book (toolkit 0.53.0). |
 | 1.13.2 | December 2026 | Links to the data trilogy: Chapter 5 opens with a paragraph on the three data handbooks, and the Further Reading of Chapters 5, 15, 16 and 18 lists the sections of the *Data Governance Handbook*, the *Data Architecture Handbook* and the *Data Engineering Handbook* that go deeper (13 links). The link lock is refreshed. No other text changes. |
 | 1.13.1 | December 2026 | Narrated videos on the web: the home page and each chapter get Watch and Listen buttons for the book's overview and chapter videos and their audio, with captions, and the home page links to the podcast feed and to Spotify (toolkit 0.52.2). No text changes. |
 | 1.13.0 | December 2026 | New subjects and market examples: Chapter 21 adds agentic offensive frameworks, with the frameworks named in public alerts, and published incidents with skills, prompts and tool servers, with the way in and the control that would have stopped each. Chapter 7 adds paste-and-run lures (ClickFix) and attacks on the virtualization layer; Chapter 8 adds fraudulent remote workers. Chapters 5, 6, 9 and 14 add dated tables of market examples, each with an explanation: telemetry and response platforms, rule formats, native cloud logs and detection services, and forensic tools. Products are named only in these tables, as examples and not recommendations. The checklists, glossary and references follow. |
