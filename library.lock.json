@@ -1,5 +1,5 @@
 {
-  "commit": "f95c37a6c4843965ddd3fe6c40062b52c17594dc",
+  "commit": "8d1bd1b6cb4f7e918597047d75c9485d5218e099",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -1476,6 +1476,8 @@
         "security"
       ],
       "definition": "The systems, accounts and sites of an acquired company before they are brought onto the acquirer's standards, a recurring blind spot for detection and response.",
+      "note": "A recurring blind spot; the book treats it as its own hunting and coverage target until integration ends.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:11.6",
       "term": "Acquired estate"
     },
@@ -1484,6 +1486,12 @@
         "security"
       ],
       "definition": "The bank that processes card payments for a merchant and must be notified of a suspected card data compromise.",
+      "example": {
+        "source": "book:DIR:16.3.3",
+        "text": "The acquiring agreement required notification within 24 hours of a suspected card data compromise, a deadline found in a tabletop."
+      },
+      "note": "A contractual notification route that runs alongside the regulatory ones.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:16.3.3",
       "term": "Acquirer (card)"
     },
@@ -1492,6 +1500,16 @@
         "security"
       ],
       "definition": "Executing an adversary's documented techniques, in sequence and with intent, to test whether defences prevent, detect and respond to them.",
+      "example": {
+        "source": "book:DIR:6.3.2",
+        "text": "Daily safe technique tests in a lab with a replica store, corporate endpoints and cloud test accounts."
+      },
+      "not_confused_with": [
+        "breach-and-attack-simulation-bas",
+        "red-team"
+      ],
+      "note": "Follows one adversary's documented techniques in sequence; a simulation tool repeats single techniques.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.3.2",
       "term": "Adversary emulation"
     },
@@ -1499,7 +1517,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "session-token-theft"
+      ],
       "definition": "Phishing that proxies a real sign-in page to steal the session token issued after multi-factor authentication.",
+      "note": "Defeats push and one-time-code MFA because it steals the session issued after them; phishing-resistant authentication stops it.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.6",
       "term": "Adversary-in-the-middle (AiTM) phishing"
     },
@@ -1509,6 +1532,12 @@
         "ai"
       ],
       "definition": "Software that connects a language model to attack tools and lets agents plan, run and adjust the steps of an intrusion.",
+      "example": {
+        "source": "book:DIR:21.1.7",
+        "text": "Hunters searched three months of egress logs for servers calling public model services and found an unapproved test with a production password."
+      },
+      "note": "Shortens the time between disclosure and exploitation; the defence is the same telemetry, applied faster.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:21.1.7",
       "term": "Agentic offensive framework"
     },
@@ -1517,6 +1546,16 @@
         "security"
       ],
       "definition": "A notification raised by a detection that something may require analyst attention.",
+      "example": {
+        "source": "book:DIR:6.5.1",
+        "text": "About 4,200 alerts a day, about 92 percent closed as false positives, before tuning."
+      },
+      "not_confused_with": [
+        "incident",
+        "investigation-case"
+      ],
+      "note": "A signal for an analyst, not yet a judgement; triage decides whether it becomes a case or an incident.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.5.1",
       "term": "Alert"
     },
@@ -1525,6 +1564,8 @@
         "security"
       ],
       "definition": "Loss of attention and accuracy among analysts exposed to a high volume of low-value alerts.",
+      "note": "A safety problem as much as a cost one; analysts start missing the true positives.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.4.4",
       "term": "Alert fatigue"
     },
@@ -1533,6 +1574,12 @@
         "security"
       ],
       "definition": "The first assessment of an alert to decide whether it is benign, needs investigation or is an incident.",
+      "example": {
+        "source": "book:DIR:12.1.1",
+        "text": "Six standard questions shared with the MDR provider and a weekly review of 30 closed alerts."
+      },
+      "note": "Decides whether an alert is benign, needs investigation or is an incident.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:12.1.1",
       "term": "Triage"
     },
@@ -1541,6 +1588,12 @@
         "security"
       ],
       "definition": "A maintained list of known-good entities excluded from a detection, with an owner and an expiry.",
+      "example": {
+        "source": "book:DIR:10.2.4",
+        "text": "58 of 64 denied egress cases in a quarter were changes that had missed an allow list update."
+      },
+      "note": "Each entry has an owner and an expiry, so exclusions do not become permanent blind spots.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.2.4",
       "term": "Allow list (detection)"
     },
@@ -1549,6 +1602,11 @@
         "security"
       ],
       "definition": "Detection of deviations from a learned baseline of normal behaviour, rather than of a known pattern.",
+      "not_confused_with": [
+        "ueba"
+      ],
+      "note": "Finds what is unusual, not what is malicious; it needs context to keep precision.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.1.3",
       "term": "Anomaly detection"
     },
@@ -1558,6 +1616,11 @@
         "ai"
       ],
       "definition": "MITRE's knowledge base of adversary techniques against AI systems.",
+      "not_confused_with": [
+        "att-ck"
+      ],
+      "note": "The AI counterpart of ATT&CK, used to describe attacks on models and AI applications.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.5.1",
       "term": "ATLAS"
     },
@@ -1566,6 +1629,16 @@
         "security"
       ],
       "definition": "MITRE's knowledge base of adversary tactics and techniques, used to describe threats, plan detections and measure coverage.",
+      "example": {
+        "source": "book:DIR:1.3.3",
+        "text": "Three priority scenarios were mapped to ATT&CK techniques and business abuse patterns, the basis of detection priorities."
+      },
+      "not_confused_with": [
+        "atlas",
+        "kill-chain"
+      ],
+      "note": "A shared vocabulary for coverage; board reports use scenarios instead of the matrix.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.3.3",
       "term": "ATT&CK"
     },
@@ -1574,6 +1647,8 @@
         "security"
       ],
       "definition": "The set of exposed systems, identities and interfaces through which an attacker can act.",
+      "note": "Includes identities and interfaces, not only exposed hosts.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.1.4",
       "term": "Attack surface"
     },
@@ -1603,6 +1678,12 @@
         "security"
       ],
       "definition": "The prioritized list of detections to build or improve, fed by the threat profile, incidents, hunts and exercises.",
+      "example": {
+        "source": "book:DIR:6.1.2",
+        "text": "One backlog, an ADS-based template for every detection and an owner for each."
+      },
+      "note": "Fed by the threat profile, incidents, hunts and exercises, and ranked by risk.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.1.2",
       "term": "Backlog (detection)"
     },
@@ -1611,6 +1692,8 @@
         "security"
       ],
       "definition": "The normal pattern of an entity's activity against which anomalies are measured.",
+      "note": "Learned per entity; anomaly detection and UEBA measure against it.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.6",
       "term": "Baseline (behaviour)"
     },
@@ -1619,6 +1702,8 @@
         "security"
       ],
       "definition": "Regular outbound connections from implanted malware to its command-and-control infrastructure.",
+      "note": "Detected by regular timing and size of outbound connections, even when the content is encrypted.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.6",
       "term": "Beaconing"
     },
@@ -1626,7 +1711,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "post-incident-review"
+      ],
       "definition": "A review that examines how the system made an action reasonable at the time, rather than who is at fault.",
+      "example": {
+        "source": "book:DIR:19.1",
+        "text": "14 full reviews and 31 short write-ups in the first year, with the same facilitators as site reliability engineering."
+      },
+      "note": "Asks how the system made an action reasonable at the time, so people report what happened.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:19.1",
       "term": "Blameless review"
     },
@@ -1635,6 +1729,12 @@
         "security"
       ],
       "definition": "Detection and mitigation of automated traffic, such as credential stuffing and scraping, at the web edge.",
+      "example": {
+        "source": "book:DIR:10.4.1",
+        "text": "Bot management decisions fed both the SIEM and the fraud platform for joint account takeover detections."
+      },
+      "note": "Shared between security and fraud teams; its scores are a detection input.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.4.1",
       "term": "Bot management"
     },
@@ -1643,6 +1743,16 @@
         "security"
       ],
       "definition": "Automated, repeated execution of safe attack simulations to check that controls and detections keep working.",
+      "example": {
+        "source": "book:DIR:20.3",
+        "text": "Weekly simulation from agents in eight production zones found a guest wireless path to a store server opened by a maintenance change."
+      },
+      "not_confused_with": [
+        "adversary-emulation",
+        "red-team"
+      ],
+      "note": "Checks repeatedly that controls still work; it does not test people or decisions.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:20.3",
       "term": "Breach and attack simulation (BAS)"
     },
@@ -1651,6 +1761,12 @@
         "security"
       ],
       "definition": "Fraud in which an attacker uses or imitates a business email account to have money or data sent to them.",
+      "example": {
+        "source": "book:DIR:10.3",
+        "text": "23 reported payment change requests in a year, 9 from compromised supplier mailboxes."
+      },
+      "note": "The playbook's first action is a call to the bank, because recovery of funds depends on hours.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.3",
       "term": "Business email compromise (BEC)"
     },
@@ -1659,6 +1775,8 @@
         "security"
       ],
       "definition": "Verification of a request by calling the requester on a number already on record, not one given in the request.",
+      "note": "Uses a number already on record; a number given in the request proves nothing.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.6",
       "term": "Call-back"
     },
@@ -1667,6 +1785,11 @@
         "security"
       ],
       "definition": "A release to a small share of traffic first, whose signals can stop the rollout.",
+      "not_confused_with": [
+        "canary-token"
+      ],
+      "note": "A release practice; in detection it lets new rules or changes be watched on a small share first.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.7",
       "term": "Canary (deployment)"
     },
@@ -1674,7 +1797,15 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "deception"
+      ],
       "definition": "A decoy credential, file or record that raises an alert when used.",
+      "not_confused_with": [
+        "canary-deployment"
+      ],
+      "note": "Any use is suspicious, so alerts have very high precision.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.5.4",
       "term": "Canary token"
     },
@@ -1683,6 +1814,12 @@
         "security"
       ],
       "definition": "The system and practice of recording, assigning and tracking investigations and incidents.",
+      "example": {
+        "source": "book:DIR:12.3.1",
+        "text": "Security cases moved from general ticketing to the orchestration platform, integrated with the SIEM, EDR and paging."
+      },
+      "note": "Keeps one account of an investigation that later feeds notifications and reviews.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:12.3.1",
       "term": "Case management"
     },
@@ -1691,6 +1828,12 @@
         "security"
       ],
       "definition": "The record of who collected, held and transferred an item of evidence, and when.",
+      "example": {
+        "source": "book:DIR:14.2.4",
+        "text": "An evidence register creates a custody record for every collection and hashes each item on arrival."
+      },
+      "note": "Makes evidence usable in legal proceedings; without it, findings can be challenged.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.2.4",
       "term": "Chain of custody"
     },
@@ -1726,6 +1869,16 @@
         "security"
       ],
       "definition": "Actions that stop an incident from spreading or causing further harm while keeping evidence and business options.",
+      "example": {
+        "source": "book:DIR:9.5.2",
+        "text": "A containment role in every cloud account, assumable from the security tooling account and drilled monthly."
+      },
+      "not_confused_with": [
+        "eradication",
+        "recovery"
+      ],
+      "note": "Stops harm first; it can be silent and partial while scoping continues.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.5.2",
       "term": "Containment"
     },
@@ -1751,6 +1904,15 @@
         "security"
       ],
       "definition": "A condition that made an incident possible or worse, identified in a review instead of a single root cause.",
+      "example": {
+        "source": "book:DIR:19.2",
+        "text": "Contributing factors in four categories, each citing evidence from the case."
+      },
+      "not_confused_with": [
+        "root-cause"
+      ],
+      "note": "Reviews look for several conditions instead of a single cause.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:19.2",
       "term": "Contributing factor"
     },
@@ -1759,6 +1921,12 @@
         "security"
       ],
       "definition": "The share of relevant techniques or scenarios for which a validated detection exists.",
+      "example": {
+        "source": "book:DIR:6.4.3",
+        "text": "9 of 30 tested techniques alerted at the baseline; the map was extended to 42 techniques and 9 abuse patterns with five quality levels."
+      },
+      "note": "Counts only validated detections, not rules that claim a technique.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.4.3",
       "term": "Coverage (detection)"
     },
@@ -1767,6 +1935,8 @@
         "security"
       ],
       "definition": "Automated sign-in attempts with credentials leaked from other services.",
+      "note": "Detected by sign-in failure rates and bot scores rather than by single accounts.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.6",
       "term": "Credential stuffing"
     },
@@ -1775,6 +1945,15 @@
         "security"
       ],
       "definition": "The executive team that manages the business consequences of a severe incident, separate from technical response.",
+      "example": {
+        "source": "book:DIR:17.1.2",
+        "text": "One structure for all crises, the chief operating officer as default lead, convened within an hour for level 1 incidents."
+      },
+      "not_confused_with": [
+        "incident-commander"
+      ],
+      "note": "Manages business consequences; the incident commander keeps running the technical response.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:17.1.2",
       "term": "Crisis management team"
     },
@@ -1797,6 +1976,11 @@
         "security"
       ],
       "definition": "Computer security incident response team: a team that responds to incidents; also a national body that receives notifications under NIS2.",
+      "not_confused_with": [
+        "soc"
+      ],
+      "note": "Also names the national team that receives NIS2 early warnings.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.1.2",
       "term": "CSIRT"
     },
@@ -1823,6 +2007,8 @@
         "security"
       ],
       "definition": "Analysed information about adversaries, their intent, capability and techniques, produced to support decisions.",
+      "note": "Judged by the detections, hunts and control changes it produces, not by the volume of feeds.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.1.1",
       "term": "Cyber threat intelligence (CTI)"
     },
@@ -1832,6 +2018,15 @@
         "data"
       ],
       "definition": "Low-cost storage of security telemetry for long retention, hunting and investigation, queried less often than the SIEM.",
+      "example": {
+        "source": "book:DIR:5.4",
+        "text": "A security data lake in OCSF and open formats with 13 months of retention behind a 90-day SIEM."
+      },
+      "not_confused_with": [
+        "siem"
+      ],
+      "note": "Cheap long retention for hunting and investigation; the SIEM keeps the detection-relevant data.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.4",
       "term": "Data lake (security)"
     },
@@ -1840,6 +2035,12 @@
         "security"
       ],
       "definition": "Planting decoys, such as honeytokens or fake systems, that legitimate users never touch, so that any use signals an intruder.",
+      "example": {
+        "source": "book:DIR:11.4.1",
+        "text": "About 120 honeytokens: fake privileged accounts, fake cloud keys in repositories, fake credentials on store servers and seeded customer records."
+      },
+      "note": "Legitimate users never touch the decoys, so any use is a strong signal.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:11.4.1",
       "term": "Deception"
     },
@@ -1848,6 +2049,12 @@
         "security"
       ],
       "definition": "A short, pre-drafted brief for a recurring crisis decision, listing options, criteria and owners.",
+      "example": {
+        "source": "book:DIR:17.2.5",
+        "text": "Papers for six likely crisis decisions, from isolating stores to ransom and public statements."
+      },
+      "note": "Prepared in calm, so executives decide on criteria rather than improvise.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:17.2.5",
       "term": "Decision paper"
     },
@@ -1856,6 +2063,8 @@
         "security"
       ],
       "definition": "Checking whether observed activity is an authorized test before treating it as an attack.",
+      "note": "Needs a channel and a test schedule shared with the MDR provider and the on-call.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:20.5.3",
       "term": "Deconfliction"
     },
@@ -1865,6 +2074,8 @@
         "ai"
       ],
       "definition": "Synthetic audio, video or images that impersonate a real person.",
+      "note": "Defeated by process (call-back, second approval), not by spotting artefacts.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:21.1.2",
       "term": "Deepfake"
     },
@@ -1872,7 +2083,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "detection-engineering"
+      ],
       "definition": "Managing detections as versioned, reviewed, tested and automatically deployed code.",
+      "example": {
+        "source": "book:DIR:6.2.1",
+        "text": "Rules in a repository, Sigma where possible, deployed in monitoring mode for seven days before alerting."
+      },
+      "note": "Brings review, tests and rollback to detections.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.2.1",
       "term": "Detection as code"
     },
@@ -1881,6 +2101,8 @@
         "security"
       ],
       "definition": "The discipline of designing, building, testing, deploying and maintaining detections as a product.",
+      "note": "Treats detections as a product with a lifecycle, owners and measures.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:11.3.5",
       "term": "Detection engineering"
     },
@@ -1889,6 +2111,12 @@
         "security"
       ],
       "definition": "The documented design of a detection: purpose, technique, data, logic, triage, response and tests.",
+      "example": {
+        "source": "book:DIR:6.1.4",
+        "text": "Every detection is written on an ADS-based template with an owner."
+      },
+      "note": "Records purpose, data, logic, triage and response, so others can maintain the rule.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.1.4",
       "term": "Detection specification"
     },
@@ -1897,6 +2125,12 @@
         "security"
       ],
       "definition": "Adjusting a detection's logic, thresholds or exclusions to improve its precision without losing recall.",
+      "example": {
+        "source": "book:DIR:6.5.2",
+        "text": "Twenty-two low-fidelity detections became risk contributors that alert only in combination."
+      },
+      "note": "Improves precision without losing recall; exclusions carry an owner and an expiry.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.5.2",
       "term": "Tuning"
     },
@@ -1905,6 +2139,11 @@
         "security"
       ],
       "definition": "An intrusion analysis model relating adversary, capability, infrastructure and victim.",
+      "not_confused_with": [
+        "kill-chain"
+      ],
+      "note": "Relates adversary, capability, infrastructure and victim; used to pivot during analysis.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.3.3",
       "term": "Diamond model"
     },
@@ -1913,6 +2152,8 @@
         "security"
       ],
       "definition": "The identification, preservation, collection, analysis and reporting of digital evidence.",
+      "note": "Answers what happened with evidence that can withstand scrutiny.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.5.3",
       "term": "Digital forensics"
     },
@@ -1921,6 +2162,8 @@
         "security"
       ],
       "definition": "Domain-based Message Authentication, Reporting and Conformance: an email standard that lets a domain owner publish how to treat spoofed mail.",
+      "note": "Stops spoofing of the organization's own domains; it does not stop lookalike domains.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.3.1",
       "term": "DMARC"
     },
@@ -1942,6 +2185,8 @@
         "security"
       ],
       "definition": "The time from an intruder's first access to their discovery.",
+      "note": "Shortened by detection; long dwell times usually mean discovery by a third party.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.1.5",
       "term": "Dwell time"
     },
@@ -1949,7 +2194,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "notification-clock"
+      ],
       "definition": "The first notification of a significant incident to the CSIRT or authority, due within 24 hours of awareness.",
+      "note": "Due within 24 hours of awareness of a significant incident; it can be sent before the facts are known.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.1.4",
       "term": "Early warning (NIS2)"
     },
@@ -1958,6 +2208,8 @@
         "security"
       ],
       "definition": "European Cybersecurity Skills Framework: ENISA's profiles of cybersecurity roles, used for role mapping and career paths.",
+      "note": "Used to map security roles and career tracks.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:23.7",
       "term": "ECSF"
     },
@@ -1966,6 +2218,15 @@
         "security"
       ],
       "definition": "Endpoint detection and response: agent-based telemetry, detection and response actions on endpoints and servers.",
+      "example": {
+        "source": "book:DIR:7.1",
+        "text": "The platform reported 97 percent coverage but missed most Linux servers, about 60 cloud instances and the acquired stores."
+      },
+      "not_confused_with": [
+        "xdr"
+      ],
+      "note": "Coverage must be checked against inventories and sensor health, not taken from the console.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.1",
       "term": "EDR"
     },
@@ -1995,6 +2256,12 @@
         "security"
       ],
       "definition": "Adding context, such as asset owner, user role or threat intelligence, to an alert or event.",
+      "example": {
+        "source": "book:DIR:12.1.3",
+        "text": "Automatic enrichment of every alert with asset, identity and alert history."
+      },
+      "note": "The first thing to automate; it saves analyst time on every alert.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:12.1.3",
       "term": "Enrichment"
     },
@@ -2003,6 +2270,16 @@
         "security"
       ],
       "definition": "Removing the adversary's access, persistence and tools from the environment.",
+      "example": {
+        "source": "book:DIR:15.2",
+        "text": "All ten affected hosts were rebuilt from golden images because the adversary had held administrative rights."
+      },
+      "not_confused_with": [
+        "containment",
+        "recovery"
+      ],
+      "note": "Removes the adversary's access and tools; rebuild is safer than cleaning.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:15.2",
       "term": "Eradication"
     },
@@ -2011,6 +2288,8 @@
         "security"
       ],
       "definition": "Passing an alert or incident to a higher level of expertise or authority.",
+      "note": "Needs a tested route and an acknowledgement time, not a mailbox.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.2.3",
       "term": "Escalation"
     },
@@ -2018,7 +2297,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "chain-of-custody"
+      ],
       "definition": "The list of evidence items in an investigation, with their source, hash, location and custody.",
+      "note": "Lists every evidence item with its hash and custody record.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.2.5",
       "term": "Evidence register"
     },
@@ -2027,6 +2311,8 @@
         "security"
       ],
       "definition": "A planned activity, such as a tabletop or simulation, that tests people, plans and tools against a scenario.",
+      "note": "Includes tabletops, purple team weeks, simulation and red team engagements.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:19.5.3",
       "term": "Exercise"
     },
@@ -2035,6 +2321,8 @@
         "security"
       ],
       "definition": "Unauthorized transfer of data out of the organization.",
+      "note": "Detected by egress volumes and destinations; it often decides whether notification is required.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.2.5",
       "term": "Exfiltration"
     },
@@ -2043,6 +2331,12 @@
         "security"
       ],
       "definition": "The single, versioned statement of established facts about an incident that all notifications and statements cite.",
+      "example": {
+        "source": "book:DIR:18.3.1",
+        "text": "Every notification template cites the fact sheet version it was drafted from."
+      },
+      "note": "One versioned set of facts, so notifications to different regimes do not contradict each other.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:18.3.1",
       "term": "Fact sheet of record"
     },
@@ -2051,6 +2345,8 @@
         "security"
       ],
       "definition": "A site that imitates a brand or invents one to collect payments or data without delivering.",
+      "note": "Handled with takedown requests and customer warnings rather than containment.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:16.2.6",
       "term": "Fake shop"
     },
@@ -2059,6 +2355,12 @@
         "security"
       ],
       "definition": "An automated or human verdict that closes a malicious alert as benign.",
+      "example": {
+        "source": "book:DIR:13.4.5",
+        "text": "An investigation agent matched analysts on 88 percent of 1,900 alerts but produced four false clearances."
+      },
+      "note": "Measured separately from accuracy, because one missed intrusion outweighs many correct closures.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:13.4.5",
       "term": "False clearance"
     },
@@ -2080,6 +2382,11 @@
         "networking"
       ],
       "definition": "Records of network connections, without content, used to reconstruct communication in investigation.",
+      "not_confused_with": [
+        "packet-capture"
+      ],
+      "note": "Show who talked to whom without content; cheap enough to keep longer than packets.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.1.1",
       "term": "Flow logs"
     },
@@ -2088,6 +2395,8 @@
         "security"
       ],
       "definition": "Abuse of gift card issuance, balance checks or refunds to extract value, a retail business abuse pattern.",
+      "note": "A business abuse pattern that needs fraud and security data together.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.3.1",
       "term": "Gift card fraud"
     },
@@ -2095,7 +2404,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "chain-of-custody"
+      ],
       "definition": "A cryptographic digest recorded at collection to show that evidence has not changed.",
+      "note": "Proves that an evidence item has not changed since collection.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.2.3",
       "term": "Hash (evidence)"
     },
@@ -2103,7 +2417,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "deception"
+      ],
       "definition": "A decoy credential, key or record whose use raises an alert.",
+      "example": {
+        "source": "book:DIR:11.4.2",
+        "text": "Fake privileged accounts, fake cloud keys, fake store-server credentials and seeded customer records with unique email addresses."
+      },
+      "note": "Tested monthly so that a silent decoy is noticed.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:11.4.2",
       "term": "Honeytoken"
     },
@@ -2112,6 +2435,8 @@
         "security"
       ],
       "definition": "Tiers of telemetry storage trading query speed against cost and retention.",
+      "note": "Tiers trade query speed for cost; retention follows how long intrusions go unnoticed.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.5.3",
       "term": "Hot, warm and cold storage"
     },
@@ -2119,7 +2444,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "threat-hunting"
+      ],
       "definition": "A testable statement that a specific adversary behaviour may be present, which a threat hunt sets out to confirm or refute.",
+      "example": {
+        "source": "book:DIR:11.1.2",
+        "text": "Nine hunts in the first quarter: four intelligence-driven, three on coverage gaps and two baseline hunts."
+      },
+      "note": "A testable statement; its result is recorded whether or not something is found.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:11.1.2",
       "term": "Hunt hypothesis"
     },
@@ -2128,6 +2462,12 @@
         "security"
       ],
       "definition": "A security operations model that combines an in-house team with a managed provider for some hours or services.",
+      "not_confused_with": [
+        "mssp",
+        "managed-detection-and-response-mdr"
+      ],
+      "note": "Splits work by hours or services between an internal team and a provider, under one set of service levels.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.2.4",
       "term": "Hybrid SOC"
     },
@@ -2147,6 +2487,8 @@
         "security"
       ],
       "definition": "Detection and response focused on attacks against identity systems, sessions and credentials.",
+      "note": "Detection and response focused on identity systems and sessions, where most intrusions now start.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.6",
       "term": "Identity threat detection and response (ITDR)"
     },
@@ -2156,6 +2498,8 @@
         "cloud-infrastructure"
       ],
       "definition": "Instance metadata service: the cloud endpoint that provides credentials to workloads, a common target of server-side request forgery.",
+      "note": "A common target of server-side request forgery; requiring session tokens limits it.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.2.1",
       "term": "IMDS"
     },
@@ -2164,6 +2508,12 @@
         "security"
       ],
       "definition": "Storage in which objects cannot be changed or deleted until a retention period ends.",
+      "example": {
+        "source": "book:DIR:5.5.2",
+        "text": "Immutable archive storage only for audit logs that PCI DSS or other obligations require."
+      },
+      "note": "Protects logs as evidence from an adversary with administrative rights.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.5.2",
       "term": "Immutable storage"
     },
@@ -2172,6 +2522,8 @@
         "security"
       ],
       "definition": "Sign-ins from locations too far apart for the time between them, a signal of credential misuse.",
+      "note": "Weak alone because of VPNs and proxies; combined with other signals it is useful.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.2.4",
       "term": "Impossible travel"
     },
@@ -2180,6 +2532,16 @@
         "security"
       ],
       "definition": "An event that actually or potentially jeopardizes the confidentiality, integrity or availability of systems or data and requires response.",
+      "example": {
+        "source": "book:DIR:1.4.3",
+        "text": "Security and reliability teams worked on separate bridges for two hours on the same incident, which led to one declaration process."
+      },
+      "not_confused_with": [
+        "alert",
+        "investigation-case"
+      ],
+      "note": "Declared by a person against criteria; severity drives who is involved.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.4.3",
       "term": "Incident"
     },
@@ -2188,6 +2550,15 @@
         "security"
       ],
       "definition": "The person who leads the response to an incident, coordinating work and decisions rather than doing the technical analysis.",
+      "example": {
+        "source": "book:DIR:4.2.1",
+        "text": "A rota of six incident commanders from security operations, site reliability and IT operations, each on call one week in six."
+      },
+      "not_confused_with": [
+        "crisis-management-team"
+      ],
+      "note": "Coordinates the response and decides; does not do the technical work.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.2.1",
       "term": "Incident commander"
     },
@@ -2196,6 +2567,8 @@
         "security"
       ],
       "definition": "The written account of an incident's facts, impact, response and lessons.",
+      "note": "Written from the fact sheet of record for each recipient.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:18.1.1",
       "term": "Incident report"
     },
@@ -2204,6 +2577,12 @@
         "security"
       ],
       "definition": "The document that sets out roles, severity levels, escalation, authority and communication for responding to incidents.",
+      "example": {
+        "source": "book:DIR:4.1.2",
+        "text": "A two-page policy, a plan of about 14 pages with checklists, and playbooks for the priority scenarios."
+      },
+      "note": "Written for people under stress; tested by tabletop before it is needed.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.1.2",
       "term": "Incident response plan"
     },
@@ -2212,6 +2591,11 @@
         "security"
       ],
       "definition": "An observable artefact, such as a hash, domain or address, associated with malicious activity.",
+      "not_confused_with": [
+        "att-ck"
+      ],
+      "note": "Cheap for an adversary to change; behaviour-based detection lasts longer.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:16.3.1",
       "term": "Indicator of compromise (IOC)"
     },
@@ -2240,6 +2624,8 @@
         "security"
       ],
       "definition": "Harm caused, deliberately or negligently, by a person with legitimate access.",
+      "note": "Involves human resources and employment law from the start.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.3.5",
       "term": "Insider threat"
     },
@@ -2248,6 +2634,8 @@
         "security"
       ],
       "definition": "A question that decision-makers need intelligence to answer; priority intelligence requirements guide collection.",
+      "note": "Set with the people who use the intelligence, so its products answer their questions.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.1",
       "term": "Intelligence requirement"
     },
@@ -2256,6 +2644,16 @@
         "security"
       ],
       "definition": "The record of an investigation in case management, holding the alerts, evidence, decisions and actions.",
+      "example": {
+        "source": "book:DIR:12.3.2",
+        "text": "Cases follow seven states, with required fields for the transitions to incident and to closed."
+      },
+      "not_confused_with": [
+        "alert",
+        "incident"
+      ],
+      "note": "The record of one investigation; it holds the decisions as well as the evidence.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:12.3.2",
       "term": "Case"
     },
@@ -2263,7 +2661,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "containment"
+      ],
       "definition": "Cutting a host's network connections, except to the response tooling, to stop an intrusion while keeping evidence.",
+      "example": {
+        "source": "book:DIR:15.1.2",
+        "text": "EDR isolation for laptops and servers, with backup servers excepted."
+      },
+      "note": "Keeps the response tooling connected, so investigation can continue.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:15.1.2",
       "term": "Isolation (host)"
     },
@@ -2272,6 +2679,8 @@
         "security"
       ],
       "definition": "A hardened host through which administrators reach managed systems.",
+      "note": "A privileged path whose compromise reaches management networks; in 17.6 it led to the hypervisors.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:17.6",
       "term": "Jump server"
     },
@@ -2280,6 +2689,8 @@
         "security"
       ],
       "definition": "Granting privileged access only when needed, for a limited time, with approval and logging.",
+      "note": "Removes standing privileges that a stolen session could use.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:9.2.3",
       "term": "Just-in-time (JIT) elevation"
     },
@@ -2288,6 +2699,12 @@
         "security"
       ],
       "definition": "A model of an intrusion as a sequence of stages, used to place detections at several points.",
+      "not_confused_with": [
+        "att-ck",
+        "diamond-model"
+      ],
+      "note": "Places detections at several stages, so one miss does not mean the intrusion is unseen.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.3.2",
       "term": "Kill chain"
     },
@@ -2297,6 +2714,8 @@
         "ai"
       ],
       "definition": "A tested means of disabling an AI feature, or one of its capabilities, quickly during an incident.",
+      "note": "Tested in advance; disabling one capability can keep the rest of a feature running.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:13.3.3",
       "term": "Kill switch (AI feature)"
     },
@@ -2305,6 +2724,12 @@
         "security"
       ],
       "definition": "A place where helpers keep company laptops issued to fraudulent remote workers, who control them remotely.",
+      "example": {
+        "source": "book:DIR:8.1.6",
+        "text": "Detections for new joiners: remote-control tools, anonymizing services and laptops forwarded from the delivery address."
+      },
+      "note": "Signals a fraudulent remote worker operating someone else's identity.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.1.6",
       "term": "Laptop farm"
     },
@@ -2313,6 +2738,8 @@
         "security"
       ],
       "definition": "Moving from one compromised system or account to others.",
+      "note": "Detected by unusual remote service creation and credential use between hosts.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.2.4",
       "term": "Lateral movement"
     },
@@ -2321,6 +2748,12 @@
         "security"
       ],
       "definition": "An instruction to preserve data relevant to a legal matter, suspending normal deletion.",
+      "example": {
+        "source": "book:DIR:5.5",
+        "text": "Triggered by counsel through a documented procedure."
+      },
+      "note": "Suspends deletion for the data in scope; retention rules must allow it.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.5",
       "term": "Legal hold"
     },
@@ -2329,6 +2762,12 @@
         "security"
       ],
       "definition": "Findings from an incident or exercise that are turned into owned, tracked actions.",
+      "example": {
+        "source": "book:DIR:19.4",
+        "text": "Anonymized lessons shared twice a year with the European retail sharing community."
+      },
+      "note": "Valuable only when actions are tracked to verification.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:19.4",
       "term": "Lessons learned"
     },
@@ -2337,6 +2776,8 @@
         "security"
       ],
       "definition": "Using legitimate tools and features already present in the environment to avoid detection.",
+      "note": "Uses the system's own tools, so detection relies on behaviour and context.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.2.1",
       "term": "Living off the land"
     },
@@ -2345,6 +2786,12 @@
         "security"
       ],
       "definition": "A system or service that produces telemetry ingested by the security platform.",
+      "example": {
+        "source": "book:DIR:5.1",
+        "text": "54 required source types, of which 23 were not collected and 9 of the collected were misparsed."
+      },
+      "note": "Counts as covered only when parsed, searchable and validated.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.1",
       "term": "Log source"
     },
@@ -2353,6 +2800,15 @@
         "security"
       ],
       "definition": "A service in which a provider monitors, investigates and responds to threats on the customer's tools or its own.",
+      "example": {
+        "source": "book:DIR:2.2.3",
+        "text": "An MDR service at about 0.4 million euros a year replaced a notification contract and cut night containment from nine hours to 40 minutes."
+      },
+      "not_confused_with": [
+        "mssp"
+      ],
+      "note": "Investigates and contains, not only notifies.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.2.3",
       "term": "Managed detection and response (MDR)"
     },
@@ -2361,6 +2817,8 @@
         "security"
       ],
       "definition": "The average time from detection to containment; percentiles by severity are more informative.",
+      "note": "Its definition matters; marking cases contained at the first host isolation understated it by more than half.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.4.5",
       "term": "Mean time to contain"
     },
@@ -2368,7 +2826,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "digital-forensics"
+      ],
       "definition": "Capturing the contents of a system's memory for forensic analysis before shutdown or isolation changes it.",
+      "example": {
+        "source": "book:DIR:14.3.2",
+        "text": "Memory capture added to the EDR policy for all servers."
+      },
+      "note": "Collected before shutdown, because memory holds evidence that disks do not.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.3.2",
       "term": "Memory acquisition"
     },
@@ -2377,6 +2844,8 @@
         "security"
       ],
       "definition": "Malware that reads payment card data from the memory of point-of-sale processes.",
+      "note": "Targets card data in point-of-sale memory; P2PE terminals remove the target.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.3.4",
       "term": "Memory scraping"
     },
@@ -2385,6 +2854,8 @@
         "security"
       ],
       "definition": "Repeated multi-factor push requests sent until a user approves one.",
+      "note": "Repeated push prompts until a user approves; number matching and phishing-resistant methods stop it.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:17.2.4",
       "term": "MFA fatigue"
     },
@@ -2417,6 +2888,12 @@
         "security"
       ],
       "definition": "Managed security service provider: a provider that operates security monitoring and devices for customers.",
+      "not_confused_with": [
+        "managed-detection-and-response-mdr",
+        "hybrid-soc"
+      ],
+      "note": "Typically notifies rather than contains; contracts may keep the logs.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.2.2",
       "term": "MSSP"
     },
@@ -2426,6 +2903,12 @@
         "networking"
       ],
       "definition": "Network detection and response: detection based on network traffic and flow analysis.",
+      "not_confused_with": [
+        "edr",
+        "xdr"
+      ],
+      "note": "Sees devices that cannot run an agent.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.2",
       "term": "NDR"
     },
@@ -2447,6 +2930,12 @@
         "security"
       ],
       "definition": "EU Directive 2022/2555 on a high common level of cybersecurity, including incident notification for essential and important entities.",
+      "example": {
+        "source": "book:DIR:18.2.1",
+        "text": "The cloud breach of Chapter 14 was judged not significant under NIS2 but still notifiable under GDPR."
+      },
+      "note": "Its significance test is separate from the GDPR test; both are assessed for each incident.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:18.2.1",
       "term": "NIS2"
     },
@@ -2454,7 +2943,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "parsing"
+      ],
       "definition": "Mapping events from different sources to a common schema so that detections and queries work across them.",
+      "note": "Maps sources to one schema so detections are written once.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.2",
       "term": "Normalization"
     },
@@ -2463,6 +2957,12 @@
         "security"
       ],
       "definition": "A legal or contractual deadline for notifying an authority, partner or person, starting from a defined trigger.",
+      "example": {
+        "source": "book:DIR:18.1.3",
+        "text": "A notification map of 11 regimes, each with trigger, threshold, clock, recipient, owner and template."
+      },
+      "note": "Each regime starts its clock at a different moment; the case records when awareness began.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:18.1.3",
       "term": "Notification clock"
     },
@@ -2471,6 +2971,12 @@
         "security"
       ],
       "definition": "Open Cybersecurity Schema Framework: an open schema for normalizing security events.",
+      "example": {
+        "source": "book:DIR:5.2",
+        "text": "Adopted for new sources and the data lake; the 20 highest-value existing sources were mapped."
+      },
+      "note": "An open schema that lets queries and detections move between tools.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.2",
       "term": "OCSF"
     },
@@ -2479,6 +2985,8 @@
         "security"
       ],
       "definition": "A rota of people who can be paged to respond outside normal hours.",
+      "note": "Needs paging with acknowledgement and a second escalation.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.4.3",
       "term": "On-call"
     },
@@ -2487,6 +2995,12 @@
         "security"
       ],
       "definition": "Communication channels independent of the possibly compromised corporate systems, prepared for incidents.",
+      "example": {
+        "source": "book:DIR:4.5.1",
+        "text": "A separate collaboration tenant with 40 accounts and hardware security keys, plus printed contact cards."
+      },
+      "note": "For when email and chat may be compromised.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.5.1",
       "term": "Out-of-band communication"
     },
@@ -2496,6 +3010,15 @@
         "networking"
       ],
       "definition": "Recording full network packets for analysis; costly, so usually targeted.",
+      "example": {
+        "source": "book:DIR:10.1.2",
+        "text": "Full packet capture kept for seven days at the internet edge and the cardholder data environment."
+      },
+      "not_confused_with": [
+        "flow-logs"
+      ],
+      "note": "Costly, so targeted at the most sensitive boundaries.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:10.1.2",
       "term": "Packet capture"
     },
@@ -2504,6 +3027,8 @@
         "security"
       ],
       "definition": "Alerting a person on call by a channel that demands acknowledgement, such as phone or a paging application.",
+      "note": "Replaces email for urgent escalations; tested monthly.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.4.3",
       "term": "Paging"
     },
@@ -2512,6 +3037,8 @@
         "security"
       ],
       "definition": "Extracting fields from raw events so that they can be searched and used by detections.",
+      "note": "A misparsed source looks collected but supports no detection.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.2.1",
       "term": "Parsing"
     },
@@ -2520,6 +3047,8 @@
         "security"
       ],
       "definition": "An investigator approved by the PCI Security Standards Council to investigate payment card compromises.",
+      "note": "Required by card brands after a suspected card data compromise; confirm the retainer includes one.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.7",
       "term": "Payment card industry forensic investigator (PFI)"
     },
@@ -2528,6 +3057,8 @@
         "security"
       ],
       "definition": "Mechanisms an adversary uses to keep access across reboots and credential changes.",
+      "note": "Hunted for before integration and after eradication.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.2.3",
       "term": "Persistence"
     },
@@ -2553,6 +3084,11 @@
         "security"
       ],
       "definition": "A documented response to a class of incident, setting out decisions, roles and steps.",
+      "not_confused_with": [
+        "runbook"
+      ],
+      "note": "Covers decisions for one incident type; runbooks hold the technical steps.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.1.3",
       "term": "Playbook"
     },
@@ -2561,6 +3097,12 @@
         "security"
       ],
       "definition": "The till and its supporting systems in a store.",
+      "example": {
+        "source": "book:DIR:14.4.3",
+        "text": "A vendor-agreed procedure for collecting memory and disk from legacy tills during closing hours."
+      },
+      "note": "Store systems that process card data and need their own collection procedures.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.4.3",
       "term": "Point of sale (POS)"
     },
@@ -2569,6 +3111,8 @@
         "security"
       ],
       "definition": "A structured, blameless analysis of an incident to understand contributing factors and agree actions.",
+      "note": "Produces tracked actions, verified by test or exercise.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.2.5",
       "term": "Post-incident review"
     },
@@ -2577,6 +3121,12 @@
         "security"
       ],
       "definition": "The share of a detection's alerts that are true positives.",
+      "example": {
+        "source": "book:DIR:6.5.1",
+        "text": "Top-50 precision rose from about 8 to about 61 percent in a year."
+      },
+      "note": "The share of alerts that are true positives; it shows whether analyst effort is well spent.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.5.1",
       "term": "Precision (detection)"
     },
@@ -2585,6 +3135,8 @@
         "security"
       ],
       "definition": "Protecting evidence from change or loss, for example by snapshot, legal hold or retention lock.",
+      "note": "Keeps evidence before containment or rebuild destroys it.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.5.4",
       "term": "Preservation"
     },
@@ -2610,6 +3162,11 @@
         "security"
       ],
       "definition": "A model ranking indicators by how costly it is for an adversary to change them, from hashes to techniques.",
+      "not_confused_with": [
+        "kill-chain"
+      ],
+      "note": "Ranks indicators by how costly they are for an adversary to change; techniques sit at the top.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.3.4",
       "term": "Pyramid of pain"
     },
@@ -2618,6 +3175,8 @@
         "security"
       ],
       "definition": "Malware or an operation that encrypts or steals data to extort payment.",
+      "note": "Today usually combines encryption with data theft, so notification is often needed.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.2.5",
       "term": "Ransomware"
     },
@@ -2626,6 +3185,12 @@
         "security"
       ],
       "definition": "Preparation that ensures the evidence needed for an investigation will exist and can be collected.",
+      "example": {
+        "source": "book:DIR:14.1.1",
+        "text": "A review of the 19 crown jewels found 30-day EDR retention, 11 servers without memory capture and no real cloud snapshot drill."
+      },
+      "note": "Prepared before incidents, so evidence exists when needed.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.1.1",
       "term": "Readiness (forensic)"
     },
@@ -2634,6 +3199,12 @@
         "security"
       ],
       "definition": "Restoring systems and services to normal, verified operation after an incident.",
+      "not_confused_with": [
+        "containment",
+        "eradication"
+      ],
+      "note": "Ends with verification and heightened monitoring, not with a restore alone.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.1.5",
       "term": "Recovery"
     },
@@ -2659,6 +3230,12 @@
         "security"
       ],
       "definition": "An authorized team that emulates a real adversary end to end, usually without the defenders' knowledge.",
+      "not_confused_with": [
+        "breach-and-attack-simulation-bas",
+        "adversary-emulation"
+      ],
+      "note": "Tests people and processes as well as controls, under rules of engagement.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:19.5.3",
       "term": "Red team"
     },
@@ -2667,6 +3244,12 @@
         "security"
       ],
       "definition": "A contract with an external incident response provider for guaranteed response times and pre-paid hours.",
+      "example": {
+        "source": "book:DIR:4.4.1",
+        "text": "A firm on the insurer's panel with 200 pre-paid hours and remote response within four hours."
+      },
+      "note": "Checked against the insurance policy, which may require panel firms.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.4.1",
       "term": "Retainer (incident response)"
     },
@@ -2675,6 +3258,12 @@
         "security"
       ],
       "definition": "How long telemetry or evidence is kept, by tier and source.",
+      "example": {
+        "source": "book:DIR:5.5",
+        "text": "90 days in the SIEM, 13 months in the security data lake, longer in immutable archive only where obligations require it."
+      },
+      "note": "Set by how long intrusions go unnoticed and by legal duties, per tier and source.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.4.5",
       "term": "Retention"
     },
@@ -2683,6 +3272,11 @@
         "security"
       ],
       "definition": "A misleading single-cause framing of an incident; reviews look for contributing factors instead.",
+      "not_confused_with": [
+        "contributing-factor"
+      ],
+      "note": "Fixed before recovery is declared complete.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:15.2.5",
       "term": "Root cause"
     },
@@ -2716,6 +3310,12 @@
         "security"
       ],
       "definition": "A short set of measures, with targets and narrative, reported to executives on detection and response.",
+      "example": {
+        "source": "book:DIR:22.3.2",
+        "text": "A one-page monthly scorecard for the executive committee; the board sees five of its measures quarterly."
+      },
+      "note": "Shows targets, status and trend, with a short narrative.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:22.3.2",
       "term": "Scorecard"
     },
@@ -2724,6 +3324,12 @@
         "security"
       ],
       "definition": "A trusted group of organizations in one sector that share threat information, such as an ISAC.",
+      "example": {
+        "source": "book:DIR:3.2.5",
+        "text": "A European retail sharing community, with contributions marked with TLP labels under a policy approved by legal."
+      },
+      "note": "Gives and receives; contribution earns earlier warning.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.2.5",
       "term": "Sector sharing community"
     },
@@ -2733,6 +3339,12 @@
         "data"
       ],
       "definition": "The components that collect, filter, transform and route telemetry to its destinations.",
+      "example": {
+        "source": "book:DIR:5.3",
+        "text": "A shared pipeline routing to both the SIEM and the observability platform cut SIEM ingest from about 600 to 290 GB a day."
+      },
+      "note": "Routes data by value and cost before storage.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.3",
       "term": "Security data pipeline"
     },
@@ -2741,6 +3353,8 @@
         "security"
       ],
       "definition": "A non-human account used by an application or automation, often over-privileged and rarely monitored.",
+      "note": "Non-human identities need owners and behaviour baselines.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.2.3",
       "term": "Service account"
     },
@@ -2749,6 +3363,12 @@
         "security"
       ],
       "definition": "A committed target for security operations, such as time to triage critical alerts.",
+      "example": {
+        "source": "book:DIR:2.5.2",
+        "text": "Critical alerts triaged within 15 minutes and pre-authorized containment within one hour, for the internal team and the provider."
+      },
+      "note": "One set of service levels for internal teams and providers.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.5.2",
       "term": "Service level (SOC)"
     },
@@ -2757,6 +3377,8 @@
         "security"
       ],
       "definition": "Stealing an authenticated session cookie or token to bypass sign-in and multi-factor authentication.",
+      "note": "Bypasses MFA by reusing a session; detected by replay from a new network or device.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.3",
       "term": "Session token theft"
     },
@@ -2765,6 +3387,12 @@
         "security"
       ],
       "definition": "The level assigned to an incident from its impact and urgency, which sets who is involved and how fast.",
+      "example": {
+        "source": "book:DIR:4.3.1",
+        "text": "One four-level scale replaced separate security and reliability scales."
+      },
+      "note": "Drives who is involved and how fast; the same scale serves security and reliability.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.3.1",
       "term": "Severity"
     },
@@ -2773,6 +3401,8 @@
         "security"
       ],
       "definition": "OpenID specifications for exchanging security events, such as session revocation, between identity providers and applications.",
+      "note": "Lets identity providers and applications share session revocation and risk events.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:8.3.5",
       "term": "Shared Signals Framework"
     },
@@ -2781,6 +3411,12 @@
         "security"
       ],
       "definition": "Security information and event management: the platform that collects, correlates and alerts on security telemetry.",
+      "not_confused_with": [
+        "data-lake-security",
+        "soar"
+      ],
+      "note": "Keeps the detection-relevant data hot; volume drives its cost.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.4",
       "term": "SIEM"
     },
@@ -2789,6 +3425,12 @@
         "security"
       ],
       "definition": "An open, vendor-neutral format for writing detection rules over log data.",
+      "example": {
+        "source": "book:DIR:6.2.2",
+        "text": "New detections written in Sigma where possible, native queries for correlations."
+      },
+      "note": "A portable rule format converted to each SIEM's language.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.2.2",
       "term": "Sigma"
     },
@@ -2798,6 +3440,8 @@
         "cloud-infrastructure"
       ],
       "definition": "A point-in-time copy of a disk or volume, used to preserve cloud workload evidence.",
+      "note": "The cloud equivalent of a disk image; taken before an instance is terminated.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:4.5.3",
       "term": "Snapshot"
     },
@@ -2806,6 +3450,11 @@
         "security"
       ],
       "definition": "Security orchestration, automation and response: tooling that runs playbooks across security and IT systems.",
+      "not_confused_with": [
+        "siem"
+      ],
+      "note": "Automates enrichment, evidence collection and pre-authorized containment.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:13.1.1",
       "term": "SOAR"
     },
@@ -2814,6 +3463,11 @@
         "security"
       ],
       "definition": "Security operations centre: the function that monitors, detects, investigates and responds to security events.",
+      "not_confused_with": [
+        "csirt"
+      ],
+      "note": "Defined by its service catalogue, not by its tools.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.1",
       "term": "SOC"
     },
@@ -2822,6 +3476,8 @@
         "security"
       ],
       "definition": "A capability and maturity model for security operations centres, used for self-assessment.",
+      "note": "A maturity self-assessment, calibrated yearly with external views.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:2.1.2",
       "term": "SOC-CMM"
     },
@@ -2830,6 +3486,8 @@
         "security"
       ],
       "definition": "Server-side request forgery: making a server send requests to destinations the attacker chooses, such as a metadata service.",
+      "note": "Lets an application be used to reach internal endpoints such as the metadata service.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:14.6",
       "term": "SSRF"
     },
@@ -2838,6 +3496,8 @@
         "security"
       ],
       "definition": "OASIS standards for representing threat intelligence (STIX) and exchanging it (TAXII).",
+      "note": "STIX structures threat information; TAXII exchanges it over HTTPS.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.2.4",
       "term": "STIX and TAXII"
     },
@@ -2846,6 +3506,8 @@
         "security"
       ],
       "definition": "An attack through a supplier, service provider or software dependency.",
+      "note": "Starts with an SBOM query and a check of what the code did while it ran.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:16.5",
       "term": "Supply chain compromise"
     },
@@ -2854,6 +3516,8 @@
         "security"
       ],
       "definition": "A known, harmless event generated on purpose to check that telemetry flows and detections fire.",
+      "note": "A daily test event per source type that proves the source still arrives and parses.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.6",
       "term": "Synthetic event"
     },
@@ -2861,7 +3525,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "exercise"
+      ],
       "definition": "A discussion-based exercise in which participants talk through their response to a scenario.",
+      "example": {
+        "source": "book:DIR:20.1",
+        "text": "Tabletops produced 37 findings in a year, including the acquirer's 24-hour notification deadline."
+      },
+      "note": "Tests decisions and roles without touching systems.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:20.1",
       "term": "Tabletop exercise"
     },
@@ -2870,6 +3543,8 @@
         "security"
       ],
       "definition": "The removal of a fraudulent site, app, advertisement or account by the party that hosts or sells it.",
+      "note": "Requested from registrars and hosts for fake shops and phishing sites.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:16.2.6",
       "term": "Takedown"
     },
@@ -2878,6 +3553,8 @@
         "security"
       ],
       "definition": "Logs, events and other signals that systems produce and that detection and investigation use.",
+      "note": "Valued by the detections and investigations it supports, not by volume.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.4.2",
       "term": "Telemetry"
     },
@@ -2886,6 +3563,8 @@
         "security"
       ],
       "definition": "A proactive, hypothesis-driven search for adversary activity that detections have not found.",
+      "note": "Proactive search for adversaries that detections missed; results feed new detections.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:11.1.1",
       "term": "Threat hunting"
     },
@@ -2894,6 +3573,12 @@
         "security"
       ],
       "definition": "The organization's prioritized set of relevant adversaries, threat classes and techniques.",
+      "example": {
+        "source": "book:DIR:3.3",
+        "text": "Six adversary classes produced 42 priority techniques and 9 business abuse patterns."
+      },
+      "note": "Ranks adversaries and their techniques, the basis of detection priorities.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.3",
       "term": "Threat profile"
     },
@@ -2901,7 +3586,16 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "red-team"
+      ],
       "definition": "The European framework for threat-intelligence-based ethical red teaming.",
+      "example": {
+        "source": "book:DIR:20.4",
+        "text": "A red team every two years with separate threat intelligence and red team providers and a control group of four."
+      },
+      "note": "Used voluntarily outside the financial sector.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:20.4",
       "term": "TIBER-EU"
     },
@@ -2910,6 +3604,12 @@
         "security"
       ],
       "definition": "The ordered reconstruction of events in an incident, from first access to recovery.",
+      "example": {
+        "source": "book:DIR:12.2.2",
+        "text": "A structured timeline in the case from escalation, each event with its source and saved query."
+      },
+      "note": "Built during the investigation, not reconstructed afterwards.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:12.2.2",
       "term": "Timeline"
     },
@@ -2918,6 +3618,8 @@
         "security"
       ],
       "definition": "Traffic Light Protocol: FIRST's labels for how widely shared information may be passed on.",
+      "note": "Labels how far shared information may travel, from TLP:RED to TLP:CLEAR.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:3.2.4",
       "term": "TLP"
     },
@@ -2948,6 +3650,11 @@
         "security"
       ],
       "definition": "An alert raised on activity that is actually malicious or matches the detection's intent.",
+      "not_confused_with": [
+        "false-positive"
+      ],
+      "note": "A benign true positive is real activity that is authorized; it is tuned differently from a false positive.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.5.3",
       "term": "True positive"
     },
@@ -2955,7 +3662,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "anomaly-detection"
+      ],
       "definition": "User and entity behaviour analytics: detection based on baselines of user and entity behaviour.",
+      "note": "Baselines users and entities; its alerts need context to be useful.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:5.4.1",
       "term": "UEBA"
     },
@@ -2964,6 +3676,8 @@
         "security"
       ],
       "definition": "A described scenario that a detection or group of detections addresses.",
+      "note": "Expresses what to detect in business terms, mapped to techniques and data.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.4.2",
       "term": "Use case (detection)"
     },
@@ -2972,6 +3686,12 @@
         "security"
       ],
       "definition": "Testing that a detection fires on the behaviour it targets, for example by emulation.",
+      "example": {
+        "source": "book:DIR:6.3.3",
+        "text": "In the first month, 14 detections that had passed unit tests failed end to end."
+      },
+      "note": "Proves that a detection fires on real activity in the real pipeline.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:6.3.3",
       "term": "Validation (detection)"
     },
@@ -2979,7 +3699,12 @@
       "areas": [
         "security"
       ],
+      "broader": [
+        "persistence"
+      ],
       "definition": "A script planted on a web server that gives an attacker remote command execution.",
+      "note": "In 11.6 one sat unused for about seven months on a legacy server of the acquired chain.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.2.3",
       "term": "Web shell"
     },
@@ -2988,6 +3713,8 @@
         "security"
       ],
       "definition": "The end-of-chapter account of the reference retailer applying the chapter's practices, including what went wrong.",
+      "note": "The last section of each chapter, a decision of the reference retailer with options, costs and a failure scenario.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:1.6",
       "term": "Worked example"
     },
@@ -2996,6 +3723,12 @@
         "security"
       ],
       "definition": "Extended detection and response: a platform that combines telemetry and response across endpoint, identity, email, cloud and network.",
+      "not_confused_with": [
+        "edr",
+        "siem"
+      ],
+      "note": "Correlates endpoint, identity, email and cloud signals in one platform.",
+      "reviewed": "2026-12-29",
       "source": "book:DIR:7.5",
       "term": "XDR"
     }
