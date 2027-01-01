@@ -60,7 +60,7 @@ references:
     - summiting-the-pyramid
     - mitre-d3fend
     - mitre-engage
-    - omb-m-21-31
+    - omb-m-26-14
     - ocsf
     - openid-shared-signals
     - owasp-api-security-top-10-2023
@@ -382,7 +382,7 @@ further_reading:
     - nist-sp-800-92
     - nist-sp-800-92r1
     - asd-2024-best-practices-event
-    - omb-m-21-31
+    - omb-m-26-14
     - ocsf
     - majors-2022-observability-engineering
     - mitre-attack: Data sources.

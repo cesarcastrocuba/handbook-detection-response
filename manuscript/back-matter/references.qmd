@@ -107,8 +107,8 @@ references of the sibling security books. Products and open-source projects are 
 - MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
 - MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
 - MITRE. *MITRE Engage*. Current version.
-- Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation
-  Capabilities Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
+- Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network
+  Visibility to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
 - OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk
   Incident Sharing and Coordination Profile*. Current versions.

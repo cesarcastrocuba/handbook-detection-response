@@ -635,9 +635,9 @@ investigation needs based on typical dwell times; deletion procedures; exception
 Retention for investigation should reflect how long intrusions go unnoticed. Dwell times reported in industry studies
 have fallen over the past decade but remain weeks for many intrusions and months for some, particularly those
 discovered by third parties. A common pattern is 90 days of hot data for detection and fast investigation, and 12
-months or more in a cheaper tier. The United States Office of Management and Budget memorandum M-21-31, for example,
-sets 12 months of active storage and a further 18 months of cold storage for many log types at federal agencies, which
-gives a useful reference point even outside its scope.
+months or more in a cheaper tier. The United States Office of Management and Budget memorandum M-26-14 of May 2026,
+which replaced M-21-31, for example, requires federal agencies to keep logs actively searchable for at least six months
+and retrievable for one year, which gives a useful reference point even outside its scope.
 
 ### 5.5.2 Integrity Protection
 
@@ -830,8 +830,8 @@ before deployment.
   Revision 1, initial public draft, 2023.
 - Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and
   Threat Detection*. 2024.
-- Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation
-  Capabilities Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
+- Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network
+  Visibility to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
 - Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
