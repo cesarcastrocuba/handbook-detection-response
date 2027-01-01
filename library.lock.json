@@ -1,5 +1,5 @@
 {
-  "commit": "fc24a6f0d97918d386e41cd1c6d1b0c644bd0b5a",
+  "commit": "6a0d3fbccac33da61e32fc2700d235b8acb8a089",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -502,25 +502,32 @@
     "aim-security-2025-echoleak": {
       "citation": "Aim Security. \"EchoLeak\" (CVE-2025-32711). June 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "EchoLeak",
       "year": 2025
     },
     "allspaw-2016-debriefing-facilitation": {
       "citation": "Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Debriefing Facilitation Guide",
+      "url": "https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf",
       "year": 2016
     },
     "amazon-web-services-2025-security-bulletin-aws": {
-      "citation": "Amazon Web Services. \"Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension\" (CVE-2025-8217). 23 July 2025.",
+      "citation": "Amazon Web Services. \"Security Update for Amazon Q Developer Extension for Visual Studio Code (Version #1.84)\". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.",
       "kind": "article",
-      "title": "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension",
+      "reviewed": "2027-01-01",
+      "title": "Security Update for Amazon Q Developer Extension for Visual Studio Code (Version",
+      "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
       "year": 2025
     },
     "anthropic-2025-disrupting-ai-orchestrated": {
       "citation": "Anthropic. \"Disrupting an AI-Orchestrated Cyber Espionage Campaign\". 13 November 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Disrupting an AI-Orchestrated Cyber Espionage Campaign",
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
       "year": 2025
     },
     "anthropic-2026-detecting-preventing-distillation": {
@@ -533,13 +540,17 @@
     "asd-2024-best-practices-event": {
       "citation": "Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and Threat Detection*. 2024.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Best Practices for Event Logging and Threat Detection",
+      "url": "https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection",
       "year": 2024
     },
     "asdacsc-2025-implementing-siem-soar": {
       "citation": "Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Implementing SIEM and SOAR Platforms: Executive Guidance",
+      "url": "https://www.cyber.gov.au/business-government/detecting-responding-to-threats/event-logging/implementing-siem-soar-platforms",
       "year": 2025
     },
     "atomic-red-team": {
@@ -581,7 +592,9 @@
     "bianco-2013-pyramid-pain": {
       "citation": "Bianco, D. J. \"The Pyramid of Pain\". Blog post, 2013.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Pyramid of Pain",
+      "url": "https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html",
       "year": 2013
     },
     "boin-2016-politics-crisis-management": {
@@ -635,7 +648,9 @@
     "cert-2022-insider-threat-guide": {
       "citation": "Software Engineering Institute, CERT National Insider Threat Center. *Common Sense Guide to Mitigating Insider Threats*, Seventh Edition. Carnegie Mellon University, 2022.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Common Sense Guide to Mitigating Insider Threats",
+      "url": "https://www.sei.cmu.edu/library/common-sense-guide-to-mitigating-insider-threats-seventh-edition/",
       "year": 2022
     },
     "check-point-2025-hexstrike-ai-when": {
@@ -653,13 +668,17 @@
     "cisa-2021-incident-vulnerability-playbooks": {
       "citation": "Cybersecurity and Infrastructure Security Agency. *Federal Government Cybersecurity Incident and Vulnerability Response Playbooks*. CISA, 2021.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Federal Government Cybersecurity Incident and Vulnerability Response Playbooks",
+      "url": "https://www.cisa.gov/news-events/news/incident-and-vulnerability-response-playbooks",
       "year": 2021
     },
     "cisa-2023-stopransomware-guide": {
       "citation": "Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center. *#StopRansomware Guide*. 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "#StopRansomware Guide",
+      "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
       "year": 2023
     },
     "cisa-2026-defending-against-malicious": {
@@ -676,7 +695,9 @@
     "cisansa-2023-identity-access-management": {
       "citation": "Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and Access Management Recommended Best Practices for Administrators*. 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Identity and Access Management Recommended Best Practices for Administrators",
+      "url": "https://www.cisa.gov/news-events/alerts/2023/03/21/cisa-and-nsa-release-enduring-security-framework-guidance-identity-and-access-management",
       "year": 2023
     },
     "clark-2026-jadepuffer-agentic-ransomware": {
@@ -698,6 +719,7 @@
     "collins-2017-network-security-through": {
       "citation": "Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Network Security Through Data Analysis",
       "year": 2017
     },
@@ -732,19 +754,25 @@
     "enisa-2010-incident-management-guide": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*. ENISA, 2010.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Good Practice Guide for Incident Management",
+      "url": "https://www.enisa.europa.eu/publications/good-practice-guide-for-incident-management",
       "year": 2010
     },
     "enisa-2020-csirt-soc": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "How to Set Up CSIRT and SOC",
+      "url": "https://www.enisa.europa.eu/node/10720",
       "year": 2020
     },
     "enisa-2025-nis2-implementation-guidance": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "NIS2 Technical Implementation Guidance",
+      "url": "https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance",
       "year": 2025
     },
     "enisa-ecsf": {
@@ -776,7 +804,9 @@
     "eu-2025-cyber-blueprint": {
       "citation": "Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis management*. Official Journal of the European Union, C/2025/3445, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Council Recommendation on an EU Blueprint for cyber crisis management",
+      "url": "https://eur-lex.europa.eu/eli/C/2025/3445/oj",
       "year": 2025
     },
     "eu-directive-2022-2555": {
@@ -882,12 +912,15 @@
     "heuer-1999-psychology-intelligence-analysis": {
       "citation": "Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central Intelligence Agency, 1999.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Psychology of Intelligence Analysis",
+      "url": "https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2",
       "year": 1999
     },
     "hollnagel-2014-safety-i-safety": {
       "citation": "Hollnagel, E. *Safety-I and Safety-II: The Past and Future of Safety Management*. Ashgate, 2014.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Safety-I and Safety-II: The Past and Future of Safety Management",
       "year": 2014
     },
@@ -1002,7 +1035,9 @@
     "knerler-2022-11-strategies-soc": {
       "citation": "Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations Center*. MITRE, 2022.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "11 Strategies of a World-Class Cybersecurity Operations Center",
+      "url": "https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center",
       "year": 2022
     },
     "koi-security-2025": {
@@ -1050,6 +1085,7 @@
     "luttgens-2014-incident-response-computer": {
       "citation": "Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed. McGraw-Hill, 2014.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Incident Response and Computer Forensics",
       "year": 2014
     },
@@ -1347,7 +1383,9 @@
     "ofac-2021-ransomware-advisory": {
       "citation": "U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments*. 2021.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments",
+      "url": "https://ofac.treasury.gov/media/912981/download",
       "year": 2021
     },
     "ogsp-2025-owasp-top-10": {
@@ -1421,7 +1459,9 @@
     "parasuraman-1997-humans-automation-use": {
       "citation": "Parasuraman, R. and Riley, V. \"Humans and Automation: Use, Misuse, Disuse, Abuse\". *Human Factors*, 39(2), 1997.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+      "url": "https://doi.org/10.1518/001872097778543886",
       "year": 1997
     },
     "pci-dss-4-0-1": {
@@ -1478,12 +1518,14 @@
     "roddie-2023-practical-threat-detection": {
       "citation": "Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Practical Threat Detection Engineering",
       "year": 2023
     },
     "schnepp-2017-incident-management-operations": {
       "citation": "Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Incident Management for Operations",
       "year": 2017
     },
@@ -1546,7 +1588,9 @@
     "strom-2018-mitre-att-ck": {
       "citation": "Strom, B. E., Applebaum, A., Miller, D. P., Nickels, K. C., Pennington, A. G. and Thomas, C. B. *MITRE ATT&CK: Design and Philosophy*. The MITRE Corporation, 2018.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "MITRE ATT&CK: Design and Philosophy",
+      "url": "https://www.mitre.org/news-insights/publication/mitre-attck-design-and-philosophy",
       "year": 2018
     },
     "summiting-the-pyramid": {
@@ -1650,6 +1694,7 @@
     "woods-2010-behind-human-error": {
       "citation": "Woods, D. D., Dekker, S., Cook, R., Johannesen, L. and Sarter, N. *Behind Human Error*. Second Edition. Ashgate, 2010.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Behind Human Error",
       "year": 2010
     },
@@ -1662,6 +1707,7 @@
     "yahia-2023-effective-threat-investigation": {
       "citation": "Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Effective Threat Investigation for SOC Analysts",
       "year": 2023
     },

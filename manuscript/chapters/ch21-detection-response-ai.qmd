@@ -1046,8 +1046,8 @@ unmanaged device was raised to high severity.
 - Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
 - Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.
 - Straiker. Report on the Villager penetration testing framework. 11 September 2025.
-- Amazon Web Services. "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension"
-  (CVE-2025-8217). 23 July 2025.
+- Amazon Web Services. "Security Update for Amazon Q Developer Extension for Visual Studio Code
+  (Version #1.84)". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.
 - Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.
 - Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
   Networks, 25 September 2025.
