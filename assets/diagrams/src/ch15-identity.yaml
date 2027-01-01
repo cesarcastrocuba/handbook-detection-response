@@ -1,0 +1,9 @@
+type: steps
+title: Recovery order for identity systems after a privileged compromise
+alt: Regain control with break-glass accounts, clean workstations and an out-of-band tenant; recover identity infrastructure; reset privileged accounts; rotate non-human identities; revoke user sessions and tokens across the tenant.
+items:
+  - {label: Regain control, text: "break-glass, clean workstations, out-of-band tenant"}
+  - {label: Identity infrastructure, text: "directory, IdP admin plane, federation trusts, signing keys", highlight: true}
+  - {label: Privileged accounts, text: "reset, re-register; ticket account reset twice"}
+  - {label: Non-human identities, text: "secrets, keys, certificates"}
+  - {label: User sessions and tokens, text: tenant-wide revocation}

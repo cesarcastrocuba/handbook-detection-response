@@ -1,0 +1,10 @@
+type: cycle
+title: The intelligence cycle driven by requirements and feedback
+alt: Direction through priority intelligence requirements, collection, processing, analysis, dissemination and feedback from consumers, which returns to direction.
+items:
+  - {label: Direction, text: priority intelligence requirements, highlight: true}
+  - {label: Collection, text: internal and external sources}
+  - {label: Processing, text: "normalized indicators, translated reports"}
+  - {label: Analysis, text: "relevance, confidence, implications"}
+  - {label: Dissemination, text: to each consumer}
+  - {label: Feedback, text: from consumers}

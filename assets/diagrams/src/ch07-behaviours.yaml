@@ -1,0 +1,9 @@
+type: steps
+title: Behavioural detections along the intrusion, ending in ransomware precursors
+alt: Behavioural detections for execution by living off the land, credential access, persistence and lateral movement, ending in ransomware precursors such as deleted shadow copies and stopped backups.
+items:
+  - {label: Execution, text: living off the land}
+  - {label: Credential access, text: "credential memory, dumped stores"}
+  - {label: Persistence, text: "new services, scheduled tasks, start-up changes"}
+  - {label: Lateral movement, text: "remote services, management protocols from unusual sources"}
+  - {label: Ransomware precursors, text: "shadow copies deleted, backups stopped", highlight: true}

@@ -1,0 +1,8 @@
+type: bands
+title: The one-page detection and response scorecard
+alt: Three rows, outcomes, capability and health, each measure with a target, status, 12-month trend and a 150-word narrative.
+across: "Each measure: target, status, 12-month trend; one 150-word narrative"
+items:
+  - {label: Outcomes, text: "time to contain, internal detection, incidents"}
+  - {label: Capability, text: "technique coverage, crown-jewel telemetry, exercise findings", highlight: true}
+  - {label: Health, text: "precision, triage service level, escalation quality, attrition"}

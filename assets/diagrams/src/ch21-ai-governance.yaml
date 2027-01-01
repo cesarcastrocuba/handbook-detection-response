@@ -1,0 +1,10 @@
+type: bands
+title: Governing AI in detection and response
+alt: A policy of permitted uses and autonomy levels spans a named owner per AI tool, AI literacy training, vendor assessment and records of labels, accepted suggestions and agent logs.
+across: "Policy: permitted uses and autonomy levels"
+across_highlight: true
+items:
+  - {label: Named owner, text: per AI tool}
+  - {label: AI literacy, text: training}
+  - {label: Vendor, text: assessment}
+  - {label: Records, text: "labels, accepted suggestions, agent logs"}
