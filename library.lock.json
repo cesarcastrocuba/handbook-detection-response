@@ -1491,12 +1491,13 @@
       "title": "2026 Data Breach Investigations Report",
       "year": 2026
     },
-    "watchtowr-2026-php2shell-php-remote": {
-      "citation": "watchTowr. \"PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)\". 2026.",
+    "walker-2026-php2shell-disclosure-unravels": {
+      "accessed": "2027-01-01",
+      "citation": "Walker, James. \"PHP2Shell disclosure unravels after leaks forced early patch drop\". TechTarget, 22 October 2026.",
       "kind": "article",
-      "status": "superseded",
-      "superseded_by": "walker-2026-php2shell-disclosure-unravels",
-      "title": "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)",
+      "reviewed": "2027-01-01",
+      "title": "PHP2Shell disclosure unravels after leaks forced early patch drop",
+      "url": "https://www.techtarget.com/cybersecurity/news/366652613/PHP2Shell-disclosure-unravels-after-leaks-forced-early-patch-drop",
       "year": 2026
     },
     "webauthn-ctap": {

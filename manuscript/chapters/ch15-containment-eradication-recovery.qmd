@@ -862,7 +862,8 @@ the messages each integration would send.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
   Enterprise matrix, Persistence (TA0003).
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 
 <!-- /library -->
 

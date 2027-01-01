@@ -110,7 +110,7 @@ references:
     - pci-pfi-program-guide
     - cert-2022-insider-threat-guide
     - ofac-2021-ransomware-advisory
-    - watchtowr-2026-php2shell-php-remote
+    - walker-2026-php2shell-disclosure-unravels
     - yahia-2023-effective-threat-investigation
     part-iv-regulation-learning-and-exercises:
     - allspaw-2016-debriefing-facilitation
@@ -471,7 +471,7 @@ further_reading:
     - microsoft-ad-forest-recovery
     - mitre-attack: Enterprise matrix, Persistence (TA0003).
     - mandiant-2026-m-trends-2026
-    - watchtowr-2026-php2shell-php-remote
+    - walker-2026-php2shell-disclosure-unravels
     ch16:
     - cisa-2023-stopransomware-guide
     - fbi-business-email-compromise

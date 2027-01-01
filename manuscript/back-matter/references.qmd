@@ -191,7 +191,8 @@ references of the sibling security books. Products and open-source projects are 
   Mitigating Insider Threats*, Seventh Edition. Carnegie Mellon University, 2022.
 - U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential
   Sanctions Risks for Facilitating Ransomware Payments*. 2021.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 - Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
 
 <!-- /library -->
