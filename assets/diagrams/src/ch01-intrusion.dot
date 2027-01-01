@@ -8,5 +8,5 @@ digraph G {
  exfil [label="Exfiltration\nor impact"];
  access -> exec -> cred -> move -> coll -> exfil;
  d [shape=note, label="Detection opportunity\nat every step"];
- d -> cred [style=dashed]; d -> move [style=dashed]; d -> exfil [style=dashed];
+ d -> access [style=dashed]; d -> exec [style=dashed]; d -> cred [style=dashed]; d -> move [style=dashed]; d -> coll [style=dashed]; d -> exfil [style=dashed];
 }
