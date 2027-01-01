@@ -1,5 +1,5 @@
 {
-  "commit": "8a5deb04ec0c558fa25f2ff99ce6788a0e64ab12",
+  "commit": "fc24a6f0d97918d386e41cd1c6d1b0c644bd0b5a",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -587,12 +587,14 @@
     "boin-2016-politics-crisis-management": {
       "citation": "Boin, A., 't Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management: Public Leadership under Pressure*. Second Edition. Cambridge University Press, 2016.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Politics of Crisis Management: Public Leadership under Pressure",
       "year": 2016
     },
     "bollinger-2015-crafting-infosec-playbook": {
       "citation": "Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Crafting the InfoSec Playbook",
       "year": 2015
     },
@@ -618,12 +620,15 @@
       "citation": "Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*. Center for Cyber Intelligence Analysis and Threat Research, 2013.",
       "kind": "framework",
       "label": "Diamond Model",
+      "reviewed": "2027-01-01",
       "title": "The Diamond Model of Intrusion Analysis",
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA586960.pdf",
       "year": 2013
     },
     "carvey-2018-investigating-windows-systems": {
       "citation": "Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Investigating Windows Systems",
       "year": 2018
     },
@@ -720,6 +725,7 @@
       "citation": "European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*. Version 2.0, 2023.",
       "kind": "guideline",
       "label": "EDPB Guidelines 9/2022",
+      "reviewed": "2027-01-01",
       "title": "Guidelines 9/2022 on personal data breach notification under GDPR",
       "year": 2023
     },
@@ -895,6 +901,7 @@
     "hutchins-2011-intelligence-driven-computer": {
       "citation": "Hutchins, E. M., Cloppert, M. J. and Amin, R. M. \"Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains\". Lockheed Martin, 2011.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains",
       "year": 2011
     },
@@ -1030,6 +1037,7 @@
     "ligh-2014-art-memory-forensics": {
       "citation": "Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Art of Memory Forensics",
       "year": 2014
     },
@@ -1045,11 +1053,13 @@
       "title": "Incident Response and Computer Forensics",
       "year": 2014
     },
-    "majors-2022-observability-engineering": {
-      "citation": "Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.",
-      "kind": "web",
+    "majors-2026-observability-engineering": {
+      "citation": "Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.",
+      "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Observability Engineering",
-      "year": 2022
+      "url": "https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/",
+      "year": 2026
     },
     "mandiant-2025-defending-vsphere-unc3944": {
       "citation": "Mandiant, Google Threat Intelligence Group. \"Defending vSphere from UNC3944\". 23 July 2025.",
@@ -1207,6 +1217,7 @@
       "citation": "NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science Challenges*. NIST IR 8006, 2020.",
       "kind": "guideline",
       "label": "NIST IR 8006",
+      "reviewed": "2027-01-01",
       "title": "NIST Cloud Computing Forensic Science Challenges",
       "year": 2020
     },
@@ -1240,6 +1251,7 @@
       "citation": "Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE Framework)*. NIST SP 800-181 Revision 1, 2020.",
       "kind": "framework",
       "label": "NICE Framework",
+      "reviewed": "2027-01-01",
       "title": "Workforce Framework for Cybersecurity (NICE Framework)",
       "year": 2020
     },
@@ -1272,6 +1284,7 @@
       "citation": "Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-61r3",
+      "reviewed": "2027-01-01",
       "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile",
       "year": 2025
     },
@@ -1442,7 +1455,9 @@
       "citation": "Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.",
       "kind": "framework",
       "label": "PEAK",
+      "reviewed": "2027-01-01",
       "title": "The PEAK Threat Hunting Framework",
+      "url": "https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html",
       "year": 2023
     },
     "rfc-3227": {
@@ -1456,6 +1471,7 @@
     "roberts-2023-intelligence-driven-incident": {
       "citation": "Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*. 2nd ed. O'Reilly, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Intelligence-Driven Incident Response: Outwitting the Adversary",
       "year": 2023
     },
@@ -1475,7 +1491,9 @@
       "citation": "U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure*. Final rule, 2023 (Form 8-K Item 1.05).",
       "kind": "law",
       "label": "SEC cybersecurity disclosure rule",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure",
+      "url": "https://www.sec.gov/news/press-release/2023-139",
       "year": 2023
     },
     "sigma-specification-2": {
@@ -1493,7 +1511,9 @@
       "citation": "Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.",
       "kind": "framework",
       "label": "SIM3",
-      "title": "SIM3: Security Incident Management Maturity Model"
+      "reviewed": "2027-01-01",
+      "title": "SIM3: Security Incident Management Maturity Model",
+      "url": "https://www.trusted-introducer.org/SIM3-Reference-Model.pdf"
     },
     "skelton-2019-team-topologies": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.",
@@ -1541,7 +1561,9 @@
       "citation": "Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*. 2018.",
       "kind": "framework",
       "label": "TaHiTI",
+      "reviewed": "2027-01-01",
       "title": "TaHiTI: Targeted Hunting integrating Threat Intelligence",
+      "url": "https://www.betaalvereniging.nl/wp-content/uploads/2026/03/TaHiTI-Threat-Hunting-Methodology-whitepaper.pdf",
       "year": 2018
     },
     "taxii-2-1": {
@@ -1582,6 +1604,7 @@
       "citation": "Forum of Incident Response and Security Teams. *Traffic Light Protocol (TLP)*. Version 2.0, 2022.",
       "kind": "standard",
       "label": "TLP 2.0",
+      "reviewed": "2027-01-01",
       "title": "Traffic Light Protocol (TLP)",
       "year": 2022
     },

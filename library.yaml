@@ -53,7 +53,7 @@ references:
     - kubernetes-auditing
     - lee-2016-who-what-where
     - linux-journal-2026-ai-uncovers-15
-    - majors-2022-observability-engineering
+    - majors-2026-observability-engineering
     - meunier-2026-http-message-signatures
     - meyer-2026-when-malware-borrows
     - mitre-atlas-adversarial-threat
@@ -384,7 +384,7 @@ further_reading:
     - asd-2024-best-practices-event
     - omb-m-26-14
     - ocsf
-    - majors-2022-observability-engineering
+    - majors-2026-observability-engineering
     - mitre-attack: Data sources.
     - asdacsc-2025-implementing-siem-soar
     ch06:

@@ -833,7 +833,7 @@ before deployment.
 - Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network
   Visibility to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
-- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
   Data sources.
 - Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies.
