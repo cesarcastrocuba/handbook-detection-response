@@ -41,7 +41,7 @@ trusted, when an incident needs it.
 The first question in telemetry architecture is not which tool to buy but which data is needed. The answer comes from
 the threat profile and the crown jewels: what adversaries do, where they do it and what evidence each step leaves.
 This section describes how to derive telemetry requirements, the main source categories, how to handle sources the
-organization does not control, and how to measure coverage honestly.
+organization does not control, and how to measure coverage honestly. Figure 5.1 shows telemetry sources across the retailer's estate.
 
 ![Figure 5.1 — Telemetry sources across the retailer's estate](../../assets/diagrams/rendered/ch05-sources.png){#fig-5-1 width="100%"}
 
@@ -197,7 +197,7 @@ Decide how telemetry sources are prioritized.
 Telemetry arrives in hundreds of formats. A sign-in looks different in the identity provider, the VPN, the cloud
 console and the organization's own application. Detection and investigation need to treat them as the same kind of
 event. This section describes parsing and normalization, common schemas such as [OCSF]{source=ocsf}, enrichment, data quality and how
-schemas are governed.
+schemas are governed. Figure 5.2 shows the path from source formats to a common, enriched schema.
 
 ![Figure 5.2 — From source formats to a common, enriched schema](../../assets/diagrams/rendered/ch05-normalization.png){#fig-5-2 width="100%"}
 
@@ -328,7 +328,7 @@ Choose where normalization happens.
 Between sources and storage sits the telemetry pipeline: agents, collectors, buffers and processors that move data,
 transform it and decide where it goes. A well-designed pipeline is one of the most effective ways to control cost and
 improve quality. This section describes pipeline architecture, routing by value, reduction techniques, reliability and
-the economics of telemetry.
+the economics of telemetry. Figure 5.3 shows a telemetry pipeline routing data by value.
 
 ![Figure 5.3 — A telemetry pipeline routing data by value](../../assets/diagrams/rendered/ch05-pipeline.png){#fig-5-3 width="100%"}
 
@@ -471,7 +471,7 @@ Choose how to control telemetry cost.
 
 The traditional answer to security telemetry was a SIEM: one platform that ingests, stores, correlates and searches
 everything. Rising volumes and costs have led many organizations to combine a SIEM with a security data lake or to
-search data where it lives. This section describes the roles of each, how they combine, and how to choose.
+search data where it lives. This section describes the roles of each, how they combine, and how to choose. Figure 5.4 shows storage and analytics tiers: SIEM, security data lake and archive.
 
 ![Figure 5.4 — Storage and analytics tiers: SIEM, security data lake and archive](../../assets/diagrams/rendered/ch05-tiers.png){#fig-5-4 width="100%"}
 
@@ -616,7 +616,7 @@ Choose the telemetry platform architecture.
 
 Telemetry that is deleted too soon, altered by an adversary or rejected as evidence fails when it matters most. This
 section describes retention policy, integrity protection, audit trails, legal hold and the privacy obligations that
-apply to security data.
+apply to security data. Figure 5.5 shows retention, immutable storage and legal hold.
 
 ![Figure 5.5 — Retention, immutable storage and legal hold](../../assets/diagrams/rendered/ch05-retention-hold.png){#fig-5-5 width="100%"}
 
@@ -766,7 +766,7 @@ fields and sources it used. Firewall allowed-connection logs were aggregated int
 full records sent to the data lake. DNS query logs were routed to the lake, with only queries matching threat
 intelligence or rare-domain filters sent to the SIEM. Debug and health check events were dropped. Endpoint telemetry
 was filtered to the event types used by detections, with full telemetry kept for 30 days on the endpoint platform. The
-23 missing source types, mostly low-volume identity, cloud and application events, were added to the SIEM.
+23 missing source types, mostly low-volume identity, cloud and application events, were added to the SIEM. Figure 5.6 shows SIEM ingest before and after routing by value.
 
 ![Figure 5.6 — SIEM ingest before and after routing by value](../../assets/diagrams/rendered/ch05-cost.png){#fig-5-6 width="100%"}
 

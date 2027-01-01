@@ -38,7 +38,7 @@ A tabletop exercise is a discussion-based session in which participants work thr
 describing what they would do at each stage. It tests plans, roles, decisions and coordination without touching
 systems. CISA publishes tabletop exercise packages that offer ready-made scenarios and facilitation material. This
 section describes types of tabletop, scenario design, running the exercise, involving executives, the business and
-suppliers, and capturing findings.
+suppliers, and capturing findings. Figure 20.1 shows how a tabletop scenario unfolds through timed injects that force decisions.
 
 ![Figure 20.1 — A tabletop scenario unfolds through timed injects that force decisions](../../assets/diagrams/rendered/ch20-tabletop.png){#fig-20-1 width="100%"}
 
@@ -173,7 +173,7 @@ Choose who designs and facilitates tabletop exercises.
 Purple teaming is a collaborative exercise in which offensive specialists emulate adversary techniques while defenders
 watch, detect and improve in real time. Unlike a red team engagement, it is open: both sides work together, technique by
 technique, to find and close gaps. This section describes what purple teaming is, planning, execution, measuring
-outcomes and integration with detection engineering.
+outcomes and integration with detection engineering. Figure 20.2 shows the purple team loop: emulate, observe, improve, re-test.
 
 ![Figure 20.2 — The purple team loop: emulate, observe, improve, re-test](../../assets/diagrams/rendered/ch20-purple.png){#fig-20-2 width="100%"}
 
@@ -307,7 +307,7 @@ Choose who provides the offensive side of purple teaming.
 Breach and attack simulation tools run automated, safe versions of attack techniques continuously or on schedule, and
 check whether controls prevented or detected them. They complement human-led exercises by providing frequent, broad
 validation. This section describes what breach and attack simulation is, its uses, its limitations, integration with
-continuous validation and managing scenarios and noise.
+continuous validation and managing scenarios and noise. Figure 20.3 shows breach and attack simulation checking prevention and detection.
 
 ![Figure 20.3 — Breach and attack simulation checking prevention and detection](../../assets/diagrams/rendered/ch20-bas.png){#fig-20-3 width="100%"}
 
@@ -432,7 +432,7 @@ A red team engagement emulates a realistic adversary trying to reach defined obj
 knowledge, to test the whole defence: prevention, detection, response and people. Threat-led testing frameworks such as
 [TIBER-EU]{source=tiber-eu}, updated in 2025 to align with [DORA]{source=eu-regulation-2022-2554}'s threat-led penetration testing requirements, structure such engagements
 around current threat intelligence. This section describes red teaming, threat-led frameworks, rules of engagement,
-scenarios and targeted intelligence, and replay after the engagement.
+scenarios and targeted intelligence, and replay after the engagement. Figure 20.4 shows phases of a threat-led red team engagement.
 
 ![Figure 20.4 — Phases of a threat-led red team engagement](../../assets/diagrams/rendered/ch20-redteam.png){#fig-20-4 width="100%"}
 
@@ -561,7 +561,7 @@ Choose how often to run red team engagements.
 
 Individual exercises are useful; a programme that combines them over time, aligned with the threat profile and the
 organization's changes, is far more valuable. This section describes the annual exercise plan, the mix of methods,
-safety and deconfliction, tracking findings and measuring the programme.
+safety and deconfliction, tracking findings and measuring the programme. Figure 20.5 shows the exercise programme as a cycle.
 
 ![Figure 20.5 — The exercise programme as a cycle](../../assets/diagrams/rendered/ch20-exercise-programme.png){#fig-20-5 width="100%"}
 
@@ -719,7 +719,7 @@ one
 cluster, where audit logging for secrets was at metadata level instead of full level, and administrative changes on the
 payment gateway console, whose logs were not forwarded. By Friday, six detections had been written, tested and
 committed,
-and two telemetry gaps had been raised as actions.
+and two telemetry gaps had been raised as actions. Figure 20.6 shows the payment path coverage before and after the purple team week.
 
 ![Figure 20.6 — Payment path coverage before and after the purple team week](../../assets/diagrams/rendered/ch20-payment.png){#fig-20-6 width="100%"}
 

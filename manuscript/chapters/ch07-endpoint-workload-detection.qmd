@@ -35,7 +35,7 @@ with identity, network and cloud signals so that analysts see one story, not sca
 Endpoint detection and response (EDR) platforms combine a sensor on each device with a back end that stores telemetry,
 runs detections and allows remote investigation and response. Their architecture determines what can be seen, how fast
 and with what impact on the devices. This section describes the components, deployment and coverage, health
-monitoring, response capabilities and the protection of the sensors themselves.
+monitoring, response capabilities and the protection of the sensors themselves. Figure 7.1 shows the endpoint detection and response architecture.
 
 ![Figure 7.1 — Endpoint detection and response architecture](../../assets/diagrams/rendered/ch07-edr.png){#fig-7-1 width="100%"}
 
@@ -180,7 +180,7 @@ Decide how much endpoint telemetry to keep beyond the EDR platform.
 EDR platforms come with vendor detections, but their value for a specific organization depends on custom behavioural
 detections built for its threat profile and tuned for its environment. This section describes the main families of
 endpoint behaviours worth detecting: execution, credential access, persistence, lateral movement, ransomware
-precursors and AI agents on endpoints.
+precursors and AI agents on endpoints. Figure 7.2 shows behavioural detections along the intrusion, ending in ransomware precursors.
 
 ![Figure 7.2 — Behavioural detections along the intrusion, ending in ransomware precursors](../../assets/diagrams/rendered/ch07-behaviours.png){#fig-7-2 width="100%"}
 
@@ -394,7 +394,7 @@ Decide when endpoint detections trigger automatic containment.
 Retailers run large numbers of endpoints outside the data centre: tills, store servers, self-checkout machines,
 kiosks, handheld scanners and back-office computers. They are physically exposed, often managed by suppliers,
 constrained in what software they can run and critical to sales. This section describes how to approach detection on
-these devices.
+these devices. Figure 7.3 shows store endpoints, their constraints and detection points.
 
 ![Figure 7.3 — Store endpoints, their constraints and detection points](../../assets/diagrams/rendered/ch07-store.png){#fig-7-3 width="100%"}
 
@@ -527,7 +527,7 @@ Choose the detection approach for fixed-function store devices.
 Much of a modern retailer's online business runs on Linux servers and containers in managed Kubernetes clusters. These
 workloads are often monitored thoroughly for performance and barely at all for security. This section describes
 detection on Linux hosts, container runtime security, Kubernetes audit signals, cloud workload sensors, the hand-off
-from delivery to runtime, and exploited runtimes and kernel flaws.
+from delivery to runtime, and exploited runtimes and kernel flaws. Figure 7.4 shows detection layers for Linux hosts and container workloads.
 
 ![Figure 7.4 — Detection layers for Linux hosts and container workloads](../../assets/diagrams/rendered/ch07-runtime.png){#fig-7-4 width="100%"}
 
@@ -726,7 +726,7 @@ Choose how to monitor container workloads.
 Endpoint signals become far more powerful when combined with identity, network, email and cloud signals. The
 combination is often marketed as extended detection and response (XDR). Whether bought as a product or built on a SIEM
 and data lake, the underlying need is the same: correlate signals across domains into one view of an incident. This
-section describes what correlation requires and how to achieve it.
+section describes what correlation requires and how to achieve it. Figure 7.5 shows extended detection: signals from several domains correlated into one incident.
 
 ![Figure 7.5 — Extended detection: signals from several domains correlated into one incident](../../assets/diagrams/rendered/ch07-xdr.png){#fig-7-5 width="100%"}
 
@@ -867,7 +867,7 @@ enforcement mode store by store. Detection engineers wrote three detections: any
 application and approved vendor tools reading the till application's memory; any allow-listing violation on a till;
 and any connection from a till to a destination other than its store server and the payment endpoints. Each was
 emulated in a lab store with a benign memory-reading tool. The MDR provider was pre-authorized to isolate a single
-till, since the store can keep selling on its other tills, but must call the on-call before isolating a store server.
+till, since the store can keep selling on its other tills, but must call the on-call before isolating a store server. Figure 7.6 shows layered detection on legacy tills until migration.
 
 ![Figure 7.6 — Layered detection on legacy tills until migration](../../assets/diagrams/rendered/ch07-tills.png){#fig-7-6 width="100%"}
 

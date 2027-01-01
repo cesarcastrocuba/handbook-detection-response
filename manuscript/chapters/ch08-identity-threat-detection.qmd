@@ -37,7 +37,7 @@ and least watched accounts.
 Identity attacks range from crude guessing of passwords to sophisticated theft of session tokens and manipulation of
 federation trust. Detection begins with understanding which techniques adversaries use against which identity systems.
 This section describes credential attacks, phishing that defeats multi-factor authentication, attacks on directories
-and identity providers, consent and application abuse, and help desk social engineering.
+and identity providers, consent and application abuse, and help desk social engineering. Figure 8.1 shows identity attack techniques across the identity lifecycle.
 
 ![Figure 8.1 — Identity attack techniques across the identity lifecycle](../../assets/diagrams/rendered/ch08-techniques.png){#fig-8-1 width="100%"}
 
@@ -360,7 +360,7 @@ Decide how far to rely on identity provider risk signals.
 With phishing-resistant authentication making credential theft less useful, adversaries increasingly steal what
 authentication produces: session cookies, access tokens and refresh tokens. A stolen token lets an adversary act as
 the user without signing in. This section describes token theft, replay detection, anomalous session behaviour, token
-protection and continuous access evaluation.
+protection and continuous access evaluation. Figure 8.2 shows token theft and replay, and where it can be detected.
 
 ![Figure 8.2 — Token theft and replay, and where it can be detected](../../assets/diagrams/rendered/ch08-token.png){#fig-8-2 width="100%"}
 
@@ -493,7 +493,7 @@ Choose how to limit the value of stolen tokens.
 Identity attacks move fast: an adversary with a stolen token can set up mailbox rules, register a new device and begin
 fraud within minutes. Response must be equally fast, which often means automated. This section describes the response
 actions available in identity systems, risk-based conditional access, automated playbooks, the user's role and the
-safeguards automation needs.
+safeguards automation needs. Figure 8.3 shows automated identity response with safeguards.
 
 ![Figure 8.3 — Automated identity response with safeguards](../../assets/diagrams/rendered/ch08-identity-response.png){#fig-8-3 width="100%"}
 
@@ -637,7 +637,7 @@ Decide which identity response actions run automatically.
 Service accounts, workload identities, application credentials, API keys and automation accounts usually outnumber
 human users, often hold broad privileges and rarely have strong authentication or anyone watching them. Adversaries
 know this. This section describes the landscape of non-human identities, how they are abused, how to baseline their
-behaviour, how to detect secret leakage and how to respond.
+behaviour, how to detect secret leakage and how to respond. Figure 8.4 shows non-human identities and detection by behavioural baseline.
 
 ![Figure 8.4 — Non-human identities and detection by behavioural baseline](../../assets/diagrams/rendered/ch08-nhi.png){#fig-8-4 width="100%"}
 
@@ -794,7 +794,7 @@ country, from a different browser. The correlated detection added a new mailbox 
 payable on the same account. Automation revoked the four users' sessions, removed the rules and blocked the hosting
 provider's address range for workforce sign-ins; the on-call incident commander declared a level 2 incident. The email
 security team removed the phishing message from all mailboxes, and the two users who had entered credentials but whose
-sessions had not been used had their passwords reset.
+sessions had not been used had their passwords reset. Figure 8.5 shows timeline of the AiTM attack on store managers and the automated response.
 
 ![Figure 8.5 — Timeline of the AiTM attack on store managers and the automated response](../../assets/diagrams/rendered/ch08-aitm.png){#fig-8-5 width="100%"}
 

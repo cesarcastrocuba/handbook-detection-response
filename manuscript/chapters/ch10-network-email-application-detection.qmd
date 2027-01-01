@@ -36,7 +36,7 @@ which the same attack can arrive.
 Network security monitoring is the collection and analysis of network data to detect and investigate intrusions. Its
 value has changed as traffic has become encrypted and workloads have moved to the cloud, but it remains essential for
 unmanaged devices, east-west traffic and investigations. This section describes what network monitoring can still see,
-the types of network data, network detection approaches, encrypted traffic analysis and placement of sensors.
+the types of network data, network detection approaches, encrypted traffic analysis and placement of sensors. Figure 10.1 shows network monitoring points across stores, data centres and clouds.
 
 ![Figure 10.1 — Network monitoring points across stores, data centres and clouds](../../assets/diagrams/rendered/ch10-network.png){#fig-10-1 width="100%"}
 
@@ -170,7 +170,7 @@ Choose the primary form of network telemetry.
 Almost every intrusion needs to communicate outward: to receive commands, download tools or send stolen data. DNS
 queries and egress traffic are therefore among the most reliable places to detect adversaries, and egress controls are
 among the most effective ways to stop them. This section describes DNS telemetry, detections for command-and-control
-and tunnelling, protective DNS, egress control as detection, and exfiltration detection.
+and tunnelling, protective DNS, egress control as detection, and exfiltration detection. Figure 10.2 shows DNS and egress logs as detection sources.
 
 ![Figure 10.2 — DNS and egress logs as detection sources](../../assets/diagrams/rendered/ch10-dns-egress.png){#fig-10-2 width="100%"}
 
@@ -296,7 +296,7 @@ Decide how restrictive server egress should be.
 
 Email is the most common delivery channel for phishing and malware, and the main channel for business email compromise
 (BEC), which causes some of the largest financial losses of any cybercrime. This section describes email security
-telemetry, phishing detection after delivery, BEC patterns, payment fraud controls as detection and user reporting.
+telemetry, phishing detection after delivery, BEC patterns, payment fraud controls as detection and user reporting. Figure 10.3 shows business email compromise: patterns and detection points.
 
 ![Figure 10.3 — Business email compromise: patterns and detection points](../../assets/diagrams/rendered/ch10-bec.png){#fig-10-3 width="100%"}
 
@@ -437,7 +437,7 @@ For a retailer, the online shop, the loyalty app and the APIs behind them are wh
 is lost. Credential stuffing, account takeover, bot-driven scalping, gift card cracking, refund fraud and API abuse
 are all attacks on business functions rather than on infrastructure. Detecting them requires application telemetry and
 cooperation between security and fraud teams. This section describes these threats and how to detect them, and how to
-recognize the agents that shop for genuine customers.
+recognize the agents that shop for genuine customers. Figure 10.4 shows application and API abuse signals shared between security and fraud.
 
 ![Figure 10.4 — Application and API abuse signals shared between security and fraud](../../assets/diagrams/rendered/ch10-app-fraud.png){#fig-10-4 width="100%"}
 
@@ -790,7 +790,7 @@ challenge sign-ins matching the attack's client fingerprints; fraud froze loyalt
 accounts with a successful sign-in from the attack's infrastructure. Sessions on the 2,900 accounts were revoked and
 passwords reset, and customers were notified with guidance to set up a passkey. The incident was declared at level 2,
 and the notification decision — to report to the data protection supervisory authority because personal data in
-accounts had been accessible, and to inform affected customers — was recorded within six hours.
+accounts had been accessible, and to inform affected customers — was recorded within six hours. Figure 10.5 shows the credential stuffing attack and the joint security and fraud response.
 
 ![Figure 10.5 — The credential stuffing attack and the joint security and fraud response](../../assets/diagrams/rendered/ch10-stuffing.png){#fig-10-5 width="100%"}
 

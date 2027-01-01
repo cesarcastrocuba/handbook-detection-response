@@ -37,7 +37,7 @@ the outcomes it buys; and benchmark mostly against your own past.
 Three families of measures together describe detection and response effectiveness: time, how fast threats are found
 and stopped; coverage, how much of what matters is watched and at what quality; and quality, how accurate detection,
 triage and escalation are. Operational health measures show whether the function can sustain its performance. This
-section describes each family and the discipline of defining measures carefully.
+section describes each family and the discipline of defining measures carefully. Figure 22.1 shows time measures along the life of an incident.
 
 ![Figure 22.1 — Time measures along the life of an incident](../../assets/diagrams/rendered/ch22-time.png){#fig-22-1 width="100%"}
 
@@ -178,7 +178,7 @@ Choose the primary time measure for leadership reporting.
 Maturity models describe the capabilities of a detection and response function at increasing levels of development.
 Used well, they help set targets and plan improvement; used badly, they become a score to chase. This section describes
 the purpose of maturity models, the SOC Capability and Maturity Model, the Security Incident Management Maturity Model,
-[NIST Cybersecurity Framework 2.0]{source=nist-csf-2} profiles, and using maturity models well.
+[NIST Cybersecurity Framework 2.0]{source=nist-csf-2} profiles, and using maturity models well. Figure 22.2 shows the path from current profile to target profile: maturity as a planning tool.
 
 ![Figure 22.2 — From current profile to target profile: maturity as a planning tool](../../assets/diagrams/rendered/ch22-maturity.png){#fig-22-2 width="100%"}
 
@@ -311,7 +311,7 @@ Choose how to assess maturity.
 
 Executives and boards need to understand whether the organization can detect and respond to the attacks that matter,
 and whether investment is working. They do not need, and will not read, operational detail. This section describes
-audiences, scorecard design, narrative and context, risk language, and cadence and honesty.
+audiences, scorecard design, narrative and context, risk language, and cadence and honesty. Figure 22.3 shows audiences and the level of detail each needs.
 
 ![Figure 22.3 — Audiences and the level of detail each needs](../../assets/diagrams/rendered/ch22-audiences.png){#fig-22-3 width="100%"}
 
@@ -450,7 +450,7 @@ Choose how to report detection and response to the board.
 
 Detection and response costs money: staff, platforms, telemetry, providers and exercises. Executives rightly ask what
 they get for it. Answering requires a cost model, a way to express value, measures that relate cost to outcomes, sound
-comparisons between options, and well-made investment cases. This section describes each.
+comparisons between options, and well-made investment cases. This section describes each. Figure 22.4 shows the path from cost and value to an investment case.
 
 ![Figure 22.4 — From cost and value to an investment case](../../assets/diagrams/rendered/ch22-cost-value.png){#fig-22-4 width="100%"}
 
@@ -715,7 +715,7 @@ verified. Health: precision of the top 50 detections; triage of critical alerts 
 MDR;
 justified escalations; and analyst attrition over twelve months. Each measure showed a target, a status against
 thresholds agreed in advance and a twelve-month trend line. A short narrative of no more than 150 words accompanied it.
-The board's five measures were drawn from the same page.
+The board's five measures were drawn from the same page. Figure 22.5 shows the one-page detection and response scorecard.
 
 ![Figure 22.5 — The one-page detection and response scorecard](../../assets/diagrams/rendered/ch22-scorecard.png){#fig-22-5 width="100%"}
 

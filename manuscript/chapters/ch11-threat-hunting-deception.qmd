@@ -35,7 +35,7 @@ and improves, not by the number of hunts.
 
 Hunting without a hypothesis is browsing. A hypothesis focuses the search on a specific behaviour, in a specific
 place, for a specific reason, and makes the result interpretable whether or not anything is found. This section
-describes hunting methodologies, sources of hypotheses, the hunt process, hunt types and how to scope hunts.
+describes hunting methodologies, sources of hypotheses, the hunt process, hunt types and how to scope hunts. Figure 11.1 shows the hypothesis-driven hunt cycle.
 
 ![Figure 11.1 — The hypothesis-driven hunt cycle](../../assets/diagrams/rendered/ch11-cycle.png){#fig-11-1 width="100%"}
 
@@ -180,7 +180,7 @@ Decide how hunting capacity is organized.
 
 Hunting is limited by data and tools: a hunter cannot find what was not recorded, and cannot test hypotheses quickly
 with tools that take hours per query. This section describes the data hunters need, query platforms, notebooks and
-analytics, endpoint query tools and the role of the asset and identity context.
+analytics, endpoint query tools and the role of the asset and identity context. Figure 11.2 shows data and tools that support hunting.
 
 ![Figure 11.2 — Data and tools that support hunting](../../assets/diagrams/rendered/ch11-tools.png){#fig-11-2 width="100%"}
 
@@ -302,7 +302,7 @@ Choose the main hunting environment.
 A hunt that finds an adversary is valuable; a hunt that leaves behind a detection, a telemetry fix or a hardening
 change is valuable every day afterwards. The lasting value of hunting comes from what it feeds back. This section
 describes hunt outcomes, conversion to detections, telemetry and hardening improvements, documentation and the
-relationship with detection engineering.
+relationship with detection engineering. Figure 11.3 shows the lasting outcomes of a hunt.
 
 ![Figure 11.3 — The lasting outcomes of a hunt](../../assets/diagrams/rendered/ch11-hunt-outcomes.png){#fig-11-3 width="100%"}
 
@@ -423,7 +423,7 @@ Decide what happens to a hunt query that finds real but noisy signals.
 Deception places decoys in the environment — fake credentials, files, systems or data — that legitimate users have no
 reason to touch. Any interaction with them is a strong signal of an intruder or insider. Deception is cheap relative
 to its precision, but it must be designed carefully. This section describes the types of deception, placement,
-honeytokens, decoy systems and the operational and legal considerations.
+honeytokens, decoy systems and the operational and legal considerations. Figure 11.4 shows deception placed along the adversary's path.
 
 ![Figure 11.4 — Deception placed along the adversary's path](../../assets/diagrams/rendered/ch11-deception.png){#fig-11-4 width="100%"}
 
@@ -708,7 +708,7 @@ connections to the former IT provider's infrastructure; and rare processes compa
 The hunts found three unapproved remote administration tools on store servers, two scheduled tasks that connected to
 the former provider's management servers, 17 dormant privileged accounts and a web shell on a legacy server that had
 hosted the acquired chain's old webshop. The web shell was declared a level 2 incident; it had been placed about seven
-months earlier, and the limited logs showed no evidence of use in the available 30 days.
+months earlier, and the limited logs showed no evidence of use in the available 30 days. Figure 11.5 shows persistence hunts in the acquired estate and their findings.
 
 ![Figure 11.5 — Persistence hunts in the acquired estate and their findings](../../assets/diagrams/rendered/ch11-acquired.png){#fig-11-5 width="100%"}
 

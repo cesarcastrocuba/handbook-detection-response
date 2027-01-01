@@ -35,7 +35,7 @@ is worth an analyst's time.
 A detection has a life: it starts as a need, is designed and built, tested, deployed, operated, tuned and eventually
 retired. Managing that life explicitly is what distinguishes detection engineering from rule writing. This section
 describes the lifecycle, the sources of detection requirements, the design of a detection, its documentation and its
-retirement.
+retirement. Figure 6.1 shows the detection lifecycle from requirement to retirement.
 
 ![Figure 6.1 — The detection lifecycle from requirement to retirement](../../assets/diagrams/rendered/ch06-lifecycle.png){#fig-6-1 width="100%"}
 
@@ -179,7 +179,7 @@ Decide how vendor default detection content is used.
 
 Detection as code applies software engineering practices to detections: they live in version control, are written in
 structured formats, are reviewed by peers and are deployed automatically after tests. This section describes the
-practice, rule formats including [Sigma]{source=sigma-specification-2}, review, deployment pipelines and the management of the detection repository.
+practice, rule formats including [Sigma]{source=sigma-specification-2}, review, deployment pipelines and the management of the detection repository. Figure 6.2 shows the detection-as-code pipeline.
 
 ![Figure 6.2 — The detection-as-code pipeline](../../assets/diagrams/rendered/ch06-pipeline.png){#fig-6-2 width="100%"}
 
@@ -331,7 +331,7 @@ Choose the primary format for detection content.
 A detection that has never been seen to fire on the behaviour it targets is a hypothesis, not a control. Testing
 confirms that detections work when deployed; validation confirms that they keep working as systems, telemetry and
 adversaries change. This section describes unit tests, adversary emulation, continuous validation, historical testing
-and the measurement of detection health.
+and the measurement of detection health. Figure 6.3 illustrates testing and validating a detection through its life.
 
 ![Figure 6.3 — Testing and validating a detection through its life](../../assets/diagrams/rendered/ch06-detection-testing.png){#fig-6-3 width="100%"}
 
@@ -458,7 +458,7 @@ Choose how detections are validated.
 Coverage mapping answers the question leadership most often asks of detection: what can we see, and what can we not?
 An honest map guides the backlog, informs risk decisions and shows progress. A dishonest one, in which every technique
 with a related rule is coloured green, creates false confidence. This section describes mapping to [ATT&CK]{source=mitre-attack}, mapping to
-scenarios and business abuse, coverage quality levels, visualization and the limits of coverage metrics.
+scenarios and business abuse, coverage quality levels, visualization and the limits of coverage metrics. Figure 6.4 shows coverage mapped to priority techniques and scenarios, by quality level.
 
 ![Figure 6.4 — Coverage mapped to priority techniques and scenarios, by quality level](../../assets/diagrams/rendered/ch06-coverage.png){#fig-6-4 width="100%"}
 
@@ -595,7 +595,7 @@ Choose how detection coverage is reported to leadership.
 
 Detections are only useful if their alerts are acted upon. When most alerts are false positives, analysts learn to
 dismiss them, and the real one is missed. This section describes how to measure alert quality, tune detections, use
-risk-based alerting, feed analyst feedback into engineering and manage alert volume as a capacity constraint.
+risk-based alerting, feed analyst feedback into engineering and manage alert volume as a capacity constraint. Figure 6.5 shows risk-based alerting from low-fidelity detections.
 
 ![Figure 6.5 — Risk-based alerting from low-fidelity detections](../../assets/diagrams/rendered/ch06-risk-alerting.png){#fig-6-5 width="100%"}
 
@@ -741,7 +741,7 @@ backlog item ranked by the number of scenarios it affected and its position in t
 intrusion, such as initial access through supplier remote access, ranked above late ones. Each item was researched,
 designed with the ADS template, built in the repository, unit tested, emulated in the lab and deployed in monitoring
 mode before alerting. In parallel, the weekly noise review tuned or retired existing content. Fraud analysts
-co-designed the detections for business abuse patterns, using application events newly collected under Chapter 5.
+co-designed the detections for business abuse patterns, using application events newly collected under Chapter 5. Figure 6.6 shows the path from threat profile to a ranked, validated detection backlog.
 
 ![Figure 6.6 — From threat profile to a ranked, validated detection backlog](../../assets/diagrams/rendered/ch06-backlog.png){#fig-6-6 width="100%"}
 

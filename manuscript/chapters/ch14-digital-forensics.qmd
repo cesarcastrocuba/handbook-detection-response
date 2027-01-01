@@ -34,7 +34,7 @@ or accredited examiners; and write reports that separate facts, interpretation a
 Forensic readiness is the ability to collect credible digital evidence quickly and at reasonable cost when an incident
 happens. It is mostly decided before the incident: by what is logged and retained, by which tools are deployed, by who
 is trained and by which contracts are in place. This section describes forensic readiness planning, evidence sources,
-collection capability, external support and the legal and privacy framework for forensic work.
+collection capability, external support and the legal and privacy framework for forensic work. Figure 14.1 shows forensic readiness: from the questions to the evidence, tools and people.
 
 ![Figure 14.1 — Forensic readiness: from the questions to the evidence, tools and people](../../assets/diagrams/rendered/ch14-readiness.png){#fig-14-1 width="100%"}
 
@@ -204,7 +204,7 @@ Evidence is only useful if its integrity can be shown. Evidence handling covers 
 acquired, preserved and recorded so that a third party can trust it. [ISO/IEC 27037]{source=iso-iec-27037} sets out guidelines for these steps,
 and [NIST SP 800-86]{source=nist-sp-800-86} describes how to integrate forensic techniques into incident response. This section describes the
 principles of evidence handling, the order of volatility, integrity verification, chain of custody and evidence
-storage.
+storage. Figure 14.2 shows evidence handling from identification to storage, with the chain of custody alongside.
 
 ![Figure 14.2 — Evidence handling from identification to storage, with the chain of custody alongside](../../assets/diagrams/rendered/ch14-custody.png){#fig-14-2 width="100%"}
 
@@ -352,7 +352,7 @@ Most forensic work in a modern organization involves endpoints, servers and clou
 tools and pitfalls. [NIST SP 800-86]{source=nist-sp-800-86} describes the general process of collection, examination, analysis and reporting;
 [ISO/IEC 27043]{source=iso-iec-27043} describes incident investigation principles and processes. This section applies them to endpoint and
 disk forensics, memory forensics, cloud infrastructure forensics, container and serverless forensics, and SaaS
-forensics.
+forensics. Figure 14.3 shows the collection order for a compromised cloud instance.
 
 ![Figure 14.3 — Collection order for a compromised cloud instance](../../assets/diagrams/rendered/ch14-cloud.png){#fig-14-3 width="100%"}
 
@@ -624,7 +624,7 @@ Forensic findings have value only if they are communicated clearly to the people
 regulators, insurers, card brands, lawyers and sometimes courts. Forensic reports have particular requirements for
 accuracy, structure and separation of fact from opinion. [ISO/IEC 27042]{source=iso-iec-27042} describes the analysis and interpretation of
 digital evidence and the reporting of results. This section describes forensic report structure, separating fact from
-interpretation, writing for different audiences, legal privilege and expert testimony, and quality assurance.
+interpretation, writing for different audiences, legal privilege and expert testimony, and quality assurance. Figure 14.4 shows one forensic report for several audiences.
 
 ![Figure 14.4 — One forensic report for several audiences](../../assets/diagrams/rendered/ch14-report-audiences.png){#fig-14-4 width="100%"}
 
@@ -787,7 +787,7 @@ instance evidence. The responder then ran the collection script using the forens
 and detached each instance from the autoscaling group, captured memory through the EDR agent, snapshotted the root and
 data volumes, copied the snapshots to the forensic account with hashes and opened custody records in the case. Audit,
 data access and flow logs for the period were exported from the log archive. Only then were the instances isolated with
-a security group allowing traffic only to the forensic account. Collection took 26 minutes for three instances.
+a security group allowing traffic only to the forensic account. Collection took 26 minutes for three instances. Figure 14.5 illustrates preserving evidence before containment in the cloud breach.
 
 ![Figure 14.5 — Preserving evidence before containment in the cloud breach](../../assets/diagrams/rendered/ch14-breach.png){#fig-14-5 width="100%"}
 

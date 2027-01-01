@@ -43,7 +43,7 @@ Generative AI lowers the cost and raises the quality of many attack activities. 
 techniques, but it makes existing ones faster, cheaper and more convincing, and it removes signals defenders relied
 on, such as poor grammar. This section describes AI-enhanced phishing and social engineering, deepfakes, faster
 vulnerability discovery and exploitation, automated attack operations, what these mean for detection, and the cases
-reported so far.
+reported so far. Figure 21.1 shows how AI changes the attack and where detection still has a hold.
 
 ![Figure 21.1 — How AI changes the attack and where detection still has a hold](../../assets/diagrams/rendered/ch21-attacks.png){#fig-21-1 width="100%"}
 
@@ -285,7 +285,7 @@ AI applications and agents are new kinds of systems: they take natural language 
 and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The
 [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026, the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} 2026 and [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} describe their
 threats. This section describes telemetry for AI applications, detecting prompt injection and jailbreaks, monitoring
-agents' actions and identities, model and AI supply chain monitoring, shadow AI, and agents that browse.
+agents' actions and identities, model and AI supply chain monitoring, shadow AI, and agents that browse. Figure 21.2 shows telemetry points in an AI application with retrieval and tools.
 
 ![Figure 21.2 — Telemetry points in an AI application with retrieval and tools](../../assets/diagrams/rendered/ch21-monitoring.png){#fig-21-2 width="100%"}
 
@@ -444,7 +444,7 @@ When an AI system misbehaves, is manipulated or causes harm, the organization ne
 incident, with some differences: behaviour may be hard to reproduce, harm may come from what the system said rather
 than from data stolen, and regulation may require specific reporting. This section describes categories of AI
 incident, investigation, containment, regulatory reporting, learning from AI incidents, and incidents with agents on
-user devices.
+user devices. Figure 21.3 illustrates responding to an AI incident: from signal to evaluation suite.
 
 ![Figure 21.3 — Responding to an AI incident: from signal to evaluation suite](../../assets/diagrams/rendered/ch21-incident.png){#fig-21-3 width="100%"}
 
@@ -787,7 +787,7 @@ Choose the role of AI in alert triage.
 AI in detection and response needs governance: rules on what may be used for what, who is accountable, how staff are
 trained and how use is recorded. The [AI Act]{source=eu-regulation-2024-1689} adds obligations such as AI literacy, and frameworks such as the NIST AI
 Risk Management Framework's [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk}, NIST AI 600-1, offer structure. This section describes policy,
-human accountability and autonomy, AI literacy, vendor assessment, and transparency and records.
+human accountability and autonomy, AI literacy, vendor assessment, and transparency and records. Figure 21.4 illustrates governing AI in detection and response.
 
 ![Figure 21.4 — Governing AI in detection and response](../../assets/diagrams/rendered/ch21-ai-governance.png){#fig-21-4 width="100%"}
 
@@ -941,7 +941,7 @@ week; one call had been declined, the other had not yet taken place. The externa
 and executive assistants were warned, the case was reported to the national cybercrime unit, and indicators were shared
 with the European retail sharing community. The retailer chose to strengthen out-of-band verification and labelling:
 the call-back rule was extended to all executive requests involving money, access or confidential data, and the
-collaboration platform's external participant label was made prominent and could no longer be hidden by display names.
+collaboration platform's external participant label was made prominent and could no longer be hidden by display names. Figure 21.5 shows the deepfake call and the controls that stopped it.
 
 ![Figure 21.5 — The deepfake call and the controls that stopped it](../../assets/diagrams/rendered/ch21-deepfake.png){#fig-21-5 width="100%"}
 

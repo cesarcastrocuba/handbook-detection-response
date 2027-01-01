@@ -37,7 +37,7 @@ Reliability engineering has developed blameless review practices, described in G
 guidance and Etsy's debriefing facilitation guide, that security can adopt. Security incidents add specific conditions:
 an intelligent adversary, legal and regulatory sensitivity, and confidentiality. This section describes the principles
 of blameless review, when to review, preparation, running the review and the specific constraints of security
-incidents.
+incidents. Figure 19.1 shows the post-incident review process from trigger to shared lessons.
 
 ![Figure 19.1 — The post-incident review process from trigger to shared lessons](../../assets/diagrams/rendered/ch19-review.png){#fig-19-1 width="100%"}
 
@@ -169,7 +169,7 @@ Incidents rarely have one cause. They emerge when several conditions combine: a 
 detection gap, a delay in response, a decision made under pressure. Understanding these contributing factors, rather
 than a single root cause, produces better improvements. Research on human error, such as *Behind Human Error* by Woods
 and colleagues, shows why. This section describes moving beyond a single root cause, human error as a starting point,
-the adversary and the defence, analysis techniques and analysis of detection and response performance.
+the adversary and the defence, analysis techniques and analysis of detection and response performance. Figure 19.2 shows how contributing factors combine across prevention, detection, response and organization.
 
 ![Figure 19.2 — Contributing factors combine across prevention, detection, response and organization](../../assets/diagrams/rendered/ch19-factors.png){#fig-19-2 width="100%"}
 
@@ -304,7 +304,7 @@ Choose the depth of causal analysis.
 
 A review that produces actions nobody completes changes nothing. Tracking improvements turns findings into lasting
 change. This section describes writing good actions, ownership and prioritization, tracking to completion, verifying
-effectiveness and measuring the learning programme.
+effectiveness and measuring the learning programme. Figure 19.3 shows the life of an improvement action from finding to verified closure.
 
 ![Figure 19.3 — The life of an improvement action from finding to verified closure](../../assets/diagrams/rendered/ch19-actions.png){#fig-19-3 width="100%"}
 
@@ -426,7 +426,7 @@ Choose where improvement actions are tracked.
 
 Lessons that stay with the review participants help only them. Sharing lessons spreads learning across the
 organization and, where appropriate, beyond it. This section describes internal sharing, reporting to leadership,
-sharing with engineering teams, external sharing and protecting sensitive details.
+sharing with engineering teams, external sharing and protecting sensitive details. Figure 19.4 shows where the lessons of a review are shared.
 
 ![Figure 19.4 — Where the lessons of a review are shared](../../assets/diagrams/rendered/ch19-sharing-lessons.png){#fig-19-4 width="100%"}
 
@@ -699,7 +699,7 @@ attempts in users' prompts — the roughly 4,000 attempts in the first month des
 instructions
 in retrieved content or unusual links in responses. Fifth, review moderation checked visible text for abuse but not
 hidden text. The review also recorded what went well: customer service escalated the first report within 20 minutes,
-and the product team's ability to disable a retrieval source without a release limited the incident.
+and the product team's ability to disable a retrieval source without a release limited the incident. Figure 19.5 shows contributing factors in the assistant prompt-injection incident.
 
 ![Figure 19.5 — Contributing factors in the assistant prompt-injection incident](../../assets/diagrams/rendered/ch19-assistant.png){#fig-19-5 width="100%"}
 
