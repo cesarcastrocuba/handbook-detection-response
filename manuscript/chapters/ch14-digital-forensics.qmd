@@ -104,7 +104,7 @@ collection scripts for common systems; secure evidence storage; and practised pr
 | :--- | :--- | :--- |
 | Remote triage collection | [GRR]{product=grr}, [Velociraptor]{product=velociraptor} | [KAPE]{product=kape} (free for some uses), collection features of the EDR |
 | Memory analysis | [MemProcFS]{product=memprocfs}, [Volatility 3]{product=volatility-3} | [Magnet AXIOM]{product=magnet-axiom} |
-| Disk and file system analysis | [Autopsy]{product=autopsy} and [The Sleuth Kit]{product=the-sleuth-kit} | [EnCase Forensic]{product=encase-forensic}, [Magnet AXIOM]{product=magnet-axiom}, [X-Ways Forensics]{product=x-ways-forensics} |
+| Disk and file system analysis | [Autopsy]{product=autopsy} and [The Sleuth Kit]{product=the-sleuth-kit} | [OpenText Forensic]{product=encase-forensic} (formerly EnCase), [Magnet AXIOM]{product=magnet-axiom}, [X-Ways Forensics]{product=x-ways-forensics} |
 | Timelines | [Plaso]{product=plaso} (log2timeline), [Timesketch]{product=timesketch} | Timeline features of commercial suites |
 | Mobile devices | — | [Cellebrite]{product=cellebrite}, [Magnet GrayKey]{product=magnet-graykey}, [MSAB XRY]{product=msab-xry} |
 | Cloud evidence | Snapshot and log export tools of each provider | Cloud forensic platforms of incident response firms |
