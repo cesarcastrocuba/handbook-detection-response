@@ -1,9 +1,9 @@
 type: steps
 title: Testing layers for response playbooks
-alt: Unit tests per action with mocked APIs, replay of historical alerts, a staging run in a lab tenant with test mailboxes, monitoring mode that logs intended actions, and production with canaries and daily health checks; failures become new tests.
+alt: Five testing layers for playbooks, from unit tests with mocked integrations, through end-to-end runs in the lab, monthly simulated incidents in production on test entities and monitoring in production, to a monthly review of sampled automated actions and every reversal.
 items:
-  - {label: Unit tests, text: "per action, mocked APIs"}
-  - {label: Replay, text: historical alerts}
-  - {label: Staging run, text: "lab tenant, test mailboxes", highlight: true}
-  - {label: Monitoring mode, text: logs intended actions}
-  - {label: Production, text: "canaries and daily health checks; failures become tests"}
+  - {label: Unit and integration tests, text: "every change, mocked integrations, error handling"}
+  - {label: Staging, text: "lab: test users, mailboxes, hosts, cloud accounts", highlight: true}
+  - {label: Simulated incidents, text: "monthly in production on test entities, on-call approvals"}
+  - {label: Monitoring in production, text: "failures, durations, verification, rate limits"}
+  - {label: Review of automated decisions, text: "20 sampled actions a month and every reversal"}
