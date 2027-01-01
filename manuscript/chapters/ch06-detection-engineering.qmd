@@ -228,7 +228,8 @@ Examples, not recommendations; names and offers change, so check the provider's 
 
 The kinds answer different questions. Sigma describes a pattern in log events and is converted to
 the platform's language, which suits rules that the community shares. YARA describes byte and text
-patterns in files and memory; YARA-X is its newer engine, written in Rust. Network rules describe
+patterns in files and memory; YARA-X is its newer engine, written in Rust, and the original YARA is
+now only maintained, so new rule work targets YARA-X. Network rules describe
 packets and sessions. Native languages express what portable formats cannot, such as sequences,
 joins and statistics, at the price of lock-in. Many teams keep the detection's intent and metadata in
 one portable record and store the native query beside it, so that migration means rewriting queries,
