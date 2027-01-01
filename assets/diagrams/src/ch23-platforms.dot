@@ -5,5 +5,5 @@ digraph G {
  dl [class="titled", label="Own data lake\nopen schema"];
  new [class="titled", label="Consolidated\nplatforms"];
  ex [class="titled", label="Exit plan\nexport, ownership"];
- old -> cc -> new; old -> dl -> new; ex -> old [style=dashed];
+ old -> cc -> new; old -> dl -> new; ex -> new [style=dashed];
 }

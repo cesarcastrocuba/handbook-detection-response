@@ -4,6 +4,6 @@ digraph G {
  alert [label="Provider and own\nmonitoring alerts"];
  use [label="Use from hosting provider\n+9 min: enumeration,\ncompute blocked by policy"];
  contain [class="focal", label="Deny policy, key deleted\n+34 min"];
- gap [label="Parity gaps: no standing role,\n2 stores without data access logs"];
+ gap [label="Parity gaps: no standing role,\n2 storage locations without\ndata access logs"];
  push -> alert; push -> use; alert -> contain; use -> contain; contain -> gap [style=dashed];
 }
