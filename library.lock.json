@@ -1,5 +1,5 @@
 {
-  "commit": "6a0d3fbccac33da61e32fc2700d235b8acb8a089",
+  "commit": "6f7565e19a30339737adf2a9bc8f152f74c081df",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -656,7 +656,9 @@
     "check-point-2025-hexstrike-ai-when": {
       "citation": "Check Point. \"HexStrike-AI: When LLMs Meet Zero-Day Exploitation\". 2 September 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "HexStrike-AI: When LLMs Meet Zero-Day Exploitation",
+      "url": "https://blog.checkpoint.com/executive-insights/hexstrike-ai-when-llms-meet-zero-day-exploitation/",
       "year": 2025
     },
     "cis-kubernetes-benchmark": {
@@ -684,7 +686,9 @@
     "cisa-2026-defending-against-malicious": {
       "citation": "Cybersecurity and Infrastructure Security Agency. \"Defending Against Malicious Use of Agentic Offensive Frameworks\". Alert, 30 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d",
       "year": 2026
     },
     "cisa-tabletop-exercise-packages": {
@@ -703,13 +707,17 @@
     "clark-2026-jadepuffer-agentic-ransomware": {
       "citation": "Clark, M. \"JADEPUFFER: Agentic Ransomware for Automated Database Extortion\". Sysdig, 1 July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "JADEPUFFER: Agentic Ransomware for Automated Database Extortion",
+      "url": "https://www.sysdig.com/blog/agentic-ransomware-for-automated-database-extortion",
       "year": 2026
     },
     "cline-2026-post-mortem-unauthorized": {
       "citation": "Cline. \"Post-Mortem: Unauthorized Cline CLI npm Publish\". February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Post-Mortem: Unauthorized Cline CLI npm Publish",
+      "url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
       "year": 2026
     },
     "cloud-audit-logging-docs": {
@@ -906,7 +914,9 @@
     "gtig-2026-gtig-ai-threat": {
       "citation": "Google Threat Intelligence Group. \"GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold\". 16 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
       "year": 2026
     },
     "heuer-1999-psychology-intelligence-analysis": {
@@ -1147,7 +1157,9 @@
     "microsoft-threat-intelligence-2025-think-before-you": {
       "citation": "Microsoft Threat Intelligence. \"Think Before You Click(Fix): Analyzing the ClickFix Social Engineering Technique\". 21 August 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Think Before You Click(Fix): Analyzing the ClickFix Social Engineering Technique",
+      "url": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique",
       "year": 2025
     },
     "microsoft-threat-intelligence-2026-agentic-offensive-framework": {
@@ -1159,13 +1171,17 @@
     "microsoft-threat-intelligence-2026-behind-prompts-what": {
       "citation": "Microsoft Threat Intelligence. \"Behind the Prompts: What Agentic Attackers' Own Conversations Reveal\". 23 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Behind the Prompts: What Agentic Attackers' Own Conversations Reveal",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
       "year": 2026
     },
     "microsoft-threat-intelligence-2026-beyond-artex-what": {
       "citation": "Microsoft Threat Intelligence. \"Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks\". 21 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks",
       "year": 2026
     },
     "mitre-atlas-adversarial-threat": {
@@ -1624,7 +1640,9 @@
     "team-cymru-2026-tracking-cyberstrikeai-usage": {
       "citation": "Team Cymru. \"Tracking CyberStrikeAI Usage\". 2 March 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Tracking CyberStrikeAI Usage",
+      "url": "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
       "year": 2026
     },
     "threathunter-playbook": {
