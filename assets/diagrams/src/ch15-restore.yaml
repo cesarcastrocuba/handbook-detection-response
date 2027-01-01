@@ -1,0 +1,10 @@
+type: steps
+title: Restoring a service safely, from priority to staged reconnection
+alt: Priorities from the minimum viable company and its dependencies, a clean restore point that is scanned and counted, restore into a trusted or isolated environment, reconciliation of event streams and payments, staged reconnection from internal to pilot to all, and verification by criteria, monitoring and hunts.
+items:
+  - {label: Priorities, text: minimum viable company and dependencies}
+  - {label: Clean restore point, text: "scanned, counted"}
+  - {label: Restore, text: into a trusted or isolated environment, highlight: true}
+  - {label: Reconcile data, text: "event streams, payments"}
+  - {label: Staged reconnection, text: "internal, pilot, all"}
+  - {label: Verify, text: "criteria, monitoring, hunts"}

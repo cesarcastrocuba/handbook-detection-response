@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  hyp [class="focal", label="Hypothesis\nwhat, where, why"];
  prep [label="Prepare\nscope and data check"]; exe [label="Execute\nquery and investigate"]; ana [label="Analyse\nbenign or suspicious"];
  out [label="Outcome\nincident, detection,\ntelemetry or hardening"];

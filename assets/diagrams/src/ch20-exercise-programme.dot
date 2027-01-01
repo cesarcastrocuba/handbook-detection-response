@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  plan [class="focal", label="Annual exercise plan\nlinked to threat profile"];
  sim [label="Simulation and\ntechnical tabletops\nfrequent"];
  pt [label="Purple team weeks"];

@@ -1,11 +1,11 @@
 digraph G {
  rankdir=LR;
- id [label="Identity\nsign-ins, directory changes"];
- ep [label="Endpoint and workload\nprocess, file, network"];
- net [label="Network\nfirewall, DNS, proxy"];
- cloud [label="Cloud and SaaS\naudit and data access"];
- app [label="Applications\nsign-in, account, order events"];
- store [label="Stores\nPOS servers, store network"];
- req [class="focal", label="Telemetry requirements\nthreats, crown jewels,\ninvestigation questions"];
+ id [class="titled", label="Identity\nsign-ins, directory changes"];
+ ep [class="titled", label="Endpoint and workload\nprocess, file, network"];
+ net [class="titled", label="Network\nfirewall, DNS, proxy"];
+ cloud [class="titled", label="Cloud and SaaS\naudit and data access"];
+ app [class="titled", label="Applications\nsign-in, account, order events"];
+ store [class="titled", label="Stores\nPOS servers, store network"];
+ req [class="focal titled", label="Telemetry requirements\nthreats, crown jewels,\ninvestigation questions"];
  req -> id; req -> ep; req -> net; req -> cloud; req -> app; req -> store;
 }

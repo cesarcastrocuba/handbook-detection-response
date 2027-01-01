@@ -1,0 +1,9 @@
+type: timeline
+title: The transition from a managed SOC to the hybrid model
+alt: At baseline the managed provider covered nights with email notices and about 9 hours to act; months 1 to 3 catalogue, team from 9 to 14 and detections as code; months 4 to 6 MDR onboarded with 8 weeks of parallel running; months 7 to 9 old provider exited; years 2 and 3 night containment in about 40 minutes and the model kept.
+items:
+  - {label: Baseline, text: "Provider on nights, email notices, about 9 h to act"}
+  - {label: Months 1-3, text: "Catalogue; team from 9 to 14; detections as code"}
+  - {label: Months 4-6, text: "MDR onboarded; 8 weeks of parallel running", highlight: true}
+  - {label: Months 7-9, text: Old provider exited}
+  - {label: Years 2-3, text: "Night containment about 40 min; model kept"}

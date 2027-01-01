@@ -1,0 +1,9 @@
+type: timeline
+title: "From one alert to a scoped incident: the first three and a half hours"
+alt: At 23:40 an alert for credential access on a distribution centre server; triage finds a remote service run by a service account; at 00:25 level 2 with silent partial containment; scoping finds 9 hosts, 2 accounts, entry through the file transfer server and 1.2 GB exfiltrated; at 03:10 coordinated containment at level 1, shipping through the backup path.
+items:
+  - {label: "23:40", text: "Alert: credential access on a distribution centre server"}
+  - {label: Triage, text: remote service run by a service account}
+  - {label: "00:25", text: "Level 2, silent partial containment"}
+  - {label: Scoping, text: "9 hosts, 2 accounts, entry through the file transfer server, 1.2 GB exfiltrated", highlight: true}
+  - {label: "03:10", text: "Coordinated containment, level 1; shipping through the backup path"}

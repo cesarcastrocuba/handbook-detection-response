@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  a [label="Account or session\nrevoke, disable"];
  h [label="Host\nEDR isolation"];
  s [class="focal", label="Segment\nstore, DC, cloud account"];

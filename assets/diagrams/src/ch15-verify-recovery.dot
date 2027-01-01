@@ -1,9 +1,9 @@
 digraph G {
  rankdir=LR;
- crit [label="Recovery criteria\ntechnical and business"];
- mon [label="Heightened\nmonitoring"];
- hunt [label="Post-recovery\nhunting"];
- biz [label="Business validation\norders, stock, finances"];
- end [class="focal", label="Declare the end\nhand over actions,\nclose the case"];
+ crit [class="titled", label="Recovery criteria\ntechnical and business"];
+ mon [class="titled", label="Heightened\nmonitoring"];
+ hunt [class="titled", label="Post-recovery\nhunting"];
+ biz [class="titled", label="Business validation\norders, stock, finances"];
+ end [class="focal titled", label="Declare the end\nhand over actions,\nclose the case"];
  crit -> mon -> end; crit -> hunt -> end; crit -> biz -> end;
 }

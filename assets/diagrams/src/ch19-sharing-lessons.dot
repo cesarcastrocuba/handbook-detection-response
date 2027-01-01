@@ -1,10 +1,10 @@
 digraph G {
  rankdir=LR;
- rev [class="focal", label="Post-incident\nreview"];
- int [label="Internal library\nand sessions"];
- lead [label="Leadership\ntrends and decisions"];
- eng [label="Engineering\nguidance, templates,\npipeline tests"];
- ext [label="Sector communities\nunder TLP"];
- prot [label="Sensitive details\nrestricted"];
+ rev [class="focal titled", label="Post-incident\nreview"];
+ int [class="titled", label="Internal library\nand sessions"];
+ lead [class="titled", label="Leadership\ntrends and decisions"];
+ eng [class="titled", label="Engineering\nguidance, templates,\npipeline tests"];
+ ext [class="titled", label="Sector communities\nunder TLP"];
+ prot [class="titled", label="Sensitive details\nrestricted"];
  rev -> int; rev -> lead; rev -> eng; rev -> ext; prot -> ext [style=dashed];
 }

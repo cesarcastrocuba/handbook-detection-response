@@ -1,0 +1,11 @@
+type: timeline
+title: Five notification clocks running from the moment of awareness
+alt: From awareness recorded at 03:10 on day 1, the insurer was notified at 04:30, the NIS2 early warning sent at 14:00, the GDPR authority notified on day 3 at 11:00 for about 85,000 customers, the NIS2 notification on day 3 at 16:00, customers on day 7 and the NIS2 final report on day 29.
+items:
+  - {label: "Day 1, 03:10", text: Awareness recorded, highlight: true}
+  - {label: "Day 1, 04:30", text: Insurer}
+  - {label: "Day 1, 14:00", text: NIS2 early warning}
+  - {label: "Day 3, 11:00", text: "GDPR authority, about 85,000 customers"}
+  - {label: "Day 3, 16:00", text: NIS2 notification}
+  - {label: Day 7, text: Customers by email and letter}
+  - {label: Day 29, text: NIS2 final report}

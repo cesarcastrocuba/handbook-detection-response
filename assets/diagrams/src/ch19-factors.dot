@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  {rank=same; pr de rs og}
  pr [label="Prevention\nmissing or weak control"]; de [label="Detection\ngap or delay"]; rs [label="Response\nslow escalation,\ncontainment"]; og [label="Organization\nownership, priorities,\nchange review"];
  i [class="focal", label="Incident and its impact"];

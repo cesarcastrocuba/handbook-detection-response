@@ -1,0 +1,9 @@
+type: cycle
+title: "The purple team loop: emulate, observe, improve, re-test"
+alt: Plan techniques and variations, emulate a test case, observe whether it was generated, collected, parsed, detected and alerted, improve the detection or telemetry, re-test, and automate passing cases as daily lab tests.
+items:
+  - {label: Plan, text: techniques and variations}
+  - {label: Emulate, text: test case}
+  - {label: Observe, text: "generated, collected, parsed, detected, alerted", highlight: true}
+  - {label: Improve, text: detection or telemetry}
+  - {label: Re-test, text: passing cases automated as daily lab tests}

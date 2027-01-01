@@ -1,0 +1,9 @@
+type: cycle
+title: Testing and validating a detection through its life
+alt: A detection as code is unit tested with matching and non-matching events, run over historical data, validated by adversary emulation and tracked for health; failures return to the rule as fixes.
+items:
+  - {label: Detection as code}
+  - {label: Unit tests, text: matching and non-matching events}
+  - {label: Historical data, text: run over past events}
+  - {label: Adversary emulation, text: continuous validation, highlight: true}
+  - {label: Detection health, text: "status, volume, last validation; failures fixed"}

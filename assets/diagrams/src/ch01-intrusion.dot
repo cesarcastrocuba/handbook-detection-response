@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  access [label="Initial access"];
  exec [label="Execution and\npersistence"];
  cred [label="Credential access"];

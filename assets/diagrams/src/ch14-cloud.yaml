@@ -1,0 +1,9 @@
+type: steps
+title: Collection order for a compromised cloud instance
+alt: Protect the instance from deletion, capture memory through the agent, snapshot volumes to the forensic account, export audit, data access and flow logs with hashes, then isolate; credentials can be revoked at any time without losing evidence.
+items:
+  - {label: Protect from deletion, text: "termination protection, detach from autoscaling"}
+  - {label: Capture memory, text: through the agent, highlight: true}
+  - {label: Snapshot volumes, text: copy to the forensic account}
+  - {label: Export logs, text: "audit, data access and flow logs, with hashes"}
+  - {label: Isolate, text: "security group open to forensics only; credentials can be revoked at any time"}

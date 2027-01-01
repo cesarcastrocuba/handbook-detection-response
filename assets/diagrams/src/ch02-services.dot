@@ -1,10 +1,10 @@
 digraph G {
- rankdir=TB;
- cat [class="focal", label="Service catalogue\nowner, hours, service levels"];
- ev [label="Event management\nmonitoring, triage"];
- inc [label="Incident management\ncoordination, forensics"];
- vul [label="Vulnerability\ncoordination"];
- sit [label="Situational awareness\nthreat intelligence"];
- kt [label="Knowledge transfer\ntraining, exercises"];
+ rankdir=LR;
+ cat [class="focal titled", label="Service catalogue\nowner, hours, service levels"];
+ ev [class="titled", label="Event management\nmonitoring, triage"];
+ inc [class="titled", label="Incident management\ncoordination, forensics"];
+ vul [class="titled", label="Vulnerability\ncoordination"];
+ sit [class="titled", label="Situational awareness\nthreat intelligence"];
+ kt [class="titled", label="Knowledge transfer\ntraining, exercises"];
  cat -> ev; cat -> inc; cat -> vul; cat -> sit; cat -> kt;
 }

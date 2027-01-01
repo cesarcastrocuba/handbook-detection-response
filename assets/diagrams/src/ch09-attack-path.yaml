@@ -1,0 +1,9 @@
+type: steps
+title: A typical cloud attack path and its detection points
+alt: Initial access through a leaked key, stolen session or metadata credentials; discovery shown by enumeration bursts; privilege escalation by policy attachment, new keys or trust changes; persistence through external trusts and new identities; impact through snapshot sharing, mass reads, mining or deletion.
+items:
+  - {label: Initial access, text: "leaked key, stolen session, metadata credentials"}
+  - {label: Discovery, text: enumeration bursts}
+  - {label: Privilege escalation, text: "policy attachment, new keys, trust changes", highlight: true}
+  - {label: Persistence, text: "external trusts, new identities"}
+  - {label: Impact, text: "snapshot sharing, mass reads, mining, deletion"}

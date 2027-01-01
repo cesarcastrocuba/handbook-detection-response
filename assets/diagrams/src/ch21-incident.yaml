@@ -1,0 +1,9 @@
+type: steps
+title: "Responding to an AI incident: from signal to evaluation suite"
+alt: A signal from an output alert or user report; containment by kill switch or by switching off a source or tool; investigation of telemetry and affected conversations; assessment of reporting under GDPR and the AI Act; learning through an evaluation test and a design change.
+items:
+  - {label: Signal, text: "output alert, user report"}
+  - {label: Contain, text: "kill switch, source or tool switched off", highlight: true}
+  - {label: Investigate, text: "telemetry, affected conversations"}
+  - {label: Assess reporting, text: "GDPR, AI Act classification"}
+  - {label: Learn, text: "evaluation test, design change"}

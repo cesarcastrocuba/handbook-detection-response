@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  mail [label="Phishing email\n38 store managers"];
  kit [label="AiTM kit\n6 credentials,\n4 sessions captured"];
  replay [label="Replay from\nhosting provider"];

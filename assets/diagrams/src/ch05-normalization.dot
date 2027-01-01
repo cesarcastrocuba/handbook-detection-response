@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  src [label="Source formats\nidentity provider,\nVPN, cloud, apps"];
  parse [label="Parsers and\nfield mapping"];
  sch [class="focal", label="Common schema\nsuch as OCSF"];

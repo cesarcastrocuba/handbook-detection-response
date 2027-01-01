@@ -1,9 +1,9 @@
 digraph G {
- rankdir=LR;
- pod [label="Shell in a pod\nruntime sensor"];
- sa [label="Service account\nmapped to cloud role"];
- nd [label="Node and instance\nmetadata access"];
- api [label="Cloud API calls\nfrom the workload"];
- cor [class="focal", label="Correlated cluster\nand cloud detection"];
+ rankdir=TB;
+ pod [class="titled", label="Shell in a pod\nruntime sensor"];
+ sa [class="titled", label="Service account\nmapped to cloud role"];
+ nd [class="titled", label="Node and instance\nmetadata access"];
+ api [class="titled", label="Cloud API calls\nfrom the workload"];
+ cor [class="focal titled", label="Correlated cluster\nand cloud detection"];
  pod -> sa -> api; pod -> nd -> api; api -> cor;
 }

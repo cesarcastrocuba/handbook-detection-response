@@ -2,10 +2,10 @@ digraph G {
  rankdir=TB;
  {rank=same; ex; cred; per;}
  {rank=same; lat; pre;}
- ex [label="Execution\nliving off the land"];
- cred [label="Credential\naccess"];
+ ex [class="titled", label="Execution\nliving off the land"];
+ cred [class="titled", label="Credential\naccess"];
  per [label="Persistence"];
- lat [label="Lateral\nmovement"];
- pre [class="focal", label="Ransomware precursors\nshadow copies deleted,\nbackups stopped"];
+ lat [class="titled", label="Lateral\nmovement"];
+ pre [class="focal titled", label="Ransomware precursors\nshadow copies deleted,\nbackups stopped"];
  ex -> cred -> per -> lat -> pre;
 }

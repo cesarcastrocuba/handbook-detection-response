@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  rep [label="User report\n~350 per week"];
  an [label="Analysis\nheaders, URLs,\nattachments, sandbox"];
  v [class="focal", label="Verdict\nbenign, spam,\nmalicious"];

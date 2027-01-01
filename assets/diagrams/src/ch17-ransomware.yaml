@@ -1,0 +1,9 @@
+type: timeline
+title: The first 72 hours of the ransomware crisis
+alt: Hour 0 encryption and isolation of the data centre; hours 1 to 10 crisis team, staff, police and holding statement; hours 20 to 31 CSIRT early warning and labels and warehouse restored from the vault; hours 36 to 50 leak site, press and customer export found; hours 60 to 72 supervisory authority and employees notified.
+items:
+  - {label: Hour 0, text: "Encryption; data centre isolated"}
+  - {label: Hours 1-10, text: "Crisis team, staff, police, holding statement"}
+  - {label: Hours 20-31, text: "CSIRT early warning; labels and warehouse restored from the vault", highlight: true}
+  - {label: Hours 36-50, text: "Leak site, press, customer export found"}
+  - {label: Hours 60-72, text: "Supervisory authority and employees notified"}

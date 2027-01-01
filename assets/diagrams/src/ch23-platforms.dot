@@ -1,9 +1,9 @@
 digraph G {
  rankdir=LR;
- old [label="Many overlapping\ntools"];
- cc [class="focal", label="Portable content\ndetections as code,\nplaybooks, tests"];
- dl [label="Own data lake\nopen schema"];
- new [label="Consolidated\nplatforms"];
- ex [label="Exit plan\nexport, ownership"];
+ old [class="titled", label="Many overlapping\ntools"];
+ cc [class="focal titled", label="Portable content\ndetections as code,\nplaybooks, tests"];
+ dl [class="titled", label="Own data lake\nopen schema"];
+ new [class="titled", label="Consolidated\nplatforms"];
+ ex [class="titled", label="Exit plan\nexport, ownership"];
  old -> cc -> new; old -> dl -> new; ex -> old [style=dashed];
 }

@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  {rank=same; tel; dec; ic;}
  {rank=same; mal; sec; rel;}
  tel [label="Shared telemetry\none pipeline,\nstricter retention"];

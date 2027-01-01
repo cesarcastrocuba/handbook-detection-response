@@ -1,0 +1,10 @@
+type: timeline
+title: Timeline of the click and collect recovery from the vault
+alt: At 05:40 databases deleted; 06:20 sessions and accounts revoked, level 1; 07:50 custodians approve vault access; 09:55 clean room built, restore of the 02:00 copy and reconciliation of about 1,100 orders; 17:00 internal test and 18:30 one region; 19:30 national reopening.
+items:
+  - {label: "05:40", text: Databases deleted}
+  - {label: "06:20", text: "Sessions and accounts revoked; level 1"}
+  - {label: "07:50", text: Custodians approve vault access}
+  - {label: "09:55", text: "Clean room built; 02:00 copy restored, about 1,100 orders reconciled", highlight: true}
+  - {label: "17:00 and 18:30", text: "Internal test, then one region"}
+  - {label: "19:30", text: National reopening}
