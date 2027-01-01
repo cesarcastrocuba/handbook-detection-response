@@ -291,7 +291,7 @@ as recommendations. Their documentation is updated continuously and is cited wit
   Microsoft Defender for Cloud, Microsoft Defender XDR, Microsoft Sentinel, KQL).
 - Security vendors, from their product documentation: Cellebrite, Cribl (Stream, Lake), CrowdStrike
   (Falcon, Next-Gen SIEM), Databricks, Elastic (Elastic Security, ES|QL, EQL), Kroll (KAPE), Magnet
-  Forensics (AXIOM, GrayKey), MSAB (XRY), OpenText (OpenText Forensic, formerly EnCase), Palo Alto Networks (Cortex
+  Forensics (Axiom, Graykey), MSAB (XRY), OpenText (OpenText Forensic, formerly EnCase), Palo Alto Networks (Cortex
   XDR, Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL),
   Sumo Logic, Tines, Torq, Trend Micro (Vision One), X-Ways Forensics.
 - Open-source projects: Autopsy and The Sleuth Kit, ClickHouse, Fluent Bit, GRR, MemProcFS, OCSF,
