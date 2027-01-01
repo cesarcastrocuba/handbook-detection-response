@@ -324,7 +324,7 @@ password. The dashboard turns green while the attacker is still inside. Installi
 must be restarted, and the version that answers requests must be checked.
 
 The window is often longer than expected. According to a yearly report by an incident response firm, exploitation in
-2025 began about seven days before the patch on average. For the PHP flaws of October 2026, a security firm saw
+2025 began about seven days before the patch on average. For the PHP flaws of October 2026, the trade press reported
 attacks on the day of the release. The starting point is therefore not the date of the entry in a list of exploited
 vulnerabilities, but the first known attack anywhere, with a margin.
 
