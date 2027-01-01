@@ -279,7 +279,7 @@ references of the sibling security books. Products and open-source projects are 
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products and formats as examples, not
+The tables captioned "Market examples of … (December 2026)" name products and formats as examples, not
 as recommendations. Their documentation is updated continuously and is cited without a date.
 
 <!-- library:references documentation-for-the-market-examples -->

@@ -304,6 +304,8 @@ Whom the team contacts depends on what stops the harm fastest.
 | Host and domain registrar | Switch off the site or the name |
 | Police and consumer organizations | Connect cases and warn the public |
 
+: Parties that can stop fake shops and cloned apps
+
 **Why it is needed.** The organization's own systems have usually not been attacked, so it is often unclear who is
 responsible. The playbook therefore names one owner, usually in security or fraud, with legal counsel for trademark
 and domain claims. The customers still call the organization, and its name is on the fake receipt.
@@ -506,6 +508,8 @@ Insider threats differ in intent and in the signals they leave, as the table sum
 | Policy violation | Often convenience | Use of unapproved tools or services |
 | Compromised account | External adversary acting as an insider | Activity at odd times or from unusual devices |
 
+: Types of insider threat, their intent and their signals
+
 **Why it is needed.** Treating a negligent employee as a criminal damages trust and may break employment law; treating
 a malicious insider as a mistake lets harm continue.
 
@@ -645,6 +649,8 @@ Each kind of supplier incident needs a different first response, as the table su
 | Outage of a critical provider caused by an attack | Invoke continuity plans |
 | Compromised supplier mailbox | Contact the supplier through a known channel; hold payment changes |
 
+: Types of supplier incident and the first response to each
+
 **Why it is needed.** Supplier incidents are increasing and often affect many organizations at once, which changes how
 information arrives and how much control the organization has.
 
@@ -770,6 +776,8 @@ on the checkout page.
 | Roll back and investigate | Stop the canary and roll back, then analyse the library | Some evidence of the code's behaviour must be reconstructed from the artefact |
 | Leave the canary running to observe | Observe the exfiltration attempts to learn more | Exposes more customers; unacceptable |
 | Take the checkout offline | Stop all online sales until analysis is complete | Large revenue loss; the canary rollback already removes the code |
+
+: Options considered for the compromised storefront dependency
 
 **Outcome.** The canary was rolled back at 14:40 and the dependency was pinned to the previous version. The software
 supply chain playbook ran in parallel: an SBOM query at 14:50 found the malicious version in no other component of the

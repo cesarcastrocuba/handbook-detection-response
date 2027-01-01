@@ -94,6 +94,8 @@ Each source category shows a different part of an attack, as the table summarize
 | Email and web gateways | Mail and web filtering | Phishing and malicious downloads |
 | Store and operational technology | Point-of-sale servers, store networks and devices | Activity in stores |
 
+: Telemetry source categories and what each shows
+
 **Why it is needed.** Each category reveals different steps of an intrusion. An organization strong in endpoint
 telemetry but weak in identity and cloud telemetry will miss the intrusions that never touch an endpoint.
 
@@ -371,6 +373,8 @@ Each class of data goes to the destination that matches its use, as the table sh
 | Investigation and hunting | Security data lake | Longer, cheaper storage with query on demand |
 | Compliance only | Archive storage | As long as required, rarely queried |
 
+: Routing telemetry by use class
+
 **Why it is needed.** Sending all data to the most expensive destination wastes money; dropping data to save money
 loses evidence.
 
@@ -538,8 +542,6 @@ archive that the organization uses, and the division of data among them.
 **What it includes.** The role of each platform; data classes and their routing; retention per tier; query and
 detection capabilities per tier; the skills and team needed; vendor dependence and exit; and costs over several years.
 
-**Market examples (as of December 2026).** Platforms by role:
-
 | Role | Cloud provider offerings | Independent vendors | Open source |
 | :--- | :--- | :--- | :--- |
 | SIEM | [Google Security Operations]{product=google-security-operations}, [Microsoft Sentinel]{product=microsoft-sentinel} | [CrowdStrike Falcon Next-Gen SIEM]{product=crowdstrike-falcon-next-gen-siem}, [Elastic Security]{product=elastic-security}, [Splunk Enterprise Security]{product=splunk-enterprise-security}, [Sumo Logic]{product=sumo-logic} | [Wazuh]{product=wazuh} |
@@ -547,6 +549,8 @@ detection capabilities per tier; the skills and team needed; vendor dependence a
 | Extended detection and response (XDR) | [Microsoft Defender XDR]{product=microsoft-defender-xdr} | [CrowdStrike Falcon]{product=crowdstrike-falcon}, [Palo Alto Networks Cortex XDR]{product=cortex-xdr}, [SentinelOne Singularity]{product=sentinelone-singularity}, [Trend Vision One]{product=trend-vision-one} | — |
 | Orchestration (SOAR) | [Google Security Operations SOAR]{product=google-security-operations}, [Microsoft Sentinel playbooks]{product=microsoft-sentinel-playbooks} | [Palo Alto Networks Cortex XSOAR]{product=cortex-xsoar}, [Splunk SOAR]{product=splunk-soar}, [Tines]{product=tines}, [Torq]{product=torq} | [Shuffle]{product=shuffle} |
 | Telemetry pipelines | Built into several SIEM platforms | [Cribl Stream]{product=cribl-stream} | [Fluent Bit]{product=fluent-bit}, [OpenTelemetry Collector]{product=opentelemetry-collector}, [Vector]{product=vector} |
+
+: Market examples of security operations platforms by role (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -754,6 +758,8 @@ team to reduce SIEM ingest substantially while raising coverage of required sour
 | Drop sources | Stop collecting firewall traffic and proxy logs | Immediate saving; loses evidence for exfiltration and command-and-control |
 | Change SIEM vendor | Move to a product with a different licensing model | Possible saving; a year of migration and retraining |
 | Pipeline and tiering | Shared pipeline, routing by value, reduction, security data lake | Engineering effort; detections must be mapped to data |
+
+: Options considered for halving ingest cost
 
 **Outcome.** The retailer chose the pipeline and tiering approach. The team first mapped every active detection to the
 fields and sources it used. Firewall allowed-connection logs were aggregated into hourly summaries in the SIEM, with

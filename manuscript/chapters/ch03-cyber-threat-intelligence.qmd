@@ -81,6 +81,8 @@ The three levels of intelligence serve different audiences and decisions, as the
 | Operational | Campaigns, actors and their techniques | Security operations leaders and incident responders | Which hunts to run this month |
 | Tactical | Indicators, detection logic and technical details | Analysts and engineers | Which rule to write or indicator to block |
 
+: Strategic, operational and tactical intelligence
+
 **Why it is needed.** A board does not need hash values, and a detection engineer does not need a geopolitical essay.
 Mixing levels makes intelligence useless to both.
 
@@ -268,6 +270,8 @@ The TLP 2.0 labels set how far shared information may travel, as the table summa
 | TLP:AMBER | The recipient's organization and its clients, on a need-to-know basis |
 | TLP:GREEN | The recipient's community, but not publicly |
 | TLP:CLEAR | Anyone, without restriction |
+
+: TLP 2.0 labels and how far each may be shared
 
 **Why it is needed.** Without standards, every source arrives in a different format and must be handled by hand.
 Without markings, sensitive information leaks or useful information is hoarded.
@@ -731,6 +735,8 @@ integrated stores from an acquired chain with a different support supplier.
 | Load indicators only | Add the 31 indicators to the SIEM and gateways | Fast; misses the adversary if infrastructure has changed |
 | Assess as not applicable | Rely on terminal encryption and tokenization | No effort; ignores the ransomware and loyalty data risk |
 | Full intelligence response | Assess applicability, hunt, write behavioural detections, review supplier access | More effort; needs store telemetry and supplier cooperation |
+
+: Options considered for acting on the POS malware report
 
 **Outcome.** The retailer chose the full response. The intelligence analyst assessed the report within four hours and
 mapped the campaign to the store ransomware scenario, identifying seven techniques, four of which had no validated

@@ -231,6 +231,8 @@ For each adversary technique, the review asks which defence existed and why it d
 | Credential dumping on a store server | No credential protection on legacy servers | EDR alert raised | Triage delayed by a queue backlog |
 | Shadow copy deletion | Not preventable with the rights held | Detected | Isolation of store servers within minutes |
 
+: Defences against each adversary technique in a store ransomware case
+
 **Why it is needed.** Focusing only on the adversary — "it was a sophisticated attack" — excuses defensive gaps.
 Focusing only on the defence ignores what the adversary's choices reveal about future attacks.
 
@@ -500,6 +502,8 @@ Each audience receives lessons in its own form, as the table summarizes.
 | Sector communities | Indicators and techniques under TLP | What peers can detect and block |
 | The public | Post-incident reports, where appropriate | An account of the incident and the response |
 
+: How lessons are shared with each audience
+
 **Why it is needed.** Adversaries reuse techniques across organizations. Sharing what worked and what did not helps the
 whole sector.
 
@@ -682,6 +686,8 @@ two weeks later.
 | Content moderation failure | Focus on why the malicious review was published | Misses why the assistant acted on it |
 | AI model failure | Focus on the model's susceptibility to injection | Little the organization can change directly |
 | System review of the feature change | Examine how the change was designed, reviewed, monitored and responded to | Broader and slower; involves several teams |
+
+: Options considered for framing the prompt-injection review
 
 **Outcome.** The review took the system framing, with the digital product team, the machine learning platform team,
 security architecture, detection engineering, customer service and the review moderation team. It found five

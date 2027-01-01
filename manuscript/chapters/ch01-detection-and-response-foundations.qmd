@@ -379,6 +379,8 @@ The higher a detection sits on the pyramid, the more it costs the attacker to ev
 | Tools | A specific remote administration tool | Challenging: find or build another tool |
 | Tactics, techniques and procedures | Credential dumping followed by lateral movement | Tough: change how the attacker operates |
 
+: The pyramid of pain: indicator levels and the attacker's cost of changing them
+
 **Why it is needed.** Detection programmes built mostly on indicator lists, such as hashes and IP addresses, are easily
 evaded and generate work without lasting protection.
 
@@ -577,6 +579,8 @@ Each time measure spans a different part of an incident, as the table summarizes
 | Time to contain | Incident declaration | All known access paths contained |
 | Time to recover | Containment | Service restored |
 
+: Incident time measures and where each starts and ends
+
 **Why it is needed.** Attackers' impact grows with time; shortening the time from compromise to containment is the most
 direct way to reduce damage.
 
@@ -692,6 +696,8 @@ retailer's own impact tolerances.
 | Maturity questionnaire | Self-assessment against a SOC maturity model | Fast; measures processes on paper, not real capability |
 | External assessment | Consultancy reviews tools and interviews staff | Independent; expensive; may miss operational detail |
 | Evidence-based baseline | Telemetry coverage checks, case record analysis, emulation of priority techniques, interviews | Takes longer; requires access and some engineering effort |
+
+: Options considered for the detection and response baseline
 
 **Outcome.** The retailer chose the evidence-based baseline, run by two senior analysts and a detection engineer with
 an external facilitator for interviews. They checked telemetry from the 19 crown jewels, analysed case records for the

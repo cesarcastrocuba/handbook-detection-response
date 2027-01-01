@@ -360,6 +360,8 @@ Each business email compromise pattern has its own signal and a payment control 
 | Gift card requests | Request to buy gift cards and send their codes | Policy that no one pays by gift card |
 | Invoice manipulation | Changed amounts or accounts in an existing email thread | Match invoices against the purchase order and master data |
 
+: Business email compromise patterns, signals and payment controls
+
 **Why it is needed.** BEC involves little or no malware and often passes all technical checks. The United States
 Federal Bureau of Investigation's annual Internet Crime Report has for years ranked BEC among the costliest categories
 of cybercrime reported to it.
@@ -461,6 +463,8 @@ The automated threats most relevant to a retailer differ in target and signal, a
 | Scalping and denial of inventory | Limited stock | Baskets held or bought faster than people can |
 | Account creation | Promotions for new customers | Bursts of sign-ups with similar details |
 | Scraping | Prices and product data | High request rates across the catalogue |
+
+: Automated threats to a retailer's applications
 
 **Why it is needed.** These threats use the application's legitimate functions at scale. Infrastructure security
 controls do not see them as attacks.
@@ -568,6 +572,8 @@ per operator as well as per customer.
 | Known agent, new delivery address, goods that are easy to resell | A stolen account or a deceived agent |
 | Orders just below the limit, again and again | Limits are being tested |
 | The request claims a known agent's name, but the signature that this operator normally sends is missing or invalid | Someone may be imitating the agent |
+
+: Signals of customers' agents in the traffic
 
 **Why it is needed.** If all automated traffic is blocked, the shop loses customers who shop through an assistant. If
 all of it is trusted, every bot will call itself an assistant. Signatures for agents are still a draft standard, and
@@ -773,6 +779,8 @@ incident that, as Chapter 4 noted, became the first real use of the new incident
 | Block addresses | Block the source addresses at the edge | Familiar; ineffective against residential proxies with many addresses |
 | Challenge all sign-ins | Require a challenge for every password sign-in | Stops bots quickly; adds friction for all customers during a sale |
 | Targeted challenge plus account protection | Challenge sign-ins matching bot signals, force reset and revoke sessions on compromised accounts, freeze redemptions | Needs joint action by security and fraud; residual successes |
+
+: Options considered for responding to the credential stuffing attack
 
 **Outcome.** The retailer chose the targeted response. The detection that fired was a joint detection on the sign-in
 failure rate combined with bot management scores: failures had risen from a normal 3 percent to about 70 percent,

@@ -124,6 +124,8 @@ The four hunt types start from different places and suit different questions, as
 | Baseline | Normal behaviour, looking for outliers | Rare processes or unusual parent and child pairs on tills |
 | Model-assisted | Statistical or machine learning anomalies for human review | Unusual data volumes from a service account |
 
+: Threat hunt types compared
+
 **Why it is needed.** Each type finds different things. Intelligence-driven hunts are fast and focused; baseline hunts
 find the unexpected.
 
@@ -466,6 +468,8 @@ Each kind of honeytoken sits where an adversary looks for something specific, as
 | Fake database record | Customer and loyalty databases | Access, or appearance in a leak |
 | Fake password store entry | Password managers and vaults | Use of the credential |
 
+: Honeytokens, where they are placed and what triggers them
+
 **Why it is needed.** Credential harvesting is a near-universal adversary step. A fake credential used anywhere is a
 clear sign of compromise.
 
@@ -693,6 +697,8 @@ timetable allowed six weeks for the assessment.
 | External compromise assessment only | Use the retainer firm's compromise assessment service | Independent; limited by the acquired estate's sparse telemetry |
 | Connect first, monitor afterwards | Integrate on schedule and rely on the retailer's detections | Fast; any adversary present would gain access to the retailer |
 | Deploy sensors, then hunt | Deploy EDR across the acquired estate, collect artefacts, run a set of persistence hunts with the retainer firm's support | Six weeks of effort; integration delayed by two weeks |
+
+: Options considered for hunting in the acquired estate
 
 **Outcome.** The retailer chose to deploy sensors and hunt. EDR was deployed to the acquired chain's servers and
 back-office computers within two weeks, using unused retainer hours for support. The hunter and two rotating analysts

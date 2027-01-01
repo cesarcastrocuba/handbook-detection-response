@@ -64,6 +64,8 @@ Each lifecycle stage produces something the next one needs, as the table summari
 | Operation and tuning | Volume and precision measures, adjustments from feedback |
 | Retirement | Removal with a recorded reason |
 
+: Detection lifecycle stages and their outputs
+
 **Why it is needed.** Without a lifecycle, detections are created in haste after incidents and never revisited. Over
 time, the content becomes a mixture of useful, broken and obsolete rules that nobody understands.
 
@@ -212,15 +214,15 @@ log events maintained by the SigmaHQ project, with converters to many SIEM query
 version 2.0 was published in 2024; YARA for file and memory patterns; network signature formats; and the
 organization's own metadata conventions.
 
-**Market examples (as of December 2026).** Rule and query formats by kind:
-
 | Kind | Formats | Where they run |
 | :--- | :--- | :--- |
-| Portable log signatures | Sigma | Converted to many SIEM languages |
+| Portable log signatures | [Sigma]{source=sigma-specification-2} | Converted to many SIEM languages |
 | File and memory patterns | [YARA]{product=yara}, [YARA-X]{product=yara-x} | Scanners, EDR, sandboxes, forensic tools |
-| Network signatures | [Snort]{product=snort} and Suricata rules, Zeek scripts | Network sensors (Chapter 10) |
-| Native SIEM languages | ES\ | QL and EQL (Elastic), KQL (Microsoft), SPL (Splunk), YARA-L (Google) | The platform that defines them |
+| Network signatures | [Snort]{product=snort} and [Suricata]{product=suricata} rules, [Zeek]{product=zeek} scripts | Network sensors (Chapter 10) |
+| Native SIEM languages | ES\|QL and EQL ([Elastic Security]{product=elastic-security}), KQL ([Microsoft Sentinel]{product=microsoft-sentinel}), SPL ([Splunk Enterprise Security]{product=splunk-enterprise-security}), YARA-L ([Google Security Operations]{product=google-security-operations}) | The platform that defines them |
 | Open schema queries | Queries over [OCSF]{source=ocsf} data, SQL on the data lake | Security data lakes |
+
+: Market examples of rule and query formats (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -521,6 +523,8 @@ Coverage quality is measured in levels, each adding confidence, as the table sho
 | 3 | Detection validated end to end | The alert fires on emulated activity |
 | 4 | Validated with measured precision above a threshold | The alert fires and is worth an analyst's time |
 
+: Detection coverage quality levels
+
 **Why it is needed.** A coverage map without quality levels overstates capability.
 
 Separating visibility from detection is useful because the remedies differ: a gap in visibility needs telemetry work,
@@ -728,6 +732,8 @@ included validated coverage of priority techniques and alert precision for the t
 | Vendor content first | Enable and tune the platform's latest content packs | Fast start; not driven by the retailer's threats |
 | Incident-driven backlog | Write detections as incidents and exercises reveal gaps | Responds to real events; always behind |
 | Threat-profile backlog | Prioritize by scenario and technique, validate everything, retire weak content | Slower first results; needs telemetry and lab |
+
+: Options considered for organizing the detection backlog
 
 **Outcome.** The retailer chose the threat-profile backlog. Every priority technique and abuse pattern became a
 backlog item ranked by the number of scenarios it affected and its position in the scenario: techniques early in an

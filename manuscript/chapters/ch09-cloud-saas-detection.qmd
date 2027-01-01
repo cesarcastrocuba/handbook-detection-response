@@ -63,6 +63,8 @@ Each type of cloud log answers a different investigation question, as the table 
 | Identity and access | Sign-ins and token use in the cloud identity service | Which identity was used, from where? |
 | Service-specific | Load balancers, functions, managed databases | What happened inside a service? |
 
+: Types of cloud logs and the questions they answer
+
 **Why it is needed.** Each log type answers different questions. Control plane logs show what an adversary changed;
 data access logs show what they read; flow logs show where traffic went.
 
@@ -125,15 +127,15 @@ available to customers.
 network traffic and known malicious addresses; findings for sensitive data exposure; integration with the provider's
 security hub; and export of findings to the SIEM.
 
-**Market examples (as of December 2026).** Native logs and detection services of three large providers:
-
 | Purpose | Amazon Web Services | Google Cloud | Microsoft Azure |
 | :--- | :--- | :--- | :--- |
 | Control-plane audit log | [CloudTrail]{product=aws-cloudtrail} | [Cloud Audit Logs]{product=google-cloud-audit-logs} (Admin Activity) | [Activity log]{product=azure-activity-log} |
-| Data access log | CloudTrail data events, S3 server access logs | [Cloud Audit Logs]{product=google-cloud-audit-logs} (Data Access) | Diagnostic settings per resource |
-| Identity provider log | IAM Identity Center events in CloudTrail | Cloud Identity and Workspace audit logs | Microsoft Entra sign-in and audit logs |
+| Data access log | [CloudTrail]{product=aws-cloudtrail} data events, S3 server access logs | [Cloud Audit Logs]{product=google-cloud-audit-logs} (Data Access) | Diagnostic settings per resource |
+| Identity provider log | IAM Identity Center events in CloudTrail | [Cloud Identity]{product=google-cloud-identity} and Workspace audit logs | [Microsoft Entra]{product=microsoft-entra-id} sign-in and audit logs |
 | Threat detection | [GuardDuty]{product=amazon-guardduty} | [Security Command Center]{product=google-security-command-center} | [Microsoft Defender for Cloud]{product=microsoft-defender-for-cloud} |
 | Findings hub | [Security Hub]{product=aws-security-hub} | [Security Command Center]{product=google-security-command-center} | [Microsoft Defender for Cloud]{product=microsoft-defender-for-cloud} |
+
+: Market examples of native logs and detection services of three large cloud providers (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -635,6 +637,8 @@ Each cloud containment action fits a different situation, as the table shows.
 | Block external sharing | Data is leaving through shares or public links |
 | Apply service control policies | The compromise spans an account or organizational unit |
 
+: Cloud containment actions and when to use each
+
 **Why it is needed.** Cloud attacks progress quickly; a leaked key can be used within minutes.
 
 Revoking a role's sessions differs between providers: some allow invalidating all sessions issued before a time, while
@@ -737,6 +741,8 @@ was one of the remaining long-lived credentials on the retailer's reduction plan
 | Delete the key immediately | Revoke the key at once, then investigate | Fastest; breaks the export job until a new credential is issued |
 | Monitor before revoking | Watch the adversary's actions to understand intent | More intelligence; unacceptable risk to customer data |
 | Restrict, then rotate | Attach a deny policy, rotate the key, then fix the job | Contains quickly and keeps evidence; brief job disruption |
+
+: Options considered for containing the leaked access key
 
 **Outcome.** The public code platform's secret scanning programme notified the second provider, which sent an alert to
 the retailer's registered security contact within minutes; the retailer's own monitoring of public code for its

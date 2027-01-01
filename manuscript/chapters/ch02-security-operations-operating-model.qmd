@@ -239,6 +239,8 @@ Managed security services and managed detection and response differ in depth of 
 | Hunting | Rarely included | Across the provider's customer base |
 | Other services | Device management, reporting, sometimes scanning | Escalation for decisions beyond authorized actions |
 
+: Managed security services and managed detection and response compared
+
 **Why it is needed.** Attackers often act in the hours when internal teams are absent. Pre-authorized containment
 shortens time to contain for the most common intrusion paths.
 
@@ -343,6 +345,8 @@ Each tier has its own work and its own limits, as the table summarizes.
 | Tier 2 | Investigation of escalated alerts | Hand-offs lose context and add delay |
 | Tier 3 | Incident handling, forensics and hunting | Scarce experts pulled into routine escalations |
 | Content or engineering roles | Rules and integrations, often outside the SOC | Detections built far from those who handle their alerts |
+
+: SOC tiers, their work and their limits
 
 **Why it is needed.** Understanding the model's limits explains why many organizations move away from it.
 
@@ -730,6 +734,8 @@ those services had to be contained at any hour. The existing provider contract w
 | In-house 24x7 | Hire about 11 more analysts to staff two seats around the clock | About 0.9 million euros a year more; hiring would take over a year |
 | Fully managed | Outsource monitoring, triage and first response to an MDR provider | Loses business context; internal team reduced to coordination |
 | Hybrid with MDR | Internal day shifts, detection engineering and incident command; MDR provider at night with pre-authorized containment | Seams between provider and internal team need design and exercises |
+
+: Options considered for the SOC operating model
 
 **Outcome.** The retailer chose the hybrid model. A competitive tender replaced the existing provider's notification
 service with an MDR service working on the retailer's own platforms, with access to endpoint, identity and cloud

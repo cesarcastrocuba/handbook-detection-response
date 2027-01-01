@@ -313,6 +313,8 @@ The four levels of autonomy differ in who acts and who knows, as the table summa
 | Act and notify | Automation | Reviews after the fact | High-confidence, low-impact containment |
 | Act silently | Automation | Reviews records periodically | Routine enrichment and low-impact actions |
 
+: Levels of automation autonomy
+
 **Why it is needed.** A single level for all automation is either too timid to help or too bold to be safe.
 
 The level should be set by two factors: the confidence that the trigger represents a real threat, from the detection's
@@ -512,6 +514,8 @@ Each defence against manipulation of a security agent closes one path an attacke
 | Human review before clearing alerts on high-value entities | An attacker talking the agent into closing their own alert |
 | Testing with adversarial content | Weaknesses found only in production |
 
+: Defences against manipulation of security agents
+
 **Why it is needed.** Agents read adversary-controlled content constantly. An adversary who embeds instructions in a
 log entry, file name or email may influence the agent to dismiss an alert or leak information.
 
@@ -698,6 +702,8 @@ night. The campaign in Chapter 8 had shown that minutes mattered.
 | Outsource to the MDR provider | Provider analyses and removes reported messages | Coverage at night; no reduction in total effort or cost |
 | Email platform's built-in automation | Use the platform's automated investigation features | Quick to enable; limited correlation with identity and endpoint data |
 | Orchestrated phishing playbook | Automated analysis, clustering, removal, click checks and identity correlation, with approvals for mass actions | Build effort; needs careful safeguards |
+
+: Options considered for automating phishing response
 
 **Outcome.** The retailer built an orchestrated playbook. Each report is analysed automatically: sender
 authentication, lookalike domains, link and attachment analysis in a private sandbox, and similarity to other reports.

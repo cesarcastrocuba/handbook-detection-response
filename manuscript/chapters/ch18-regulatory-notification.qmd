@@ -111,6 +111,8 @@ The main regimes set different clocks and stages, as the table summarizes.
 | Cyber Resilience Act | Early warning within 24 hours | Notification within 72 hours | Final report |
 | SEC Form 8-K Item 1.05 | Four business days after materiality is determined | Amendments as facts emerge | Not applicable |
 
+: Notification clocks and stages by regime
+
 **Why it is needed.** The clocks start at different moments, such as becoming aware or determining materiality, and run
 in parallel. Without a clear view, deadlines are missed.
 
@@ -272,6 +274,8 @@ Product and AI incidents follow their own reporting routes, as the table compare
 | :--- | :--- | :--- |
 | Cyber Resilience Act | Actively exploited vulnerabilities and severe incidents affecting a product with digital elements | The coordinating CSIRT and ENISA, through the single reporting platform; information to users |
 | AI Act | Serious incidents involving high-risk AI systems | Market surveillance authorities, within the Article 73 deadlines |
+
+: Reporting routes for product and AI incidents
 
 **Why it is needed.** These regimes are new and their triggers differ from data and service incidents. Security
 operations may detect the incident, but product teams own the products.
@@ -711,6 +715,8 @@ notifications.
 | Wait for full forensic results | Notify everyone once the customer count is final | Early warning deadline would be missed |
 | Notify each regime as its clock requires, from one fact sheet | Early warning first, phased GDPR notification, customers when count is reliable | Several updates as facts change |
 | Notify everything at once on day one | Send all notifications with preliminary facts | Customer notices with uncertain scope; possible corrections |
+
+: Options considered for sequencing the notifications
 
 **Outcome.** The team chose to notify each regime as its clock required, from a single fact sheet. The insurer was
 notified at 04:30. The NIS2 early warning went to the national CSIRT at 14:00 on day one, stating suspected malicious

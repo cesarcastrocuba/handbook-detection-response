@@ -430,6 +430,8 @@ Each dimension of scope answers its own question and draws on its own sources, a
 | Persistence | How could the adversary come back? | EDR, directory and cloud configuration changes |
 | Tools and techniques | How does the adversary operate? | Forensic artefacts mapped to [ATT&CK]{source=mitre-attack} |
 
+: Dimensions of incident scope and their sources
+
 **Why it is needed.** Containment and eradication that miss one dimension — an unknown persistence mechanism or a
 second compromised account — let the adversary return.
 
@@ -583,6 +585,8 @@ Each failure mode of an AI assistant has a matching verification practice, as th
 | Sensitivity to phrasing | Different answers to similar questions | Training analysts on failure modes |
 | Prompt injection from content | A log entry that tells the assistant to close the alert | Labelling AI content; no action on instructions found in data |
 
+: Failure modes of AI assistants in triage and their verification
+
 **Why it is needed.** Investigations depend on accuracy. An assistant error accepted without verification can close a
 real incident or misdirect a response.
 
@@ -692,6 +696,8 @@ action.
 | Isolate the alerting server now | Contain the one known host immediately | Fast; the adversary might be elsewhere and change tactics |
 | Isolate the whole distribution centre network | Cut the site off until scoped | Stops shipping, breaking the impact tolerance |
 | Silent partial containment, rapid scoping, coordinated containment | Block known adversary infrastructure and watch compromised accounts while scoping for up to three hours, then contain everything together | Brief continued exposure; needs a disciplined team at night |
+
+: Options considered after the first hour of the distribution centre alert
 
 **Outcome.** The MDR analyst's triage, following the standard questions, found that the credential access was followed
 within minutes by a remote service creation on a second server using a service account that never normally logged on

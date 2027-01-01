@@ -100,8 +100,6 @@ evidence from any part of the estate within the time the evidence lasts.
 tools for systems without EDR; disk imaging tools and write blockers; cloud snapshot and log export procedures;
 collection scripts for common systems; secure evidence storage; and practised procedures for each.
 
-**Market examples (as of December 2026).** Forensic tools by task:
-
 | Task | Open source | Commercial |
 | :--- | :--- | :--- |
 | Remote triage collection | [GRR]{product=grr}, [Velociraptor]{product=velociraptor} | [KAPE]{product=kape} (free for some uses), collection features of the EDR |
@@ -110,6 +108,8 @@ collection scripts for common systems; secure evidence storage; and practised pr
 | Timelines | [Plaso]{product=plaso} (log2timeline), [Timesketch]{product=timesketch} | Timeline features of commercial suites |
 | Mobile devices | — | [Cellebrite]{product=cellebrite}, [Magnet GrayKey]{product=magnet-graykey}, [MSAB XRY]{product=msab-xry} |
 | Cloud evidence | Snapshot and log export tools of each provider | Cloud forensic platforms of incident response firms |
+
+: Market examples of forensic tools by task (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -251,6 +251,8 @@ Evidence is collected from the most volatile source first, as the table orders i
 | 4 | Disk | Logs held by the provider |
 | 5 | Remote logging and monitoring data | Organization-level log archive |
 | 6 | Physical configuration and archival media | Configuration history and backups |
+
+: Order of volatility on premises and in the cloud
 
 **Why it is needed.** Memory holds evidence that exists nowhere else — injected code, decrypted payloads, network
 connections and credentials — and is lost when a system is isolated badly, rebooted or terminated.
@@ -665,6 +667,8 @@ A report states each kind of content differently, as the table shows.
 | Confidence | As a stated level | "High confidence" |
 | Unknown | As an explicit statement | "Whether data left the network could not be determined." |
 
+: How a forensic report states facts, inferences and unknowns
+
 **Why it is needed.** "The attacker exfiltrated customer data" and "1.2 GB was transferred to an external address
 from a server holding customer data" are different statements with different consequences. Reports that blur them
 mislead.
@@ -774,6 +778,8 @@ of them could have been abused. The incident was declared at level 2.
 | Terminate and redeploy at once | Kill all instances, rotate role, redeploy patched image | Fastest containment; loses memory, disks and the entry evidence |
 | Preserve then contain | Detach instances from autoscaling, capture memory, snapshot volumes, then isolate and revoke | About 30 minutes of continued exposure unless credentials are revoked first |
 | Wait for the retainer | Contain credentials only, leave instances for the retainer's examiners | Retainer on site within 24 hours; ephemeral evidence lost meanwhile |
+
+: Options considered for the first hour of the cloud breach
 
 **Outcome.** The incident commander chose to preserve then contain, with one change: the role's active sessions were
 revoked first, through a deny policy on sessions issued before that time, because revocation does not destroy

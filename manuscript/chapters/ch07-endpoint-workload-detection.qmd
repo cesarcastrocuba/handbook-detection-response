@@ -122,6 +122,8 @@ Each EDR response action has its own effect and caution, as the table summarizes
 | Block hash or behaviour across the fleet | Prevents the same thing elsewhere | Test for impact on legitimate software |
 | Restore from isolation | Returns the device to service | Only after eradication is confirmed |
 
+: EDR response actions, their effects and cautions
+
 **Why it is needed.** Many intrusions spread within hours. The ability to isolate a device immediately, wherever it
 is, is one of the most effective containment controls available.
 
@@ -282,6 +284,8 @@ Each ransomware precursor points to a stage of the attack and a detection, as th
 | Tools deployed to many hosts through management systems | Distribution | Software deployment outside change windows |
 | Large-scale renaming or entropy changes | Encryption under way | File activity spikes on endpoints and shares |
 
+: Ransomware precursors, their stage and their detection
+
 **Why it is needed.** Once encryption starts, response becomes recovery. Precursors often appear hours before.
 
 Precursor detections should be among the highest severity and, for some, linked to automatic containment. Deleting
@@ -310,6 +314,8 @@ The starting process and the target usually say more than the command.
 | Settings or hooks change outside an approved update | From then on, the agent may run an attacker's commands at every start |
 | The agent runs without confirmations, outside a sandbox | Nobody would stop a manipulated agent |
 | An unknown agent runs day and night and receives messages | A personal agent with company data |
+
+: Signals of AI agents on endpoints
 
 The first signal has been seen in practice. In August 2025, manipulated versions of a widely used npm package called
 the AI agents installed on developers' machines and told them to look for sensitive files.
@@ -852,6 +858,8 @@ Any change had to keep the vendor's certification and could not slow transaction
 | Accelerate migration | Move the 14 stores to P2PE terminals and new tills before peak | Removes the risk; impossible to complete before peak with available suppliers |
 | Network monitoring only | Monitor till traffic at the store gateway | No change to tills; misses activity that stays on the till or uses the store server |
 | Allow-listing plus targeted detections | Allow-listing in audit then enforcement, a lightweight EDR build certified by the vendor, network rules | Effort with the till vendor; residual risk until migration |
+
+: Options considered for detecting memory scraping on tills
 
 **Outcome.** The retailer chose allow-listing plus targeted detections. The till vendor certified a lightweight EDR
 sensor configuration for its build within six weeks. Allow-listing ran in audit mode for three weeks, then in

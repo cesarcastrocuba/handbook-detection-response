@@ -61,6 +61,8 @@ The credential attacks differ in pattern and in the signal that reveals them, as
 | Brute force | Many passwords against one account | Repeated failures for one account |
 | Credential theft | Credentials taken from endpoints, repositories or configuration | Valid sign-ins from unusual sources or devices |
 
+: Credential attacks, their patterns and their signals
+
 **Why it is needed.** Despite progress in multi-factor and passwordless authentication, password-based sign-in remains
 in use for some users, legacy protocols and customer accounts, and adversaries target those gaps.
 
@@ -519,6 +521,8 @@ Identity response actions differ in what they stop and in their side effects, as
 | Removal from privileged roles | Use of privileges | Administrative work waits |
 | Blocking sign-in from specific sources | Further attempts from those sources | Legitimate users there are blocked |
 
+: Identity response actions, what they stop and their side effects
+
 **Why it is needed.** An identity compromise is not contained until every means of access the adversary obtained has
 been removed.
 
@@ -780,6 +784,8 @@ three ways to protect these accounts.
 | Accelerate managed phones with passkeys | Issue managed phones to all store managers within three months | Removes AiTM risk; budget and logistics for 1,100 devices took a year |
 | Block personal phone access | Allow email and scheduling only from store devices | No phishing via personal phones; managers lose access outside the store |
 | Detect and respond automatically | Replay, mailbox rule and payment change detections with automated response, while the managed phone programme proceeds | Residual risk until passkeys; depends on detection quality |
+
+: Options considered for protecting the store managers' accounts
 
 **Outcome.** The retailer had chosen detection and automated response as the interim measure. Six managers entered
 their credentials and approved the push; the kit captured four sessions. Within 22 minutes of the first capture, the

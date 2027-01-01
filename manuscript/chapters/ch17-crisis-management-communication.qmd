@@ -106,6 +106,8 @@ Each crisis role has its own focus, as the table summarizes.
 | Technology and security leads | Response and recovery status |
 | Scribe | Record of meetings and actions |
 
+: Crisis roles and their focus
+
 **Why it is needed.** In a crisis, people default to what they normally do. Without defined roles, several people do
 the same things and important tasks are left undone.
 
@@ -365,6 +367,8 @@ Each audience needs different messages through different channels, as the table 
 | Customers | Service status and practical advice | Website, app, in-store notices, direct notifications |
 | Media | Facts and a contact | Spokesperson, holding statements |
 | Authorities | Formal reports within deadlines | Reporting channels of each authority |
+
+: Crisis communication by audience
 
 **Why it is needed.** Customers who learn from the news that their data was taken, without having heard from the
 organization, lose trust and complain to regulators.
@@ -714,6 +718,8 @@ stores supplied.
 | Wait for recovery of the warehouse system | Northern stores go without replenishment until restored | Empty shelves in fresh food within a day |
 | Contingency picking and southern support | Printed contingency picking for fresh lines in the north, southern centre covers top lines | Reduced range; heavy manual effort |
 | Pay for decryption | Negotiate with the adversary | Against the board's position; no guarantee; sanctions risk |
+
+: Options considered for keeping the northern stores supplied
 
 **Outcome.** The crisis team chose contingency picking with support from the southern centre and restoration of the
 warehouse management system and label printing from the recovery vault. The board's position was confirmed at hour 14

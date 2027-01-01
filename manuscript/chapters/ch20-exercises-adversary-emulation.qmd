@@ -256,6 +256,8 @@ Each test case ends at one outcome level, and the level points to the improvemen
 | Alerted | An alert reached the analysts | Check triage and response |
 | Responded to | The team acted correctly | Keep and validate continuously |
 
+: Outcome levels of a detection test
+
 **Why it is needed.** Without consistent classification, results cannot be compared over time or reported meaningfully.
 
 The outcome levels should match the coverage quality levels used in detection engineering, so that purple team results
@@ -601,6 +603,8 @@ The exercise methods balance frequency, cost and depth, as the table compares.
 | Operational and executive tabletop | Yearly or half-yearly | Medium | Crisis decisions and communication |
 | Red team engagement | Every one to three years | High | Realistic end-to-end attack |
 
+: Exercise methods compared by frequency, cost and depth
+
 **Why it is needed.** Relying on one method leaves gaps: tabletops do not test detection, simulations do not test people
 and red teams are too infrequent for drift.
 
@@ -703,6 +707,8 @@ platform lead.
 | Red team engagement on the payment path | Covert test of the whole defence | Expensive; next engagement a year away; slower feedback |
 | Breach and attack simulation only | Run the tool's payment-related scenarios | Limited coverage of application, pipeline and cluster techniques |
 | Purple team week with lab and selected production targets | 24 test cases from the profile, lab first, production for telemetry the lab lacks | Open format does not test stealth or analyst vigilance |
+
+: Options considered for testing the payment path
 
 **Outcome.** The team chose the purple team week. It planned 24 test cases covering 14 techniques and three business
 abuse patterns from the threat profile, including payment page script injection, theft of pipeline credentials,
