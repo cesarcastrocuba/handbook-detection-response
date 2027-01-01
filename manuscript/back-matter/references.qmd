@@ -160,7 +160,8 @@ references of the sibling security books. Products and open-source projects are 
   public service announcements and guidance. Online.
 - Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central
   Intelligence Agency, 1999.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
 - ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification,
   collection, acquisition and preservation of digital evidence*.

@@ -795,7 +795,8 @@ accuracy, and departures from approved templates need the communications lead's 
 
 <!-- library:further-reading ch17 -->
 - ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis

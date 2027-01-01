@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "c559c6c0650e3314fd97f66ce1edd0bf01c5715b",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -147,10 +147,19 @@
       "status": "active",
       "url": "https://cloud.google.com/logging/docs/audit"
     },
+    "google-cloud-identity": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Google Cloud Identity",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "url": "https://cloud.google.com/identity"
+    },
     "google-security-command-center": {
       "category": "cloud-threat-detection",
       "licence": "proprietary service",
       "name": "Security Command Center",
+      "reviewed": "2026-10-25",
       "status": "active",
       "url": "https://cloud.google.com/security/products/security-command-center"
     },
@@ -215,6 +224,14 @@
       "name": "Microsoft Defender XDR",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-xdr"
+    },
+    "microsoft-entra-id": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Microsoft Entra ID",
+      "reviewed": "2026-10-26",
+      "status": "active",
+      "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"
     },
     "microsoft-sentinel": {
       "category": "siem",
@@ -310,6 +327,13 @@
       "status": "active",
       "url": "https://www.sumologic.com/"
     },
+    "suricata": {
+      "category": "detection-rule-engines",
+      "licence": "GPL-2.0",
+      "name": "Suricata",
+      "status": "active",
+      "url": "https://suricata.io/"
+    },
     "the-sleuth-kit": {
       "category": "forensic-tools",
       "licence": "IPL-1.0, CPL-1.0 and GPL-2.0 (mixed)",
@@ -393,6 +417,13 @@
       "name": "YARA-X",
       "status": "active",
       "url": "https://virustotal.github.io/yara-x/"
+    },
+    "zeek": {
+      "category": "detection-rule-engines",
+      "licence": "BSD-3-Clause",
+      "name": "Zeek",
+      "status": "active",
+      "url": "https://zeek.org/"
     }
   },
   "schema_version": "1.0",
@@ -424,6 +455,7 @@
     "anthropic-2026-detecting-preventing-distillation": {
       "citation": "Anthropic. \"Detecting and Preventing Distillation Attacks\". 23 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Detecting and Preventing Distillation Attacks",
       "year": 2026
     },
@@ -494,6 +526,7 @@
     "boyens-2022-cybersecurity-supply-chain": {
       "citation": "Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations",
       "year": 2022
     },
@@ -593,6 +626,7 @@
       "citation": "Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5*. CSA, 2024.",
       "kind": "guideline",
       "label": "CSA Security Guidance",
+      "reviewed": "2026-12-31",
       "title": "Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5",
       "year": 2024
     },
@@ -638,6 +672,8 @@
       "citation": "European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA, 2022.",
       "kind": "framework",
       "label": "European Cybersecurity Skills Framework",
+      "review_every": 6,
+      "reviewed": "2026-10-27",
       "title": "European Cybersecurity Skills Framework (ECSF)",
       "year": 2022
     },
@@ -650,6 +686,7 @@
       "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
       "kind": "standard",
       "label": "ETSI EN 304 223",
+      "reviewed": "2027-01-01",
       "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
       "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
       "year": 2025
@@ -668,6 +705,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -684,6 +722,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -695,6 +734,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -707,6 +747,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -718,6 +759,7 @@
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
     },
@@ -767,6 +809,7 @@
     "hubbard-2023-how-measure-anything": {
       "citation": "Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "How to Measure Anything in Cybersecurity Risk",
       "year": 2023
     },
@@ -779,6 +822,7 @@
     "huyen-2025-ai-engineering-building": {
       "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Engineering: Building Applications with Foundation Models",
       "year": 2025
     },
@@ -786,10 +830,11 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
@@ -856,6 +901,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 42001:2023",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — Management System",
       "url": "https://www.iso.org/standard/42001",
       "year": 2023
@@ -945,12 +991,14 @@
     "meunier-2026-http-message-signatures": {
       "citation": "Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft draft-ietf-webbotauth-httpsig-protocol-01, October 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "HTTP Message Signatures for Automated Traffic",
       "year": 2026
     },
     "meyer-2026-when-malware-borrows": {
       "citation": "Meyer, D. \"When Malware Borrows Your AI Coding Agent to Find Your Secrets\". Checkmarx Zero, 29 October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "When Malware Borrows Your AI Coding Agent to Find Your Secrets",
       "year": 2026
     },
@@ -999,6 +1047,7 @@
       "citation": "MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.",
       "kind": "framework",
       "label": "MITRE ATT&CK",
+      "reviewed": "2027-01-01",
       "title": "ATT&CK: Adversarial Tactics, Techniques and Common Knowledge"
     },
     "mitre-attack-evaluations": {
@@ -1035,12 +1084,14 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
       "kind": "framework",
       "label": "NIST AI 600-1",
+      "reviewed": "2027-01-01",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
     },
     "nist-2025-cybersecurity-framework-profile": {
       "citation": "National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.",
       "kind": "report",
+      "reviewed": "2026-12-31",
       "title": "Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)",
       "year": 2025
     },
@@ -1053,6 +1104,7 @@
       "citation": "National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.",
       "kind": "framework",
       "label": "NIST Cybersecurity Framework 2.0",
+      "reviewed": "2026-12-31",
       "title": "The NIST Cybersecurity Framework (CSF) 2.0",
       "year": 2024
     },
@@ -1101,6 +1153,7 @@
       "citation": "Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184, 2016.",
       "kind": "guideline",
       "label": "NIST SP 800-184",
+      "reviewed": "2026-12-27",
       "title": "Guide for Cybersecurity Event Recovery",
       "year": 2016
     },
@@ -1108,6 +1161,7 @@
       "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
       "kind": "guideline",
       "label": "NIST SP 800-190",
+      "reviewed": "2027-01-01",
       "title": "Application Container Security Guide",
       "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
       "year": 2017
@@ -1133,6 +1187,7 @@
       "citation": "National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication 800-63-4, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-63-4",
+      "reviewed": "2026-12-31",
       "title": "Digital Identity Guidelines",
       "year": 2025
     },
@@ -1188,6 +1243,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10 for Agentic Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
@@ -1198,6 +1254,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
@@ -1219,6 +1276,7 @@
       "citation": "OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.",
       "kind": "guideline",
       "label": "OWASP API Security Top 10",
+      "reviewed": "2027-01-01",
       "title": "OWASP API Security Top 10 2023",
       "year": 2023
     },
@@ -1226,6 +1284,7 @@
       "citation": "OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.",
       "kind": "guideline",
       "label": "OWASP Automated Threats to Web Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Automated Threats to Web Applications"
     },
     "owasp-foundation-2025-agentic-ai-threats": {
@@ -1255,6 +1314,7 @@
       "citation": "PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1*. PCI SSC, 2024.",
       "kind": "standard",
       "label": "PCI DSS",
+      "reviewed": "2027-01-01",
       "title": "Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1",
       "year": 2024
     },
@@ -1265,6 +1325,7 @@
       "citation": "PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current version.",
       "kind": "standard",
       "label": "P2PE",
+      "reviewed": "2026-12-31",
       "title": "Point-to-Point Encryption (P2PE) Standard"
     },
     "pci-pfi-program-guide": {
@@ -1433,6 +1494,8 @@
     "watchtowr-2026-php2shell-php-remote": {
       "citation": "watchTowr. \"PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)\". 2026.",
       "kind": "article",
+      "status": "superseded",
+      "superseded_by": "walker-2026-php2shell-disclosure-unravels",
       "title": "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)",
       "year": 2026
     },
@@ -1852,6 +1915,7 @@
         "data-clean-room"
       ],
       "note": "Systems are rebuilt and checked there before returning, so recovery does not restore the attacker too.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:21.2.4",
       "term": "Clean room (recovery)"
     },
@@ -1864,6 +1928,7 @@
       },
       "definition": "A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code.",
       "note": "The user runs the attacker's command, so controls that inspect downloads do not see it.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:13.5.1",
       "term": "ClickFix"
     },
@@ -2878,6 +2943,7 @@
         "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
       },
       "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.4",
       "term": "Minimum viable company"
     },
@@ -2888,6 +2954,7 @@
       ],
       "definition": "Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them.",
       "note": "Steals what a model can do through its answers, without access to the weights.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:20.1.6",
       "term": "Model extraction"
     },
@@ -3321,7 +3388,8 @@
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
-      "source": "book:SEC:19.1.5",
+      "reviewed": "2027-01-01",
+      "source": "book:SEC:18.4.1",
       "term": "SBOM"
     },
     "scorecard": {
