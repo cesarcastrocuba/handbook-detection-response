@@ -1,5 +1,5 @@
 {
-  "commit": "2b3ee638020ade4e458541e04c5553a310bb53e3",
+  "commit": "aa947a498198b0876055cb8f94122ef21064e22f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -788,6 +788,7 @@
       "citation": "Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of Directive (EU) 2022/2555, 2024.",
       "kind": "law",
       "label": "Implementing Regulation (EU) 2024/2690",
+      "reviewed": "2027-01-01",
       "year": 2024
     },
     "eu-regulation-2016-679": {
@@ -841,6 +842,7 @@
     "falco-documentation": {
       "citation": "Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Falco documentation"
     },
     "fbi-business-email-compromise": {
@@ -860,6 +862,7 @@
       "citation": "Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT) Services Framework*. Version 2.1, 2019.",
       "kind": "framework",
       "label": "FIRST CSIRT Services Framework",
+      "reviewed": "2027-01-01",
       "title": "Computer Security Incident Response Team (CSIRT) Services Framework",
       "year": 2019
     },
@@ -1008,6 +1011,7 @@
     "kubernetes-auditing": {
       "citation": "Kubernetes project. *Auditing*. Kubernetes documentation, current version.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Auditing"
     },
     "lee-2016-who-what-where": {
@@ -1123,6 +1127,7 @@
       "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
       "kind": "framework",
       "label": "MITRE ATLAS",
+      "reviewed": "2027-01-01",
       "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
     },
     "mitre-attack": {
@@ -1148,12 +1153,14 @@
       "citation": "MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.",
       "kind": "framework",
       "label": "MITRE D3FEND",
+      "reviewed": "2027-01-01",
       "title": "D3FEND: A Knowledge Graph of Cybersecurity Countermeasures"
     },
     "mitre-engage": {
       "citation": "MITRE. *MITRE Engage*. Current version.",
       "kind": "framework",
       "label": "MITRE Engage",
+      "reviewed": "2027-01-01",
       "title": "MITRE Engage"
     },
     "muniz-2015-security-operations-center": {
@@ -1357,6 +1364,7 @@
     "openid-shared-signals": {
       "citation": "OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk Incident Sharing and Coordination Profile*. Current versions.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Shared Signals Framework"
     },
     "owasp-api-security-top-10-2023": {
@@ -1387,6 +1395,7 @@
       "citation": "Palantir. *Alerting and Detection Strategy Framework*. 2017.",
       "kind": "framework",
       "label": "Alerting and Detection Strategy Framework",
+      "reviewed": "2027-01-01",
       "title": "Alerting and Detection Strategy Framework",
       "year": 2017
     },
@@ -1434,6 +1443,7 @@
       "citation": "Brezinski, D. and Killalea, T. *Guidelines for Evidence Collection and Archiving*. RFC 3227, 2002.",
       "kind": "standard",
       "label": "RFC 3227",
+      "reviewed": "2027-01-01",
       "title": "Guidelines for Evidence Collection and Archiving",
       "year": 2002
     },
@@ -1498,6 +1508,7 @@
       "citation": "OASIS. *STIX Version 2.1*. OASIS Standard, 2021.",
       "kind": "standard",
       "label": "STIX 2.1",
+      "reviewed": "2027-01-01",
       "title": "STIX Version 2.1",
       "year": 2021
     },
@@ -1516,6 +1527,7 @@
       "citation": "MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.",
       "kind": "framework",
       "label": "Summiting the Pyramid",
+      "reviewed": "2027-01-01",
       "title": "Summiting the Pyramid",
       "year": 2023
     },
@@ -1533,6 +1545,7 @@
       "citation": "OASIS. *TAXII Version 2.1*. OASIS Standard, 2021.",
       "kind": "standard",
       "label": "TAXII 2.1",
+      "reviewed": "2027-01-01",
       "title": "TAXII Version 2.1",
       "year": 2021
     },
@@ -1581,6 +1594,7 @@
     "verizon-2026-dbir": {
       "citation": "Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "2026 Data Breach Investigations Report",
       "year": 2026
     },
@@ -1601,6 +1615,7 @@
       "citation": "FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol (CTAP)*. Current versions.",
       "kind": "standard",
       "label": "WebAuthn and CTAP",
+      "reviewed": "2027-01-01",
       "title": "Web Authentication (WebAuthn)"
     },
     "woods-2010-behind-human-error": {
@@ -1624,6 +1639,7 @@
     "zeek-documentation": {
       "citation": "Zeek Project. *Zeek documentation*. Current version (labelled example).",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Zeek documentation"
     }
   },
