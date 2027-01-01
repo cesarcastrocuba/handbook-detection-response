@@ -211,7 +211,7 @@ SIEM platforms to portable formats such as [Sigma]{source=sigma-specification-2}
 
 **What it includes.** Native query languages of each platform; Sigma, an open, YAML-based generic signature format for
 log events maintained by the SigmaHQ project, with converters to many SIEM query languages and a specification whose
-version 2.0 was published in 2024; YARA for file and memory patterns; network signature formats; and the
+version 2.0 was published in 2024 and version 2.1 in August 2025; YARA for file and memory patterns; network signature formats; and the
 organization's own metadata conventions.
 
 | Kind | Formats | Where they run |
@@ -801,7 +801,7 @@ an expiry date and are re-reviewed at expiry.
 
 <!-- library:further-reading ch06 -->
 - Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt, 2023.
-- SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
+- SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.
 - Palantir. *Alerting and Detection Strategy Framework*. 2017.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
   Data sources and detection strategies.

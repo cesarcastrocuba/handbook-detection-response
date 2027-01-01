@@ -1,5 +1,5 @@
 {
-  "commit": "5e1da0476d96f89c15783edc72df6057dfc843fd",
+  "commit": "2b3ee638020ade4e458541e04c5553a310bb53e3",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -545,6 +545,7 @@
     "atomic-red-team": {
       "citation": "Red Canary. *Atomic Red Team*. Open-source project, current version.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Atomic Red Team"
     },
     "australian-signals-directorate-2026-careful-adoption-agentic": {
@@ -705,11 +706,13 @@
     "ctid-adversary-emulation-library": {
       "citation": "Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current version.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Adversary Emulation Library"
     },
     "dettect": {
       "citation": "Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source project, current version.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "DeTT&CT: Detect Tactics, Techniques and Combat Threats"
     },
     "edpb-guidelines-9-2022": {
@@ -1204,6 +1207,7 @@
       "citation": "Ayers, R., Brothers, S. and Jansen, W. *Guidelines on Mobile Device Forensics*. NIST SP 800-101 Revision 1, 2014.",
       "kind": "guideline",
       "label": "NIST SP 800-101r1",
+      "reviewed": "2026-12-30",
       "title": "Guidelines on Mobile Device Forensics",
       "year": 2014
     },
@@ -1280,6 +1284,7 @@
       "citation": "Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques into Incident Response*. NIST SP 800-86, 2006.",
       "kind": "guideline",
       "label": "NIST SP 800-86",
+      "reviewed": "2026-12-30",
       "title": "Guide to Integrating Forensic Techniques into Incident Response",
       "year": 2006
     },
@@ -1312,6 +1317,7 @@
       "citation": "Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.",
       "kind": "standard",
       "label": "OCSF",
+      "reviewed": "2027-01-01",
       "title": "OCSF Schema"
     },
     "ofac-2021-ransomware-advisory": {
@@ -1460,11 +1466,12 @@
       "aliases": [
         "Sigma rules"
       ],
-      "citation": "SigmaHQ. *Sigma Specification*. Version 2.0, 2024.",
+      "citation": "SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.",
       "kind": "standard",
       "label": "Sigma",
+      "reviewed": "2027-01-01",
       "title": "Sigma Specification",
-      "year": 2024
+      "year": 2025
     },
     "sim3": {
       "citation": "Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.",
@@ -1538,6 +1545,7 @@
     "threathunter-playbook": {
       "citation": "Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project, current version (labelled example).",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "ThreatHunter Playbook"
     },
     "tiber-eu": {

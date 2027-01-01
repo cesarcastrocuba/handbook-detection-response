@@ -127,7 +127,7 @@ references of the sibling security books. Products and open-source projects are 
   Revision 1, initial public draft, 2023.
 - Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP 800-167,
   2015.
-- SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
+- SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.
 - NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
   Technology, 2017.
 - National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special

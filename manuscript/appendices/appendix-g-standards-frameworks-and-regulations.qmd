@@ -54,7 +54,7 @@ guidance; check the current edition before relying on a specific clause.
 | Log management ([SP 800-92]{source=nist-sp-800-92}) | NIST, 2006; Revision 1 draft (2023) | Planning log collection and management | 5 |
 | [Best practices for event logging and threat detection]{source=asd-2024-best-practices-event} | Australian Signals Directorate with partners including CISA (2024) | Priority log sources and practices | 5 |
 | OCSF | [Open Cybersecurity Schema Framework]{source=ocsf} project, current version | Normalizing security events across sources | 5 |
-| [Sigma]{source=sigma-specification-2} | SigmaHQ, specification version 2.0 (2024) | Vendor-neutral detection rule format | 6 |
+| [Sigma]{source=sigma-specification-2} | SigmaHQ, specification version 2.1 (2025) | Vendor-neutral detection rule format | 6 |
 | [Alerting and Detection Strategy framework]{source=palantir-ads-framework} | Palantir (2017) | Documenting detections | 6, Appendix C |
 | [Application container security (SP 800-190)]{source=nist-sp-800-190} | NIST (2017) | Container runtime threats and controls | 7 |
 | [Kubernetes auditing]{source=kubernetes-auditing} | Kubernetes project, current documentation | Cluster audit telemetry | 7, 9 |
