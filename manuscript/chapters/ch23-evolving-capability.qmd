@@ -785,7 +785,7 @@ only one; and exports from current providers are tested once a year.
   2022.
 - Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability
   Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.
-- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
+- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. SOC-CMM, version 2.x.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
 
 <!-- /library -->

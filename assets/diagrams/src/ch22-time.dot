@@ -1,5 +1,14 @@
 digraph G {
  rankdir=TB;
- a [label="First adversary\nactivity"]; d [label="Detection\nalert"]; t [label="Triage"]; e [label="Escalation\nincident declared"]; c [class="focal", label="Containment\nall known access\npaths removed"]; r [label="Recovery"];
- a -> d [label="dwell time"]; d -> t [label="time to\ntriage"]; t -> e [label="time to\nescalate"]; e -> c [label="time to contain\n(from declaration)"]; c -> r [label="time to\nrecover"];
+ start [label="Initial\ncompromise"];
+ alert [label="Alert\n(detection)"];
+ triage [label="Triage\ndecision"];
+ declared [label="Incident\ndeclared"];
+ contained [class="focal", label="All known access\npaths contained"];
+ recovered [label="Service\nrestored"];
+ start -> alert [label=" dwell time (time to detect)"];
+ alert -> triage [label=" time to triage"];
+ triage -> declared [label=" time to escalate"];
+ declared -> contained [label=" time to contain"];
+ contained -> recovered [label=" time to recover"];
 }

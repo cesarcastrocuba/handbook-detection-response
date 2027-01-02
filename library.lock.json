@@ -1,5 +1,5 @@
 {
-  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
+  "commit": "7e1cca6847cbbe286b23725a1812d372ecec8935",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -560,9 +560,11 @@
       "title": "Atomic Red Team"
     },
     "australian-signals-directorate-2026-careful-adoption-agentic": {
-      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated December 2026.",
+      "citation": "Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026, updated since.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Careful Adoption of Agentic AI Services",
+      "url": "https://www.cyber.gov.au/sites/default/files/2026-11/Careful%20adoption%20of%20agentic%20AI%20services.pdf",
       "year": 2026
     },
     "bainbridge-1983-ironies-automation": {
@@ -668,7 +670,9 @@
       "citation": "Center for Internet Security. *CIS Kubernetes Benchmark* and provider-specific managed Kubernetes benchmarks. Current versions.",
       "kind": "guideline",
       "label": "CIS Kubernetes Benchmark",
-      "title": "CIS Kubernetes Benchmark"
+      "reviewed": "2027-01-02",
+      "title": "CIS Kubernetes Benchmark",
+      "url": "https://www.cisecurity.org/benchmark/kubernetes"
     },
     "cisa-2021-incident-vulnerability-playbooks": {
       "citation": "Cybersecurity and Infrastructure Security Agency. *Federal Government Cybersecurity Incident and Vulnerability Response Playbooks*. CISA, 2021.",
@@ -697,7 +701,9 @@
     "cisa-tabletop-exercise-packages": {
       "citation": "Cybersecurity and Infrastructure Security Agency. *CISA Tabletop Exercise Packages*. Online.",
       "kind": "web",
-      "title": "CISA Tabletop Exercise Packages"
+      "reviewed": "2027-01-02",
+      "title": "CISA Tabletop Exercise Packages",
+      "url": "https://www.cisa.gov/cisa-tabletop-exercises-packages"
     },
     "cisansa-2023-identity-access-management": {
       "citation": "Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and Access Management Recommended Best Practices for Administrators*. 2023.",
@@ -724,8 +730,10 @@
       "year": 2026
     },
     "cloud-audit-logging-docs": {
-      "citation": "Cloud providers' audit logging and threat detection documentation. Current versions (labelled examples).",
-      "kind": "documentation"
+      "citation": "Cloud providers' audit logging documentation, as labelled examples: AWS CloudTrail, Azure Monitor activity log and Google Cloud Audit Logs. Current versions.",
+      "kind": "documentation",
+      "reviewed": "2027-01-02",
+      "url": "https://docs.cloud.google.com/logging/docs/audit"
     },
     "collins-2017-network-security-through": {
       "citation": "Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.",
@@ -801,7 +809,9 @@
     "enisa-threat-landscape": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *ENISA Threat Landscape*. Annual report.",
       "kind": "report",
-      "title": "ENISA Threat Landscape"
+      "reviewed": "2027-01-02",
+      "title": "ENISA Threat Landscape",
+      "url": "https://www.enisa.europa.eu/sites/default/files/2026-09/ENISA%20Threat%20Landscape%202026_Final.pdf"
     },
     "etsi-en-304-223": {
       "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
@@ -896,12 +906,16 @@
     "fbi-business-email-compromise": {
       "citation": "Federal Bureau of Investigation, Internet Crime Complaint Center. *Business Email Compromise* public service announcements and guidance. Online.",
       "kind": "web",
-      "title": "Business Email Compromise"
+      "reviewed": "2027-01-02",
+      "title": "Business Email Compromise",
+      "url": "https://www.ic3.gov/PSA/2024/PSA240911"
     },
     "fbi-internet-crime-report": {
       "citation": "Federal Bureau of Investigation. *Internet Crime Report*. Internet Crime Complaint Center, annual report.",
       "kind": "web",
-      "title": "Internet Crime Report"
+      "reviewed": "2027-01-02",
+      "title": "Internet Crime Report",
+      "url": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf"
     },
     "first-csirt-services-framework": {
       "aliases": [
@@ -1054,14 +1068,18 @@
       "year": 2022
     },
     "koi-security-2025": {
-      "citation": "Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto Networks, 25 September 2025.",
+      "citation": "Dardikman, I. (Koi Security). \"First Malicious MCP in the Wild: The Postmark Backdoor That's Stealing Your Emails\". Palo Alto Networks blog, 25 September 2025.",
       "kind": "web",
+      "reviewed": "2027-01-02",
+      "url": "https://www.paloaltonetworks.com/blog/security-operations/postmark-mcp-npm-malicious-backdoor/",
       "year": 2025
     },
     "kravchyk-2026-online-fraud-fake": {
       "citation": "Kravchyk, V., Martinaitis, Ž., Bagdonas, J. and Namysłowska, M. *Online Fraud and Fake Web Shops*. Study for the European Parliament, PE 772.655, July 2026.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "Online Fraud and Fake Web Shops",
+      "url": "https://www.europarl.europa.eu/RegData/etudes/STUD/2026/772655/ECTI_STU(2026)772655_EN.pdf",
       "year": 2026
     },
     "kubernetes-auditing": {
@@ -1073,13 +1091,16 @@
     "lee-2016-who-what-where": {
       "citation": "Lee, R. M. and Lee, R. *The Who, What, Where, When, Why and How of Effective Threat Hunting*. SANS Institute, 2016.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "The Who, What, Where, When, Why and How of Effective Threat Hunting",
+      "url": "https://www.sans.org/white-papers/who-what-where-when-why-how-effective-threat-hunting/",
       "year": 2016
     },
     "leveson-2019-cast-handbook-how": {
       "citation": "Leveson, N. *CAST Handbook: How to Learn More from Incidents and Accidents*. 2019.",
       "kind": "web",
       "title": "CAST Handbook: How to Learn More from Incidents and Accidents",
+      "url": "http://sunnyday.mit.edu/CAST-Handbook.pdf",
       "year": 2019
     },
     "ligh-2014-art-memory-forensics": {
@@ -1092,7 +1113,9 @@
     "linux-journal-2026-ai-uncovers-15": {
       "citation": "Linux Journal. \"AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011\". 14 July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011",
+      "url": "https://linuxjournal.com/content/ai-uncovers-15-year-old-linux-kernel-root-vulnerability-hidden-2011",
       "year": 2026
     },
     "luttgens-2014-incident-response-computer": {
@@ -1111,9 +1134,11 @@
       "year": 2026
     },
     "mandiant-2025-defending-vsphere-unc3944": {
-      "citation": "Mandiant, Google Threat Intelligence Group. \"Defending vSphere from UNC3944\". 23 July 2025.",
+      "citation": "Mandiant. \"From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944\". Google Cloud blog, 23 July 2025.",
       "kind": "article",
-      "title": "Defending vSphere from UNC3944",
+      "reviewed": "2027-01-02",
+      "title": "From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/defending-vsphere-from-unc3944/",
       "year": 2025
     },
     "mandiant-2026-m-trends-2026": {
@@ -1155,7 +1180,9 @@
     "microsoft-ad-forest-recovery": {
       "citation": "Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of vendor directory recovery guidance).",
       "kind": "documentation",
-      "title": "Active Directory Forest Recovery Guide"
+      "reviewed": "2027-01-02",
+      "title": "Active Directory Forest Recovery Guide",
+      "url": "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-guide"
     },
     "microsoft-threat-intelligence-2025-think-before-you": {
       "citation": "Microsoft Threat Intelligence. \"Think Before You Click(Fix): Analyzing the ClickFix Social Engineering Technique\". 21 August 2025.",
@@ -1168,7 +1195,9 @@
     "microsoft-threat-intelligence-2026-agentic-offensive-framework": {
       "citation": "Microsoft Threat Intelligence. \"Agentic Offensive Framework Used in Software Supply Chain Attack Affecting Hundreds\". 14 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Agentic Offensive Framework Used in Software Supply Chain Attack Affecting Hundreds",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
       "year": 2026
     },
     "microsoft-threat-intelligence-2026-behind-prompts-what": {
@@ -1211,7 +1240,9 @@
       "citation": "MITRE. *ATT&CK Evaluations* methodology. Online.",
       "kind": "web",
       "label": "MITRE ATT&CK Evaluations",
-      "title": "ATT&CK Evaluations"
+      "reviewed": "2027-01-02",
+      "title": "ATT&CK Evaluations",
+      "url": "https://attackevals.mitre.org"
     },
     "mitre-d3fend": {
       "aliases": [
@@ -1509,7 +1540,9 @@
     "pci-pfi-program-guide": {
       "citation": "PCI Security Standards Council. *PCI Forensic Investigator (PFI) Program Guide*.",
       "kind": "web",
-      "title": "PCI Forensic Investigator (PFI) Program Guide"
+      "reviewed": "2027-01-02",
+      "title": "PCI Forensic Investigator (PFI) Program Guide",
+      "url": "https://listings.pcisecuritystandards.org/documents/PFI_Program_Guide_v3.2r1.pdf"
     },
     "peak-threat-hunting": {
       "citation": "Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.",
@@ -1586,10 +1619,12 @@
       "year": 2019
     },
     "soc-cmm": {
-      "citation": "van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.",
+      "citation": "van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. SOC-CMM, version 2.x.",
       "kind": "framework",
       "label": "SOC-CMM",
-      "title": "SOC-CMM: Security Operations Center Capability Maturity Model"
+      "reviewed": "2027-01-02",
+      "title": "SOC-CMM: Security Operations Center Capability Maturity Model",
+      "url": "https://www.soc-cmm.com/products/soc-cmm/"
     },
     "stix-2-1": {
       "aliases": [
@@ -1605,6 +1640,8 @@
     "straiker-2025": {
       "citation": "Straiker. Report on the Villager penetration testing framework. 11 September 2025.",
       "kind": "web",
+      "reviewed": "2027-01-02",
+      "url": "https://www.straiker.ai/blog/cyberspike-villager-cobalt-strike-ai-native-successor",
       "year": 2025
     },
     "strom-2018-mitre-att-ck": {
@@ -1679,13 +1716,17 @@
     "unit-42-2026-openclaw-s-skill": {
       "citation": "Unit 42, Palo Alto Networks. \"OpenClaw's Skill Marketplace and the Emerging AI Supply Chain Threat\". 23 June 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain Threat",
+      "url": "https://unit42.paloaltonetworks.com/openclaw-ai-supply-chain-risk/",
       "year": 2026
     },
     "usdj-2025-justice-department-announces": {
       "citation": "United States Department of Justice. \"Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes\". 30 June 2025.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Justice Department Announces Coordinated, Nationwide Actions to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes",
+      "url": "https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote",
       "year": 2025
     },
     "verizon-2026-dbir": {
@@ -1725,7 +1766,9 @@
     "xiao-2026-measuring-llms-impact": {
       "citation": "Xiao, W., Abbott, T., Carlini, N. et al. \"Measuring LLMs' Impact on N-Day Exploits\". Anthropic, 8 June 2026.",
       "kind": "article",
+      "reviewed": "2027-01-02",
       "title": "Measuring LLMs' Impact on N-Day Exploits",
+      "url": "https://www.anthropic.com/research/n-days",
       "year": 2026
     },
     "yahia-2023-effective-threat-investigation": {

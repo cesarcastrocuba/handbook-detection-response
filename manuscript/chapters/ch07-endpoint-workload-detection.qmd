@@ -946,6 +946,7 @@ sensor before release.
   July 2026.
 - Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
   Engineering Technique". 21 August 2025.
-- Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
+- Mandiant. "From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944".
+  Google Cloud blog, 23 July 2025.
 
 <!-- /library -->

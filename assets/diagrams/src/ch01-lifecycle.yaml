@@ -1,10 +1,10 @@
 type: cycle
 title: The detection and response lifecycle aligned with CSF 2.0 functions
-alt: Six stages in a loop, prepare (Govern, Identify, Protect), detect, analyse, contain and eradicate (Respond), recover and improve, which leads back to preparation.
+alt: Six stages in a loop, each with its CSF 2.0 function. Prepare (Govern, Identify, Protect), detect (Detect), analyse (Respond), contain and eradicate (Respond), recover (Recover) and improve (Identify, improvement), which leads back to preparation.
 items:
   - {label: Prepare, text: "Govern, Identify, Protect"}
-  - {label: Detect, text: "telemetry, analytics, triage", highlight: true}
-  - {label: Analyse, text: scope and impact}
-  - {label: Contain and eradicate, text: Respond}
-  - {label: Recover, text: restore services}
-  - {label: Improve, text: "lessons learned, back to preparation"}
+  - {label: Detect, text: "Detect: telemetry, analytics, triage", highlight: true}
+  - {label: Analyse, text: "Respond: scope and impact"}
+  - {label: Contain and eradicate, text: "Respond: stop spread, remove attacker"}
+  - {label: Recover, text: "Recover: restore services"}
+  - {label: Improve, text: "Identify (improvement): lessons learned"}
