@@ -330,9 +330,9 @@ Choose the main sources of external intelligence.
 A threat profile describes the adversaries most likely to target an organization, what they want, how they operate and
 which of their techniques matter most. It connects intelligence to the risk scenarios of security architecture and to
 the detection priorities of Part II. This section describes the adversaries that typically target retailers, how to
-model them with [ATT&CK]{source=mitre-attack} and complementary models, and how to keep the profile current. Figure 3.3 shows the retailer's threat profile: adversary classes, goals and priority techniques.
+model them with [ATT&CK]{source=mitre-attack} and complementary models, and how to keep the profile current. Figure 3.3 shows the retailer's threat profile: adversary classes, priority techniques and scenarios.
 
-![Figure 3.3 — The retailer's threat profile: adversary classes, goals and priority techniques](../../assets/diagrams/rendered/ch03-profile.png){#fig-3-3 width="100%"}
+![Figure 3.3 — The retailer's threat profile: adversary classes, priority techniques and scenarios](../../assets/diagrams/rendered/ch03-profile.png){#fig-3-3 width="100%"}
 
 ### 3.3.1 Adversary Classes in Retail
 

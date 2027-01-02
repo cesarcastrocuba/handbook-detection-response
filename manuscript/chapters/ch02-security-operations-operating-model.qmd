@@ -803,7 +803,7 @@ monthly test page. A joint night-time exercise was added every quarter.
 <!-- library:further-reading ch02 -->
 - Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT)
   Services Framework*. Version 2.1, 2019.
-- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
+- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. SOC-CMM, version 2.x.
 - Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations
   Center*. MITRE, 2022.
 - Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.

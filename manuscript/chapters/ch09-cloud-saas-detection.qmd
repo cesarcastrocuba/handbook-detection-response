@@ -817,8 +817,8 @@ logging to the parity report.
   benchmarks. Current versions.
 - Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
   Version 5*. CSA, 2024.
-- Cloud providers' audit logging and threat detection documentation. Current versions (labelled
-  examples).
+- Cloud providers' audit logging documentation, as labelled examples: AWS CloudTrail, Azure Monitor
+  activity log and Google Cloud Audit Logs. Current versions.
 - Kubernetes project. *Auditing*. Kubernetes documentation, current version. And *Securing a
   Cluster*.
 

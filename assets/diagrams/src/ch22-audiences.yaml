@@ -1,8 +1,8 @@
 type: pyramid
-title: Audiences and the level of detail each needs
-alt: The board at the top with five measures and key risk indicators each quarter; the executive committee with a one-page monthly scorecard; security leadership with a register of 24 measures monthly; the operations team at the base with continuous dashboards.
+title: Internal audiences and the level of detail each needs
+alt: The board at the top with five measures and key risk indicators each quarter; the executive committee with a one-page monthly scorecard; the CISO and security leadership with a register of 24 measures monthly; the operations team at the base with continuous dashboards.
 items:
   - {label: Board, text: "5 measures with key risk indicators, quarterly"}
   - {label: Executive committee, text: "one-page scorecard, monthly", highlight: true}
-  - {label: Security leadership, text: "register of 24 measures, monthly"}
+  - {label: CISO and security leadership, text: "register of 24 measures, monthly"}
   - {label: Operations team, text: "dashboards, continuous"}

@@ -174,8 +174,8 @@ the incident response guidance of NIST [SP 800-61 Revision 3]{source=nist-sp-800
 
 ### 1.2.1 From Phases to a Continuous Cycle
 
-**Definition.** The detection and response lifecycle is the sequence of activities — preparation, detection and
-analysis, containment, eradication and recovery, and post-incident learning — through which an organization handles
+**Definition.** The detection and response lifecycle is the sequence of six activities — preparation, detection,
+analysis, containment and eradication, recovery, and post-incident learning — through which an organization handles
 incidents, repeated continuously.
 
 **Purpose.** A shared lifecycle gives everyone involved a common language and makes gaps in the capability visible.
@@ -660,7 +660,7 @@ resilience goals and to NIS2 continuity duties, as Chapter 22 describes.
 **Example.** The reference retailer had reported monthly numbers of alerts and blocked emails. The new programme
 replaced them with five measures: median and 90th percentile time to contain by severity, share of significant incidents
 found internally, validated coverage of priority techniques, alert precision for the top 50 rules, and parsed,
-searchable and validated telemetry for crown jewels. Incidents breaching impact tolerances are reported with each
+searchable and validated telemetry for crown jewels (the definition adopted after the failure described in section 1.6). Incidents breaching impact tolerances are reported with each
 significant incident. The first report showed that only two of the previous year's eight significant incidents had
 been found internally.
 
@@ -712,14 +712,16 @@ incident response plan had never been exercised. Figure 1.6 shows baseline findi
 **Costs and measures.** The baseline took six weeks and about 45 person-days, plus the facilitator's fees. It led to a
 12-month plan of about 1.3 million euros covering telemetry, detection engineering, a 24-hour hybrid operating model,
 incident response readiness and exercises. Five baseline measures were set as targets for the board scorecard: crown-jewel
-log sources connected to the SIEM, validated coverage of priority techniques, median time to contain significant incidents, share
+log sources connected to the SIEM (later redefined, as the failure scenario shows), validated coverage of priority techniques, median time to contain significant incidents, share
 of significant incidents found internally, and alert precision for the top 50 rules.
 
 **Failure scenario.** Three months later, the telemetry measure showed 88 percent of crown jewel log sources connected.
 A follow-up emulation in a store found that point-of-sale server logs were arriving but being dropped by a parsing error
 in the collection pipeline after a vendor update changed the log format; about 30 percent of store events were silently
 discarded. The measure was redefined from "connected" to "parsed, searchable and validated by a test event", with a daily
-synthetic event per source type and an alert when it does not arrive.
+synthetic event per source type and an alert when it does not arrive. The baseline's 54 percent had been measured
+on that stricter basis, so the 88 percent was never comparable with it; from the next report, the scorecard showed the
+telemetry measure only on the new basis.
 
 ::: {.callout-note .review appearance="simple" icon=false title="Review Checklist — Detection and Response Foundations"}
 - [ ] Detection and response are funded and planned as a capability that assumes prevention will fail.

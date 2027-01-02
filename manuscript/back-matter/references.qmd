@@ -52,7 +52,7 @@ references of the sibling security books. Products and open-source projects are 
   2nd ed. O'Reilly, 2023.
 - Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.
 - Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.
-- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
+- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. SOC-CMM, version 2.x.
 - Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.
 
 <!-- /library -->
@@ -62,7 +62,8 @@ references of the sibling security books. Products and open-source projects are 
 <!-- library:references part-ii-telemetry-and-detection-engineering -->
 - Microsoft Threat Intelligence. "Think Before You Click(Fix): Analyzing the ClickFix Social
   Engineering Technique". 21 August 2025.
-- Mandiant, Google Threat Intelligence Group. "Defending vSphere from UNC3944". 23 July 2025.
+- Mandiant. "From Help Desk to Hypervisor: Defending Your VMware vSphere Estate from UNC3944".
+  Google Cloud blog, 23 July 2025.
 - United States Department of Justice. "Justice Department Announces Coordinated, Nationwide Actions
   to Combat North Korean Remote Information Technology Workers' Illicit Revenue Generation Schemes".
   30 June 2025.
@@ -80,8 +81,8 @@ references of the sibling security books. Products and open-source projects are 
 - Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current
   version.
 - Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).
-- Cloud providers' audit logging and threat detection documentation. Current versions (labelled
-  examples).
+- Cloud providers' audit logging documentation, as labelled examples: AWS CloudTrail, Azure Monitor
+  activity log and Google Cloud Audit Logs. Current versions.
 - Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing,
   Version 5*. CSA, 2024.
 - Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.
@@ -245,8 +246,8 @@ references of the sibling security books. Products and open-source projects are 
 - Amazon Web Services. "Security Update for Amazon Q Developer Extension for Visual Studio Code
   (Version #1.84)". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.
 - Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.
-- Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
-  Networks, 25 September 2025.
+- Dardikman, I. (Koi Security). "First Malicious MCP in the Wild: The Postmark Backdoor That's
+  Stealing Your Emails". Palo Alto Networks blog, 25 September 2025.
 - Unit 42, Palo Alto Networks. "OpenClaw's Skill Marketplace and the Emerging AI Supply Chain
   Threat". 23 June 2026.
 - Aim Security. "EchoLeak" (CVE-2025-32711). June 2025.
@@ -254,7 +255,7 @@ references of the sibling security books. Products and open-source projects are 
 - Australian Signals Directorate, Cybersecurity and Infrastructure Security Agency, National
   Security Agency, Canadian Centre for Cyber Security, National Cyber Security Centre New Zealand
   and National Cyber Security Centre UK. *Careful Adoption of Agentic AI Services*. May 2026,
-  updated December 2026.
+  updated since.
 - Clark, M. "JADEPUFFER: Agentic Ransomware for Automated Database Extortion". Sysdig, 1 July 2026.
 - ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security
   Requirements for AI Models and Systems*. 2025.

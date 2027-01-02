@@ -43,12 +43,12 @@ section describes each family and the discipline of defining measures carefully.
 
 ### 22.1.1 Time Measures
 
-**Definition.** Time measures are the durations between defined events in an incident's life: first adversary activity,
-detection, triage, escalation, containment and recovery.
+**Definition.** Time measures are the durations between defined events in an incident's life: initial compromise,
+detection, triage, escalation, containment and recovery. They use the event names of Figure 1.5 in Chapter 1.
 
 **Purpose.** They show how quickly threats are found and stopped, which largely determines impact.
 
-**What it includes.** Dwell time from first adversary activity to detection; time from alert to triage; time from triage
+**What it includes.** Dwell time, or time to detect, from initial compromise to detection; time from alert to triage; time from triage
 to escalation; time from incident declaration to containment of all known access paths; time from containment to recovery; and, for exercises, time from
 technique execution to alert.
 
@@ -311,9 +311,9 @@ Choose how to assess maturity.
 
 Executives and boards need to understand whether the organization can detect and respond to the attacks that matter,
 and whether investment is working. They do not need, and will not read, operational detail. This section describes
-audiences, scorecard design, narrative and context, risk language, and cadence and honesty. Figure 22.3 shows audiences and the level of detail each needs.
+audiences, scorecard design, narrative and context, risk language, and cadence and honesty. Figure 22.3 shows the internal audiences and the level of detail each needs; regulators and auditors receive evidence, not a tier.
 
-![Figure 22.3 — Audiences and the level of detail each needs](../../assets/diagrams/rendered/ch22-audiences.png){#fig-22-3 width="100%"}
+![Figure 22.3 — Internal audiences and the level of detail each needs; regulators and auditors receive evidence, not a tier](../../assets/diagrams/rendered/ch22-audiences.png){#fig-22-3 width="100%"}
 
 ### 22.3.1 Audiences
 
@@ -670,7 +670,8 @@ boards, because they show capability against a known test.
 **Example.** The reference retailer benchmarks mainly against its own history and exercise results. It exchanges
 anonymized measures twice a year with four peers in its sector community, using definitions agreed in advance for
 time to contain, internal detection share and coverage of a shared list of techniques, and treats the comparison as a
-source of questions rather than targets.
+source of questions rather than targets. Annual incident response reports publish median dwell time from compromise to
+detection; the retailer compares them with its own dwell time, never with time to acknowledge.
 
 ::: {.callout-warning appearance="simple" icon=false title="Common Pitfall"}
 Comparing incomparable numbers. The organization reports that its mean time to detect is far better than an industry
@@ -774,7 +775,7 @@ explained it, and identity containment became a focus of the following quarter's
 ## 22.8 Further Reading
 
 <!-- library:further-reading ch22 -->
-- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. Current version.
+- van Os, R. *SOC-CMM: Security Operations Center Capability Maturity Model*. SOC-CMM, version 2.x.
 - Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.
 - Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT)
   Services Framework*. Version 2.1, 2019.

@@ -1,7 +1,8 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  inc [class="focal", label="Incident scope"];
  entry [label="Entry point"]; sys [label="Systems"]; ids [label="Identities\nhuman and non-human"]; data [label="Data accessed,\nstaged, exfiltrated"]; time [label="Time window"]; pers [label="Persistence"]; tools [label="Tools and\ntechniques"];
- inc -> entry; inc -> sys; inc -> ids; inc -> data; inc -> time; inc -> pers; inc -> tools;
- sys -> ids [dir=both, style=dashed]; ids -> data [style=dashed];
+ entry -> inc [dir=back]; sys -> inc [dir=back]; ids -> inc [dir=back]; data -> inc [dir=back];
+ inc -> time; inc -> pers; inc -> tools;
+ sys -> ids [dir=both, style=dashed, constraint=false]; ids -> data [style=dashed, constraint=false];
 }

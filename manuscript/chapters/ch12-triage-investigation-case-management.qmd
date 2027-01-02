@@ -585,7 +585,7 @@ Each failure mode of an AI assistant has a matching verification practice, as th
 | Sensitivity to phrasing | Different answers to similar questions | Training analysts on failure modes |
 | Prompt injection from content | A log entry that tells the assistant to close the alert | Labelling AI content; no action on instructions found in data |
 
-: Failure modes of AI assistants in triage and their verification
+: Failure modes of AI assistants in triage and investigation, and their verification
 
 **Why it is needed.** Investigations depend on accuracy. An assistant error accepted without verification can close a
 real incident or misdirect a response.
@@ -714,7 +714,7 @@ exfiltration of personal data was confirmed. Figure 12.5 shows the path from one
 
 **Costs and measures.** Outbound shipping continued throughout, using the backup route from 03:10. The response,
 including the retainer firm's forensic support on the file transfer server, took about 70 person-days over three
-weeks. The manifests contained names and delivery addresses of about 85,000 customers; legal counsel and the data
+weeks. The transferred 1.2 GB of manifests held names and delivery addresses of about 85,000 customers; legal counsel and the data
 protection officer notified the supervisory authority within 72 hours. The national CSIRT received an early warning
 within 24 hours, as Chapter 18 describes. The data protection officer judged the risk to customers high, because of
 the volume and the risk of targeted phishing. Customers were therefore told within a week. Time from declaration to
