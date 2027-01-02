@@ -1,0 +1,10 @@
+type: cycle
+title: The life of an improvement action from finding to verified closure
+alt: A contributing factor becomes a specific action with a definition of done, an owner accepts priority and date, the action is tracked with overdue items reported, done, and verified by test, replay or exercise; a recurrence check returns to the contributing factors.
+items:
+  - {label: Contributing factor}
+  - {label: Action written, text: "specific, with a definition of done"}
+  - {label: Owner accepts, text: priority and date}
+  - {label: Tracked in the backlog, text: overdue actions reported, highlight: true}
+  - {label: Done}
+  - {label: Verified, text: "by test, replay or exercise; recurrence checked"}

@@ -35,7 +35,7 @@ is worth an analyst's time.
 A detection has a life: it starts as a need, is designed and built, tested, deployed, operated, tuned and eventually
 retired. Managing that life explicitly is what distinguishes detection engineering from rule writing. This section
 describes the lifecycle, the sources of detection requirements, the design of a detection, its documentation and its
-retirement.
+retirement. Figure 6.1 shows the detection lifecycle from requirement to retirement.
 
 ![Figure 6.1 — The detection lifecycle from requirement to retirement](../../assets/diagrams/rendered/ch06-lifecycle.png){#fig-6-1 width="100%"}
 
@@ -63,6 +63,8 @@ Each lifecycle stage produces something the next one needs, as the table summari
 | Deployment | The detection running in production |
 | Operation and tuning | Volume and precision measures, adjustments from feedback |
 | Retirement | Removal with a recorded reason |
+
+: Detection lifecycle stages and their outputs
 
 **Why it is needed.** Without a lifecycle, detections are created in haste after incidents and never revisited. Over
 time, the content becomes a mixture of useful, broken and obsolete rules that nobody understands.
@@ -177,7 +179,7 @@ Decide how vendor default detection content is used.
 
 Detection as code applies software engineering practices to detections: they live in version control, are written in
 structured formats, are reviewed by peers and are deployed automatically after tests. This section describes the
-practice, rule formats including [Sigma]{source=sigma-specification-2}, review, deployment pipelines and the management of the detection repository.
+practice, rule formats including [Sigma]{source=sigma-specification-2}, review, deployment pipelines and the management of the detection repository. Figure 6.2 shows the detection-as-code pipeline.
 
 ![Figure 6.2 — The detection-as-code pipeline](../../assets/diagrams/rendered/ch06-pipeline.png){#fig-6-2 width="100%"}
 
@@ -209,24 +211,25 @@ SIEM platforms to portable formats such as [Sigma]{source=sigma-specification-2}
 
 **What it includes.** Native query languages of each platform; Sigma, an open, YAML-based generic signature format for
 log events maintained by the SigmaHQ project, with converters to many SIEM query languages and a specification whose
-version 2.0 was published in 2024; YARA for file and memory patterns; network signature formats; and the
+version 2.0 was published in 2024 and version 2.1 in August 2025; YARA for file and memory patterns; network signature formats; and the
 organization's own metadata conventions.
-
-**Market examples (as of December 2026).** Rule and query formats by kind:
 
 | Kind | Formats | Where they run |
 | :--- | :--- | :--- |
-| Portable log signatures | Sigma | Converted to many SIEM languages |
+| Portable log signatures | [Sigma]{source=sigma-specification-2} | Converted to many SIEM languages |
 | File and memory patterns | [YARA]{product=yara}, [YARA-X]{product=yara-x} | Scanners, EDR, sandboxes, forensic tools |
-| Network signatures | [Snort]{product=snort} and Suricata rules, Zeek scripts | Network sensors (Chapter 10) |
-| Native SIEM languages | ES\ | QL and EQL (Elastic), KQL (Microsoft), SPL (Splunk), YARA-L (Google) | The platform that defines them |
+| Network signatures | [Snort]{product=snort} and [Suricata]{product=suricata} rules, [Zeek]{product=zeek} scripts | Network sensors (Chapter 10) |
+| Native SIEM languages | ES\|QL and EQL ([Elastic Security]{product=elastic-security}), KQL ([Microsoft Sentinel]{product=microsoft-sentinel}), SPL ([Splunk Enterprise Security]{product=splunk-enterprise-security}), YARA-L ([Google Security Operations]{product=google-security-operations}) | The platform that defines them |
 | Open schema queries | Queries over [OCSF]{source=ocsf} data, SQL on the data lake | Security data lakes |
+
+: Market examples of rule and query formats (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
 The kinds answer different questions. Sigma describes a pattern in log events and is converted to
 the platform's language, which suits rules that the community shares. YARA describes byte and text
-patterns in files and memory; YARA-X is its newer engine, written in Rust. Network rules describe
+patterns in files and memory; YARA-X is its newer engine, written in Rust, and the original YARA is
+now only maintained, so new rule work targets YARA-X. Network rules describe
 packets and sessions. Native languages express what portable formats cannot, such as sequences,
 joins and statistics, at the price of lock-in. Many teams keep the detection's intent and metadata in
 one portable record and store the native query beside it, so that migration means rewriting queries,
@@ -328,7 +331,7 @@ Choose the primary format for detection content.
 A detection that has never been seen to fire on the behaviour it targets is a hypothesis, not a control. Testing
 confirms that detections work when deployed; validation confirms that they keep working as systems, telemetry and
 adversaries change. This section describes unit tests, adversary emulation, continuous validation, historical testing
-and the measurement of detection health.
+and the measurement of detection health. Figure 6.3 illustrates testing and validating a detection through its life.
 
 ![Figure 6.3 — Testing and validating a detection through its life](../../assets/diagrams/rendered/ch06-detection-testing.png){#fig-6-3 width="100%"}
 
@@ -455,7 +458,7 @@ Choose how detections are validated.
 Coverage mapping answers the question leadership most often asks of detection: what can we see, and what can we not?
 An honest map guides the backlog, informs risk decisions and shows progress. A dishonest one, in which every technique
 with a related rule is coloured green, creates false confidence. This section describes mapping to [ATT&CK]{source=mitre-attack}, mapping to
-scenarios and business abuse, coverage quality levels, visualization and the limits of coverage metrics.
+scenarios and business abuse, coverage quality levels, visualization and the limits of coverage metrics. Figure 6.4 shows coverage mapped to priority techniques and scenarios, by quality level.
 
 ![Figure 6.4 — Coverage mapped to priority techniques and scenarios, by quality level](../../assets/diagrams/rendered/ch06-coverage.png){#fig-6-4 width="100%"}
 
@@ -520,6 +523,8 @@ Coverage quality is measured in levels, each adding confidence, as the table sho
 | 2 | Detection exists, not validated | Coverage is claimed but unproven |
 | 3 | Detection validated end to end | The alert fires on emulated activity |
 | 4 | Validated with measured precision above a threshold | The alert fires and is worth an analyst's time |
+
+: Detection coverage quality levels
 
 **Why it is needed.** A coverage map without quality levels overstates capability.
 
@@ -590,7 +595,7 @@ Choose how detection coverage is reported to leadership.
 
 Detections are only useful if their alerts are acted upon. When most alerts are false positives, analysts learn to
 dismiss them, and the real one is missed. This section describes how to measure alert quality, tune detections, use
-risk-based alerting, feed analyst feedback into engineering and manage alert volume as a capacity constraint.
+risk-based alerting, feed analyst feedback into engineering and manage alert volume as a capacity constraint. Figure 6.5 shows risk-based alerting from low-fidelity detections.
 
 ![Figure 6.5 — Risk-based alerting from low-fidelity detections](../../assets/diagrams/rendered/ch06-risk-alerting.png){#fig-6-5 width="100%"}
 
@@ -729,12 +734,14 @@ included validated coverage of priority techniques and alert precision for the t
 | Incident-driven backlog | Write detections as incidents and exercises reveal gaps | Responds to real events; always behind |
 | Threat-profile backlog | Prioritize by scenario and technique, validate everything, retire weak content | Slower first results; needs telemetry and lab |
 
+: Options considered for organizing the detection backlog
+
 **Outcome.** The retailer chose the threat-profile backlog. Every priority technique and abuse pattern became a
 backlog item ranked by the number of scenarios it affected and its position in the scenario: techniques early in an
 intrusion, such as initial access through supplier remote access, ranked above late ones. Each item was researched,
 designed with the ADS template, built in the repository, unit tested, emulated in the lab and deployed in monitoring
 mode before alerting. In parallel, the weekly noise review tuned or retired existing content. Fraud analysts
-co-designed the detections for business abuse patterns, using application events newly collected under Chapter 5.
+co-designed the detections for business abuse patterns, using application events newly collected under Chapter 5. Figure 6.6 shows the path from threat profile to a ranked, validated detection backlog.
 
 ![Figure 6.6 — From threat profile to a ranked, validated detection backlog](../../assets/diagrams/rendered/ch06-backlog.png){#fig-6-6 width="100%"}
 
@@ -794,7 +801,7 @@ an expiry date and are re-reviewed at expiry.
 
 <!-- library:further-reading ch06 -->
 - Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt, 2023.
-- SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
+- SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.
 - Palantir. *Alerting and Detection Strategy Framework*. 2017.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
   Data sources and detection strategies.

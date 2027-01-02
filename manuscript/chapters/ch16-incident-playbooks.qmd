@@ -36,7 +36,7 @@ Ransomware remains the most disruptive threat most organizations face. Modern gr
 systems and extort victims twice: for decryption and for not publishing the data. Some skip encryption and extort with
 stolen data alone. The CISA #StopRansomware guide gives widely used preparation and response guidance. This section
 describes the ransomware playbook: recognizing the early stages, immediate containment, data extortion, the ransom
-decision, and coordinating recovery and communication.
+decision, and coordinating recovery and communication. Figure 16.1 shows the ransomware playbook stages: the earlier the detection, the cheaper the response.
 
 ![Figure 16.1 — Ransomware playbook stages: the earlier the detection, the cheaper the response](../../assets/diagrams/rendered/ch16-ransomware.png){#fig-16-1 width="100%"}
 
@@ -174,7 +174,7 @@ fraudsters, typically by changing a supplier's bank details or requesting an urg
 the recovery window is short. The FBI's Internet Crime Complaint Center publishes guidance on recognizing and
 reporting it. This section describes the business email compromise playbook: patterns, detection signals, payment
 recall, mailbox investigation and supplier coordination. It closes with a related fraud that targets customers instead
-of the finance team: fake shops and cloned apps.
+of the finance team: fake shops and cloned apps. Figure 16.2 shows business email compromise: from suspicious request to payment recall.
 
 ![Figure 16.2 — Business email compromise: from suspicious request to payment recall](../../assets/diagrams/rendered/ch16-bec.png){#fig-16-2 width="100%"}
 
@@ -304,6 +304,8 @@ Whom the team contacts depends on what stops the harm fastest.
 | Host and domain registrar | Switch off the site or the name |
 | Police and consumer organizations | Connect cases and warn the public |
 
+: Parties that can stop fake shops and cloned apps
+
 **Why it is needed.** The organization's own systems have usually not been attacked, so it is often unclear who is
 responsible. The playbook therefore names one owner, usually in security or fraud, with legal counsel for trademark
 and domain claims. The customers still call the organization, and its name is on the fake receipt.
@@ -350,7 +352,7 @@ For a retailer, a payment card compromise is among the most consequential incide
 the card brands, possibly an accredited forensic investigator, and strict obligations under [PCI DSS]{source=pci-dss-4-0-1}. Requirement 12.10
 of PCI DSS version 4.0.1 requires an incident response plan that covers card data compromise, including the card
 brands' specific procedures. This section describes the card data compromise playbook: indicators, immediate actions,
-working with the acquirer and card brands, establishing scope and window, and e-commerce skimming.
+working with the acquirer and card brands, establishing scope and window, and e-commerce skimming. Figure 16.3 illustrates handling a payment card data compromise with the acquirer and card brands.
 
 ![Figure 16.3 — Handling a payment card data compromise with the acquirer and card brands](../../assets/diagrams/rendered/ch16-card-compromise.png){#fig-16-3 width="100%"}
 
@@ -506,6 +508,8 @@ Insider threats differ in intent and in the signals they leave, as the table sum
 | Policy violation | Often convenience | Use of unapproved tools or services |
 | Compromised account | External adversary acting as an insider | Activity at odd times or from unusual devices |
 
+: Types of insider threat, their intent and their signals
+
 **Why it is needed.** Treating a negligent employee as a criminal damages trust and may break employment law; treating
 a malicious insider as a mistake lets harm continue.
 
@@ -618,7 +622,7 @@ Choose the approach to insider monitoring.
 Suppliers are part of the attack surface: their access to the organization's systems, the software they provide, and
 the data they hold on its behalf can all be compromised. NIST SP 800-161 Revision 1 describes cybersecurity supply chain
 risk management practices. This section describes supplier incident types, containing supplier access, software supply
-chain incidents, breaches at service providers, and coordination through contracts.
+chain incidents, breaches at service providers, and coordination through contracts. Figure 16.4 shows three kinds of supplier incident and the first response to each.
 
 ![Figure 16.4 — Three kinds of supplier incident and the first response to each](../../assets/diagrams/rendered/ch16-supplier.png){#fig-16-4 width="100%"}
 
@@ -644,6 +648,8 @@ Each kind of supplier incident needs a different first response, as the table su
 | Breach at a provider holding the organization's data | Verify the notification and identify the data affected |
 | Outage of a critical provider caused by an attack | Invoke continuity plans |
 | Compromised supplier mailbox | Contact the supplier through a known channel; hold payment changes |
+
+: Types of supplier incident and the first response to each
 
 **Why it is needed.** Supplier incidents are increasing and often affect many organizations at once, which changes how
 information arrives and how much control the organization has.
@@ -771,6 +777,8 @@ on the checkout page.
 | Leave the canary running to observe | Observe the exfiltration attempts to learn more | Exposes more customers; unacceptable |
 | Take the checkout offline | Stop all online sales until analysis is complete | Large revenue loss; the canary rollback already removes the code |
 
+: Options considered for the compromised storefront dependency
+
 **Outcome.** The canary was rolled back at 14:40 and the dependency was pinned to the previous version. The software
 supply chain playbook ran in parallel: an SBOM query at 14:50 found the malicious version in no other component of the
 checkout platform, the library's behaviour was analysed in the lab, and the lookalike domain was blocked at the edge
@@ -779,7 +787,7 @@ canary sessions that reached checkout was blocked by browsers that enforce the p
 browsers that do not send reports, blocking could not be confirmed. The incident was set at level 2. The data
 protection officer assessed the risk to those 40 customers as low but decided to inform them as a precaution; no
 notification to the supervisory authority was required. The registry and the library's maintainers were informed, and
-indicators were shared with the European retail sharing community.
+indicators were shared with the European retail sharing community. Figure 16.5 shows timeline of the compromised dependency response.
 
 ![Figure 16.5 — Timeline of the compromised dependency response](../../assets/diagrams/rendered/ch16-dependency.png){#fig-16-5 width="100%"}
 

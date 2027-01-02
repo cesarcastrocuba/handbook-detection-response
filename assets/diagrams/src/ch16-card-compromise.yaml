@@ -1,0 +1,9 @@
+type: steps
+title: Handling a payment card data compromise with the acquirer and card brands
+alt: The acquirer reports a common point of purchase; the organization contains without destroying evidence; the acquirer and card brands engage a PCI Forensic Investigator; scope and window are set by tills, stores, pages and first evidence; remediation and reporting follow.
+items:
+  - {label: Acquirer report, text: common point of purchase}
+  - {label: Contain, text: without destroying evidence}
+  - {label: Acquirer and card brands, text: PCI Forensic Investigator, highlight: true}
+  - {label: Scope and window, text: "tills, stores, pages, first evidence"}
+  - {label: Remediation and reporting}

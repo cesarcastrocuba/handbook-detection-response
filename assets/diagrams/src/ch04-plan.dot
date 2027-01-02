@@ -2,8 +2,8 @@ digraph G {
  rankdir=TB;
  {rank=same; scen auth tol}
  scen [label="Priority scenarios"]; auth [label="Authority model\nby asset class"]; tol [label="Impact tolerances"];
- plan [class="focal", label="14-page plan\nrole cards, severity,\nnotification table"];
+ plan [class="focal titled", label="14-page plan\nrole cards, severity,\nnotification table"];
  pb [label="6 initial playbooks"]; oob [label="Out-of-band tenant\nown identity, hardware keys"];
- tt [label="Executive tabletops\n95 -> 20 min to declare"];
+ tt [class="titled", label="Executive tabletops\n95 -> 20 min to declare"];
  scen -> plan; auth -> plan; tol -> plan; plan -> pb; plan -> oob; pb -> tt; oob -> tt;
 }

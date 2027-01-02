@@ -650,10 +650,10 @@ reasoning, the decision table and the worked example. Try each question before r
    exists: rigorous and comparable, but it depends on estimates. Compliance and audit results suit
    heavily regulated organizations and are clear for regulators, but say little about real
    capability (Section 22.4).
-5. Cases were marked contained when the first affected host was isolated, while in one case a
+5. Cases were marked contained when the first affected host was isolated, contrary to the
+   register's definition of all known access paths contained (Table 1.2), while in one case a
    compromised account kept access for two more days, so the median of 3 hours 10 minutes looked
-   well within target. Containment was redefined as "all adversary access paths known at the time
-   removed or blocked", with a checklist in the case. Historical cases were recalculated, raising
+   well within target. A containment checklist in the case now enforces the definition. Historical cases were recalculated, raising
    the median to 7 hours 50 minutes, outside target, and the scorecard showed both values for three
    months with an explanation (Section 22.6).
 

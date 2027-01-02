@@ -38,7 +38,7 @@ notify affected people promptly, specifically and in plain language.
 The notification map is a structured inventory of every obligation to report an incident: statutory, regulatory,
 contractual and insurance. It turns a confusing landscape into a tool responders can use in the first hours. This
 section describes the regimes to include, triggers and thresholds, clocks and stages, roles and decision rights, and
-keeping the map current.
+keeping the map current. Figure 18.1 shows the notification map: one incident, several regimes with different triggers and clocks.
 
 ![Figure 18.1 — The notification map: one incident, several regimes with different triggers and clocks](../../assets/diagrams/rendered/ch18-map.png){#fig-18-1 width="100%"}
 
@@ -110,6 +110,8 @@ The main regimes set different clocks and stages, as the table summarizes.
 | GDPR, to individuals | Without undue delay, when risk is high | Not applicable | Not applicable |
 | Cyber Resilience Act | Early warning within 24 hours | Notification within 72 hours | Final report |
 | SEC Form 8-K Item 1.05 | Four business days after materiality is determined | Amendments as facts emerge | Not applicable |
+
+: Notification clocks and stages by regime
 
 **Why it is needed.** The clocks start at different moments, such as becoming aware or determining materiality, and run
 in parallel. Without a clear view, deadlines are missed.
@@ -187,7 +189,7 @@ Choose who owns the notification map.
 Whether a notification is required usually depends on an assessment: is the incident significant, is the risk to
 individuals high, is it material to investors? These assessments must be made early, with incomplete facts, and
 revisited as facts emerge. This section describes [NIS2]{source=eu-directive-2022-2555} significance, [GDPR]{source=eu-regulation-2016-679} risk assessment, materiality, product and
-AI incidents, and deciding with incomplete information.
+AI incidents, and deciding with incomplete information. Figure 18.2 shows the reporting decision tree: from incident facts to applicable regimes.
 
 ![Figure 18.2 — The reporting decision tree: from incident facts to applicable regimes](../../assets/diagrams/rendered/ch18-decision.png){#fig-18-2 width="100%"}
 
@@ -272,6 +274,8 @@ Product and AI incidents follow their own reporting routes, as the table compare
 | :--- | :--- | :--- |
 | Cyber Resilience Act | Actively exploited vulnerabilities and severe incidents affecting a product with digital elements | The coordinating CSIRT and ENISA, through the single reporting platform; information to users |
 | AI Act | Serious incidents involving high-risk AI systems | Market surveillance authorities, within the Article 73 deadlines |
+
+: Reporting routes for product and AI incidents
 
 **Why it is needed.** These regimes are new and their triggers differ from data and service incidents. Security
 operations may detect the incident, but product teams own the products.
@@ -449,7 +453,7 @@ Choose where notification records are kept.
 Many organizations operate in several countries, and incidents affect people and services across borders. Determining
 which authorities are responsible, coordinating notifications in different languages and handling regimes outside the
 EU add complexity. This section describes the [GDPR]{source=eu-regulation-2016-679} one-stop-shop, [NIS2]{source=eu-directive-2022-2555} jurisdiction, regimes outside the EU, language
-and coordination, and groups and subsidiaries.
+and coordination, and groups and subsidiaries. Figure 18.3 shows cross-border notification: lead authority, national authorities and affected countries.
 
 ![Figure 18.3 — Cross-border notification: lead authority, national authorities and affected countries](../../assets/diagrams/rendered/ch18-crossborder.png){#fig-18-3 width="100%"}
 
@@ -572,7 +576,7 @@ Choose how to coordinate cross-border notifications.
 
 When an incident affects customers or partners, notifying them is often a legal duty and always a matter of trust.
 Notifications must be timely, specific and useful. This section describes when individual notification is required,
-the content of notifications, channels and timing, notifications to and from partners, and support for affected people.
+the content of notifications, channels and timing, notifications to and from partners, and support for affected people. Figure 18.4 illustrates deciding on and delivering customer notifications.
 
 ![Figure 18.4 — Deciding on and delivering customer notifications](../../assets/diagrams/rendered/ch18-customer-notice.png){#fig-18-4 width="100%"}
 
@@ -712,13 +716,15 @@ notifications.
 | Notify each regime as its clock requires, from one fact sheet | Early warning first, phased GDPR notification, customers when count is reliable | Several updates as facts change |
 | Notify everything at once on day one | Send all notifications with preliminary facts | Customer notices with uncertain scope; possible corrections |
 
+: Options considered for sequencing the notifications
+
 **Outcome.** The team chose to notify each regime as its clock required, from a single fact sheet. The insurer was
 notified at 04:30. The NIS2 early warning went to the national CSIRT at 14:00 on day one, stating suspected malicious
 cause and no known cross-border impact. The GDPR notification to the lead supervisory authority was sent on day three at
 11:00, stating about 85,000 affected customers, of whom about 9,000 lived in a neighbouring member state, and indicating
 that information would be completed in phases. The NIS2 incident notification followed on day three at 16:00 with an
 initial assessment and indicators of compromise. Customers were notified on day seven, by email and, for about 12,000
-without an email address, by letter. The NIS2 final report was submitted on day 29.
+without an email address, by letter. The NIS2 final report was submitted on day 29. Figure 18.5 shows five notification clocks running from the moment of awareness.
 
 ![Figure 18.5 — Five notification clocks running from the moment of awareness](../../assets/diagrams/rendered/ch18-clocks.png){#fig-18-5 width="100%"}
 

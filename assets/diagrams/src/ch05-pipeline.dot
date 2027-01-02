@@ -1,10 +1,10 @@
 digraph G {
  rankdir=LR;
- src [label="Sources\nagents and collectors"];
- pipe [class="focal", label="Pipeline\nparse, normalize, enrich,\nreduce, route"];
- siem [label="SIEM\nreal-time detection"];
- lake [label="Security data lake\ninvestigation, hunting"];
- arch [label="Archive\ncompliance, evidence"];
+ src [class="titled", label="Sources\nagents and collectors"];
+ pipe [class="focal titled", label="Pipeline\nparse, normalize, enrich,\nreduce, route"];
+ siem [class="titled", label="SIEM\nreal-time detection"];
+ lake [class="titled", label="Security data lake\ninvestigation, hunting"];
+ arch [class="titled", label="Archive\ncompliance, evidence"];
  obs [label="Observability platform"];
  src -> pipe; pipe -> siem [label=" high value"]; pipe -> lake [label=" full records"]; pipe -> arch [label=" audit logs"]; pipe -> obs;
 }

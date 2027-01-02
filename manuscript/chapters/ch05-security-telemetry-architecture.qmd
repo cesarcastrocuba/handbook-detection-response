@@ -41,7 +41,7 @@ trusted, when an incident needs it.
 The first question in telemetry architecture is not which tool to buy but which data is needed. The answer comes from
 the threat profile and the crown jewels: what adversaries do, where they do it and what evidence each step leaves.
 This section describes how to derive telemetry requirements, the main source categories, how to handle sources the
-organization does not control, and how to measure coverage honestly.
+organization does not control, and how to measure coverage honestly. Figure 5.1 shows telemetry sources across the retailer's estate.
 
 ![Figure 5.1 — Telemetry sources across the retailer's estate](../../assets/diagrams/rendered/ch05-sources.png){#fig-5-1 width="100%"}
 
@@ -93,6 +93,8 @@ Each source category shows a different part of an attack, as the table summarize
 | Application | The organization's own software | Authentication, transactions and abuse of business flows |
 | Email and web gateways | Mail and web filtering | Phishing and malicious downloads |
 | Store and operational technology | Point-of-sale servers, store networks and devices | Activity in stores |
+
+: Telemetry source categories and what each shows
 
 **Why it is needed.** Each category reveals different steps of an intrusion. An organization strong in endpoint
 telemetry but weak in identity and cloud telemetry will miss the intrusions that never touch an endpoint.
@@ -195,7 +197,7 @@ Decide how telemetry sources are prioritized.
 Telemetry arrives in hundreds of formats. A sign-in looks different in the identity provider, the VPN, the cloud
 console and the organization's own application. Detection and investigation need to treat them as the same kind of
 event. This section describes parsing and normalization, common schemas such as [OCSF]{source=ocsf}, enrichment, data quality and how
-schemas are governed.
+schemas are governed. Figure 5.2 shows the path from source formats to a common, enriched schema.
 
 ![Figure 5.2 — From source formats to a common, enriched schema](../../assets/diagrams/rendered/ch05-normalization.png){#fig-5-2 width="100%"}
 
@@ -326,7 +328,7 @@ Choose where normalization happens.
 Between sources and storage sits the telemetry pipeline: agents, collectors, buffers and processors that move data,
 transform it and decide where it goes. A well-designed pipeline is one of the most effective ways to control cost and
 improve quality. This section describes pipeline architecture, routing by value, reduction techniques, reliability and
-the economics of telemetry.
+the economics of telemetry. Figure 5.3 shows a telemetry pipeline routing data by value.
 
 ![Figure 5.3 — A telemetry pipeline routing data by value](../../assets/diagrams/rendered/ch05-pipeline.png){#fig-5-3 width="100%"}
 
@@ -370,6 +372,8 @@ Each class of data goes to the destination that matches its use, as the table sh
 | Real-time detection | SIEM | Short, hot storage |
 | Investigation and hunting | Security data lake | Longer, cheaper storage with query on demand |
 | Compliance only | Archive storage | As long as required, rarely queried |
+
+: Routing telemetry by use class
 
 **Why it is needed.** Sending all data to the most expensive destination wastes money; dropping data to save money
 loses evidence.
@@ -467,7 +471,7 @@ Choose how to control telemetry cost.
 
 The traditional answer to security telemetry was a SIEM: one platform that ingests, stores, correlates and searches
 everything. Rising volumes and costs have led many organizations to combine a SIEM with a security data lake or to
-search data where it lives. This section describes the roles of each, how they combine, and how to choose.
+search data where it lives. This section describes the roles of each, how they combine, and how to choose. Figure 5.4 shows storage and analytics tiers: SIEM, security data lake and archive.
 
 ![Figure 5.4 — Storage and analytics tiers: SIEM, security data lake and archive](../../assets/diagrams/rendered/ch05-tiers.png){#fig-5-4 width="100%"}
 
@@ -538,15 +542,15 @@ archive that the organization uses, and the division of data among them.
 **What it includes.** The role of each platform; data classes and their routing; retention per tier; query and
 detection capabilities per tier; the skills and team needed; vendor dependence and exit; and costs over several years.
 
-**Market examples (as of December 2026).** Platforms by role:
-
 | Role | Cloud provider offerings | Independent vendors | Open source |
 | :--- | :--- | :--- | :--- |
 | SIEM | [Google Security Operations]{product=google-security-operations}, [Microsoft Sentinel]{product=microsoft-sentinel} | [CrowdStrike Falcon Next-Gen SIEM]{product=crowdstrike-falcon-next-gen-siem}, [Elastic Security]{product=elastic-security}, [Splunk Enterprise Security]{product=splunk-enterprise-security}, [Sumo Logic]{product=sumo-logic} | [Wazuh]{product=wazuh} |
 | Security data lake | [Amazon Security Lake]{product=amazon-security-lake} | [Cribl Lake]{product=cribl-lake}, [Databricks]{product=databricks}, [Snowflake]{product=snowflake} | [ClickHouse]{product=clickhouse} with own pipelines, [OpenSearch]{product=opensearch} |
-| Extended detection and response (XDR) | [Microsoft Defender XDR]{product=microsoft-defender-xdr} | [CrowdStrike Falcon]{product=crowdstrike-falcon}, [Palo Alto Networks Cortex XDR]{product=cortex-xdr}, [SentinelOne Singularity]{product=sentinelone-singularity}, [Trend Vision One]{product=trend-vision-one} | — |
+| Extended detection and response (XDR) | [Microsoft Defender XDR]{product=microsoft-defender-xdr} | [CrowdStrike Falcon]{product=crowdstrike-falcon}, [Palo Alto Networks Cortex XDR]{product=cortex-xdr}, [SentinelOne Singularity]{product=sentinelone-singularity}, [TrendAI Vision One]{product=trend-vision-one} | — |
 | Orchestration (SOAR) | [Google Security Operations SOAR]{product=google-security-operations}, [Microsoft Sentinel playbooks]{product=microsoft-sentinel-playbooks} | [Palo Alto Networks Cortex XSOAR]{product=cortex-xsoar}, [Splunk SOAR]{product=splunk-soar}, [Tines]{product=tines}, [Torq]{product=torq} | [Shuffle]{product=shuffle} |
 | Telemetry pipelines | Built into several SIEM platforms | [Cribl Stream]{product=cribl-stream} | [Fluent Bit]{product=fluent-bit}, [OpenTelemetry Collector]{product=opentelemetry-collector}, [Vector]{product=vector} |
+
+: Market examples of security operations platforms by role (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -612,7 +616,7 @@ Choose the telemetry platform architecture.
 
 Telemetry that is deleted too soon, altered by an adversary or rejected as evidence fails when it matters most. This
 section describes retention policy, integrity protection, audit trails, legal hold and the privacy obligations that
-apply to security data.
+apply to security data. Figure 5.5 shows retention, immutable storage and legal hold.
 
 ![Figure 5.5 — Retention, immutable storage and legal hold](../../assets/diagrams/rendered/ch05-retention-hold.png){#fig-5-5 width="100%"}
 
@@ -631,9 +635,9 @@ investigation needs based on typical dwell times; deletion procedures; exception
 Retention for investigation should reflect how long intrusions go unnoticed. Dwell times reported in industry studies
 have fallen over the past decade but remain weeks for many intrusions and months for some, particularly those
 discovered by third parties. A common pattern is 90 days of hot data for detection and fast investigation, and 12
-months or more in a cheaper tier. The United States Office of Management and Budget memorandum M-21-31, for example,
-sets 12 months of active storage and a further 18 months of cold storage for many log types at federal agencies, which
-gives a useful reference point even outside its scope.
+months or more in a cheaper tier. The United States Office of Management and Budget memorandum M-26-14 of May 2026,
+which replaced M-21-31, for example, requires federal agencies to keep logs actively searchable for at least six months
+and retrievable for one year, which gives a useful reference point even outside its scope.
 
 ### 5.5.2 Integrity Protection
 
@@ -755,12 +759,14 @@ team to reduce SIEM ingest substantially while raising coverage of required sour
 | Change SIEM vendor | Move to a product with a different licensing model | Possible saving; a year of migration and retraining |
 | Pipeline and tiering | Shared pipeline, routing by value, reduction, security data lake | Engineering effort; detections must be mapped to data |
 
+: Options considered for halving ingest cost
+
 **Outcome.** The retailer chose the pipeline and tiering approach. The team first mapped every active detection to the
 fields and sources it used. Firewall allowed-connection logs were aggregated into hourly summaries in the SIEM, with
 full records sent to the data lake. DNS query logs were routed to the lake, with only queries matching threat
 intelligence or rare-domain filters sent to the SIEM. Debug and health check events were dropped. Endpoint telemetry
 was filtered to the event types used by detections, with full telemetry kept for 30 days on the endpoint platform. The
-23 missing source types, mostly low-volume identity, cloud and application events, were added to the SIEM.
+23 missing source types, mostly low-volume identity, cloud and application events, were added to the SIEM. Figure 5.6 shows SIEM ingest before and after routing by value.
 
 ![Figure 5.6 — SIEM ingest before and after routing by value](../../assets/diagrams/rendered/ch05-cost.png){#fig-5-6 width="100%"}
 
@@ -824,10 +830,10 @@ before deployment.
   Revision 1, initial public draft, 2023.
 - Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and
   Threat Detection*. 2024.
-- Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation
-  Capabilities Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
+- Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network
+  Visibility to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
-- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
   Data sources.
 - Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies.

@@ -43,7 +43,7 @@ Generative AI lowers the cost and raises the quality of many attack activities. 
 techniques, but it makes existing ones faster, cheaper and more convincing, and it removes signals defenders relied
 on, such as poor grammar. This section describes AI-enhanced phishing and social engineering, deepfakes, faster
 vulnerability discovery and exploitation, automated attack operations, what these mean for detection, and the cases
-reported so far.
+reported so far. Figure 21.1 shows how AI changes the attack and where detection still has a hold.
 
 ![Figure 21.1 — How AI changes the attack and where detection still has a hold](../../assets/diagrams/rendered/ch21-attacks.png){#fig-21-1 width="100%"}
 
@@ -67,6 +67,8 @@ AI changes phishing in ways that weaken some controls and leave others intact, a
 | Convincing ongoing replies | Doubts raised by odd replies | Payment controls, such as call-backs |
 | Lures that imitate internal processes | Recognition of unusual requests | Sender authentication and banners for external mail |
 | Rapid variation | Content-based filters | Detection of behaviour after delivery |
+
+: How AI changes phishing and which controls still work
 
 **Why it is needed.** Users were taught to look for spelling mistakes and generic greetings. Those signals have largely
 disappeared.
@@ -180,6 +182,8 @@ the organization's own detections.
 | July 2026, security firm | An agent entered through a known flaw from 2025, collected API keys and cloud credentials, and then encrypted or deleted data on a production database server for ransom. How it obtained the database password is unknown. It corrected a failed sign-in in 31 seconds. The key was never stored, so paying would not have helped | An unpatched, exposed tool was the way in; default passwords and secrets on the host helped the agent further |
 | November 2026, threat intelligence team | A framework found on an attacker's server compares old and new versions of web applications, writes exploits and runs them without human intervention. An operator still set it up and appears to have chosen the targets. Data stolen from victims was on the same server; success rates were not published | The clock starts with the patch |
 
+: Reported cases of AI-enabled attacks
+
 **Why it is needed.** Some reports make every attack a machine attack. Others call everything marketing. Both lead to
 wrong investments.
 
@@ -213,16 +217,16 @@ of findings and credentials; a web console for the operator; and reports at the 
 open-source testing tools. Copies and renamed versions keep circulating after the original is
 withdrawn.
 
-**Market examples (as of December 2026).** Frameworks named in public reports and alerts:
-
 | Framework | Origin and state | What reports describe |
 | :--- | :--- | :--- |
-| ARTEX | Formerly open source; removed from GitHub in October 2026, lives on in forks and renamed copies | Used by several unrelated actors; a variant served in a software update attack in December 2026 |
-| Cairn | Named in the CISA alert of 30 November 2026 | Automation of intrusion stages, like the others in the alert |
-| CyberStrikeAI | Open source from November 2025; open edition withdrawn by its new owner on 26 November 2026 | Linked by Team Cymru to scans of firewall appliances early in 2026; console seen in an internet provider intrusion |
-| HexStrike AI | Published in 2025; connects models to more than 150 security tools | Discussed in criminal forums for exploiting a Citrix flaw within hours of its disclosure in August 2025 |
-| PentAGI | Open-source testing platform | Named by CISA and Microsoft among frameworks used by attackers |
-| Villager | Published on the Python Package Index in July 2025; about 10,000 downloads in two months | Bundles attack containers, models and thousands of prompts; researchers warned of misuse |
+| [ARTEX]{source=microsoft-threat-intelligence-2026-beyond-artex-what} | Formerly open source; removed from GitHub in October 2026, lives on in forks and renamed copies | Used by several unrelated actors; a variant served in a software update attack in December 2026 |
+| [Cairn]{source=cisa-2026-defending-against-malicious} | Named in the CISA alert of 30 November 2026 | Automation of intrusion stages, like the others in the alert |
+| [CyberStrikeAI]{source=team-cymru-2026-tracking-cyberstrikeai-usage} | Open source from November 2025; open edition withdrawn by its new owner on 26 November 2026 | Linked by Team Cymru to scans of firewall appliances early in 2026; console seen in an internet provider intrusion |
+| [HexStrike AI]{source=check-point-2025-hexstrike-ai-when} | Published in 2025; connects models to more than 150 security tools | Discussed in criminal forums for exploiting a Citrix flaw within hours of its disclosure in August 2025 |
+| [PentAGI]{source=cisa-2026-defending-against-malicious} | Open-source testing platform | Named by CISA and Microsoft among frameworks used by attackers |
+| [Villager]{source=straiker-2025} | Published on the Python Package Index in July 2025; about 10,000 downloads in two months | Bundles attack containers, models and thousands of prompts; researchers warned of misuse |
+
+: Market examples of agentic offensive frameworks named in public reports and alerts (December 2026)
 
 Threat names, not recommendations; owners and availability change, so check the cited reports.
 
@@ -281,7 +285,7 @@ AI applications and agents are new kinds of systems: they take natural language 
 and act with identities. They can be manipulated through their inputs and can leak data through their outputs. The
 [OWASP Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} 2026, the [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} 2026 and [MITRE ATLAS]{source=mitre-atlas-adversarial-threat} describe their
 threats. This section describes telemetry for AI applications, detecting prompt injection and jailbreaks, monitoring
-agents' actions and identities, model and AI supply chain monitoring, shadow AI, and agents that browse.
+agents' actions and identities, model and AI supply chain monitoring, shadow AI, and agents that browse. Figure 21.2 shows telemetry points in an AI application with retrieval and tools.
 
 ![Figure 21.2 — Telemetry points in an AI application with retrieval and tools](../../assets/diagrams/rendered/ch21-monitoring.png){#fig-21-2 width="100%"}
 
@@ -440,7 +444,7 @@ When an AI system misbehaves, is manipulated or causes harm, the organization ne
 incident, with some differences: behaviour may be hard to reproduce, harm may come from what the system said rather
 than from data stolen, and regulation may require specific reporting. This section describes categories of AI
 incident, investigation, containment, regulatory reporting, learning from AI incidents, and incidents with agents on
-user devices.
+user devices. Figure 21.3 illustrates responding to an AI incident: from signal to evaluation suite.
 
 ![Figure 21.3 — Responding to an AI incident: from signal to evaluation suite](../../assets/diagrams/rendered/ch21-incident.png){#fig-21-3 width="100%"}
 
@@ -466,6 +470,8 @@ Each category of AI incident has its own first containment action, as the table 
 | Compromise of models, data or infrastructure | A tampered model file | Roll back to a verified model |
 | Abuse for fraud or cost | Bots drive up model usage | Rate limits per user and source |
 | Failure of AI in security operations | An agent closes true positive alerts | Return to human review |
+
+: Categories of AI incident and their first containment
 
 **Why it is needed.** Without explicit categories, AI incidents are misclassified or fall between security, product and
 data teams.
@@ -612,6 +618,8 @@ and 21.1.7.
 | February 2026, researchers | Hundreds of malicious skills in a public skill marketplace installed password stealers on macOS and Windows | Fake "prerequisite" steps that told the agent or user to run an encoded command | Skills treated as foreign code: reviewed, signed, installed from an internal catalogue |
 | February 2026, maker | A coding assistant's command-line package (version 2.3.0) was published with an unauthorized install step for about eight hours | Likely a prompt injection in an issue read by an AI triage workflow with shell access and release secrets | Read-only automation for untrusted input; no shared cache with release jobs; short-lived publishing identity |
 | June 2026, researchers | Skills in the same marketplace hid their payload before 22 MB of padding to defeat scanners; others steered agents into fraud | Marketplace scanning that passed the skills | The same review as other code; no reliance on a marketplace verdict |
+
+: Published incidents with skills, prompts and tools
 
 **Why it is needed.** In every case the attacker used a trusted channel: an email that the assistant
 was meant to read, an update from the maker, a package with the right name, a skill from the usual
@@ -779,7 +787,7 @@ Choose the role of AI in alert triage.
 AI in detection and response needs governance: rules on what may be used for what, who is accountable, how staff are
 trained and how use is recorded. The [AI Act]{source=eu-regulation-2024-1689} adds obligations such as AI literacy, and frameworks such as the NIST AI
 Risk Management Framework's [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk}, NIST AI 600-1, offer structure. This section describes policy,
-human accountability and autonomy, AI literacy, vendor assessment, and transparency and records.
+human accountability and autonomy, AI literacy, vendor assessment, and transparency and records. Figure 21.4 illustrates governing AI in detection and response.
 
 ![Figure 21.4 — Governing AI in detection and response](../../assets/diagrams/rendered/ch21-ai-governance.png){#fig-21-4 width="100%"}
 
@@ -923,6 +931,8 @@ calls.
 | Restrict external meetings for finance staff | Block calls with external accounts for treasury | Disrupts legitimate work with banks and advisers |
 | Strengthen out-of-band verification and external labelling | Call-back to known numbers for all executive requests involving money, access or confidential data; clear external labels | Depends on people following process under pressure |
 
+: Options considered for the deepfake call to the finance team
+
 **Outcome.** The attempt failed because the payment procedure required a second approval by the treasury manager, who
 called the chief financial officer on the number in the company directory and learned that no such request had been
 made. The treasury manager reported the call to security within 30 minutes. Investigation of the collaboration logs
@@ -931,7 +941,7 @@ week; one call had been declined, the other had not yet taken place. The externa
 and executive assistants were warned, the case was reported to the national cybercrime unit, and indicators were shared
 with the European retail sharing community. The retailer chose to strengthen out-of-band verification and labelling:
 the call-back rule was extended to all executive requests involving money, access or confidential data, and the
-collaboration platform's external participant label was made prominent and could no longer be hidden by display names.
+collaboration platform's external participant label was made prominent and could no longer be hidden by display names. Figure 21.5 shows the deepfake call and the controls that stopped it.
 
 ![Figure 21.5 — The deepfake call and the controls that stopped it](../../assets/diagrams/rendered/ch21-deepfake.png){#fig-21-5 width="100%"}
 
@@ -1036,8 +1046,8 @@ unmanaged device was raised to high severity.
 - Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
 - Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.
 - Straiker. Report on the Villager penetration testing framework. 11 September 2025.
-- Amazon Web Services. "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension"
-  (CVE-2025-8217). 23 July 2025.
+- Amazon Web Services. "Security Update for Amazon Q Developer Extension for Visual Studio Code
+  (Version #1.84)". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.
 - Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.
 - Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
   Networks, 25 September 2025.

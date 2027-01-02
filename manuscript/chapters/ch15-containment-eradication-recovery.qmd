@@ -36,7 +36,7 @@ Containment limits the damage an incident can cause while the organization prepa
 disabling a single account to disconnecting every store from the network. The right strategy depends on what the
 adversary is doing, how much the organization knows, and what containment will cost the business. This section
 describes choosing a containment strategy, host and network isolation, identity containment, the timing of
-containment and the authority to contain.
+containment and the authority to contain. Figure 15.1 shows containment options from narrow to broad, with their cost and the risk of tipping off the adversary.
 
 ![Figure 15.1 — Containment options from narrow to broad, with their cost and the risk of tipping off the adversary](../../assets/diagrams/rendered/ch15-containment.png){#fig-15-1 width="100%"}
 
@@ -61,6 +61,8 @@ Short-term and longer-term containment do different jobs, as the table compares.
 | Speed | Minutes | Hours to days |
 | Business impact | Narrow and brief | Broader and sustained |
 | Before acting | Preserve volatile evidence | Confirm scope |
+
+: Short-term and longer-term containment compared
 
 **Why it is needed.** Without a strategy, responders either act too narrowly and leave the adversary room to move, or
 too broadly and cause more disruption than the attacker.
@@ -193,7 +195,7 @@ Choose when to contain.
 Eradication removes the adversary's access, tools and persistence, and fixes the weaknesses that let them in.
 Incomplete eradication is the main reason adversaries return. This section describes scoping before eradication,
 choosing between rebuilding and cleaning, rebuilding from trusted sources, removing persistence, remediating root
-causes and checking systems that were exposed before a patch.
+causes and checking systems that were exposed before a patch. Figure 15.2 illustrates deciding between rebuilding and cleaning.
 
 ![Figure 15.2 — Deciding between rebuilding and cleaning](../../assets/diagrams/rendered/ch15-rebuild-or-clean.png){#fig-15-2 width="100%"}
 
@@ -315,12 +317,14 @@ could read; and a recorded decision for each system.
 | Component present but not affected | Record the reason (VEX) |
 | Signs of use found | Open an incident, preserve evidence, rebuild, replace secrets and start the notification assessment (Chapter 18) |
 
+: Actions for systems exposed before the patch
+
 **Why it is needed.** The update closes the flaw. It does not remove a web shell, a scheduled job or a stolen
 password. The dashboard turns green while the attacker is still inside. Installing the package is not enough: workers
 must be restarted, and the version that answers requests must be checked.
 
 The window is often longer than expected. According to a yearly report by an incident response firm, exploitation in
-2025 began about seven days before the patch on average. For the PHP flaws of October 2026, a security firm saw
+2025 began about seven days before the patch on average. For the PHP flaws of October 2026, the trade press reported
 attacks on the day of the release. The starting point is therefore not the date of the entry in a list of exploited
 vulnerabilities, but the first known attack anywhere, with a margin.
 
@@ -356,7 +360,7 @@ Identity systems — directories, identity providers, federation services, certi
 — are the foundation of every other system. An adversary who controls them controls everything, and recovery of every
 other service depends on them. Recovering identity is therefore both the first step and the hardest. This section
 describes identity compromise scenarios, on-premises directory recovery, resetting privileged credentials, cloud
-identity provider recovery and rotating non-human credentials.
+identity provider recovery and rotating non-human credentials. Figure 15.3 shows the recovery order for identity systems after a privileged compromise.
 
 ![Figure 15.3 — Recovery order for identity systems after a privileged compromise](../../assets/diagrams/rendered/ch15-identity.png){#fig-15-3 width="100%"}
 
@@ -381,6 +385,8 @@ The deeper the identity compromise, the wider the recovery, as the table summari
 | Identity infrastructure | Control any account | Rebuild directory or identity provider administration from clean sources |
 | Signing keys or certificates | Forge tokens without signing in | Rotate keys twice, revoke trust, review all federations |
 | Synchronization between on-premises and cloud | Move from one identity domain to the other | Recover both domains and rebuild synchronization |
+
+: Identity compromise scenarios and their recovery scope
 
 **Why it is needed.** Resetting a few passwords is enough for the first level and useless for the last. Misjudging the
 level leads to recovery that leaves the adversary in control.
@@ -504,7 +510,7 @@ Recovery returns business services to operation. Doing it safely means restoring
 points that are known to be clean, into environments the adversary cannot reach, with data reconciled and connections
 re-established in stages. [NIST SP 800-184]{source=nist-sp-800-184} describes planning for recovery from cybersecurity events, and [ISO 22301]{source=iso-22301}
 provides the business continuity framework. This section describes recovery priorities, clean restore points, isolated
-recovery environments, data reconciliation and staged reconnection.
+recovery environments, data reconciliation and staged reconnection. Figure 15.4 illustrates restoring a service safely, from priority to staged reconnection.
 
 ![Figure 15.4 — Restoring a service safely, from priority to staged reconnection](../../assets/diagrams/rendered/ch15-restore.png){#fig-15-4 width="100%"}
 
@@ -631,7 +637,7 @@ Choose where to restore a critical service while the main environment is not yet
 
 Recovery is complete only when the organization is confident that the adversary is gone and the business is
 operating normally. Verification provides that confidence. This section describes recovery criteria, heightened
-monitoring, post-recovery hunting, business validation and declaring the end of the incident.
+monitoring, post-recovery hunting, business validation and declaring the end of the incident. Figure 15.5 illustrates verifying recovery before declaring the end of the incident.
 
 ![Figure 15.5 — Verifying recovery before declaring the end of the incident](../../assets/diagrams/rendered/ch15-verify-recovery.png){#fig-15-5 width="100%"}
 
@@ -771,6 +777,8 @@ order domain accounts, and responders could not yet be sure there was no other p
 | Restore in the recovery vault's clean room | Build the service in the clean room from vault images and code with the 02:00 daily copy | About 3 hours 40 minutes of data to reconcile; temporary environment |
 | Manual operation in stores | Stores serve collections from order records by hand | Feasible only for orders already placed; no new orders |
 
+: Options considered for restoring click and collect
+
 **Outcome.** The crisis team chose the clean room, while stores served existing Sunday collections by looking up orders
 in the order service, which was unaffected. Two of the four recovery custodians approved access to the vault at 07:50.
 The clean room was built by 09:55, the service was deployed from vault images and infrastructure code, and the database
@@ -780,7 +788,7 @@ was re-pointed to the clean room through the edge configuration. Orders placed b
 Outbound integrations were enabled one at a time. Internal users tested the service at 17:00, a store region was opened
 at 18:30 and click and collect reopened nationally at 19:30, 13 hours 50 minutes after the deletion. The service moved
 back to the primary cloud nine days later, after the order domain accounts had been verified and a compromise
-assessment had found no further persistence.
+assessment had found no further persistence. Figure 15.6 shows timeline of the click and collect recovery from the vault.
 
 ![Figure 15.6 — Timeline of the click and collect recovery from the vault](../../assets/diagrams/rendered/ch15-vault.png){#fig-15-6 width="100%"}
 
@@ -847,13 +855,15 @@ the messages each integration would send.
   Revision 3, 2025.
 - Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184,
   2016.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Microsoft. *Active Directory Forest Recovery Guide*. Online documentation (labelled example of
   vendor directory recovery guidance).
 - MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.
   Enterprise matrix, Persistence (TA0003).
 - Mandiant. *M-Trends 2026*. Google Cloud, 2026.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 
 <!-- /library -->
 

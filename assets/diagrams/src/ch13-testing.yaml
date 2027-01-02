@@ -1,0 +1,9 @@
+type: steps
+title: Testing layers for response playbooks
+alt: Five testing layers for playbooks, from unit tests with mocked integrations, through end-to-end runs in the lab, monthly simulated incidents in production on test entities and monitoring in production, to a monthly review of sampled automated actions and every reversal.
+items:
+  - {label: Unit and integration tests, text: "every change, mocked integrations, error handling"}
+  - {label: Staging, text: "lab: test users, mailboxes, hosts, cloud accounts", highlight: true}
+  - {label: Simulated incidents, text: "monthly in production on test entities, on-call approvals"}
+  - {label: Monitoring in production, text: "failures, durations, verification, rate limits"}
+  - {label: Review of automated decisions, text: "20 sampled actions a month and every reversal"}

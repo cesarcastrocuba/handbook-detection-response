@@ -1,0 +1,8 @@
+type: steps
+title: Payment path coverage before and after the purple team week
+alt: At the start of the week 15 test cases alerted, 4 produced telemetry only and 5 were not seen; by Friday 6 detections were written and 2 telemetry gaps raised; by the end of the month 22 of 24 alerted and 2 were prevented; all 24 became daily lab tests or weekly simulations.
+items:
+  - {label: Start of week, text: "15 alerted, 4 telemetry only, 5 not seen"}
+  - {label: Friday, text: "6 detections written, 2 telemetry gaps raised", highlight: true}
+  - {label: End of month, text: "22 of 24 alerted, 2 prevented"}
+  - {label: All 24 test cases, text: daily lab tests or weekly simulation}

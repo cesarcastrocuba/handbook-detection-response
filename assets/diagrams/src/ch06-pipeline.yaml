@@ -1,0 +1,9 @@
+type: cycle
+title: The detection-as-code pipeline
+alt: A pull request with a Sigma or native rule and metadata goes through peer review, pipeline checks and seven days in monitoring mode before alerting in the SIEM; alert feedback returns as new pull requests.
+items:
+  - {label: Pull request, text: "Sigma or native rule, metadata"}
+  - {label: Peer review, text: "logic, exclusions, documentation"}
+  - {label: Pipeline checks, text: "syntax, unit tests, data sources, conversion", highlight: true}
+  - {label: Monitoring mode, text: 7 days}
+  - {label: Alerting in the SIEM, text: feedback returns as pull requests}

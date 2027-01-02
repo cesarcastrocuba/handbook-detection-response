@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  {rank=same; det; safe; appr;}
  {rank=same; auto; user;}
  det [label="Correlated identity\ndetection"];

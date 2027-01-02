@@ -36,7 +36,7 @@ are compromised — then exercise all of it.
 Readiness starts with documents, but the documents are only as good as the decisions they record and the use people
 make of them. Many organizations have an incident response plan written for an audit, long and generic, which nobody
 opens during an incident. This section describes the hierarchy of documents from policy to runbooks, what each should
-contain and how to keep them usable.
+contain and how to keep them usable. Figure 4.1 shows the incident response document hierarchy.
 
 ![Figure 4.1 — The incident response document hierarchy](../../assets/diagrams/rendered/ch04-documents.png){#fig-4-1 width="100%"}
 
@@ -173,7 +173,7 @@ Decide who holds authority for disruptive containment actions.
 
 A response is only as good as the people who run it. Clear roles prevent confusion, duplication and gaps; a
 sustainable on-call ensures that the right people are reachable at any hour. This section describes the incident
-command structure, the roles beyond security, how to staff the rota and how to prepare people for their roles.
+command structure, the roles beyond security, how to staff the rota and how to prepare people for their roles. Figure 4.2 shows the incident command structure for a significant incident.
 
 ![Figure 4.2 — The incident command structure for a significant incident](../../assets/diagrams/rendered/ch04-roles.png){#fig-4-2 width="100%"}
 
@@ -242,6 +242,8 @@ Each role beyond security brings its own decisions to the response, as the table
 | Business owners | Impact decisions, such as taking a service offline |
 | Payment provider and card brands | Their processes for payment incidents |
 | Executive sponsor | Decisions beyond the incident commander's authority |
+
+: Roles beyond security in incident response
 
 **Why it is needed.** Many of the hardest decisions in an incident — whether to notify, what to tell customers,
 whether to pay a ransom, whether to involve police — are not technical.
@@ -319,7 +321,7 @@ Choose who serves as incident commander for security incidents.
 How an incident is classified determines who is involved, how quickly and with what authority. A good scheme is simple
 enough to apply in minutes and consistent enough that different people reach the same answer. This section describes
 severity levels, incident categories, the relationship with reliability operations' scale, links to regulatory
-thresholds and how to adjust classification as an incident develops.
+thresholds and how to adjust classification as an incident develops. Figure 4.3 shows severity levels and the escalation each triggers.
 
 ![Figure 4.3 — Severity levels and the escalation each triggers](../../assets/diagrams/rendered/ch04-severity.png){#fig-4-3 width="100%"}
 
@@ -411,6 +413,8 @@ Each external obligation has its own threshold and decision owner, as the table 
 | NIS2 and national law | Significant incident | Incident commander with legal counsel |
 | Payment card obligations | Suspected compromise of card data | Payment owner with the acquirer |
 | Contracts | Incidents affecting business customers and partners | Legal counsel with contract owners |
+
+: Regulatory and contractual thresholds and their decision owners
 
 **Why it is needed.** Notification clocks often start when the organization becomes aware of an incident, not when the
 investigation ends. Late recognition of a threshold can turn an incident into a compliance failure.
@@ -604,7 +608,7 @@ Choose how external incident response capacity is arranged.
 During a severe incident, the organization's own systems may be unavailable or under the adversary's control. Email
 may be read, chat may be monitored, identity systems may be compromised and documentation may be encrypted. Responders
 need ways to communicate and work that do not depend on the systems they are investigating. This section describes
-out-of-band communication, access, tooling, evidence preservation and documentation.
+out-of-band communication, access, tooling, evidence preservation and documentation. Figure 4.4 shows out-of-band communication and tooling when corporate systems cannot be trusted.
 
 ![Figure 4.4 — Out-of-band communication and tooling when corporate systems cannot be trusted](../../assets/diagrams/rendered/ch04-out-of-band.png){#fig-4-4 width="100%"}
 
@@ -746,13 +750,15 @@ industry obligations. The CISO wanted it in place and exercised within three mon
 | Adopt a public template | Base the plan on a published template and [NIST SP 800-61]{source=nist-sp-800-61r3} Rev. 3 | Good structure; generic, not tied to the retailer's services |
 | Write from scenarios | Build the plan from the priority scenarios, authority model and impact tolerances, using [ISO/IEC 27035-2]{source=iso-iec-27035-2} and NIST SP 800-61 Rev. 3 for structure | More effort; needs input from executives and many teams |
 
+: Options considered for writing the incident response plan
+
 **Outcome.** The retailer wrote the plan from its scenarios. A two-page policy, approved by the executive committee,
 delegated containment authority to incident commanders by asset class, matching the pre-authorized actions agreed with
 the MDR provider. The plan of 14 pages had a one-page response structure, the shared four-level severity scale, a
 declaration checklist, the engagement sequence for retainer, insurer and counsel, a notification decision table, and
 links to six initial playbooks for the priority scenarios. Each role had a one-page card. The plan was tested in a
 three-hour executive tabletop exercise based on ransomware spreading from a supplier's remote access to store servers
-during a weekend sale.
+during a weekend sale. Figure 4.5 shows the path from scenarios and authority to plan, playbooks and exercise.
 
 ![Figure 4.5 — From scenarios and authority to plan, playbooks and exercise](../../assets/diagrams/rendered/ch04-plan.png){#fig-4-5 width="100%"}
 

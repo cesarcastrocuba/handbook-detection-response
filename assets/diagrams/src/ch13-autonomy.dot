@@ -1,10 +1,13 @@
 digraph G {
  rankdir=TB;
- l0 [label="Level 0: enrich only\nlookups, summaries"];
- l1 [label="Level 1: recommend\nanalyst runs action"];
- l2 [class="focal", label="Level 2: act with approval\none click, rate limited"];
- l3 [label="Level 3: act autonomously\nhigh confidence, low impact,\nreversible"];
- l0 -> l1 -> l2 -> l3;
- g [shape=note, label="Guardrails: rate limit 3x hourly max,\nexclusion lists, rollback, audit"];
- g -> l2 [style=dashed]; g -> l3 [style=dashed];
+ subgraph cluster_levels {
+  label="Level per playbook: trigger confidence and action impact;\nmore autonomy as evidence grows";
+  s [class="titled", label="Suggest\na human decides and acts"];
+  a [class="focal titled", label="Approve\nautomation acts after\nhuman approval"];
+  n [class="titled", label="Act and notify\nhumans review\nafter the fact"];
+  q [class="titled", label="Act silently\nrecords reviewed\nperiodically"];
+  s -> a -> n -> q;
+ }
+ g [class="titled", shape=note, label="Guardrails\nrate limits, kill switches,\nexclusion lists"];
+ g -> n [style=dashed]; g -> q [style=dashed];
 }

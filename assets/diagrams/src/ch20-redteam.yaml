@@ -1,0 +1,8 @@
+type: steps
+title: Phases of a threat-led red team engagement
+alt: Preparation with scope, control group and rules of engagement; targeted threat intelligence and scenarios; covert, objective-based red team testing; closure with replay, purple teaming and a remediation plan.
+items:
+  - {label: Preparation, text: "scope, control group, rules of engagement"}
+  - {label: Targeted threat intelligence, text: scenarios}
+  - {label: Red team testing, text: "covert, objective-based", highlight: true}
+  - {label: Closure, text: "replay, purple teaming, remediation plan"}

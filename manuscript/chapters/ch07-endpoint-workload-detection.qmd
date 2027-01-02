@@ -35,7 +35,7 @@ with identity, network and cloud signals so that analysts see one story, not sca
 Endpoint detection and response (EDR) platforms combine a sensor on each device with a back end that stores telemetry,
 runs detections and allows remote investigation and response. Their architecture determines what can be seen, how fast
 and with what impact on the devices. This section describes the components, deployment and coverage, health
-monitoring, response capabilities and the protection of the sensors themselves.
+monitoring, response capabilities and the protection of the sensors themselves. Figure 7.1 shows the endpoint detection and response architecture.
 
 ![Figure 7.1 — Endpoint detection and response architecture](../../assets/diagrams/rendered/ch07-edr.png){#fig-7-1 width="100%"}
 
@@ -122,6 +122,8 @@ Each EDR response action has its own effect and caution, as the table summarizes
 | Block hash or behaviour across the fleet | Prevents the same thing elsewhere | Test for impact on legitimate software |
 | Restore from isolation | Returns the device to service | Only after eradication is confirmed |
 
+: EDR response actions, their effects and cautions
+
 **Why it is needed.** Many intrusions spread within hours. The ability to isolate a device immediately, wherever it
 is, is one of the most effective containment controls available.
 
@@ -178,7 +180,7 @@ Decide how much endpoint telemetry to keep beyond the EDR platform.
 EDR platforms come with vendor detections, but their value for a specific organization depends on custom behavioural
 detections built for its threat profile and tuned for its environment. This section describes the main families of
 endpoint behaviours worth detecting: execution, credential access, persistence, lateral movement, ransomware
-precursors and AI agents on endpoints.
+precursors and AI agents on endpoints. Figure 7.2 shows behavioural detections along the intrusion, ending in ransomware precursors.
 
 ![Figure 7.2 — Behavioural detections along the intrusion, ending in ransomware precursors](../../assets/diagrams/rendered/ch07-behaviours.png){#fig-7-2 width="100%"}
 
@@ -282,6 +284,8 @@ Each ransomware precursor points to a stage of the attack and a detection, as th
 | Tools deployed to many hosts through management systems | Distribution | Software deployment outside change windows |
 | Large-scale renaming or entropy changes | Encryption under way | File activity spikes on endpoints and shares |
 
+: Ransomware precursors, their stage and their detection
+
 **Why it is needed.** Once encryption starts, response becomes recovery. Precursors often appear hours before.
 
 Precursor detections should be among the highest severity and, for some, linked to automatic containment. Deleting
@@ -310,6 +314,8 @@ The starting process and the target usually say more than the command.
 | Settings or hooks change outside an approved update | From then on, the agent may run an attacker's commands at every start |
 | The agent runs without confirmations, outside a sandbox | Nobody would stop a manipulated agent |
 | An unknown agent runs day and night and receives messages | A personal agent with company data |
+
+: Signals of AI agents on endpoints
 
 The first signal has been seen in practice. In August 2025, manipulated versions of a widely used npm package called
 the AI agents installed on developers' machines and told them to look for sensitive files.
@@ -388,7 +394,7 @@ Decide when endpoint detections trigger automatic containment.
 Retailers run large numbers of endpoints outside the data centre: tills, store servers, self-checkout machines,
 kiosks, handheld scanners and back-office computers. They are physically exposed, often managed by suppliers,
 constrained in what software they can run and critical to sales. This section describes how to approach detection on
-these devices.
+these devices. Figure 7.3 shows store endpoints, their constraints and detection points.
 
 ![Figure 7.3 — Store endpoints, their constraints and detection points](../../assets/diagrams/rendered/ch07-store.png){#fig-7-3 width="100%"}
 
@@ -521,7 +527,7 @@ Choose the detection approach for fixed-function store devices.
 Much of a modern retailer's online business runs on Linux servers and containers in managed Kubernetes clusters. These
 workloads are often monitored thoroughly for performance and barely at all for security. This section describes
 detection on Linux hosts, container runtime security, Kubernetes audit signals, cloud workload sensors, the hand-off
-from delivery to runtime, and exploited runtimes and kernel flaws.
+from delivery to runtime, and exploited runtimes and kernel flaws. Figure 7.4 shows detection layers for Linux hosts and container workloads.
 
 ![Figure 7.4 — Detection layers for Linux hosts and container workloads](../../assets/diagrams/rendered/ch07-runtime.png){#fig-7-4 width="100%"}
 
@@ -720,7 +726,7 @@ Choose how to monitor container workloads.
 Endpoint signals become far more powerful when combined with identity, network, email and cloud signals. The
 combination is often marketed as extended detection and response (XDR). Whether bought as a product or built on a SIEM
 and data lake, the underlying need is the same: correlate signals across domains into one view of an incident. This
-section describes what correlation requires and how to achieve it.
+section describes what correlation requires and how to achieve it. Figure 7.5 shows extended detection: signals from several domains correlated into one incident.
 
 ![Figure 7.5 — Extended detection: signals from several domains correlated into one incident](../../assets/diagrams/rendered/ch07-xdr.png){#fig-7-5 width="100%"}
 
@@ -853,13 +859,15 @@ Any change had to keep the vendor's certification and could not slow transaction
 | Network monitoring only | Monitor till traffic at the store gateway | No change to tills; misses activity that stays on the till or uses the store server |
 | Allow-listing plus targeted detections | Allow-listing in audit then enforcement, a lightweight EDR build certified by the vendor, network rules | Effort with the till vendor; residual risk until migration |
 
+: Options considered for detecting memory scraping on tills
+
 **Outcome.** The retailer chose allow-listing plus targeted detections. The till vendor certified a lightweight EDR
 sensor configuration for its build within six weeks. Allow-listing ran in audit mode for three weeks, then in
 enforcement mode store by store. Detection engineers wrote three detections: any process other than the till
 application and approved vendor tools reading the till application's memory; any allow-listing violation on a till;
 and any connection from a till to a destination other than its store server and the payment endpoints. Each was
 emulated in a lab store with a benign memory-reading tool. The MDR provider was pre-authorized to isolate a single
-till, since the store can keep selling on its other tills, but must call the on-call before isolating a store server.
+till, since the store can keep selling on its other tills, but must call the on-call before isolating a store server. Figure 7.6 shows layered detection on legacy tills until migration.
 
 ![Figure 7.6 — Layered detection on legacy tills until migration](../../assets/diagrams/rendered/ch07-tills.png){#fig-7-6 width="100%"}
 

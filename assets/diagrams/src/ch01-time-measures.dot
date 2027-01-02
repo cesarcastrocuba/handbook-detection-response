@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  start [label="Initial\ncompromise"];
  obs [label="First observable\nactivity"];
  alert [label="Alert\n(detection)"];

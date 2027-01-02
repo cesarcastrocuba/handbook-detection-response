@@ -37,7 +37,7 @@ recovers.
 A crisis structure is the organization of people, roles and facilities that manages a crisis. It separates strategic
 decisions from tactical coordination and technical work, so that executives decide, managers coordinate and specialists
 act. This section describes when an incident becomes a crisis, the crisis management team, crisis roles, crisis
-facilities and the rhythm of crisis management.
+facilities and the rhythm of crisis management. Figure 17.1 shows the crisis structure: strategic, tactical and operational levels joined to incident response.
 
 ![Figure 17.1 — Crisis structure: strategic, tactical and operational levels joined to incident response](../../assets/diagrams/rendered/ch17-structure.png){#fig-17-1 width="100%"}
 
@@ -105,6 +105,8 @@ Each crisis role has its own focus, as the table summarizes.
 | Human resources lead | Staff welfare and insider aspects |
 | Technology and security leads | Response and recovery status |
 | Scribe | Record of meetings and actions |
+
+: Crisis roles and their focus
 
 **Why it is needed.** In a crisis, people default to what they normally do. Without defined roles, several people do
 the same things and important tasks are left undone.
@@ -180,7 +182,7 @@ Choose how cyber crises are managed.
 The crisis team's main job is to decide. Cyber crises bring hard decisions — shutting down revenue-producing services,
 paying or refusing ransoms, disclosing publicly before the facts are clear — under time pressure and uncertainty. This
 section describes the typical crisis decisions, deciding under uncertainty, preparing options, managing fatigue and the
-role of advisers and insurers.
+role of advisers and insurers. Figure 17.2 illustrates preparing executive decisions under uncertainty.
 
 ![Figure 17.2 — Preparing executive decisions under uncertainty](../../assets/diagrams/rendered/ch17-decision-options.png){#fig-17-2 width="100%"}
 
@@ -303,7 +305,7 @@ Communication can preserve or destroy trust during a crisis. Customers want to k
 to do; staff want to know what is happening and what to tell customers; the media wants a story. Communication that is
 late, inconsistent or wrong causes more lasting harm than many incidents themselves. This section describes the
 principles of crisis communication, communicating with staff, with customers, with the media and on social channels,
-and preparing statements in advance.
+and preparing statements in advance. Figure 17.3 shows the communication sequence in a cyber crisis: staff first, then customers and partners, then the public.
 
 ![Figure 17.3 — Communication sequence in a cyber crisis: staff first, then customers and partners, then the public](../../assets/diagrams/rendered/ch17-communication.png){#fig-17-3 width="100%"}
 
@@ -365,6 +367,8 @@ Each audience needs different messages through different channels, as the table 
 | Customers | Service status and practical advice | Website, app, in-store notices, direct notifications |
 | Media | Facts and a contact | Spokesperson, holding statements |
 | Authorities | Formal reports within deadlines | Reporting channels of each authority |
+
+: Crisis communication by audience
 
 **Why it is needed.** Customers who learn from the news that their data was taken, without having heard from the
 organization, lose trust and complain to regulators.
@@ -575,7 +579,7 @@ Cyber crises are business continuity events: they disrupt services the business 
 management, described in [ISO 22301]{source=iso-22301}, prepares the organization to keep operating through disruption. Cyber response and
 business continuity must work together so that the organization trades while it recovers. This section describes
 integrating cyber and continuity planning, continuity plans for cyber scenarios, the minimum viable company, supplier
-and partner continuity, and the return to normal.
+and partner continuity, and the return to normal. Figure 17.4 shows cyber response and business continuity working in parallel.
 
 ![Figure 17.4 — Cyber response and business continuity working in parallel](../../assets/diagrams/rendered/ch17-continuity.png){#fig-17-4 width="100%"}
 
@@ -715,6 +719,8 @@ stores supplied.
 | Contingency picking and southern support | Printed contingency picking for fresh lines in the north, southern centre covers top lines | Reduced range; heavy manual effort |
 | Pay for decryption | Negotiate with the adversary | Against the board's position; no guarantee; sanctions risk |
 
+: Options considered for keeping the northern stores supplied
+
 **Outcome.** The crisis team chose contingency picking with support from the southern centre and restoration of the
 warehouse management system and label printing from the recovery vault. The board's position was confirmed at hour 14
 with counsel and the insurer: no payment. The timeline over 72 hours was as follows.
@@ -731,6 +737,8 @@ with counsel and the insurer: no payment. The timeline over 72 hours was as foll
 - Hour 60: notification to the data protection supervisory authority.
 - Hour 70: notification to about 3,100 current and former employees in the northern region whose data was on the file
   servers.
+
+Figure 17.5 shows the first 72 hours of the ransomware crisis.
 
 ![Figure 17.5 — The first 72 hours of the ransomware crisis](../../assets/diagrams/rendered/ch17-ransomware.png){#fig-17-5 width="100%"}
 
@@ -789,7 +797,8 @@ accuracy, and departures from approved templates need the communications lead's 
 
 <!-- library:further-reading ch17 -->
 - ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union
   (NIS2).
 - Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis

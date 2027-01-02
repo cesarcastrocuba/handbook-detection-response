@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  tel [label="Telemetry by\ndata class"];
  ret [label="Retention policy\nper class and tier"];
  imm [class="focal", label="Immutable storage\nseparate from sources"];

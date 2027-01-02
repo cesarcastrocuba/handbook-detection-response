@@ -53,14 +53,14 @@ references:
     - kubernetes-auditing
     - lee-2016-who-what-where
     - linux-journal-2026-ai-uncovers-15
-    - majors-2022-observability-engineering
+    - majors-2026-observability-engineering
     - meunier-2026-http-message-signatures
     - meyer-2026-when-malware-borrows
     - mitre-atlas-adversarial-threat
     - summiting-the-pyramid
     - mitre-d3fend
     - mitre-engage
-    - omb-m-21-31
+    - omb-m-26-14
     - ocsf
     - openid-shared-signals
     - owasp-api-security-top-10-2023
@@ -110,7 +110,7 @@ references:
     - pci-pfi-program-guide
     - cert-2022-insider-threat-guide
     - ofac-2021-ransomware-advisory
-    - watchtowr-2026-php2shell-php-remote
+    - walker-2026-php2shell-disclosure-unravels
     - yahia-2023-effective-threat-investigation
     part-iv-regulation-learning-and-exercises:
     - allspaw-2016-debriefing-facilitation
@@ -382,9 +382,9 @@ further_reading:
     - nist-sp-800-92
     - nist-sp-800-92r1
     - asd-2024-best-practices-event
-    - omb-m-21-31
+    - omb-m-26-14
     - ocsf
-    - majors-2022-observability-engineering
+    - majors-2026-observability-engineering
     - mitre-attack: Data sources.
     - asdacsc-2025-implementing-siem-soar
     ch06:
@@ -471,7 +471,7 @@ further_reading:
     - microsoft-ad-forest-recovery
     - mitre-attack: Enterprise matrix, Persistence (TA0003).
     - mandiant-2026-m-trends-2026
-    - watchtowr-2026-php2shell-php-remote
+    - walker-2026-php2shell-disclosure-unravels
     ch16:
     - cisa-2023-stopransomware-guide
     - fbi-business-email-compromise

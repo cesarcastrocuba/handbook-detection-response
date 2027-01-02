@@ -1,5 +1,5 @@
 digraph G {
- rankdir=TB;
+ rankdir=LR;
  c [class="focal", label="Case\nseverity, category, owner, status"];
  {rank=same; links tl hyp ev dec}
  links [label="Linked alerts\nand entities"]; tl [label="Timeline\nevents with sources"]; hyp [label="Hypotheses\nand findings"]; ev [label="Evidence\nqueries, artefacts"]; dec [label="Decisions\nrationale, who"];

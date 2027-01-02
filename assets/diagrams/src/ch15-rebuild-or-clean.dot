@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  scope [label="Scope sweeps\nindicators, identities,\npersistence"];
  dec [shape=diamond, label="Adversary privilege,\ntrusted images,\ncost and time"];
  reb [class="focal", label="Rebuild from\ntrusted sources"];

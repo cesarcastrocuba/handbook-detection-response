@@ -22,13 +22,13 @@ guidance; check the current edition before relying on a specific clause.
 | Reference | Issuer and edition | Use in detection and response | See |
 | :--- | :--- | :--- | :--- |
 | Incident Response Recommendations ([SP 800-61]{source=nist-sp-800-61r3}) | NIST, Revision 3 (2025) | Lifecycle aligned with the [CSF 2.0]{source=nist-csf-2} functions | 1, 4 |
-| Cybersecurity Framework | NIST, CSF 2.0 (2024) | Governance and reporting structure for detect, respond and recover | 1, 22 |
-| ISO/IEC 27035 | ISO/IEC, Parts 1 and 2 (2023) | Incident management principles, planning and preparation | 1, 4 |
+| [Cybersecurity Framework]{source=nist-csf-2} | NIST, CSF 2.0 (2024) | Governance and reporting structure for detect, respond and recover | 1, 22 |
+| [ISO/IEC 27035]{source=iso-iec-27035-1} | ISO/IEC, Parts 1 and 2 (2023) | Incident management principles, planning and preparation | 1, 4 |
 | [CSIRT Services Framework]{source=first-csirt-services-framework} | FIRST, version 2.1 | Catalogue of services for defining what the SOC provides | 2 |
 | [SOC-CMM]{source=soc-cmm} | Rob van Os, current version | Capability and maturity self-assessment for security operations | 2, 22 |
 | [SIM3]{source=sim3} | Open CSIRT Foundation | Maturity model for incident management teams | 22 |
-| Federal incident and vulnerability response playbooks | CISA (2021) | Structure for incident playbooks | 4, 16 |
-| Guidance on setting up CSIRT and SOC | ENISA (2020) | Organizational options for security operations | 2 |
+| [Federal incident and vulnerability response playbooks]{source=cisa-2021-incident-vulnerability-playbooks} | CISA (2021) | Structure for incident playbooks | 4, 16 |
+| [Guidance on setting up CSIRT and SOC]{source=enisa-2020-csirt-soc} | ENISA (2020) | Organizational options for security operations | 2 |
 
 : Incident management and security operations
 
@@ -38,11 +38,11 @@ guidance; check the current edition before relying on a specific clause.
 | :--- | :--- | :--- | :--- |
 | [ATT&CK]{source=mitre-attack} | MITRE, current version | Common language for techniques, detection planning and coverage | 1, 3, 6 |
 | [ATLAS]{source=mitre-atlas-adversarial-threat} | MITRE, current version | Adversary techniques against AI systems | 10, 21 |
-| Engage | MITRE, current version | Planning deception and adversary engagement | 11 |
+| [Engage]{source=mitre-engage} | MITRE, current version | Planning deception and adversary engagement | 11 |
 | [STIX]{source=stix-2-1} and [TAXII]{source=taxii-2-1} | OASIS, version 2.1 (2021) | Representing and exchanging threat intelligence | 3 |
 | [Traffic Light Protocol]{source=tlp-2-0} | FIRST, version 2.0 (2022) | Labelling how widely shared information may travel | 3, 19 |
 | [Diamond Model]{source=caltagirone-2013-diamond-model-intrusion} and kill chain | Caltagirone and others (2013); Hutchins and others (2011) | Structuring intrusion analysis | 1, 3 |
-| ENISA Threat Landscape | ENISA, annual | Sector-relevant threat trends | 3 |
+| [ENISA Threat Landscape]{source=enisa-threat-landscape} | ENISA, annual | Sector-relevant threat trends | 3 |
 | [Summiting the Pyramid]{source=summiting-the-pyramid} | MITRE Center for Threat-Informed Defense (2023) | Scoring how hard a detection is for an adversary to evade | 6 |
 
 : Threat intelligence and adversary knowledge
@@ -52,21 +52,21 @@ guidance; check the current edition before relying on a specific clause.
 | Reference | Issuer and edition | Use in detection and response | See |
 | :--- | :--- | :--- | :--- |
 | Log management ([SP 800-92]{source=nist-sp-800-92}) | NIST, 2006; Revision 1 draft (2023) | Planning log collection and management | 5 |
-| Best practices for event logging and threat detection | Australian Signals Directorate with partners including CISA (2024) | Priority log sources and practices | 5 |
+| [Best practices for event logging and threat detection]{source=asd-2024-best-practices-event} | Australian Signals Directorate with partners including CISA (2024) | Priority log sources and practices | 5 |
 | OCSF | [Open Cybersecurity Schema Framework]{source=ocsf} project, current version | Normalizing security events across sources | 5 |
-| [Sigma]{source=sigma-specification-2} | SigmaHQ, specification version 2.0 (2024) | Vendor-neutral detection rule format | 6 |
-| Alerting and Detection Strategy framework | Palantir (2017) | Documenting detections | 6, Appendix C |
-| Application container security (SP 800-190) | NIST (2017) | Container runtime threats and controls | 7 |
-| Kubernetes auditing | Kubernetes project, current documentation | Cluster audit telemetry | 7, 9 |
+| [Sigma]{source=sigma-specification-2} | SigmaHQ, specification version 2.1 (2025) | Vendor-neutral detection rule format | 6 |
+| [Alerting and Detection Strategy framework]{source=palantir-ads-framework} | Palantir (2017) | Documenting detections | 6, Appendix C |
+| [Application container security (SP 800-190)]{source=nist-sp-800-190} | NIST (2017) | Container runtime threats and controls | 7 |
+| [Kubernetes auditing]{source=kubernetes-auditing} | Kubernetes project, current documentation | Cluster audit telemetry | 7, 9 |
 | Digital Identity Guidelines ([SP 800-63-4]{source=nist-sp-800-63-4}) | NIST (2025) | Authenticator assurance and session management | 8 |
-| Shared Signals Framework, CAEP and RISC | OpenID Foundation, current versions | Exchanging session and risk events for identity response | 8 |
+| [Shared Signals Framework, CAEP and RISC]{source=openid-shared-signals} | OpenID Foundation, current versions | Exchanging session and risk events for identity response | 8 |
 | [WebAuthn and CTAP]{source=webauthn-ctap} | W3C and FIDO Alliance, current versions | Phishing-resistant authentication | 8 |
-| Security Guidance | Cloud Security Alliance, version 5 (2024) | Cloud security operations practices | 9 |
+| [Security Guidance]{source=csa-security-guidance-5} | Cloud Security Alliance, version 5 (2024) | Cloud security operations practices | 9 |
 | [CIS Kubernetes Benchmark]{source=cis-kubernetes-benchmark} | Center for Internet Security, current versions | Cluster configuration baselines | 9 |
 | OWASP Automated Threats, [API Security Top 10]{source=owasp-api-security-top-10-2023}, [Top 10 for LLM Applications]{source=ogsp-2026-owasp-top-10} | OWASP Foundation (current; 2023; 2026) | Application, API and AI abuse classes | 10, 21 |
 | [OWASP Top 10 for Agentic Applications]{source=ogsp-2025-owasp-top-10} | OWASP Foundation, 2026 edition (December 2025) | Risks of AI agents that plan, use tools and keep memory | 8, 15, 21 |
-| Point-to-Point Encryption Standard | PCI Security Standards Council, current version | Reducing card data exposure in stores | 7 |
-| Implementing SIEM and SOAR Platforms | ASD's ACSC, CISA and partners (2025) | Executive and practitioner guidance for SIEM and SOAR | 5, 13 |
+| [Point-to-Point Encryption Standard]{source=pci-p2pe} | PCI Security Standards Council, current version | Reducing card data exposure in stores | 7 |
+| [Implementing SIEM and SOAR Platforms]{source=asdacsc-2025-implementing-siem-soar} | ASD's ACSC, CISA and partners (2025) | Executive and practitioner guidance for SIEM and SOAR | 5, 13 |
 | [D3FEND]{source=mitre-d3fend} | MITRE, current | Countermeasure knowledge graph linked to [ATT&CK]{source=mitre-attack} techniques | 6, 11 |
 
 : Telemetry and detection engineering
@@ -80,7 +80,7 @@ guidance; check the current edition before relying on a specific clause.
 | Mobile device forensics ([SP 800-101]{source=nist-sp-800-101r1}) | NIST, Revision 1 (2014) | Mobile acquisition and analysis | 14 |
 | Evidence collection and archiving ([RFC 3227]{source=rfc-3227}) | IETF (2002) | Order of volatility and evidence handling | 14 |
 | Cloud forensic science challenges ([NIST IR 8006]{source=nist-ir-8006}) | NIST (2020) | Limits of forensics in cloud environments | 14 |
-| PCI Forensic Investigator Program Guide | PCI Security Standards Council | Card data compromise investigations | 14, 16 |
+| [PCI Forensic Investigator Program Guide]{source=pci-pfi-program-guide} | PCI Security Standards Council | Card data compromise investigations | 14, 16 |
 | [CACAO]{source=cacao-2-0} Security Playbooks | OASIS, version 2.0 (2023) | Machine-readable playbook format | 13 |
 | Guide for cybersecurity event recovery ([SP 800-184]{source=nist-sp-800-184}) | NIST (2016) | Recovery planning and execution | 15 |
 | [ISO 22301]{source=iso-22301} | ISO (2019) | Business continuity management | 15, 17 |
@@ -91,20 +91,20 @@ guidance; check the current edition before relying on a specific clause.
 
 | Reference | Issuer and edition | Use in detection and response | See |
 | :--- | :--- | :--- | :--- |
-| ISO 22361 | ISO (2022) | Crisis management structures and guidelines | 17 |
+| [ISO 22361]{source=iso-22361} | ISO (2022) | Crisis management structures and guidelines | 17 |
 | NIS2 [Directive (EU) 2022/2555]{source=eu-directive-2022-2555} | European Union (2022), with national transpositions | Incident notification for essential and important entities | 17, 18 |
 | [Implementing Regulation (EU) 2024/2690]{source=eu-implementing-regulation-2024-2690} | European Commission (2024) | Significance criteria for certain digital entities | 18 |
 | [GDPR]{source=eu-regulation-2016-679} (EU) 2016/679, Articles 33 and 34 | European Union (2016) | Personal data breach notification | 18 |
-| Guidelines 9/2022 on breach notification | European Data Protection Board, version 2.0 (2023) | Interpreting breach notification | 18 |
+| [Guidelines 9/2022 on breach notification]{source=edpb-guidelines-9-2022} | European Data Protection Board, version 2.0 (2023) | Interpreting breach notification | 18 |
 | [Cyber Resilience Act]{source=eu-regulation-2024-2847} (EU) 2024/2847, Article 14 | European Union (2024) | Reporting exploited vulnerabilities and severe incidents in products | 18 |
 | [DORA]{source=eu-regulation-2022-2554} (EU) 2022/2554 | European Union (2022) | Major ICT incident reporting and threat-led testing for financial entities | 18, 20 |
 | [AI Act]{source=eu-regulation-2024-1689} (EU) 2024/1689, Articles 4 and 73 | European Union (2024) | AI literacy and serious incident reporting | 18, 21 |
 | [PCI DSS]{source=pci-dss-4-0-1} | PCI Security Standards Council, version 4.0.1 (2024) | Incident response requirements for merchants | 16 |
 | [SEC cybersecurity disclosure rule]{source=sec-2023-cybersecurity-disclosure-rule} | US Securities and Exchange Commission (2023) | Material incident disclosure for registrants | 18 |
-| OFAC ransomware advisory | US Department of the Treasury (updated 2021) | Sanctions risk of ransom payments | 16 |
-| CAST Handbook | Leveson (2019) | Systems-based incident analysis | 19 |
-| EU Blueprint for cyber crisis management | Council Recommendation C/2025/3445 (2025) | EU coordination of large-scale cyber crises | 17 |
-| NIS2 Technical Implementation Guidance | ENISA (2025) | Guidance and evidence examples for the NIS2 implementing regulation | 18 |
+| [OFAC ransomware advisory]{source=ofac-2021-ransomware-advisory} | US Department of the Treasury (updated 2021) | Sanctions risk of ransom payments | 16 |
+| [CAST Handbook]{source=leveson-2019-cast-handbook-how} | Leveson (2019) | Systems-based incident analysis | 19 |
+| [EU Blueprint for cyber crisis management]{source=eu-2025-cyber-blueprint} | Council Recommendation C/2025/3445 (2025) | EU coordination of large-scale cyber crises | 17 |
+| [NIS2 Technical Implementation Guidance]{source=enisa-2025-nis2-implementation-guidance} | ENISA (2025) | Guidance and evidence examples for the NIS2 implementing regulation | 18 |
 
 : Crisis, notification and learning
 
@@ -113,14 +113,14 @@ guidance; check the current edition before relying on a specific clause.
 | Reference | Issuer and edition | Use in detection and response | See |
 | :--- | :--- | :--- | :--- |
 | [TIBER-EU]{source=tiber-eu} | European Central Bank, updated 2025 | Structure for threat-led red teaming | 20 |
-| CISA Tabletop Exercise Packages | CISA, online | Scenarios for tabletop exercises | 20 |
-| Atomic Red Team and Adversary Emulation Library | Red Canary; Center for Threat-Informed Defense, current versions (labelled examples) | Test cases for detection validation and emulation | 6, 20 |
+| [CISA Tabletop Exercise Packages]{source=cisa-tabletop-exercise-packages} | CISA, online | Scenarios for tabletop exercises | 20 |
+| [Atomic Red Team]{source=atomic-red-team} and [Adversary Emulation Library]{source=ctid-adversary-emulation-library} | Red Canary; Center for Threat-Informed Defense, current versions (labelled examples) | Test cases for detection validation and emulation | 6, 20 |
 | AI Risk Management Framework, [Generative AI Profile]{source=nist-2024-artificial-intelligence-risk} | NIST (2024) | Risks of generative AI in products and in the SOC | 21 |
 | Cyber AI Profile (NIST IR 8596) | NIST, preliminary draft (2025) | [CSF 2.0]{source=nist-csf-2} outcomes for AI-enabled defence and thwarting AI-enabled attacks | 21 |
 | [ISO/IEC 42001]{source=iso-iec-42001} | ISO/IEC, 2023 edition | AI management system, including handling of AI incidents | 21 |
 | [ETSI EN 304 223]{source=etsi-en-304-223} | ETSI, V2.1.1 (2025) | Baseline security requirements for AI systems, including monitoring of behaviour | 21 |
 | [European Cybersecurity Skills Framework]{source=enisa-ecsf} | ENISA (2022) | Role profiles and career paths | 23 |
 | [NICE Framework]{source=nist-sp-800-181r1} (SP 800-181) | NIST, Revision 1 (2020) | Work roles and competencies | 23 |
-| Agentic AI: Threats and Mitigations | OWASP GenAI Security Project (2025) | Threats to AI agents and their mitigations | 13, 21 |
+| [Agentic AI: Threats and Mitigations]{source=owasp-foundation-2025-agentic-ai-threats} | OWASP GenAI Security Project (2025) | Threats to AI agents and their mitigations | 13, 21 |
 
 : Exercises, AI, measurement and skills

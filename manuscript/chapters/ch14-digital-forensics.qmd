@@ -34,7 +34,7 @@ or accredited examiners; and write reports that separate facts, interpretation a
 Forensic readiness is the ability to collect credible digital evidence quickly and at reasonable cost when an incident
 happens. It is mostly decided before the incident: by what is logged and retained, by which tools are deployed, by who
 is trained and by which contracts are in place. This section describes forensic readiness planning, evidence sources,
-collection capability, external support and the legal and privacy framework for forensic work.
+collection capability, external support and the legal and privacy framework for forensic work. Figure 14.1 shows forensic readiness: from the questions to the evidence, tools and people.
 
 ![Figure 14.1 — Forensic readiness: from the questions to the evidence, tools and people](../../assets/diagrams/rendered/ch14-readiness.png){#fig-14-1 width="100%"}
 
@@ -100,16 +100,16 @@ evidence from any part of the estate within the time the evidence lasts.
 tools for systems without EDR; disk imaging tools and write blockers; cloud snapshot and log export procedures;
 collection scripts for common systems; secure evidence storage; and practised procedures for each.
 
-**Market examples (as of December 2026).** Forensic tools by task:
-
 | Task | Open source | Commercial |
 | :--- | :--- | :--- |
 | Remote triage collection | [GRR]{product=grr}, [Velociraptor]{product=velociraptor} | [KAPE]{product=kape} (free for some uses), collection features of the EDR |
-| Memory analysis | [MemProcFS]{product=memprocfs}, [Volatility 3]{product=volatility-3} | [Magnet AXIOM]{product=magnet-axiom} |
-| Disk and file system analysis | [Autopsy]{product=autopsy} and [The Sleuth Kit]{product=the-sleuth-kit} | [EnCase Forensic]{product=encase-forensic}, [Magnet AXIOM]{product=magnet-axiom}, [X-Ways Forensics]{product=x-ways-forensics} |
+| Memory analysis | [MemProcFS]{product=memprocfs}, [Volatility 3]{product=volatility-3} | [Magnet Axiom]{product=magnet-axiom} |
+| Disk and file system analysis | [Autopsy]{product=autopsy} and [The Sleuth Kit]{product=the-sleuth-kit} | [OpenText Forensic]{product=encase-forensic} (formerly EnCase), [Magnet Axiom]{product=magnet-axiom}, [X-Ways Forensics]{product=x-ways-forensics} |
 | Timelines | [Plaso]{product=plaso} (log2timeline), [Timesketch]{product=timesketch} | Timeline features of commercial suites |
-| Mobile devices | — | [Cellebrite]{product=cellebrite}, [Magnet GrayKey]{product=magnet-graykey}, [MSAB XRY]{product=msab-xry} |
+| Mobile devices | — | [Cellebrite]{product=cellebrite}, [Magnet Graykey]{product=magnet-graykey}, [MSAB XRY]{product=msab-xry} |
 | Cloud evidence | Snapshot and log export tools of each provider | Cloud forensic platforms of incident response firms |
+
+: Market examples of forensic tools by task (December 2026)
 
 Examples, not recommendations; names and offers change, so check the provider's current documentation.
 
@@ -204,7 +204,7 @@ Evidence is only useful if its integrity can be shown. Evidence handling covers 
 acquired, preserved and recorded so that a third party can trust it. [ISO/IEC 27037]{source=iso-iec-27037} sets out guidelines for these steps,
 and [NIST SP 800-86]{source=nist-sp-800-86} describes how to integrate forensic techniques into incident response. This section describes the
 principles of evidence handling, the order of volatility, integrity verification, chain of custody and evidence
-storage.
+storage. Figure 14.2 shows evidence handling from identification to storage, with the chain of custody alongside.
 
 ![Figure 14.2 — Evidence handling from identification to storage, with the chain of custody alongside](../../assets/diagrams/rendered/ch14-custody.png){#fig-14-2 width="100%"}
 
@@ -251,6 +251,8 @@ Evidence is collected from the most volatile source first, as the table orders i
 | 4 | Disk | Logs held by the provider |
 | 5 | Remote logging and monitoring data | Organization-level log archive |
 | 6 | Physical configuration and archival media | Configuration history and backups |
+
+: Order of volatility on premises and in the cloud
 
 **Why it is needed.** Memory holds evidence that exists nowhere else — injected code, decrypted payloads, network
 connections and credentials — and is lost when a system is isolated badly, rebooted or terminated.
@@ -350,7 +352,7 @@ Most forensic work in a modern organization involves endpoints, servers and clou
 tools and pitfalls. [NIST SP 800-86]{source=nist-sp-800-86} describes the general process of collection, examination, analysis and reporting;
 [ISO/IEC 27043]{source=iso-iec-27043} describes incident investigation principles and processes. This section applies them to endpoint and
 disk forensics, memory forensics, cloud infrastructure forensics, container and serverless forensics, and SaaS
-forensics.
+forensics. Figure 14.3 shows the collection order for a compromised cloud instance.
 
 ![Figure 14.3 — Collection order for a compromised cloud instance](../../assets/diagrams/rendered/ch14-cloud.png){#fig-14-3 width="100%"}
 
@@ -622,7 +624,7 @@ Forensic findings have value only if they are communicated clearly to the people
 regulators, insurers, card brands, lawyers and sometimes courts. Forensic reports have particular requirements for
 accuracy, structure and separation of fact from opinion. [ISO/IEC 27042]{source=iso-iec-27042} describes the analysis and interpretation of
 digital evidence and the reporting of results. This section describes forensic report structure, separating fact from
-interpretation, writing for different audiences, legal privilege and expert testimony, and quality assurance.
+interpretation, writing for different audiences, legal privilege and expert testimony, and quality assurance. Figure 14.4 shows one forensic report for several audiences.
 
 ![Figure 14.4 — One forensic report for several audiences](../../assets/diagrams/rendered/ch14-report-audiences.png){#fig-14-4 width="100%"}
 
@@ -664,6 +666,8 @@ A report states each kind of content differently, as the table shows.
 | Alternative explanation | With why it was rejected or kept open | "A misconfigured script was considered; no script runs at that time." |
 | Confidence | As a stated level | "High confidence" |
 | Unknown | As an explicit statement | "Whether data left the network could not be determined." |
+
+: How a forensic report states facts, inferences and unknowns
 
 **Why it is needed.** "The attacker exfiltrated customer data" and "1.2 GB was transferred to an external address
 from a server holding customer data" are different statements with different consequences. Reports that blur them
@@ -775,13 +779,15 @@ of them could have been abused. The incident was declared at level 2.
 | Preserve then contain | Detach instances from autoscaling, capture memory, snapshot volumes, then isolate and revoke | About 30 minutes of continued exposure unless credentials are revoked first |
 | Wait for the retainer | Contain credentials only, leave instances for the retainer's examiners | Retainer on site within 24 hours; ephemeral evidence lost meanwhile |
 
+: Options considered for the first hour of the cloud breach
+
 **Outcome.** The incident commander chose to preserve then contain, with one change: the role's active sessions were
 revoked first, through a deny policy on sessions issued before that time, because revocation does not destroy
 instance evidence. The responder then ran the collection script using the forensic role: it set termination protection
 and detached each instance from the autoscaling group, captured memory through the EDR agent, snapshotted the root and
 data volumes, copied the snapshots to the forensic account with hashes and opened custody records in the case. Audit,
 data access and flow logs for the period were exported from the log archive. Only then were the instances isolated with
-a security group allowing traffic only to the forensic account. Collection took 26 minutes for three instances.
+a security group allowing traffic only to the forensic account. Collection took 26 minutes for three instances. Figure 14.5 illustrates preserving evidence before containment in the cloud breach.
 
 ![Figure 14.5 — Preserving evidence before containment in the cloud breach](../../assets/diagrams/rendered/ch14-breach.png){#fig-14-5 width="100%"}
 

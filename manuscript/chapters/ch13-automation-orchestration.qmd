@@ -34,7 +34,7 @@ agents narrow permissions and treat what they read as untrusted; and test playbo
 Orchestration connects the tools of security operations — SIEM, EDR, identity provider, email platform, cloud
 providers, case management, ticketing and communication — so that workflows can run across them. Its architecture
 determines what can be automated, how reliably and with what control. This section describes the orchestration layer,
-integrations, playbook representation, the credentials automation holds and the operation of the platform.
+integrations, playbook representation, the credentials automation holds and the operation of the platform. Figure 13.1 shows the orchestration layer connecting detection, response and communication tools.
 
 ![Figure 13.1 — Orchestration layer connecting detection, response and communication tools](../../assets/diagrams/rendered/ch13-architecture.png){#fig-13-1 width="100%"}
 
@@ -164,7 +164,7 @@ Choose the orchestration platform approach.
 
 The safest and most valuable automation is enrichment: gathering context for analysts without changing anything.
 Response automation — changing systems to contain threats — brings greater benefit and greater risk. This section
-describes what to automate first, enrichment, evidence collection, containment and notification and coordination.
+describes what to automate first, enrichment, evidence collection, containment and notification and coordination. Figure 13.2 shows enrichment first, containment only when pre-authorized.
 
 ![Figure 13.2 — Enrichment first, containment only when pre-authorized](../../assets/diagrams/rendered/ch13-enrichment-first.png){#fig-13-2 width="100%"}
 
@@ -288,7 +288,7 @@ Decide what to automate first.
 Automation fails in ways people do not: it repeats a mistake at machine speed and scale. Research on automation in
 other fields has long shown that people both over-trust and under-trust automated systems, and that taking people out
 of the loop can erode the skills needed when automation fails. This section describes levels of autonomy, approval
-steps, rate limits and kill switches, exclusions, and the preservation of human skills.
+steps, rate limits and kill switches, exclusions, and the preservation of human skills. Figure 13.3 shows levels of autonomy matched to confidence and impact.
 
 ![Figure 13.3 — Levels of autonomy matched to confidence and impact](../../assets/diagrams/rendered/ch13-autonomy.png){#fig-13-3 width="100%"}
 
@@ -312,6 +312,8 @@ The four levels of autonomy differ in who acts and who knows, as the table summa
 | Approve | Automation, after approval | Approves each action | Containment of important assets |
 | Act and notify | Automation | Reviews after the fact | High-confidence, low-impact containment |
 | Act silently | Automation | Reviews records periodically | Routine enrichment and low-impact actions |
+
+: Levels of automation autonomy
 
 **Why it is needed.** A single level for all automation is either too timid to help or too bold to be safe.
 
@@ -427,7 +429,7 @@ AI agents — systems in which language models plan and execute multi-step tasks
 operations. Vendors offer agents that triage alerts end to end, investigate incidents and propose or take response
 actions. They promise to handle volumes that rule-based automation cannot, but bring new risks. This section describes
 what agentic automation is, appropriate uses, identity and permissions for agents, defences against manipulation and
-evaluation.
+evaluation. Figure 13.4 shows a SOC agent with its own identity and human review.
 
 ![Figure 13.4 — A SOC agent with its own identity and human review](../../assets/diagrams/rendered/ch13-agent-guardrails.png){#fig-13-4 width="100%"}
 
@@ -512,6 +514,8 @@ Each defence against manipulation of a security agent closes one path an attacke
 | Human review before clearing alerts on high-value entities | An attacker talking the agent into closing their own alert |
 | Testing with adversarial content | Weaknesses found only in production |
 
+: Defences against manipulation of security agents
+
 **Why it is needed.** Agents read adversary-controlled content constantly. An adversary who embeds instructions in a
 log entry, file name or email may influence the agent to dismiss an alert or leak information.
 
@@ -566,7 +570,7 @@ Decide how far AI agents may act in security operations.
 
 Playbooks are code that changes production systems during the most stressful moments of an organization's life. They
 deserve testing at least as rigorous as detections. This section describes unit and integration tests, staging
-environments, simulated incidents, monitoring in production and the review of automated decisions.
+environments, simulated incidents, monitoring in production and the review of automated decisions. Figure 13.5 shows testing layers for response playbooks.
 
 ![Figure 13.5 — Testing layers for response playbooks](../../assets/diagrams/rendered/ch13-testing.png){#fig-13-5 width="100%"}
 
@@ -699,13 +703,15 @@ night. The campaign in Chapter 8 had shown that minutes mattered.
 | Email platform's built-in automation | Use the platform's automated investigation features | Quick to enable; limited correlation with identity and endpoint data |
 | Orchestrated phishing playbook | Automated analysis, clustering, removal, click checks and identity correlation, with approvals for mass actions | Build effort; needs careful safeguards |
 
+: Options considered for automating phishing response
+
 **Outcome.** The retailer built an orchestrated playbook. Each report is analysed automatically: sender
 authentication, lookalike domains, link and attachment analysis in a private sandbox, and similarity to other reports.
 Reports are clustered into campaigns. For campaigns with a high-confidence malicious verdict, the playbook removes all
 copies from all mailboxes, blocks the sender and links, identifies recipients who clicked, checks their sign-ins for
 risky activity as in Chapter 8, and opens a case with everything attached; users who reported receive automatic
 feedback. Low-confidence verdicts go to an analyst with the analysis prepared. Removal from more than 500 mailboxes
-requires approval from the shift lead or on-call through the paging tool.
+requires approval from the shift lead or on-call through the paging tool. Figure 13.6 shows the automated phishing response playbook.
 
 ![Figure 13.6 — The automated phishing response playbook](../../assets/diagrams/rendered/ch13-phishing.png){#fig-13-6 width="100%"}
 

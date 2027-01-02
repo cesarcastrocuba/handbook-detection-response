@@ -5,9 +5,9 @@
 | Title | Detection and Incident Response Handbook |
 | Author | Franz César Castro Cuba |
 | Approver and maintainer | Franz César Castro Cuba |
-| Version | 1.14.2 |
+| Version | 1.15.0 |
 | Status | Released |
-| Date | December 2026 |
+| Date | January 2027 |
 | Language | English |
 | License | Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) |
 | Scope | The Incident Responder and SOC Lead Roles, Chapters 1–23, Conclusions, Appendices A–I and References |
@@ -20,6 +20,7 @@
 
 | Version | Date | Summary of changes |
 | :--- | :--- | :--- |
+| 1.15.0 | January 2027 | Figures and study edition: the 123 figures share one book look (grey boxes, one blue key box, bold titles over grey detail, about 9 pt text, boxes fitted to their text); 27 are drawn as DiagramForge types such as cycles, steps, timelines, bands, pyramids and before-after, and no text prints below 8 pt; the text now cites every figure by its number. Figures 13.3 and 13.5 now show the four levels of autonomy and the five testing layers that the text defines. The reference cards fill one full page per chapter. The 80 chapter tables are numbered and listed, and the market tables are dated in their captions. Every row of Appendix G links to the library, and the library records are reviewed at their origin; the PHP2Shell report is credited to TechTarget, Chapter 6 notes that YARA is in maintenance mode, and products carry their current names (OpenText Forensic, TrendAI Vision One, Magnet Axiom and Graykey). Chapter 5 follows OMB M-26-14 (May 2026), which replaced M-21-31, and cites the second edition of *Observability Engineering* (2026), and Chapter 6 Sigma specification 2.1. Corrections: the Chapter 22 scorecard enforces the containment definition of Table 1.2 instead of redefining it, and builds on the measurement practices of the *Enterprise Architecture Handbook*; Figure 1.3 marks a detection opportunity at every step. Origin seal on every release file (toolkit 0.54.2). |
 | 1.14.2 | December 2026 | Shared library refreshed after the review of 2026-12-29: corrected source records (titles, editions, years and citations) and glossary definitions are taken into the references, the further reading and the glossary. |
 | 1.4.0 | December 2026 | Figures and sources edition: 30 new figures in the book's transparent style, at least one in every chapter, such as the uses of threat intelligence (Chapter 3), risk-based alerting (Chapter 6), automated identity response (Chapter 8), rebuild or clean (Chapter 15) and payment card compromise handling (Chapter 16), for 123 figures in all, with figure numbers within each chapter following the new order; Further Reading adds 16 sources, among them the 2025 SIEM and SOAR guidance, *Summiting the Pyramid*, MITRE D3FEND, the EU Blueprint for cyber crisis management, ENISA's NIS2 technical implementation guidance and books on SOC operations, investigation and memory forensics; Appendix G lists the new standards and guides; toolkit 0.44.0: on a phone, the table of contents opens on the left |
 | 1.14.1 | December 2026 | Corrections after an independent review: one definition of time to contain and one list of the board's five measures in Chapters 1, 12 and 22, with Figures 1.5, 12.3, 12.4, 22.1, 22.2 and 22.5 redrawn; SOC-CMM aspects, the original kill chain phases, NIS2 Article 21(2)(f) and tool-using assistants are added, and shared retailer facts are aligned with the library (customer accounts, store waves, two-hour offline trading, the NIS2 basis). |
@@ -55,6 +56,10 @@ The handbook follows a single-maintainer model: the maintainer is the author and
 - **Contributions** from analysts, detection engineers, incident responders and other practitioners are welcome as proposals with a short rationale and supporting sources. Contributions are accepted under the same CC BY-SA 4.0 license.
 
 Each release is recorded in the version history. A minor version adds or corrects content without changing the structure; a major version changes the structure or the reference scenario. Statements that depend on an external standard, framework or regulation name it and its version, so that they can be rechecked when it changes. Detection and response guidance and regulation move quickly: the text reflects the editions in force in December 2026, including NIST SP 800-61 Revision 3, NIST CSF 2.0, ISO/IEC 27035-1 and -2:2023, ISO/IEC 27037:2012, ISO 22361:2022, MITRE ATT&CK, STIX and TAXII 2.1, FIRST TLP 2.0, PCI DSS v4.0.1, the NIS2 Directive and Implementing Regulation (EU) 2024/2690, the GDPR, DORA, the Cyber Resilience Act, whose reporting obligations apply from September 2026, and the AI Act; for AI, the OWASP Top 10 for LLM Applications 2026, the OWASP Top 10 for Agentic Applications 2026, ETSI EN 304 223 and the preliminary draft of NIST IR 8596.
+
+#### Authenticity of This Edition
+
+Every file of a released edition (PDF, Word, EPUB, Markdown, the HTML and source archives and their checksums) carries an origin seal: a build-provenance attestation that GitHub records when the release workflow builds the file from the repository's commit. The seal shows that the file came from the book's repository and has not been changed since. To check a downloaded file, run `gh attestation verify book.pdf --repo cesarcastrocuba/handbook-detection-response` with the GitHub CLI; the checksums in `SHA256SUMS.txt` check the bytes without it. The seal proves origin and integrity; it is not a legal signature and does not restrict copying, which the licence below allows.
 
 #### License and Usage Notice
 

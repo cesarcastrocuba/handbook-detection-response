@@ -1,0 +1,9 @@
+type: steps
+title: The deepfake call and the controls that stopped it
+alt: An external account with the CFO's name and photo set up a video call with a cloned voice and face asking for 1.4 million euros; a treasury analyst prepared the payment; the second approval, a call-back on the directory number, stopped it; it was reported in 30 minutes, the tenant blocked and staff warned.
+items:
+  - {label: External account, text: "CFO's name and photo"}
+  - {label: Video call, text: "cloned voice and face; 1.4 M€ request"}
+  - {label: Treasury analyst, text: prepares the payment}
+  - {label: Second approval, text: call-back on the directory number, highlight: true}
+  - {label: Reported in 30 minutes, text: "tenant blocked, staff warned"}

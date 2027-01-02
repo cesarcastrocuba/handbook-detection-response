@@ -11,7 +11,7 @@ regulator while facts are incomplete, how to measure the capability. Treating th
 options shortens debates and makes the choice explicit, and many of them are better taken calmly in preparation than
 under pressure in an incident. Where the organization has already decided, record the decision once, with its scope and
 review date, in the response plan, the detection repository or the playbook where it applies, and cite it instead of
-reopening it. The worked example of each chapter (Table A.2) shows one of these decisions taken for the reference
+reopening it. The worked example of each chapter (Table A.1) shows one of these decisions taken for the reference
 retailer, with the alternatives considered and what went wrong. Enterprise-level decisions are catalogued in the
 *Enterprise Architecture Handbook*'s Appendix F and solution-level decisions in the *Solutions Architecture Handbook*'s
 Appendix J; security architecture and secure delivery decisions are catalogued in the sibling security books.

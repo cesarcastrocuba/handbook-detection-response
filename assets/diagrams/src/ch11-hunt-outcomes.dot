@@ -1,7 +1,7 @@
 digraph G {
  rankdir=LR;
- hyp [label="Hunt hypothesis\nfrom coverage gaps"];
- hunt [class="focal", label="Hunt\nqueries and notebooks"];
+ hyp [class="titled", label="Hunt hypothesis\nfrom coverage gaps"];
+ hunt [class="focal titled", label="Hunt\nqueries and notebooks"];
  inc [label="Incident"];
  det [label="New detection"];
  tel [label="Telemetry fix"];

@@ -1,0 +1,9 @@
+type: timeline
+title: Timeline of the compromised dependency response
+alt: A maintainer account was taken over; at 14:10 the malicious version reached the 5 percent canary; at 14:16 content security policy reports spiked and at 14:25 a synthetic check failed; at 14:40 rollback and at 14:50 an SBOM query that checked the platform only; on day 2 a microsite was found that had sent about 2,300 emails.
+items:
+  - {label: Before, text: Maintainer account taken over}
+  - {label: "14:10", text: Malicious version in the 5% canary}
+  - {label: "14:16 and 14:25", text: "CSP reports spike; synthetic check fails"}
+  - {label: "14:40 and 14:50", text: "Rollback; SBOM query checks the platform only", highlight: true}
+  - {label: Day 2, text: "Microsite found; about 2,300 emails sent"}

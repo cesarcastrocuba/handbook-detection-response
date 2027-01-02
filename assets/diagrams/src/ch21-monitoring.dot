@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  u [label="User input\ninjection attempts"];
  r [label="Retrieved content\nuntrusted, screened"];
  m [class="focal", label="Model and\napplication"];

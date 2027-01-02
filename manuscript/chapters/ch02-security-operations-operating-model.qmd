@@ -34,7 +34,7 @@ govern internal teams and providers with the same small set of service levels an
 Before deciding who does the work, an organization needs to know what the work is. Security operations is not a single
 activity but a portfolio of services, from monitoring events and handling incidents to sharing intelligence and
 training others. This section describes how to define that portfolio, using the [FIRST CSIRT Services Framework]{source=first-csirt-services-framework} as a
-reference, and how to decide which services matter most.
+reference, and how to decide which services matter most. Figure 2.1 shows the security operations service catalogue grouped by service area.
 
 ![Figure 2.1 — The security operations service catalogue grouped by service area](../../assets/diagrams/rendered/ch02-services.png){#fig-2-1 width="100%"}
 
@@ -173,7 +173,7 @@ Decide the scope of the security operations service catalogue.
 Few organizations can build every security operations service themselves, and fewer should. The sourcing decision
 determines which services are run by internal staff, which are bought from providers and how the two work together.
 This section compares the options, explains what managed detection and response really provides and describes the
-contractual and technical conditions that make a provider effective.
+contractual and technical conditions that make a provider effective. Figure 2.2 shows sourcing options: in-house, hybrid and managed.
 
 ![Figure 2.2 — Sourcing options: in-house, hybrid and managed](../../assets/diagrams/rendered/ch02-sourcing.png){#fig-2-2 width="100%"}
 
@@ -238,6 +238,8 @@ Managed security services and managed detection and response differ in depth of 
 | Response | Notification to the customer | Pre-authorized actions, such as isolating an endpoint |
 | Hunting | Rarely included | Across the provider's customer base |
 | Other services | Device management, reporting, sometimes scanning | Escalation for decisions beyond authorized actions |
+
+: Managed security services and managed detection and response compared
 
 **Why it is needed.** Attackers often act in the hours when internal teams are absent. Pre-authorized containment
 shortens time to contain for the most common intrusion paths.
@@ -320,7 +322,7 @@ Choose how to source round-the-clock detection and response.
 The traditional security operations centre was organized in tiers: tier 1 analysts triaged alerts, tier 2 investigated
 escalations and tier 3 handled complex incidents and hunting. The model is easy to staff and explain, but it wastes
 talent and learns slowly. This section describes the weaknesses of tiered queues, the engineering-led alternative and
-how team design principles from Team Topologies apply to security operations.
+how team design principles from Team Topologies apply to security operations. Figure 2.3 shows the path from tiered queues to engineering-led teams.
 
 ![Figure 2.3 — From tiered queues to engineering-led teams](../../assets/diagrams/rendered/ch02-teams.png){#fig-2-3 width="100%"}
 
@@ -343,6 +345,8 @@ Each tier has its own work and its own limits, as the table summarizes.
 | Tier 2 | Investigation of escalated alerts | Hand-offs lose context and add delay |
 | Tier 3 | Incident handling, forensics and hunting | Scarce experts pulled into routine escalations |
 | Content or engineering roles | Rules and integrations, often outside the SOC | Detections built far from those who handle their alerts |
+
+: SOC tiers, their work and their limits
 
 **Why it is needed.** Understanding the model's limits explains why many organizations move away from it.
 
@@ -462,7 +466,7 @@ Choose a team structure for security operations.
 Security operations is a continuous service delivered by people who need sleep, training, holidays and interesting
 work. Many functions fail not because of tools or design but because the people burn out and leave. This section
 covers how to size the team, choose a shift pattern, organize on-call for responders, build skills and protect the
-team's wellbeing.
+team's wellbeing. Figure 2.4 shows what drives the size and shifts of the security operations team.
 
 ![Figure 2.4 — What drives the size and shifts of the security operations team](../../assets/diagrams/rendered/ch02-sizing.png){#fig-2-4 width="100%"}
 
@@ -731,13 +735,15 @@ those services had to be contained at any hour. The existing provider contract w
 | Fully managed | Outsource monitoring, triage and first response to an MDR provider | Loses business context; internal team reduced to coordination |
 | Hybrid with MDR | Internal day shifts, detection engineering and incident command; MDR provider at night with pre-authorized containment | Seams between provider and internal team need design and exercises |
 
+: Options considered for the SOC operating model
+
 **Outcome.** The retailer chose the hybrid model. A competitive tender replaced the existing provider's notification
 service with an MDR service working on the retailer's own platforms, with access to endpoint, identity and cloud
 telemetry. Pre-authorized actions were defined by asset class: the provider may isolate employee laptops and disable
 employee accounts at any hour, may block indicators at the email and web gateways, must call the internal on-call
 before acting on store servers, warehouse systems or service accounts, and never acts on payment systems, where the
 payment provider's procedures apply. Internal teams kept detection engineering, threat intelligence, incident command
-and all business-specific detections. Both parties work in the retailer's case system with one severity scale.
+and all business-specific detections. Both parties work in the retailer's case system with one severity scale. Figure 2.5 shows the retailer's hybrid security operations model.
 
 ![Figure 2.5 — The retailer's hybrid security operations model](../../assets/diagrams/rendered/ch02-hybrid.png){#fig-2-5 width="100%"}
 

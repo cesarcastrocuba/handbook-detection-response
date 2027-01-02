@@ -12,7 +12,7 @@ whether investment is working, teams cannot see where to improve, and boards can
 withstand attack. Good measurement combines time, coverage and quality, uses maturity models to frame capability,
 reports to executives in terms of risk, connects cost to value and compares carefully with others. This chapter
 describes time, coverage and quality measures, maturity models, reporting to executives, cost and value, and
-benchmarking. It builds on the measurement architecture in {EA:15.5} and on the board key risk indicators described in
+benchmarking. It builds on the measurement practices in {EA:21.5} and on the board key risk indicators described in
 the [*Security Architecture Handbook*]({SEC:22.5}).
 
 ::: {.callout-note appearance="simple" icon=false title="When to Use This Chapter"}
@@ -37,7 +37,7 @@ the outcomes it buys; and benchmark mostly against your own past.
 Three families of measures together describe detection and response effectiveness: time, how fast threats are found
 and stopped; coverage, how much of what matters is watched and at what quality; and quality, how accurate detection,
 triage and escalation are. Operational health measures show whether the function can sustain its performance. This
-section describes each family and the discipline of defining measures carefully.
+section describes each family and the discipline of defining measures carefully. Figure 22.1 shows time measures along the life of an incident.
 
 ![Figure 22.1 — Time measures along the life of an incident](../../assets/diagrams/rendered/ch22-time.png){#fig-22-1 width="100%"}
 
@@ -152,7 +152,7 @@ containment flattered a measure.
 
 **Example.** The reference retailer keeps a measure register in its detection repository with 24 measures, each with a
 definition tied to case states, a query, an owner and a note on how it could be gamed. Time measures are reported as
-medians and 90th percentiles by severity, with the start and end events of the table in Chapter 1: time to contain
+medians and 90th percentiles by severity, with the start and end events of Table 1.2: time to contain
 runs from incident declaration to containment of all known access paths. Coverage is reported against the threat
 profile with quality levels. For entities under [NIS2]{source=eu-directive-2022-2555}, the measure register also supports Article 21(2)(f), which
 requires procedures to assess the effectiveness of cybersecurity risk-management measures.
@@ -178,7 +178,7 @@ Choose the primary time measure for leadership reporting.
 Maturity models describe the capabilities of a detection and response function at increasing levels of development.
 Used well, they help set targets and plan improvement; used badly, they become a score to chase. This section describes
 the purpose of maturity models, the SOC Capability and Maturity Model, the Security Incident Management Maturity Model,
-[NIST Cybersecurity Framework 2.0]{source=nist-csf-2} profiles, and using maturity models well.
+[NIST Cybersecurity Framework 2.0]{source=nist-csf-2} profiles, and using maturity models well. Figure 22.2 shows the path from current profile to target profile: maturity as a planning tool.
 
 ![Figure 22.2 — From current profile to target profile: maturity as a planning tool](../../assets/diagrams/rendered/ch22-maturity.png){#fig-22-2 width="100%"}
 
@@ -199,6 +199,8 @@ The main maturity models suit different purposes, as the table compares.
 | [SOC-CMM]{source=soc-cmm} | Security operations by domain and service, with separate maturity and capability scores | Detailed self-assessment of a SOC over time |
 | [SIM3]{source=sim3} | Incident management teams, in four categories of parameters | Team certification and peer comparison in CSIRT communities |
 | [NIST CSF 2.0]{source=nist-csf-2} profiles and tiers | Organization-wide cybersecurity outcomes | Linking detection and response to enterprise risk |
+
+: Detection and response maturity models compared
 
 **Why it is needed.** Outcome measures say how well the function performs; maturity models say why, by showing which
 capabilities are weak.
@@ -309,7 +311,7 @@ Choose how to assess maturity.
 
 Executives and boards need to understand whether the organization can detect and respond to the attacks that matter,
 and whether investment is working. They do not need, and will not read, operational detail. This section describes
-audiences, scorecard design, narrative and context, risk language, and cadence and honesty.
+audiences, scorecard design, narrative and context, risk language, and cadence and honesty. Figure 22.3 shows audiences and the level of detail each needs.
 
 ![Figure 22.3 — Audiences and the level of detail each needs](../../assets/diagrams/rendered/ch22-audiences.png){#fig-22-3 width="100%"}
 
@@ -333,6 +335,8 @@ Each audience needs different content from detection and response reporting, as 
 | CISO | Programme management | Measures by service, initiatives, providers |
 | Security operations team | Running the function | Operational health, quality and backlog |
 | Regulators, insurers and auditors | Assurance | Evidence of controls and of reporting |
+
+: What each audience needs from detection and response reporting
 
 **Why it is needed.** A single report for everyone serves nobody: too detailed for the board, too thin for the team.
 
@@ -422,7 +426,8 @@ measure is found to have been wrong, the correction should be reported plainly. 
 such a correction.
 
 **Example.** The reference retailer's board receives the five detection and response measures on its scorecard from
-Chapter 1 quarterly, alongside the eight key risk indicators. The executive committee receives a one-page detection and
+Chapter 1 quarterly, alongside the eight key risk indicators; the board moved from half-yearly to quarterly
+security reporting in the second year of the programme. The executive committee receives a one-page detection and
 response scorecard monthly, with a short narrative. The security leadership reviews the full register of 24 measures
 monthly.
 
@@ -446,7 +451,7 @@ Choose how to report detection and response to the board.
 
 Detection and response costs money: staff, platforms, telemetry, providers and exercises. Executives rightly ask what
 they get for it. Answering requires a cost model, a way to express value, measures that relate cost to outcomes, sound
-comparisons between options, and well-made investment cases. This section describes each.
+comparisons between options, and well-made investment cases. This section describes each. Figure 22.4 shows the path from cost and value to an investment case.
 
 ![Figure 22.4 — From cost and value to an investment case](../../assets/diagrams/rendered/ch22-cost-value.png){#fig-22-4 width="100%"}
 
@@ -700,6 +705,8 @@ indicators and fit on one page.
 | Vendor dashboard export | Use the SIEM and SOAR platforms' built-in dashboards | Activity counts; no coverage or quality context |
 | Custom scorecard of outcome, capability and health measures | Ten measures in three rows with targets, status and twelve-month trends | Requires agreed definitions and data from several systems |
 
+: Options considered for the SOC scorecard
+
 **Outcome.** The team built a custom scorecard of ten measures in three rows. Outcomes: median and 90th percentile
 time to
 contain level 1 and level 2 incidents; share of significant incidents detected internally; and incidents by severity
@@ -709,7 +716,7 @@ verified. Health: precision of the top 50 detections; triage of critical alerts 
 MDR;
 justified escalations; and analyst attrition over twelve months. Each measure showed a target, a status against
 thresholds agreed in advance and a twelve-month trend line. A short narrative of no more than 150 words accompanied it.
-The board's five measures were drawn from the same page.
+The board's five measures were drawn from the same page. Figure 22.5 shows the one-page detection and response scorecard.
 
 ![Figure 22.5 — The one-page detection and response scorecard](../../assets/diagrams/rendered/ch22-scorecard.png){#fig-22-5 width="100%"}
 
@@ -722,9 +729,9 @@ coverage after the trend showed that estate lagging for six months.
 
 **Failure scenario.** The first issues of the scorecard showed a median time to contain level 1 and level 2 incidents of
 3 hours 10 minutes, well within target. In the review of an incident described in the measure's sample, the team found
-that cases were marked contained when the first affected host was isolated, while in that case a compromised account
-had kept access for two more days. The definition of containment was changed to "all adversary access paths known at the
-time removed or blocked", with a checklist in the case, and historical cases were recalculated: the median rose to 7
+that cases were marked contained when the first affected host was isolated, contrary to the register's definition
+("all known access paths contained", Table 1.2), while in that case a compromised account had kept access for two more
+days. A containment checklist in the case now enforces the definition, and historical cases were recalculated: the median rose to 7
 hours 50 minutes, outside target. The scorecard reported the correction with both values for three months, the narrative
 explained it, and identity containment became a focus of the following quarter's automation work.
 
@@ -761,8 +768,8 @@ explained it, and identity containment became a focus of the following quarter's
 2. How should maturity be assessed (Section 22.2)?
 3. How should detection and response be reported to the board (Section 22.3)?
 4. How can the value of detection and response be expressed (Section 22.4)?
-5. In the one-page scorecard, why was the time to contain misleading, and how was containment
-   redefined (Section 22.6)?
+5. In the one-page scorecard, why was the time to contain misleading, and how was the definition
+   of containment enforced (Section 22.6)?
 
 ## 22.8 Further Reading
 

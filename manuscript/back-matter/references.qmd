@@ -98,7 +98,7 @@ references of the sibling security books. Products and open-source projects are 
   Institute, 2016.
 - Linux Journal. "AI Uncovers a 15-Year-Old Linux Kernel Root Vulnerability Hidden Since 2011". 14
   July 2026.
-- Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.
+- Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.
 - Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft
   draft-ietf-webbotauth-httpsig-protocol-01, October 2026.
 - Meyer, D. "When Malware Borrows Your AI Coding Agent to Find Your Secrets". Checkmarx Zero, 29
@@ -107,8 +107,8 @@ references of the sibling security books. Products and open-source projects are 
 - MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.
 - MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.
 - MITRE. *MITRE Engage*. Current version.
-- Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation
-  Capabilities Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.
+- Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network
+  Visibility to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.
 - Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.
 - OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk
   Incident Sharing and Coordination Profile*. Current versions.
@@ -127,7 +127,7 @@ references of the sibling security books. Products and open-source projects are 
   Revision 1, initial public draft, 2023.
 - Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP 800-167,
   2015.
-- SigmaHQ. *Sigma Specification*. Version 2.0, 2024.
+- SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.
 - NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and
   Technology, 2017.
 - National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special
@@ -160,7 +160,8 @@ references of the sibling security books. Products and open-source projects are 
   public service announcements and guidance. Online.
 - Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central
   Intelligence Agency, 1999.
-- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.
+- ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*,
+  with Amendment 1:2024 (climate action changes).
 - ISO 22361:2022. *Security and Resilience — Crisis Management — Guidelines*.
 - ISO/IEC 27037:2012. *Information technology — Security techniques — Guidelines for identification,
   collection, acquisition and preservation of digital evidence*.
@@ -190,7 +191,8 @@ references of the sibling security books. Products and open-source projects are 
   Mitigating Insider Threats*, Seventh Edition. Carnegie Mellon University, 2022.
 - U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential
   Sanctions Risks for Facilitating Ransomware Payments*. 2021.
-- watchTowr. "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)". 2026.
+- Walker, James. "PHP2Shell disclosure unravels after leaks forced early patch drop". TechTarget, 22
+  October 2026.
 - Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.
 
 <!-- /library -->
@@ -240,8 +242,8 @@ references of the sibling security books. Products and open-source projects are 
 - Team Cymru. "Tracking CyberStrikeAI Usage". 2 March 2026.
 - Check Point. "HexStrike-AI: When LLMs Meet Zero-Day Exploitation". 2 September 2025.
 - Straiker. Report on the Villager penetration testing framework. 11 September 2025.
-- Amazon Web Services. "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension"
-  (CVE-2025-8217). 23 July 2025.
+- Amazon Web Services. "Security Update for Amazon Q Developer Extension for Visual Studio Code
+  (Version #1.84)". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.
 - Cline. "Post-Mortem: Unauthorized Cline CLI npm Publish". February 2026.
 - Koi Security. Report on the postmark-mcp package, September 2025, as published by Palo Alto
   Networks, 25 September 2025.
@@ -279,7 +281,7 @@ references of the sibling security books. Products and open-source projects are 
 
 ## Documentation for the Market Examples
 
-The tables marked "Market examples (as of December 2026)" name products and formats as examples, not
+The tables captioned "Market examples of … (December 2026)" name products and formats as examples, not
 as recommendations. Their documentation is updated continuously and is cited without a date.
 
 <!-- library:references documentation-for-the-market-examples -->
@@ -289,9 +291,9 @@ as recommendations. Their documentation is updated continuously and is cited wit
   Microsoft Defender for Cloud, Microsoft Defender XDR, Microsoft Sentinel, KQL).
 - Security vendors, from their product documentation: Cellebrite, Cribl (Stream, Lake), CrowdStrike
   (Falcon, Next-Gen SIEM), Databricks, Elastic (Elastic Security, ES|QL, EQL), Kroll (KAPE), Magnet
-  Forensics (AXIOM, GrayKey), MSAB (XRY), OpenText (EnCase Forensic), Palo Alto Networks (Cortex
-  XDR, Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL),
-  Sumo Logic, Tines, Torq, Trend Micro (Vision One), X-Ways Forensics.
+  Forensics (Axiom, Graykey), MSAB (XRY), OpenText (OpenText Forensic, formerly EnCase), Palo Alto
+  Networks (Cortex XDR, Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise
+  Security, SOAR, SPL), Sumo Logic, Tines, Torq, TrendAI (Vision One), X-Ways Forensics.
 - Open-source projects: Autopsy and The Sleuth Kit, ClickHouse, Fluent Bit, GRR, MemProcFS, OCSF,
   OpenSearch, OpenTelemetry Collector, Plaso, Shuffle, Sigma (SigmaHQ), Snort, Suricata, Timesketch,
   Vector, Velociraptor, Volatility 3, Wazuh, YARA and YARA-X, Zeek.

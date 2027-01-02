@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  a [label="10:15 alert\ninstance credentials\nused externally"];
  rv [label="Revoke sessions\ndeny policy"];
  c [class="focal", label="Collect from 3 instances\nmemory, snapshots, logs\n26 minutes"];

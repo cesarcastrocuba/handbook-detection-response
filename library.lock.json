@@ -1,5 +1,5 @@
 {
-  "commit": "9468ad211aaad7e2451ce6bd080dac7d683b9a6b",
+  "commit": "6e179265e0216e6b3137db897caa30ba307b352f",
   "hub": "https://raw.githubusercontent.com/cesarcastrocuba/handbooks-hub/main/library",
   "products": {
     "amazon-guardduty": {
@@ -9,6 +9,7 @@
       "category": "cloud-threat-detection",
       "licence": "proprietary service",
       "name": "Amazon GuardDuty",
+      "reviewed": "2026-12-23",
       "status": "active",
       "url": "https://aws.amazon.com/guardduty/"
     },
@@ -16,6 +17,7 @@
       "category": "security-data-lakes",
       "licence": "proprietary service",
       "name": "Amazon Security Lake",
+      "reviewed": "2026-11-24",
       "status": "active",
       "url": "https://aws.amazon.com/security-lake/"
     },
@@ -23,6 +25,7 @@
       "category": "forensic-tools",
       "licence": "Apache-2.0",
       "name": "Autopsy",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.autopsy.com/"
     },
@@ -33,6 +36,7 @@
       "category": "cloud-audit-logs",
       "licence": "proprietary service",
       "name": "AWS CloudTrail",
+      "reviewed": "2026-10-18",
       "status": "active",
       "url": "https://aws.amazon.com/cloudtrail/"
     },
@@ -43,6 +47,7 @@
       "category": "cloud-threat-detection",
       "licence": "proprietary service",
       "name": "AWS Security Hub",
+      "reviewed": "2026-12-06",
       "status": "active",
       "url": "https://aws.amazon.com/security-hub/"
     },
@@ -53,6 +58,7 @@
       "category": "cloud-audit-logs",
       "licence": "proprietary service",
       "name": "Azure Activity log",
+      "reviewed": "2026-12-22",
       "status": "active",
       "url": "https://learn.microsoft.com/en-us/azure/azure-monitor/platform/activity-log"
     },
@@ -60,6 +66,7 @@
       "category": "forensic-tools",
       "licence": "proprietary",
       "name": "Cellebrite",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cellebrite.com/"
     },
@@ -67,6 +74,7 @@
       "category": "security-data-lakes",
       "licence": "Apache-2.0; hosted service commercial",
       "name": "ClickHouse",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://clickhouse.com/"
     },
@@ -74,6 +82,7 @@
       "category": "xdr",
       "licence": "proprietary service",
       "name": "Palo Alto Networks Cortex XDR",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/cortex/cortex-xdr"
     },
@@ -81,6 +90,7 @@
       "category": "soar",
       "licence": "proprietary",
       "name": "Palo Alto Networks Cortex XSOAR",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.paloaltonetworks.com/cortex/cortex-xsoar"
     },
@@ -88,6 +98,7 @@
       "category": "security-data-lakes",
       "licence": "proprietary service",
       "name": "Cribl Lake",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cribl.io/lake/"
     },
@@ -95,6 +106,7 @@
       "category": "telemetry",
       "licence": "proprietary",
       "name": "Cribl Stream",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://cribl.io/stream/"
     },
@@ -102,6 +114,7 @@
       "category": "xdr",
       "licence": "proprietary service",
       "name": "CrowdStrike Falcon",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.crowdstrike.com/platform/"
     },
@@ -109,6 +122,7 @@
       "category": "siem",
       "licence": "proprietary service",
       "name": "CrowdStrike Falcon Next-Gen SIEM",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.crowdstrike.com/platform/next-gen-siem/"
     },
@@ -116,6 +130,7 @@
       "category": "security-data-lakes",
       "licence": "proprietary service",
       "name": "Databricks",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.databricks.com/"
     },
@@ -123,13 +138,19 @@
       "category": "siem",
       "licence": "Elastic License 2.0, SSPL or AGPL-3.0; hosted service commercial",
       "name": "Elastic Security",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.elastic.co/security"
     },
     "encase-forensic": {
+      "aliases": [
+        "EnCase Forensic"
+      ],
       "category": "forensic-tools",
       "licence": "proprietary",
-      "name": "EnCase Forensic",
+      "name": "OpenText Forensic",
+      "notes": "EnCase Forensic renamed OpenText Forensic (same product).",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.opentext.com/products/encase-forensic"
     },
@@ -137,6 +158,7 @@
       "category": "telemetry",
       "licence": "Apache-2.0",
       "name": "Fluent Bit",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://fluentbit.io/"
     },
@@ -144,13 +166,23 @@
       "category": "cloud-audit-logs",
       "licence": "proprietary service",
       "name": "Cloud Audit Logs",
+      "reviewed": "2026-12-31",
       "status": "active",
-      "url": "https://cloud.google.com/logging/docs/audit"
+      "url": "https://docs.cloud.google.com/logging/docs/audit"
+    },
+    "google-cloud-identity": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Google Cloud Identity",
+      "reviewed": "2026-12-15",
+      "status": "active",
+      "url": "https://cloud.google.com/identity"
     },
     "google-security-command-center": {
       "category": "cloud-threat-detection",
       "licence": "proprietary service",
       "name": "Security Command Center",
+      "reviewed": "2026-10-25",
       "status": "active",
       "url": "https://cloud.google.com/security/products/security-command-center"
     },
@@ -161,6 +193,7 @@
       "category": "siem",
       "licence": "proprietary service",
       "name": "Google Security Operations",
+      "reviewed": "2026-10-27",
       "status": "active",
       "url": "https://cloud.google.com/security/products/security-operations"
     },
@@ -171,27 +204,37 @@
       "category": "forensic-tools",
       "licence": "Apache-2.0",
       "name": "GRR Rapid Response",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/google/grr"
     },
     "kape": {
       "category": "forensic-tools",
-      "licence": "proprietary; free for some uses",
+      "licence": "proprietary; free for internal, government, education and research use, not for paid work on third-party networks",
       "name": "KAPE",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.kroll.com/en/services/cyber/incident-response-recovery/kroll-artifact-parser-and-extractor-kape"
     },
     "magnet-axiom": {
+      "aliases": [
+        "Magnet AXIOM"
+      ],
       "category": "forensic-tools",
       "licence": "proprietary",
-      "name": "Magnet AXIOM",
+      "name": "Magnet Axiom",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.magnetforensics.com/products/magnet-axiom/"
     },
     "magnet-graykey": {
+      "aliases": [
+        "Magnet GrayKey"
+      ],
       "category": "forensic-tools",
       "licence": "proprietary",
-      "name": "Magnet GrayKey",
+      "name": "Magnet Graykey",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.magnetforensics.com/products/magnet-graykey/"
     },
@@ -199,6 +242,7 @@
       "category": "forensic-tools",
       "licence": "AGPL-3.0",
       "name": "MemProcFS",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/ufrisk/MemProcFS"
     },
@@ -206,6 +250,7 @@
       "category": "cloud-threat-detection",
       "licence": "proprietary service",
       "name": "Microsoft Defender for Cloud",
+      "reviewed": "2026-10-26",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/security/business/cloud-security/microsoft-defender-cloud"
     },
@@ -213,13 +258,24 @@
       "category": "xdr",
       "licence": "proprietary service",
       "name": "Microsoft Defender XDR",
+      "reviewed": "2027-01-01",
       "status": "active",
-      "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-defender-xdr"
+      "url": "https://learn.microsoft.com/defender-xdr"
+    },
+    "microsoft-entra-id": {
+      "category": "workforce-identity-providers",
+      "licence": "proprietary service",
+      "name": "Microsoft Entra ID",
+      "reviewed": "2026-10-26",
+      "status": "active",
+      "url": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-id"
     },
     "microsoft-sentinel": {
       "category": "siem",
       "licence": "proprietary service",
       "name": "Microsoft Sentinel",
+      "notes": "Runs in the Microsoft Defender portal; Sentinel in the Azure portal ends 31 March 2027.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.microsoft.com/en-us/security/business/siem-and-xdr/microsoft-sentinel"
     },
@@ -227,6 +283,7 @@
       "category": "soar",
       "licence": "proprietary service",
       "name": "Microsoft Sentinel playbooks",
+      "reviewed": "2026-11-30",
       "status": "active",
       "url": "https://learn.microsoft.com/en-us/azure/sentinel/automation/automate-responses-with-playbooks"
     },
@@ -234,6 +291,7 @@
       "category": "forensic-tools",
       "licence": "proprietary",
       "name": "MSAB XRY",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.msab.com/product/xry-extract/"
     },
@@ -241,6 +299,7 @@
       "category": "search-engine",
       "licence": "Apache-2.0",
       "name": "OpenSearch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opensearch.org/"
     },
@@ -248,6 +307,7 @@
       "category": "telemetry",
       "licence": "Apache-2.0",
       "name": "OpenTelemetry Collector",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://opentelemetry.io/docs/collector/"
     },
@@ -258,6 +318,7 @@
       "category": "forensic-tools",
       "licence": "Apache-2.0",
       "name": "Plaso",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://github.com/log2timeline/plaso"
     },
@@ -265,6 +326,7 @@
       "category": "xdr",
       "licence": "proprietary service",
       "name": "SentinelOne Singularity",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.sentinelone.com/platform/"
     },
@@ -272,6 +334,7 @@
       "category": "soar",
       "licence": "AGPL-3.0; hosted service commercial",
       "name": "Shuffle",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://shuffler.io/"
     },
@@ -279,6 +342,7 @@
       "category": "detection-rule-engines",
       "licence": "GPL-2.0",
       "name": "Snort",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.snort.org/"
     },
@@ -286,6 +350,7 @@
       "category": "security-data-lakes",
       "licence": "proprietary service",
       "name": "Snowflake",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://www.snowflake.com/"
     },
@@ -293,6 +358,7 @@
       "category": "siem",
       "licence": "proprietary",
       "name": "Splunk Enterprise Security",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.splunk.com/en_us/products/enterprise-security.html"
     },
@@ -300,6 +366,8 @@
       "category": "soar",
       "licence": "proprietary",
       "name": "Splunk SOAR",
+      "notes": "Also delivered natively within Splunk Enterprise Security.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.splunk.com/en_us/products/splunk-security-orchestration-and-automation.html"
     },
@@ -307,13 +375,23 @@
       "category": "siem",
       "licence": "proprietary service",
       "name": "Sumo Logic",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.sumologic.com/"
+    },
+    "suricata": {
+      "category": "detection-rule-engines",
+      "licence": "GPL-2.0",
+      "name": "Suricata",
+      "reviewed": "2027-01-01",
+      "status": "active",
+      "url": "https://suricata.io/"
     },
     "the-sleuth-kit": {
       "category": "forensic-tools",
       "licence": "IPL-1.0, CPL-1.0 and GPL-2.0 (mixed)",
       "name": "The Sleuth Kit",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.sleuthkit.org/sleuthkit/"
     },
@@ -321,6 +399,7 @@
       "category": "forensic-tools",
       "licence": "Apache-2.0",
       "name": "Timesketch",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://timesketch.org/"
     },
@@ -328,6 +407,7 @@
       "category": "soar",
       "licence": "proprietary service",
       "name": "Tines",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.tines.com/"
     },
@@ -335,20 +415,27 @@
       "category": "soar",
       "licence": "proprietary service",
       "name": "Torq",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://torq.io/"
     },
     "trend-vision-one": {
+      "aliases": [
+        "Trend Vision One"
+      ],
       "category": "xdr",
       "licence": "proprietary service",
-      "name": "Trend Vision One",
+      "name": "TrendAI Vision One",
+      "notes": "Trend Micro's platform now sold under the TrendAI brand.",
+      "reviewed": "2026-12-31",
       "status": "active",
-      "url": "https://www.trendmicro.com/en_us/business/products/one-platform.html"
+      "url": "https://www.trendaisecurity.com/en-us/platform"
     },
     "vector": {
       "category": "telemetry",
       "licence": "MPL-2.0",
       "name": "Vector",
+      "reviewed": "2027-01-02",
       "status": "active",
       "url": "https://vector.dev/"
     },
@@ -356,6 +443,7 @@
       "category": "forensic-tools",
       "licence": "AGPL-3.0",
       "name": "Velociraptor",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://docs.velociraptor.app/"
     },
@@ -363,6 +451,7 @@
       "category": "forensic-tools",
       "licence": "Volatility Software License 1.0",
       "name": "Volatility 3",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://volatilityfoundation.org/"
     },
@@ -370,6 +459,7 @@
       "category": "siem",
       "licence": "GPL-2.0 and AGPL-3.0",
       "name": "Wazuh",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://wazuh.com/"
     },
@@ -377,6 +467,7 @@
       "category": "forensic-tools",
       "licence": "proprietary",
       "name": "X-Ways Forensics",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://www.x-ways.net/forensics/"
     },
@@ -384,6 +475,8 @@
       "category": "detection-rule-engines",
       "licence": "BSD-3-Clause",
       "name": "YARA",
+      "notes": "In maintenance mode; VirusTotal develops YARA-X as its successor.",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://virustotal.github.io/yara/"
     },
@@ -391,8 +484,17 @@
       "category": "detection-rule-engines",
       "licence": "BSD-3-Clause",
       "name": "YARA-X",
+      "reviewed": "2027-01-01",
       "status": "active",
       "url": "https://virustotal.github.io/yara-x/"
+    },
+    "zeek": {
+      "category": "detection-rule-engines",
+      "licence": "BSD-3-Clause",
+      "name": "Zeek",
+      "reviewed": "2027-01-01",
+      "status": "active",
+      "url": "https://zeek.org/"
     }
   },
   "schema_version": "1.0",
@@ -400,48 +502,61 @@
     "aim-security-2025-echoleak": {
       "citation": "Aim Security. \"EchoLeak\" (CVE-2025-32711). June 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "EchoLeak",
       "year": 2025
     },
     "allspaw-2016-debriefing-facilitation": {
       "citation": "Allspaw, J., Evans, M. and Schauenberg, D. *Debriefing Facilitation Guide*. Etsy, 2016.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Debriefing Facilitation Guide",
+      "url": "https://extfiles.etsy.com/DebriefingFacilitationGuide.pdf",
       "year": 2016
     },
     "amazon-web-services-2025-security-bulletin-aws": {
-      "citation": "Amazon Web Services. \"Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension\" (CVE-2025-8217). 23 July 2025.",
+      "citation": "Amazon Web Services. \"Security Update for Amazon Q Developer Extension for Visual Studio Code (Version #1.84)\". Security bulletin AWS-2025-015 (CVE-2025-8217), 23 July 2025.",
       "kind": "article",
-      "title": "Security Bulletin AWS-2025-015: Amazon Q Developer for VS Code Extension",
+      "reviewed": "2027-01-01",
+      "title": "Security Update for Amazon Q Developer Extension for Visual Studio Code (Version",
+      "url": "https://aws.amazon.com/security/security-bulletins/AWS-2025-015/",
       "year": 2025
     },
     "anthropic-2025-disrupting-ai-orchestrated": {
       "citation": "Anthropic. \"Disrupting an AI-Orchestrated Cyber Espionage Campaign\". 13 November 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Disrupting an AI-Orchestrated Cyber Espionage Campaign",
+      "url": "https://www.anthropic.com/news/disrupting-AI-espionage",
       "year": 2025
     },
     "anthropic-2026-detecting-preventing-distillation": {
       "citation": "Anthropic. \"Detecting and Preventing Distillation Attacks\". 23 February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Detecting and Preventing Distillation Attacks",
       "year": 2026
     },
     "asd-2024-best-practices-event": {
       "citation": "Australian Signals Directorate and partners, including CISA. *Best Practices for Event Logging and Threat Detection*. 2024.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Best Practices for Event Logging and Threat Detection",
+      "url": "https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection",
       "year": 2024
     },
     "asdacsc-2025-implementing-siem-soar": {
       "citation": "Australian Signals Directorate's Australian Cyber Security Centre, CISA and partner agencies. *Implementing SIEM and SOAR Platforms: Executive Guidance* and *Practitioner Guidance*. 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Implementing SIEM and SOAR Platforms: Executive Guidance",
+      "url": "https://www.cyber.gov.au/business-government/detecting-responding-to-threats/event-logging/implementing-siem-soar-platforms",
       "year": 2025
     },
     "atomic-red-team": {
       "citation": "Red Canary. *Atomic Red Team*. Open-source project, current version.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Atomic Red Team"
     },
     "australian-signals-directorate-2026-careful-adoption-agentic": {
@@ -453,12 +568,14 @@
     "bainbridge-1983-ironies-automation": {
       "citation": "Bainbridge, L. \"Ironies of Automation\". *Automatica*, 19(6), 1983.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Ironies of Automation",
       "year": 1983
     },
     "bejtlich-2013-practice-network-security": {
       "citation": "Bejtlich, R. *The Practice of Network Security Monitoring*. No Starch Press, 2013.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Practice of Network Security Monitoring",
       "year": 2013
     },
@@ -469,6 +586,8 @@
       "citation": "Betsy Beyer, Chris Jones, Jennifer Petoff and Niall Richard Murphy (eds.). *Site Reliability Engineering: How Google Runs Production Systems*. O'Reilly Media, 2016.",
       "kind": "book",
       "label": "Beyer et al.",
+      "notes": "O'Reilly lists a newer Site Reliability Engineering edition (ISBN 9798341607675); check at the next edition.",
+      "reviewed": "2027-01-02",
       "title": "Site Reliability Engineering: How Google Runs Production Systems",
       "url": "https://sre.google/sre-book/table-of-contents/",
       "year": 2016
@@ -476,24 +595,29 @@
     "bianco-2013-pyramid-pain": {
       "citation": "Bianco, D. J. \"The Pyramid of Pain\". Blog post, 2013.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "The Pyramid of Pain",
+      "url": "https://detect-respond.blogspot.com/2013/03/the-pyramid-of-pain.html",
       "year": 2013
     },
     "boin-2016-politics-crisis-management": {
       "citation": "Boin, A., 't Hart, P., Stern, E. and Sundelius, B. *The Politics of Crisis Management: Public Leadership under Pressure*. Second Edition. Cambridge University Press, 2016.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Politics of Crisis Management: Public Leadership under Pressure",
       "year": 2016
     },
     "bollinger-2015-crafting-infosec-playbook": {
       "citation": "Bollinger, J., Enright, B. and Valites, M. *Crafting the InfoSec Playbook*. O'Reilly, 2015.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Crafting the InfoSec Playbook",
       "year": 2015
     },
     "boyens-2022-cybersecurity-supply-chain": {
       "citation": "Boyens, J. et al. *Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations*. NIST SP 800-161 Revision 1, 2022.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity Supply Chain Risk Management Practices for Systems and Organizations",
       "year": 2022
     },
@@ -504,6 +628,7 @@
       "citation": "OASIS. *CACAO Security Playbooks Version 2.0*. OASIS Committee Specification, 2023.",
       "kind": "standard",
       "label": "CACAO 2.0",
+      "reviewed": "2027-01-01",
       "title": "CACAO Security Playbooks Version 2.0",
       "year": 2023
     },
@@ -511,25 +636,32 @@
       "citation": "Caltagirone, S., Pendergast, A. and Betz, C. *The Diamond Model of Intrusion Analysis*. Center for Cyber Intelligence Analysis and Threat Research, 2013.",
       "kind": "framework",
       "label": "Diamond Model",
+      "reviewed": "2027-01-01",
       "title": "The Diamond Model of Intrusion Analysis",
+      "url": "https://apps.dtic.mil/sti/pdfs/ADA586960.pdf",
       "year": 2013
     },
     "carvey-2018-investigating-windows-systems": {
       "citation": "Carvey, H. *Investigating Windows Systems*. Academic Press, 2018.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Investigating Windows Systems",
       "year": 2018
     },
     "cert-2022-insider-threat-guide": {
       "citation": "Software Engineering Institute, CERT National Insider Threat Center. *Common Sense Guide to Mitigating Insider Threats*, Seventh Edition. Carnegie Mellon University, 2022.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Common Sense Guide to Mitigating Insider Threats",
+      "url": "https://www.sei.cmu.edu/library/common-sense-guide-to-mitigating-insider-threats-seventh-edition/",
       "year": 2022
     },
     "check-point-2025-hexstrike-ai-when": {
       "citation": "Check Point. \"HexStrike-AI: When LLMs Meet Zero-Day Exploitation\". 2 September 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "HexStrike-AI: When LLMs Meet Zero-Day Exploitation",
+      "url": "https://blog.checkpoint.com/executive-insights/hexstrike-ai-when-llms-meet-zero-day-exploitation/",
       "year": 2025
     },
     "cis-kubernetes-benchmark": {
@@ -541,19 +673,25 @@
     "cisa-2021-incident-vulnerability-playbooks": {
       "citation": "Cybersecurity and Infrastructure Security Agency. *Federal Government Cybersecurity Incident and Vulnerability Response Playbooks*. CISA, 2021.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Federal Government Cybersecurity Incident and Vulnerability Response Playbooks",
+      "url": "https://www.cisa.gov/news-events/news/incident-and-vulnerability-response-playbooks",
       "year": 2021
     },
     "cisa-2023-stopransomware-guide": {
       "citation": "Cybersecurity and Infrastructure Security Agency and Multi-State Information Sharing and Analysis Center. *#StopRansomware Guide*. 2023.",
       "kind": "web",
+      "reviewed": "2027-01-02",
       "title": "#StopRansomware Guide",
+      "url": "https://www.cisa.gov/stopransomware/ransomware-guide",
       "year": 2023
     },
     "cisa-2026-defending-against-malicious": {
       "citation": "Cybersecurity and Infrastructure Security Agency. \"Defending Against Malicious Use of Agentic Offensive Frameworks\". Alert, 30 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "url": "https://content.govdelivery.com/accounts/USDHSCISA/bulletins/434989d",
       "year": 2026
     },
     "cisa-tabletop-exercise-packages": {
@@ -564,19 +702,25 @@
     "cisansa-2023-identity-access-management": {
       "citation": "Cybersecurity and Infrastructure Security Agency and National Security Agency. *Identity and Access Management Recommended Best Practices for Administrators*. 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Identity and Access Management Recommended Best Practices for Administrators",
+      "url": "https://www.cisa.gov/news-events/alerts/2023/03/21/cisa-and-nsa-release-enduring-security-framework-guidance-identity-and-access-management",
       "year": 2023
     },
     "clark-2026-jadepuffer-agentic-ransomware": {
       "citation": "Clark, M. \"JADEPUFFER: Agentic Ransomware for Automated Database Extortion\". Sysdig, 1 July 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "JADEPUFFER: Agentic Ransomware for Automated Database Extortion",
+      "url": "https://www.sysdig.com/blog/agentic-ransomware-for-automated-database-extortion",
       "year": 2026
     },
     "cline-2026-post-mortem-unauthorized": {
       "citation": "Cline. \"Post-Mortem: Unauthorized Cline CLI npm Publish\". February 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Post-Mortem: Unauthorized Cline CLI npm Publish",
+      "url": "https://cline.bot/blog/post-mortem-unauthorized-cline-cli-npm",
       "year": 2026
     },
     "cloud-audit-logging-docs": {
@@ -586,6 +730,7 @@
     "collins-2017-network-security-through": {
       "citation": "Collins, M. *Network Security Through Data Analysis*. 2nd edition, O'Reilly, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Network Security Through Data Analysis",
       "year": 2017
     },
@@ -593,42 +738,52 @@
       "citation": "Cloud Security Alliance. *Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5*. CSA, 2024.",
       "kind": "guideline",
       "label": "CSA Security Guidance",
+      "reviewed": "2026-12-31",
       "title": "Security Guidance for Critical Areas of Focus in Cloud Computing, Version 5",
       "year": 2024
     },
     "ctid-adversary-emulation-library": {
       "citation": "Center for Threat-Informed Defense. *Adversary Emulation Library*. MITRE Engenuity, current version.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Adversary Emulation Library"
     },
     "dettect": {
       "citation": "Bakker, M. and Bouman, R. *DeTT&CT: Detect Tactics, Techniques and Combat Threats*. Open-source project, current version.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "DeTT&CT: Detect Tactics, Techniques and Combat Threats"
     },
     "edpb-guidelines-9-2022": {
       "citation": "European Data Protection Board. *Guidelines 9/2022 on personal data breach notification under GDPR*. Version 2.0, 2023.",
       "kind": "guideline",
       "label": "EDPB Guidelines 9/2022",
+      "reviewed": "2027-01-02",
       "title": "Guidelines 9/2022 on personal data breach notification under GDPR",
       "year": 2023
     },
     "enisa-2010-incident-management-guide": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *Good Practice Guide for Incident Management*. ENISA, 2010.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Good Practice Guide for Incident Management",
+      "url": "https://www.enisa.europa.eu/publications/good-practice-guide-for-incident-management",
       "year": 2010
     },
     "enisa-2020-csirt-soc": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *How to Set Up CSIRT and SOC*. ENISA, 2020.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "How to Set Up CSIRT and SOC",
+      "url": "https://www.enisa.europa.eu/node/10720",
       "year": 2020
     },
     "enisa-2025-nis2-implementation-guidance": {
       "citation": "European Union Agency for Cybersecurity (ENISA). *NIS2 Technical Implementation Guidance*. ENISA, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "NIS2 Technical Implementation Guidance",
+      "url": "https://www.enisa.europa.eu/publications/nis2-technical-implementation-guidance",
       "year": 2025
     },
     "enisa-ecsf": {
@@ -638,6 +793,8 @@
       "citation": "European Union Agency for Cybersecurity. *European Cybersecurity Skills Framework (ECSF)*. ENISA, 2022.",
       "kind": "framework",
       "label": "European Cybersecurity Skills Framework",
+      "review_every": 6,
+      "reviewed": "2026-10-27",
       "title": "European Cybersecurity Skills Framework (ECSF)",
       "year": 2022
     },
@@ -650,6 +807,7 @@
       "citation": "ETSI EN 304 223 V2.1.1. *Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems*. 2025.",
       "kind": "standard",
       "label": "ETSI EN 304 223",
+      "reviewed": "2027-01-01",
       "title": "Securing Artificial Intelligence (SAI); Baseline Cyber Security Requirements for AI Models and Systems",
       "url": "https://www.etsi.org/deliver/etsi_en/304200_304299/304223/02.01.01_60/en_304223v020101p.pdf",
       "year": 2025
@@ -657,7 +815,9 @@
     "eu-2025-cyber-blueprint": {
       "citation": "Council of the European Union. *Council Recommendation on an EU Blueprint for cyber crisis management*. Official Journal of the European Union, C/2025/3445, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Council Recommendation on an EU Blueprint for cyber crisis management",
+      "url": "https://eur-lex.europa.eu/eli/C/2025/3445/oj",
       "year": 2025
     },
     "eu-directive-2022-2555": {
@@ -668,6 +828,7 @@
       "citation": "Directive (EU) 2022/2555 on measures for a high common level of cybersecurity across the Union (NIS2).",
       "kind": "law",
       "label": "Directive (EU) 2022/2555",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/dir/2022/2555/oj",
       "year": 2022
     },
@@ -675,6 +836,7 @@
       "citation": "Commission Implementing Regulation (EU) 2024/2690 laying down rules for the application of Directive (EU) 2022/2555, 2024.",
       "kind": "law",
       "label": "Implementing Regulation (EU) 2024/2690",
+      "reviewed": "2027-01-01",
       "year": 2024
     },
     "eu-regulation-2016-679": {
@@ -684,6 +846,7 @@
       "citation": "Regulation (EU) 2016/679 (General Data Protection Regulation). 2016.",
       "kind": "law",
       "label": "Regulation (EU) 2016/679",
+      "reviewed": "2026-12-31",
       "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "year": 2016
     },
@@ -695,6 +858,7 @@
       "citation": "Regulation (EU) 2022/2554 on digital operational resilience for the financial sector (DORA).",
       "kind": "law",
       "label": "Regulation (EU) 2022/2554",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2022/2554/oj",
       "year": 2022
     },
@@ -707,6 +871,7 @@
       "citation": "Regulation (EU) 2024/1689 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act), as amended by Regulation (EU) 2026/1744 (Digital Omnibus on AI).",
       "kind": "law",
       "label": "AI Act",
+      "reviewed": "2027-01-01",
       "status": "current",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
       "year": 2026
@@ -718,12 +883,14 @@
       "citation": "Regulation (EU) 2024/2847 on horizontal cybersecurity requirements for products with digital elements (Cyber Resilience Act).",
       "kind": "law",
       "label": "Regulation (EU) 2024/2847",
+      "reviewed": "2026-10-19",
       "url": "https://eur-lex.europa.eu/eli/reg/2024/2847/oj",
       "year": 2024
     },
     "falco-documentation": {
       "citation": "Cloud Native Computing Foundation. *Falco documentation*. Current version (labelled example).",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Falco documentation"
     },
     "fbi-business-email-compromise": {
@@ -743,42 +910,51 @@
       "citation": "Forum of Incident Response and Security Teams. *Computer Security Incident Response Team (CSIRT) Services Framework*. Version 2.1, 2019.",
       "kind": "framework",
       "label": "FIRST CSIRT Services Framework",
+      "reviewed": "2027-01-01",
       "title": "Computer Security Incident Response Team (CSIRT) Services Framework",
       "year": 2019
     },
     "gtig-2026-gtig-ai-threat": {
       "citation": "Google Threat Intelligence Group. \"GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold\". 16 November 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold",
+      "url": "https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold",
       "year": 2026
     },
     "heuer-1999-psychology-intelligence-analysis": {
       "citation": "Heuer, R. J. *Psychology of Intelligence Analysis*. Center for the Study of Intelligence, Central Intelligence Agency, 1999.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Psychology of Intelligence Analysis",
+      "url": "https://www.cia.gov/resources/csi/books-monographs/psychology-of-intelligence-analysis-2",
       "year": 1999
     },
     "hollnagel-2014-safety-i-safety": {
       "citation": "Hollnagel, E. *Safety-I and Safety-II: The Past and Future of Safety Management*. Ashgate, 2014.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Safety-I and Safety-II: The Past and Future of Safety Management",
       "year": 2014
     },
     "hubbard-2023-how-measure-anything": {
       "citation": "Hubbard, D. W. and Seiersen, R. *How to Measure Anything in Cybersecurity Risk*, 2nd ed. Wiley, 2023.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "How to Measure Anything in Cybersecurity Risk",
       "year": 2023
     },
     "hutchins-2011-intelligence-driven-computer": {
       "citation": "Hutchins, E. M., Cloppert, M. J. and Amin, R. M. \"Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains\". Lockheed Martin, 2011.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Intelligence-Driven Computer Network Defense Informed by Analysis of Adversary Campaigns and Intrusion Kill Chains",
       "year": 2011
     },
     "huyen-2025-ai-engineering-building": {
       "citation": "Huyen, C. *AI Engineering: Building Applications with Foundation Models*. O'Reilly Media, 2025.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "AI Engineering: Building Applications with Foundation Models",
       "year": 2025
     },
@@ -786,10 +962,11 @@
       "aliases": [
         "ISO 22301"
       ],
-      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*.",
+      "citation": "ISO 22301:2019. *Security and Resilience — Business Continuity Management Systems — Requirements*, with Amendment 1:2024 (climate action changes).",
       "edition": "2019",
       "kind": "standard",
       "label": "ISO 22301:2019",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Business Continuity Management Systems — Requirements",
       "url": "https://www.iso.org/standard/22301",
       "year": 2019
@@ -799,6 +976,7 @@
       "edition": "2022",
       "kind": "standard",
       "label": "ISO 22361:2022",
+      "reviewed": "2027-01-01",
       "title": "Security and Resilience — Crisis Management — Guidelines",
       "year": 2022
     },
@@ -806,6 +984,7 @@
       "citation": "International Organization for Standardization. *ISO/IEC 27035-1:2023 Information technology — Information security incident management — Part 1: Principles and process*. ISO, 2023.",
       "kind": "standard",
       "label": "ISO/IEC 27035-1",
+      "reviewed": "2026-12-31",
       "title": "ISO/IEC 27035-1:2023 Information technology — Information security incident management — Part 1: Principles and process",
       "year": 2023
     },
@@ -813,6 +992,7 @@
       "citation": "International Organization for Standardization. *ISO/IEC 27035-2:2023 Information technology — Information security incident management — Part 2: Guidelines to plan and prepare for incident response*. ISO, 2023.",
       "kind": "standard",
       "label": "ISO/IEC 27035-2",
+      "reviewed": "2027-01-01",
       "title": "ISO/IEC 27035-2:2023 Information technology — Information security incident management — Part 2: Guidelines to plan and prepare for incident response",
       "year": 2023
     },
@@ -821,6 +1001,7 @@
       "edition": "2012",
       "kind": "standard",
       "label": "ISO/IEC 27037",
+      "reviewed": "2027-01-01",
       "title": "Information technology — Security techniques — Guidelines for identification, collection, acquisition and preservation of digital evidence",
       "year": 2012
     },
@@ -829,6 +1010,7 @@
       "edition": "2015",
       "kind": "standard",
       "label": "ISO/IEC 27041",
+      "reviewed": "2027-01-01",
       "title": "Guidance on assuring suitability and adequacy of incident investigative method",
       "year": 2015
     },
@@ -837,6 +1019,7 @@
       "edition": "2015",
       "kind": "standard",
       "label": "ISO/IEC 27042",
+      "reviewed": "2027-01-01",
       "title": "Guidelines for the analysis and interpretation of digital evidence",
       "year": 2015
     },
@@ -845,6 +1028,7 @@
       "edition": "2015",
       "kind": "standard",
       "label": "ISO/IEC 27043",
+      "reviewed": "2026-12-30",
       "title": "Incident investigation principles and processes",
       "year": 2015
     },
@@ -856,6 +1040,7 @@
       "edition": "2023",
       "kind": "standard",
       "label": "ISO/IEC 42001:2023",
+      "reviewed": "2026-12-31",
       "title": "Information Technology — Artificial Intelligence — Management System",
       "url": "https://www.iso.org/standard/42001",
       "year": 2023
@@ -863,7 +1048,9 @@
     "knerler-2022-11-strategies-soc": {
       "citation": "Knerler, K., Parker, I. and Zimmerman, C. *11 Strategies of a World-Class Cybersecurity Operations Center*. MITRE, 2022.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "11 Strategies of a World-Class Cybersecurity Operations Center",
+      "url": "https://www.mitre.org/news-insights/publication/11-strategies-world-class-cybersecurity-operations-center",
       "year": 2022
     },
     "koi-security-2025": {
@@ -880,6 +1067,7 @@
     "kubernetes-auditing": {
       "citation": "Kubernetes project. *Auditing*. Kubernetes documentation, current version.",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Auditing"
     },
     "lee-2016-who-what-where": {
@@ -897,6 +1085,7 @@
     "ligh-2014-art-memory-forensics": {
       "citation": "Ligh, M. H., Case, A., Levy, J. and Walters, A. *The Art of Memory Forensics*. Wiley, 2014.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "The Art of Memory Forensics",
       "year": 2014
     },
@@ -909,14 +1098,17 @@
     "luttgens-2014-incident-response-computer": {
       "citation": "Luttgens, J. T., Pepe, M. and Mandia, K. *Incident Response and Computer Forensics*. 3rd ed. McGraw-Hill, 2014.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Incident Response and Computer Forensics",
       "year": 2014
     },
-    "majors-2022-observability-engineering": {
-      "citation": "Majors, C., Fong-Jones, L. and Miranda, G. *Observability Engineering*. O'Reilly, 2022.",
-      "kind": "web",
+    "majors-2026-observability-engineering": {
+      "citation": "Majors, C. et al. *Observability Engineering*, 2nd ed. O'Reilly, 2026.",
+      "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Observability Engineering",
-      "year": 2022
+      "url": "https://www.oreilly.com/library/view/observability-engineering-2nd/9781098179915/",
+      "year": 2026
     },
     "mandiant-2025-defending-vsphere-unc3944": {
       "citation": "Mandiant, Google Threat Intelligence Group. \"Defending vSphere from UNC3944\". 23 July 2025.",
@@ -927,30 +1119,36 @@
     "mandiant-2026-m-trends-2026": {
       "citation": "Mandiant. *M-Trends 2026*. Google Cloud, 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "M-Trends 2026",
       "year": 2026
     },
     "market-cloud-providers-dir": {
       "citation": "Cloud providers, from their documentation: Amazon Web Services (CloudTrail, GuardDuty, Security Hub, Security Lake, IAM Identity Center), Google Cloud (Cloud Audit Logs, Security Command Center, Google Security Operations and its SOAR, YARA-L), Microsoft (Activity log, Microsoft Entra logs, Microsoft Defender for Cloud, Microsoft Defender XDR, Microsoft Sentinel, KQL).",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-open-source-dir": {
       "citation": "Open-source projects: Autopsy and The Sleuth Kit, ClickHouse, Fluent Bit, GRR, MemProcFS, OCSF, OpenSearch, OpenTelemetry Collector, Plaso, Shuffle, Sigma (SigmaHQ), Snort, Suricata, Timesketch, Vector, Velociraptor, Volatility 3, Wazuh, YARA and YARA-X, Zeek.",
-      "kind": "documentation"
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "market-security-vendors-dir": {
-      "citation": "Security vendors, from their product documentation: Cellebrite, Cribl (Stream, Lake), CrowdStrike (Falcon, Next-Gen SIEM), Databricks, Elastic (Elastic Security, ES|QL, EQL), Kroll (KAPE), Magnet Forensics (AXIOM, GrayKey), MSAB (XRY), OpenText (EnCase Forensic), Palo Alto Networks (Cortex XDR, Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL), Sumo Logic, Tines, Torq, Trend Micro (Vision One), X-Ways Forensics.",
-      "kind": "documentation"
+      "citation": "Security vendors, from their product documentation: Cellebrite, Cribl (Stream, Lake), CrowdStrike (Falcon, Next-Gen SIEM), Databricks, Elastic (Elastic Security, ES|QL, EQL), Kroll (KAPE), Magnet Forensics (Axiom, Graykey), MSAB (XRY), OpenText (OpenText Forensic, formerly EnCase), Palo Alto Networks (Cortex XDR, Cortex XSOAR), SentinelOne (Singularity), Snowflake, Splunk (Enterprise Security, SOAR, SPL), Sumo Logic, Tines, Torq, TrendAI (Vision One), X-Ways Forensics.",
+      "kind": "documentation",
+      "reviewed": "2027-01-01"
     },
     "meunier-2026-http-message-signatures": {
       "citation": "Meunier, T. and Major, S. *HTTP Message Signatures for Automated Traffic*. IETF Internet-Draft draft-ietf-webbotauth-httpsig-protocol-01, October 2026.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "HTTP Message Signatures for Automated Traffic",
       "year": 2026
     },
     "meyer-2026-when-malware-borrows": {
       "citation": "Meyer, D. \"When Malware Borrows Your AI Coding Agent to Find Your Secrets\". Checkmarx Zero, 29 October 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "When Malware Borrows Your AI Coding Agent to Find Your Secrets",
       "year": 2026
     },
@@ -962,7 +1160,9 @@
     "microsoft-threat-intelligence-2025-think-before-you": {
       "citation": "Microsoft Threat Intelligence. \"Think Before You Click(Fix): Analyzing the ClickFix Social Engineering Technique\". 21 August 2025.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Think Before You Click(Fix): Analyzing the ClickFix Social Engineering Technique",
+      "url": "https://www.microsoft.com/en-us/security/blog/2025/08/21/think-before-you-clickfix-analyzing-the-clickfix-social-engineering-technique",
       "year": 2025
     },
     "microsoft-threat-intelligence-2026-agentic-offensive-framework": {
@@ -974,13 +1174,17 @@
     "microsoft-threat-intelligence-2026-behind-prompts-what": {
       "citation": "Microsoft Threat Intelligence. \"Behind the Prompts: What Agentic Attackers' Own Conversations Reveal\". 23 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Behind the Prompts: What Agentic Attackers' Own Conversations Reveal",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/23/behind-the-prompts-what-agentic-attackers-own-conversations-reveal",
       "year": 2026
     },
     "microsoft-threat-intelligence-2026-beyond-artex-what": {
       "citation": "Microsoft Threat Intelligence. \"Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks\". 21 December 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Beyond ARTEX: What CyberStrikeAI Teaches Defenders About Agentic Offensive Frameworks",
+      "url": "https://microsoft.com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks",
       "year": 2026
     },
     "mitre-atlas-adversarial-threat": {
@@ -990,6 +1194,7 @@
       "citation": "MITRE. *ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems*.",
       "kind": "framework",
       "label": "MITRE ATLAS",
+      "reviewed": "2027-01-01",
       "title": "ATLAS: Adversarial Threat Landscape for Artificial-Intelligence Systems"
     },
     "mitre-attack": {
@@ -999,6 +1204,7 @@
       "citation": "MITRE. *ATT&CK: Adversarial Tactics, Techniques and Common Knowledge*. MITRE, current version.",
       "kind": "framework",
       "label": "MITRE ATT&CK",
+      "reviewed": "2027-01-01",
       "title": "ATT&CK: Adversarial Tactics, Techniques and Common Knowledge"
     },
     "mitre-attack-evaluations": {
@@ -1014,17 +1220,20 @@
       "citation": "MITRE. *D3FEND: A Knowledge Graph of Cybersecurity Countermeasures*. Current version.",
       "kind": "framework",
       "label": "MITRE D3FEND",
+      "reviewed": "2027-01-01",
       "title": "D3FEND: A Knowledge Graph of Cybersecurity Countermeasures"
     },
     "mitre-engage": {
       "citation": "MITRE. *MITRE Engage*. Current version.",
       "kind": "framework",
       "label": "MITRE Engage",
+      "reviewed": "2027-01-01",
       "title": "MITRE Engage"
     },
     "muniz-2015-security-operations-center": {
       "citation": "Muniz, J., McIntyre, G. and AlFardan, N. *Security Operations Center: Building, Operating, and Maintaining Your SOC*. Cisco Press, 2015.",
       "kind": "book",
+      "reviewed": "2027-01-01",
       "title": "Security Operations Center: Building, Operating, and Maintaining Your SOC",
       "year": 2015
     },
@@ -1035,12 +1244,14 @@
       "citation": "National Institute of Standards and Technology. *Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile*. NIST AI 600-1, 2024.",
       "kind": "framework",
       "label": "NIST AI 600-1",
+      "reviewed": "2027-01-01",
       "title": "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
       "year": 2024
     },
     "nist-2025-cybersecurity-framework-profile": {
       "citation": "National Institute of Standards and Technology. *Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)*. NIST IR 8596, preliminary draft, 2025.",
       "kind": "report",
+      "reviewed": "2026-12-31",
       "title": "Cybersecurity Framework Profile for Artificial Intelligence (Cyber AI Profile)",
       "year": 2025
     },
@@ -1053,6 +1264,7 @@
       "citation": "National Institute of Standards and Technology. *The NIST Cybersecurity Framework (CSF) 2.0*. NIST CSWP 29, 2024.",
       "kind": "framework",
       "label": "NIST Cybersecurity Framework 2.0",
+      "reviewed": "2026-12-31",
       "title": "The NIST Cybersecurity Framework (CSF) 2.0",
       "year": 2024
     },
@@ -1060,6 +1272,7 @@
       "citation": "NIST Cloud Computing Forensic Science Working Group. *NIST Cloud Computing Forensic Science Challenges*. NIST IR 8006, 2020.",
       "kind": "guideline",
       "label": "NIST IR 8006",
+      "reviewed": "2027-01-01",
       "title": "NIST Cloud Computing Forensic Science Challenges",
       "year": 2020
     },
@@ -1070,6 +1283,7 @@
       "citation": "Ayers, R., Brothers, S. and Jansen, W. *Guidelines on Mobile Device Forensics*. NIST SP 800-101 Revision 1, 2014.",
       "kind": "guideline",
       "label": "NIST SP 800-101r1",
+      "reviewed": "2026-12-30",
       "title": "Guidelines on Mobile Device Forensics",
       "year": 2014
     },
@@ -1080,6 +1294,7 @@
       "citation": "Sedgewick, A., Souppaya, M. and Scarfone, K. *Guide to Application Whitelisting*. NIST SP 800-167, 2015.",
       "kind": "guideline",
       "label": "NIST SP 800-167",
+      "reviewed": "2027-01-01",
       "title": "Guide to Application Whitelisting",
       "year": 2015
     },
@@ -1091,6 +1306,7 @@
       "citation": "Petersen, R., Santos, D., Wetzel, K., Smith, M. and Witte, G. *Workforce Framework for Cybersecurity (NICE Framework)*. NIST SP 800-181 Revision 1, 2020.",
       "kind": "framework",
       "label": "NICE Framework",
+      "reviewed": "2027-01-01",
       "title": "Workforce Framework for Cybersecurity (NICE Framework)",
       "year": 2020
     },
@@ -1101,6 +1317,7 @@
       "citation": "Bartock, M. et al. *Guide for Cybersecurity Event Recovery*. NIST Special Publication 800-184, 2016.",
       "kind": "guideline",
       "label": "NIST SP 800-184",
+      "reviewed": "2026-12-27",
       "title": "Guide for Cybersecurity Event Recovery",
       "year": 2016
     },
@@ -1108,6 +1325,7 @@
       "citation": "NIST SP 800-190. *Application Container Security Guide*. National Institute of Standards and Technology, 2017.",
       "kind": "guideline",
       "label": "NIST SP 800-190",
+      "reviewed": "2027-01-01",
       "title": "Application Container Security Guide",
       "url": "https://csrc.nist.gov/pubs/sp/800/190/final",
       "year": 2017
@@ -1121,6 +1339,7 @@
       "citation": "Nelson, A., Rekhi, S., Souppaya, M. and Scarfone, K. *Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile*. NIST SP 800-61 Revision 3, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-61r3",
+      "reviewed": "2027-01-01",
       "title": "Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile",
       "year": 2025
     },
@@ -1133,6 +1352,7 @@
       "citation": "National Institute of Standards and Technology. *Digital Identity Guidelines*. NIST Special Publication 800-63-4, 2025.",
       "kind": "guideline",
       "label": "NIST SP 800-63-4",
+      "reviewed": "2026-12-31",
       "title": "Digital Identity Guidelines",
       "year": 2025
     },
@@ -1143,6 +1363,7 @@
       "citation": "Kent, K., Chevalier, S., Grance, T. and Dang, H. *Guide to Integrating Forensic Techniques into Incident Response*. NIST SP 800-86, 2006.",
       "kind": "guideline",
       "label": "NIST SP 800-86",
+      "reviewed": "2026-12-30",
       "title": "Guide to Integrating Forensic Techniques into Incident Response",
       "year": 2006
     },
@@ -1153,6 +1374,7 @@
       "citation": "Kent, K. and Souppaya, M. *Guide to Computer Security Log Management*. NIST SP 800-92, 2006.",
       "kind": "guideline",
       "label": "NIST SP 800-92",
+      "reviewed": "2026-12-24",
       "title": "Guide to Computer Security Log Management",
       "year": 2006
     },
@@ -1163,6 +1385,7 @@
       "citation": "Scarfone, K. and Souppaya, M. *Cybersecurity Log Management Planning Guide*. NIST SP 800-92 Revision 1, initial public draft, 2023.",
       "kind": "guideline",
       "label": "NIST SP 800-92r1",
+      "reviewed": "2026-12-24",
       "title": "Cybersecurity Log Management Planning Guide",
       "year": 2023
     },
@@ -1173,12 +1396,15 @@
       "citation": "Open Cybersecurity Schema Framework project. *OCSF Schema*. Current version.",
       "kind": "standard",
       "label": "OCSF",
+      "reviewed": "2027-01-01",
       "title": "OCSF Schema"
     },
     "ofac-2021-ransomware-advisory": {
       "citation": "U.S. Department of the Treasury, Office of Foreign Assets Control. *Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments*. 2021.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Updated Advisory on Potential Sanctions Risks for Facilitating Ransomware Payments",
+      "url": "https://ofac.treasury.gov/media/912981/download",
       "year": 2021
     },
     "ogsp-2025-owasp-top-10": {
@@ -1188,6 +1414,7 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for Agentic Applications for 2026*. 2025.",
       "kind": "guideline",
       "label": "OWASP Top 10 for Agentic Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for Agentic Applications for 2026",
       "year": 2025
     },
@@ -1198,18 +1425,22 @@
       "citation": "OWASP GenAI Security Project. *OWASP Top 10 for LLM Applications 2026*. 2026.",
       "kind": "guideline",
       "label": "OWASP Top 10 for LLM Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Top 10 for LLM Applications 2026",
       "year": 2026
     },
-    "omb-m-21-31": {
-      "citation": "Office of Management and Budget. *Improving the Federal Government's Investigative and Remediation Capabilities Related to Cybersecurity Incidents*. Memorandum M-21-31, 2021.",
+    "omb-m-26-14": {
+      "citation": "Office of Management and Budget. *Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats*. Memorandum M-26-14, May 2026.",
       "kind": "web",
-      "title": "Improving the Federal Government's Investigative and Remediation Capabilities Related to Cybersecurity Incidents",
-      "year": 2021
+      "reviewed": "2027-01-01",
+      "title": "Ensuring Effective and Efficient Agency Logging and Network Visibility to Defend Against Evolving Cyber Threats",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2026/05/M-26-14-Ensuring-Effective-and-Efficient-Agency-Logging-and-Network-Visibility-to-Defend-Against-Evolving-Cyber-Threats.pdf",
+      "year": 2026
     },
     "openid-shared-signals": {
       "citation": "OpenID Foundation. *Shared Signals Framework*, *Continuous Access Evaluation Profile* and *Risk Incident Sharing and Coordination Profile*. Current versions.",
       "kind": "framework",
+      "reviewed": "2027-01-01",
       "title": "Shared Signals Framework"
     },
     "owasp-api-security-top-10-2023": {
@@ -1219,6 +1450,7 @@
       "citation": "OWASP Foundation. *OWASP API Security Top 10 2023*. OWASP, 2023.",
       "kind": "guideline",
       "label": "OWASP API Security Top 10",
+      "reviewed": "2027-01-01",
       "title": "OWASP API Security Top 10 2023",
       "year": 2023
     },
@@ -1226,11 +1458,13 @@
       "citation": "OWASP Foundation. *OWASP Automated Threats to Web Applications*. OWASP, current version.",
       "kind": "guideline",
       "label": "OWASP Automated Threats to Web Applications",
+      "reviewed": "2027-01-01",
       "title": "OWASP Automated Threats to Web Applications"
     },
     "owasp-foundation-2025-agentic-ai-threats": {
       "citation": "OWASP Foundation. *Agentic AI: Threats and Mitigations*. OWASP GenAI Security Project, 2025.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Agentic AI: Threats and Mitigations",
       "year": 2025
     },
@@ -1238,13 +1472,16 @@
       "citation": "Palantir. *Alerting and Detection Strategy Framework*. 2017.",
       "kind": "framework",
       "label": "Alerting and Detection Strategy Framework",
+      "reviewed": "2027-01-01",
       "title": "Alerting and Detection Strategy Framework",
       "year": 2017
     },
     "parasuraman-1997-humans-automation-use": {
       "citation": "Parasuraman, R. and Riley, V. \"Humans and Automation: Use, Misuse, Disuse, Abuse\". *Human Factors*, 39(2), 1997.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Humans and Automation: Use, Misuse, Disuse, Abuse",
+      "url": "https://doi.org/10.1518/001872097778543886",
       "year": 1997
     },
     "pci-dss-4-0-1": {
@@ -1255,6 +1492,7 @@
       "citation": "PCI Security Standards Council. *Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1*. PCI SSC, 2024.",
       "kind": "standard",
       "label": "PCI DSS",
+      "reviewed": "2027-01-01",
       "title": "Payment Card Industry Data Security Standard: Requirements and Testing Procedures, Version 4.0.1",
       "year": 2024
     },
@@ -1265,6 +1503,7 @@
       "citation": "PCI Security Standards Council. *Point-to-Point Encryption (P2PE) Standard*. PCI SSC, current version.",
       "kind": "standard",
       "label": "P2PE",
+      "reviewed": "2026-12-31",
       "title": "Point-to-Point Encryption (P2PE) Standard"
     },
     "pci-pfi-program-guide": {
@@ -1276,31 +1515,37 @@
       "citation": "Bianco, D. J. and others. *The PEAK Threat Hunting Framework*. Splunk, 2023.",
       "kind": "framework",
       "label": "PEAK",
+      "reviewed": "2027-01-01",
       "title": "The PEAK Threat Hunting Framework",
+      "url": "https://www.splunk.com/en_us/blog/security/peak-threat-hunting-framework.html",
       "year": 2023
     },
     "rfc-3227": {
       "citation": "Brezinski, D. and Killalea, T. *Guidelines for Evidence Collection and Archiving*. RFC 3227, 2002.",
       "kind": "standard",
       "label": "RFC 3227",
+      "reviewed": "2027-01-01",
       "title": "Guidelines for Evidence Collection and Archiving",
       "year": 2002
     },
     "roberts-2023-intelligence-driven-incident": {
       "citation": "Roberts, S. J. and Brown, R. *Intelligence-Driven Incident Response: Outwitting the Adversary*. 2nd ed. O'Reilly, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Intelligence-Driven Incident Response: Outwitting the Adversary",
       "year": 2023
     },
     "roddie-2023-practical-threat-detection": {
       "citation": "Roddie, M., Deyalsingh, J. and Katz, G. J. *Practical Threat Detection Engineering*. Packt, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Practical Threat Detection Engineering",
       "year": 2023
     },
     "schnepp-2017-incident-management-operations": {
       "citation": "Schnepp, R., Vidal, R. and Hawley, C. *Incident Management for Operations*. O'Reilly, 2017.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Incident Management for Operations",
       "year": 2017
     },
@@ -1308,28 +1553,35 @@
       "citation": "U.S. Securities and Exchange Commission. *Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure*. Final rule, 2023 (Form 8-K Item 1.05).",
       "kind": "law",
       "label": "SEC cybersecurity disclosure rule",
+      "reviewed": "2027-01-01",
       "title": "Cybersecurity Risk Management, Strategy, Governance, and Incident Disclosure",
+      "url": "https://www.sec.gov/news/press-release/2023-139",
       "year": 2023
     },
     "sigma-specification-2": {
       "aliases": [
         "Sigma rules"
       ],
-      "citation": "SigmaHQ. *Sigma Specification*. Version 2.0, 2024.",
+      "citation": "SigmaHQ. *Sigma Specification*. Version 2.1.0, August 2025.",
       "kind": "standard",
       "label": "Sigma",
+      "reviewed": "2027-01-01",
       "title": "Sigma Specification",
-      "year": 2024
+      "year": 2025
     },
     "sim3": {
       "citation": "Open CSIRT Foundation. *SIM3: Security Incident Management Maturity Model*. Online documentation.",
       "kind": "framework",
       "label": "SIM3",
-      "title": "SIM3: Security Incident Management Maturity Model"
+      "reviewed": "2027-01-01",
+      "title": "SIM3: Security Incident Management Maturity Model",
+      "url": "https://www.trusted-introducer.org/SIM3-Reference-Model.pdf"
     },
     "skelton-2019-team-topologies": {
       "citation": "Skelton, M. and Pais, M. *Team Topologies*. IT Revolution, 2019.",
       "kind": "book",
+      "notes": "A second edition was published in September 2025 (IT Revolution).",
+      "reviewed": "2027-01-02",
       "title": "Team Topologies",
       "year": 2019
     },
@@ -1346,6 +1598,7 @@
       "citation": "OASIS. *STIX Version 2.1*. OASIS Standard, 2021.",
       "kind": "standard",
       "label": "STIX 2.1",
+      "reviewed": "2027-01-01",
       "title": "STIX Version 2.1",
       "year": 2021
     },
@@ -1357,13 +1610,16 @@
     "strom-2018-mitre-att-ck": {
       "citation": "Strom, B. E., Applebaum, A., Miller, D. P., Nickels, K. C., Pennington, A. G. and Thomas, C. B. *MITRE ATT&CK: Design and Philosophy*. The MITRE Corporation, 2018.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "MITRE ATT&CK: Design and Philosophy",
+      "url": "https://www.mitre.org/news-insights/publication/mitre-attck-design-and-philosophy",
       "year": 2018
     },
     "summiting-the-pyramid": {
       "citation": "MITRE Center for Threat-Informed Defense. *Summiting the Pyramid*. MITRE, 2023.",
       "kind": "framework",
       "label": "Summiting the Pyramid",
+      "reviewed": "2027-01-01",
       "title": "Summiting the Pyramid",
       "year": 2023
     },
@@ -1371,7 +1627,9 @@
       "citation": "Dutch Payments Association. *TaHiTI: Targeted Hunting integrating Threat Intelligence*. 2018.",
       "kind": "framework",
       "label": "TaHiTI",
+      "reviewed": "2027-01-01",
       "title": "TaHiTI: Targeted Hunting integrating Threat Intelligence",
+      "url": "https://www.betaalvereniging.nl/wp-content/uploads/2026/03/TaHiTI-Threat-Hunting-Methodology-whitepaper.pdf",
       "year": 2018
     },
     "taxii-2-1": {
@@ -1381,24 +1639,29 @@
       "citation": "OASIS. *TAXII Version 2.1*. OASIS Standard, 2021.",
       "kind": "standard",
       "label": "TAXII 2.1",
+      "reviewed": "2027-01-01",
       "title": "TAXII Version 2.1",
       "year": 2021
     },
     "team-cymru-2026-tracking-cyberstrikeai-usage": {
       "citation": "Team Cymru. \"Tracking CyberStrikeAI Usage\". 2 March 2026.",
       "kind": "article",
+      "reviewed": "2027-01-01",
       "title": "Tracking CyberStrikeAI Usage",
+      "url": "https://www.team-cymru.com/post/tracking-cyberstrikeai-usage",
       "year": 2026
     },
     "threathunter-playbook": {
       "citation": "Rodriguez, R. and Open Threat Research Forge. *ThreatHunter Playbook*. Open-source project, current version (labelled example).",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "ThreatHunter Playbook"
     },
     "tiber-eu": {
       "citation": "European Central Bank. *TIBER-EU Framework: How to implement the European framework for Threat Intelligence-based Ethical Red Teaming*. Updated 2025.",
       "kind": "framework",
       "label": "TIBER-EU",
+      "reviewed": "2026-11-22",
       "title": "TIBER-EU Framework: How to implement the European framework for Threat Intelligence-based Ethical Red Teaming",
       "year": 2025
     },
@@ -1409,6 +1672,7 @@
       "citation": "Forum of Incident Response and Security Teams. *Traffic Light Protocol (TLP)*. Version 2.0, 2022.",
       "kind": "standard",
       "label": "TLP 2.0",
+      "reviewed": "2027-01-01",
       "title": "Traffic Light Protocol (TLP)",
       "year": 2022
     },
@@ -1427,13 +1691,17 @@
     "verizon-2026-dbir": {
       "citation": "Verizon. *2026 Data Breach Investigations Report*. Verizon, 2026.",
       "kind": "report",
+      "reviewed": "2027-01-01",
       "title": "2026 Data Breach Investigations Report",
       "year": 2026
     },
-    "watchtowr-2026-php2shell-php-remote": {
-      "citation": "watchTowr. \"PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)\". 2026.",
+    "walker-2026-php2shell-disclosure-unravels": {
+      "accessed": "2027-01-01",
+      "citation": "Walker, James. \"PHP2Shell disclosure unravels after leaks forced early patch drop\". TechTarget, 22 October 2026.",
       "kind": "article",
-      "title": "PHP2Shell: PHP Remote Code Execution (CVE-2026-109618)",
+      "reviewed": "2027-01-01",
+      "title": "PHP2Shell disclosure unravels after leaks forced early patch drop",
+      "url": "https://www.techtarget.com/cybersecurity/news/366652613/PHP2Shell-disclosure-unravels-after-leaks-forced-early-patch-drop",
       "year": 2026
     },
     "webauthn-ctap": {
@@ -1444,11 +1712,13 @@
       "citation": "FIDO Alliance and W3C. *Web Authentication (WebAuthn)* and *Client to Authenticator Protocol (CTAP)*. Current versions.",
       "kind": "standard",
       "label": "WebAuthn and CTAP",
+      "reviewed": "2027-01-01",
       "title": "Web Authentication (WebAuthn)"
     },
     "woods-2010-behind-human-error": {
       "citation": "Woods, D. D., Dekker, S., Cook, R., Johannesen, L. and Sarter, N. *Behind Human Error*. Second Edition. Ashgate, 2010.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Behind Human Error",
       "year": 2010
     },
@@ -1461,12 +1731,14 @@
     "yahia-2023-effective-threat-investigation": {
       "citation": "Yahia, M. *Effective Threat Investigation for SOC Analysts*. Packt, 2023.",
       "kind": "web",
+      "reviewed": "2027-01-01",
       "title": "Effective Threat Investigation for SOC Analysts",
       "year": 2023
     },
     "zeek-documentation": {
       "citation": "Zeek Project. *Zeek documentation*. Current version (labelled example).",
       "kind": "documentation",
+      "reviewed": "2027-01-01",
       "title": "Zeek documentation"
     }
   },
@@ -1852,6 +2124,7 @@
         "data-clean-room"
       ],
       "note": "Systems are rebuilt and checked there before returning, so recovery does not restore the attacker too.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:21.2.4",
       "term": "Clean room (recovery)"
     },
@@ -1864,6 +2137,7 @@
       },
       "definition": "A lure that asks a user to paste and run a command to fix a fake error or pass a fake check, so that the user runs the attacker's code.",
       "note": "The user runs the attacker's command, so controls that inspect downloads do not see it.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:13.5.1",
       "term": "ClickFix"
     },
@@ -2182,6 +2456,7 @@
         "SA": "Digital Operational Resilience Act (EU Regulation 2022/2554): ICT risk and resilience obligations for financial entities."
       },
       "definition": "DevOps Research and Assessment; also the Digital Operational Resilience Act of the European Union",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:3.1.5",
       "term": "DORA"
     },
@@ -2378,6 +2653,7 @@
       },
       "definition": "A reported finding that is not a real vulnerability in the context where it was found.",
       "note": "A defect of the rule, tracked per rule; too many teach engineers to ignore results.",
+      "reviewed": "2027-01-01",
       "source": "book:SSD:7.4.3",
       "term": "False positive"
     },
@@ -2483,8 +2759,9 @@
       "book_definitions": {
         "DIR": "The software layer that runs virtual machines; its compromise exposes every machine on the host."
       },
-      "definition": "Software that runs virtual machines on physical servers and shares the hardware among them.",
-      "source": "book:ECS:7.1.4",
+      "definition": "Software that creates and runs virtual machines by sharing physical CPU, memory and devices among them.",
+      "reviewed": "2027-01-02",
+      "source": "book:INE:4.1.1",
       "term": "Hypervisor"
     },
     "identity-threat-detection-and-response-itdr": {
@@ -2878,6 +3155,7 @@
         "SEC": "The smallest set of services, data and people the organization needs to keep operating after a severe attack."
       },
       "definition": "The smallest set of services and infrastructure the enterprise needs to keep trading after a destructive attack.",
+      "reviewed": "2027-01-01",
       "source": "book:ECS:19.3.4",
       "term": "Minimum viable company"
     },
@@ -2888,6 +3166,7 @@
       ],
       "definition": "Reconstructing the abilities or decision rules of a model from its answers, often by training another model on them.",
       "note": "Steals what a model can do through its answers, without access to the weights.",
+      "reviewed": "2027-01-01",
       "source": "book:SEC:20.1.6",
       "term": "Model extraction"
     },
@@ -2930,6 +3209,7 @@
         "DIR": "An event that could have become an incident but did not, recorded for learning."
       },
       "definition": "An event that could have caused harm and did not, reported for the sake of learning.",
+      "reviewed": "2027-01-01",
       "source": "book:AIG:22.3.3",
       "term": "Near miss"
     },
@@ -3306,6 +3586,7 @@
         "SW": "A documented procedure for diagnosing and responding to a specific alert or operational situation."
       },
       "definition": "A documented procedure for an operational task or failure, with steps, decisions and commands.",
+      "reviewed": "2027-01-01",
       "source": "book:CNA:22.4.1",
       "term": "Runbook"
     },
@@ -3321,7 +3602,8 @@
       },
       "definition": "Software bill of materials: an inventory of the components in a software product.",
       "note": "Requested from suppliers so that a new vulnerability can be traced to the products that contain it.",
-      "source": "book:SEC:19.1.5",
+      "reviewed": "2027-01-01",
+      "source": "book:SEC:18.4.1",
       "term": "SBOM"
     },
     "scorecard": {

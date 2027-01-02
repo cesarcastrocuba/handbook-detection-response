@@ -1,0 +1,16 @@
+type: before-after
+title: From tiered queues to engineering-led teams
+alt: Before, tier 1 triage, tier 2 investigation and tier 3 incidents as queues; after, a detection and response operations team supported by detection engineering as an enabling team, the telemetry platform as a service and specialist forensics as a complicated subsystem.
+before:
+  label: Tiered queues
+  items:
+    - {label: Tier 1, text: triage}
+    - {label: Tier 2, text: investigation}
+    - {label: Tier 3, text: incidents}
+after:
+  label: Engineering-led teams
+  items:
+    - {label: Detection and response operations, text: "stream-aligned, by threat area or business", highlight: true}
+    - {label: Detection engineering, text: "enabling team, coaches"}
+    - {label: Telemetry platform, text: as a service}
+    - {label: Specialist forensics, text: complicated subsystem}

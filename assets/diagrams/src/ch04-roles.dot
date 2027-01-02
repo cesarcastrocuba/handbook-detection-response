@@ -1,9 +1,9 @@
 digraph G {
- rankdir=TB;
- exec [label="Executive sponsor\ncrisis management team"];
+ rankdir=LR;
+ exec [class="titled", label="Executive sponsor\ncrisis management team"];
  ic [class="focal", label="Incident commander"];
- tech [label="Technical lead\ninvestigators, forensics"];
- scribe [label="Scribe\ntimeline, decision log"];
+ tech [class="titled", label="Technical lead\ninvestigators, forensics"];
+ scribe [class="titled", label="Scribe\ntimeline, decision log"];
  comms [label="Communications lead"];
  liaison [label="Business and IT liaisons"];
  legal [label="Legal, privacy, HR"];

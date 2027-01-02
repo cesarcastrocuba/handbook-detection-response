@@ -1,5 +1,5 @@
 digraph G {
- rankdir=LR;
+ rankdir=TB;
  user [label="User signs in\n(MFA completed)"];
  tok [class="focal", label="Session or\nrefresh token"];
  theft [label="Theft\nAiTM proxy, infostealer,\ndeveloper files"];

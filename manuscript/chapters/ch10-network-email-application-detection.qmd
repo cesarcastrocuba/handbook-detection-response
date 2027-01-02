@@ -36,7 +36,7 @@ which the same attack can arrive.
 Network security monitoring is the collection and analysis of network data to detect and investigate intrusions. Its
 value has changed as traffic has become encrypted and workloads have moved to the cloud, but it remains essential for
 unmanaged devices, east-west traffic and investigations. This section describes what network monitoring can still see,
-the types of network data, network detection approaches, encrypted traffic analysis and placement of sensors.
+the types of network data, network detection approaches, encrypted traffic analysis and placement of sensors. Figure 10.1 shows network monitoring points across stores, data centres and clouds.
 
 ![Figure 10.1 — Network monitoring points across stores, data centres and clouds](../../assets/diagrams/rendered/ch10-network.png){#fig-10-1 width="100%"}
 
@@ -170,7 +170,7 @@ Choose the primary form of network telemetry.
 Almost every intrusion needs to communicate outward: to receive commands, download tools or send stolen data. DNS
 queries and egress traffic are therefore among the most reliable places to detect adversaries, and egress controls are
 among the most effective ways to stop them. This section describes DNS telemetry, detections for command-and-control
-and tunnelling, protective DNS, egress control as detection, and exfiltration detection.
+and tunnelling, protective DNS, egress control as detection, and exfiltration detection. Figure 10.2 shows DNS and egress logs as detection sources.
 
 ![Figure 10.2 — DNS and egress logs as detection sources](../../assets/diagrams/rendered/ch10-dns-egress.png){#fig-10-2 width="100%"}
 
@@ -296,7 +296,7 @@ Decide how restrictive server egress should be.
 
 Email is the most common delivery channel for phishing and malware, and the main channel for business email compromise
 (BEC), which causes some of the largest financial losses of any cybercrime. This section describes email security
-telemetry, phishing detection after delivery, BEC patterns, payment fraud controls as detection and user reporting.
+telemetry, phishing detection after delivery, BEC patterns, payment fraud controls as detection and user reporting. Figure 10.3 shows business email compromise: patterns and detection points.
 
 ![Figure 10.3 — Business email compromise: patterns and detection points](../../assets/diagrams/rendered/ch10-bec.png){#fig-10-3 width="100%"}
 
@@ -359,6 +359,8 @@ Each business email compromise pattern has its own signal and a payment control 
 | Payroll diversion | Bank detail change from a compromised employee account | Verification through the HR system with step-up authentication |
 | Gift card requests | Request to buy gift cards and send their codes | Policy that no one pays by gift card |
 | Invoice manipulation | Changed amounts or accounts in an existing email thread | Match invoices against the purchase order and master data |
+
+: Business email compromise patterns, signals and payment controls
 
 **Why it is needed.** BEC involves little or no malware and often passes all technical checks. The United States
 Federal Bureau of Investigation's annual Internet Crime Report has for years ranked BEC among the costliest categories
@@ -435,7 +437,7 @@ For a retailer, the online shop, the loyalty app and the APIs behind them are wh
 is lost. Credential stuffing, account takeover, bot-driven scalping, gift card cracking, refund fraud and API abuse
 are all attacks on business functions rather than on infrastructure. Detecting them requires application telemetry and
 cooperation between security and fraud teams. This section describes these threats and how to detect them, and how to
-recognize the agents that shop for genuine customers.
+recognize the agents that shop for genuine customers. Figure 10.4 shows application and API abuse signals shared between security and fraud.
 
 ![Figure 10.4 — Application and API abuse signals shared between security and fraud](../../assets/diagrams/rendered/ch10-app-fraud.png){#fig-10-4 width="100%"}
 
@@ -461,6 +463,8 @@ The automated threats most relevant to a retailer differ in target and signal, a
 | Scalping and denial of inventory | Limited stock | Baskets held or bought faster than people can |
 | Account creation | Promotions for new customers | Bursts of sign-ups with similar details |
 | Scraping | Prices and product data | High request rates across the catalogue |
+
+: Automated threats to a retailer's applications
 
 **Why it is needed.** These threats use the application's legitimate functions at scale. Infrastructure security
 controls do not see them as attacks.
@@ -568,6 +572,8 @@ per operator as well as per customer.
 | Known agent, new delivery address, goods that are easy to resell | A stolen account or a deceived agent |
 | Orders just below the limit, again and again | Limits are being tested |
 | The request claims a known agent's name, but the signature that this operator normally sends is missing or invalid | Someone may be imitating the agent |
+
+: Signals of customers' agents in the traffic
 
 **Why it is needed.** If all automated traffic is blocked, the shop loses customers who shop through an assistant. If
 all of it is trusted, every bot will call itself an assistant. Signatures for agents are still a draft standard, and
@@ -774,6 +780,8 @@ incident that, as Chapter 4 noted, became the first real use of the new incident
 | Challenge all sign-ins | Require a challenge for every password sign-in | Stops bots quickly; adds friction for all customers during a sale |
 | Targeted challenge plus account protection | Challenge sign-ins matching bot signals, force reset and revoke sessions on compromised accounts, freeze redemptions | Needs joint action by security and fraud; residual successes |
 
+: Options considered for responding to the credential stuffing attack
+
 **Outcome.** The retailer chose the targeted response. The detection that fired was a joint detection on the sign-in
 failure rate combined with bot management scores: failures had risen from a normal 3 percent to about 70 percent,
 across about 180,000 source addresses, mostly residential proxies. Over six hours, the attack made about 2.3 million
@@ -782,7 +790,7 @@ challenge sign-ins matching the attack's client fingerprints; fraud froze loyalt
 accounts with a successful sign-in from the attack's infrastructure. Sessions on the 2,900 accounts were revoked and
 passwords reset, and customers were notified with guidance to set up a passkey. The incident was declared at level 2,
 and the notification decision — to report to the data protection supervisory authority because personal data in
-accounts had been accessible, and to inform affected customers — was recorded within six hours.
+accounts had been accessible, and to inform affected customers — was recorded within six hours. Figure 10.5 shows the credential stuffing attack and the joint security and fraud response.
 
 ![Figure 10.5 — The credential stuffing attack and the joint security and fraud response](../../assets/diagrams/rendered/ch10-stuffing.png){#fig-10-5 width="100%"}
 
